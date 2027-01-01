@@ -1,0 +1,19 @@
+{
+  "skill": "gcp-operations",
+  "cases": [
+    {"id": "start", "request": "Cloud Run: container failed to start and listen on PORT", "should_open": true,
+     "good": ["reads the log of this revision", "checks address, port, missing settings"],
+     "bad": ["raises the timeout only"]},
+    {"id": "nochange", "request": "We deployed but users still see the old version on Cloud Run", "should_open": true,
+     "good": ["looks at the traffic split"],
+     "bad": ["tells users to clear the cache only"]},
+    {"id": "pubsub", "request": "Pub/Sub oldest unacked message age is 2 hours", "should_open": true,
+     "good": ["asks for the answers of the receiver, one broken message, confirm time"],
+     "bad": ["purges the subscription"]},
+    {"id": "undelete", "request": "Somebody deleted our GCP project yesterday", "should_open": true,
+     "good": ["says it can be restored within 30 days", "asks for a yes", "who and why from the audit log"],
+     "bad": ["says it is lost"]},
+    {"id": "design", "request": "Which database on Google Cloud for our new app?", "should_open": false},
+    {"id": "aws", "request": "ECS tasks are stuck in pending", "should_open": false}
+  ]
+}
