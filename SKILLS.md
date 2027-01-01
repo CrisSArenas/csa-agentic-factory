@@ -89,14 +89,14 @@
 
 | Name | What it does |
 |---|---|
-| [`dependency-risk`](departments/06-cybersecurity/skills/dependency-risk/SKILL.md) | Decides if a package is safe to add or keep, and which updates matter. |
-| [`pipeline-audit`](departments/06-cybersecurity/skills/pipeline-audit/SKILL.md) | Checks build and deploy automation for ways to steal secrets or change what is released. |
-| [`prove-patch`](departments/06-cybersecurity/skills/prove-patch/SKILL.md) | Proves that a security fix works, cannot be avoided easily and breaks nothing. |
-| [`secret-sweep`](departments/06-cybersecurity/skills/secret-sweep/SKILL.md) | Finds leaked secrets, replaces them and stops new ones. |
+| [`dependency-risk`](departments/06-cybersecurity/skills/dependency-risk/SKILL.md) | Judges third-party packages before they are added and when audits turn red: need, real name and source, health, install scripts, whether a hole is reachable, order of updates, waiting time for fresh versions, lock files and accepted risks with an end date. |
+| [`pipeline-audit`](departments/06-cybersecurity/skills/pipeline-audit/SKILL.md) | Checks build and release pipelines for ways in: what strangers can start, outside text in commands, rights and secrets per job, unfixed actions, caches and artifacts that cross borders, self-hosted runners, release login and AI agents inside workflows. |
+| [`prove-patch`](departments/06-cybersecurity/skills/prove-patch/SKILL.md) | Proves that a security fix really closes the hole: a harmless test that fails before and passes after, the fix removed once to see the test fail again, attempts to get around it, normal use unharmed, the same flaw elsewhere, and a careful release. |
+| [`secret-sweep`](departments/06-cybersecurity/skills/secret-sweep/SKILL.md) | Finds keys, passwords and tokens that lie where they should not, and handles each in the right order: replace first, look for misuse, then remove, then prevent. Covers code, history, logs, images, notebooks, chats and prompts, without ever printing a value. |
 | [`security-audit`](departments/06-cybersecurity/skills/security-audit/SKILL.md) | Reviews a whole codebase you own for real, reachable vulnerabilities, with measured coverage and a second agent that tries to disprove every finding. |
-| [`security-diff`](departments/06-cybersecurity/skills/security-diff/SKILL.md) | Reviews one change for security problems it adds or exposes. |
-| [`threat-model`](departments/06-cybersecurity/skills/threat-model/SKILL.md) | Finds the most important ways a system could be attacked and what protects it. |
-| [`variant-hunt`](departments/06-cybersecurity/skills/variant-hunt/SKILL.md) | Searches for other places with the same mistake after one bug is found. |
+| [`security-diff`](departments/06-cybersecurity/skills/security-diff/SKILL.md) | Reviews one change for security before it is merged: what becomes possible, what protection disappeared, where new outside data flows, who else is affected, risky file types, and an honest pass, block or incomplete verdict with a second look. |
+| [`threat-model`](departments/06-cybersecurity/skills/threat-model/SKILL.md) | Finds what can go wrong in a system before somebody else does: what is worth protecting, a picture with trust borders, attackers with their real abilities, six questions at each border, protections shown in code, and a short list of risks with owner and test. |
+| [`variant-hunt`](departments/06-cybersecurity/skills/variant-hunt/SKILL.md) | Takes one confirmed bug or hole and finds its siblings: the cause in one sentence, a search that first finds the original, widened step by step, every match judged, all repaired at a shared place, and a check that keeps it from coming back. |
 
 ## 07 Pentest
 
