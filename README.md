@@ -6,7 +6,7 @@
 
 Created by **[Cristian Arenas](https://github.com/CrisSArenas)**
 
-[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-50-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-80-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-10-1f2937)](#the-ten-departments)
+[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-67-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-109-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-12-1f2937)](#the-departments)
 
 ---
 
@@ -27,7 +27,7 @@ cd csa-agentic-factory
 python tools/factory.py install --to PATH/TO/YOUR/PROJECT
 ```
 
-For Codex, add `--agent codex`. Then tell your agent:
+Add `--detect`, and it installs only the specialists that fit your project. For Codex, add `--agent codex`. Then tell your agent:
 
 > Use the start skill. I want to ...
 
@@ -60,6 +60,12 @@ flowchart LR
 5. **Someone else reviews,** with a security review for risky parts.
 6. **You approve.** Nothing is merged or released without you.
 
+**Or give it one goal,** and let it plan, build, check and plan again until the goal is reached:
+
+```
+factory run goal "Customers can download their invoices"
+```
+
 You can see everything at any time:
 
 ```
@@ -71,7 +77,7 @@ T-03  test-engineer     waiting on T-02  0/5    -     Test the full flow
 
 ---
 
-## The ten departments
+## The departments
 
 Install all of them, or only what you need. They all look the same inside.
 
@@ -87,6 +93,8 @@ Install all of them, or only what you need. They all look the same inside.
 | 07 | [Pentest](departments/07-pentest/README.md) | Tests your own running apps, with permission |
 | 08 | [Quality](departments/08-quality/README.md) | Honest second opinions |
 | 09 | [Release](departments/09-release/README.md) | Gets it to users and watches it |
+| 10 | [Data platforms](departments/10-data-platforms/README.md) | Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark, Kafka |
+| 11 | [Databases](departments/11-databases/README.md) | Postgres, MySQL, SQL Server, MongoDB, Redis, search and vectors, recovery |
 
 All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
 
