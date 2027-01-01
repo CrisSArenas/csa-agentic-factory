@@ -24,7 +24,7 @@ Kubernetes is a very good answer to a question that many teams do not have. It c
 
 | You have | Better |
 |---|---|
-| 1 to 5 services, one team | A container service (Cloud Run, App Runner, Container Apps, ECS), or two servers |
+| 1 to 5 services, one team | A container service (Cloud Run, Azure Container Apps, Amazon ECS Express Mode), or two servers |
 | Static pages, functions | A platform for that |
 | Many services, several teams, common rules | Kubernetes, managed by a cloud |
 | Law or machines demand your own house | Kubernetes, with at least two people who know it well |
