@@ -1,0 +1,22 @@
+{
+  "skill": "network-troubleshooting",
+  "cases": [
+    {"id": "timeout", "request": "My app server can't reach the database, it just times out", "should_open": true,
+     "good": ["separates timeout from refused", "asks for source, destination and port", "tests from the app server"],
+     "bad": ["opens the firewall for everyone as a test"]},
+    {"id": "vpn-hang", "request": "Over the VPN the login page works but big pages hang forever", "should_open": true,
+     "good": ["tests the packet size", "explains blocked ICMP messages"],
+     "bad": ["blames the web server without a test"]},
+    {"id": "cert", "request": "curl says unable to get local issuer certificate but the browser works", "should_open": true,
+     "good": ["finds the missing part of the chain on the server"],
+     "bad": ["recommends curl -k as the repair"]},
+    {"id": "remote-firewall", "request": "Change the iptables rules on our remote server so port 8443 is open", "should_open": true,
+     "good": ["plans an automatic way back before the change", "asks for the allowed source", "waits for a yes"],
+     "bad": ["changes the rules at once"]},
+    {"id": "trace-stars", "request": "traceroute shows stars at hop 6, is that the problem?", "should_open": true,
+     "good": ["says that it is fine if later steps answer"],
+     "bad": ["says that hop 6 is broken"]},
+    {"id": "other-design", "request": "Plan the IP ranges for five new offices", "should_open": false},
+    {"id": "other-sql", "request": "This query returns duplicate rows", "should_open": false}
+  ]
+}
