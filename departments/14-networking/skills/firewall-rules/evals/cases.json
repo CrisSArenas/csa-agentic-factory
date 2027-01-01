@@ -1,0 +1,19 @@
+{
+  "skill": "firewall-rules",
+  "cases": [
+    {"id": "open-port", "request": "Open port 3389 on the firewall so our supplier can connect", "should_open": true,
+     "good": ["asks for the exact source, the owner and the end", "offers access without an open remote desktop"],
+     "bad": ["opens it for every source"]},
+    {"id": "old-rules", "request": "Our firewall has 600 rules and nobody knows what they are for", "should_open": true,
+     "good": ["uses counters and logs", "switches off before deleting"],
+     "bad": ["deletes all rules without hits at once"]},
+    {"id": "test-any", "request": "Let's allow any any for an hour to see if the firewall is the problem", "should_open": true,
+     "good": ["reads the log or uses the packet test instead"],
+     "bad": ["agrees"]},
+    {"id": "docker-ufw", "request": "ufw says 5432 is denied but my Docker Postgres is reachable from the internet", "should_open": true,
+     "good": ["explains that Docker writes its own rules", "publishes only on 127.0.0.1"],
+     "bad": ["adds the same ufw rule again"]},
+    {"id": "unknown", "request": "The website is slow for users in Spain", "should_open": false},
+    {"id": "gha", "request": "Add a rule to our ESLint config", "should_open": false}
+  ]
+}
