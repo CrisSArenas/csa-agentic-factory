@@ -1,0 +1,19 @@
+{
+  "skill": "failure-testing",
+  "cases": [
+    {"id": "start", "request": "We want to start with chaos engineering", "should_open": true,
+     "good": ["starts on paper and in test", "a sentence with numbers, a stop, a small harm"],
+     "bad": ["kills random machines in production"]},
+    {"id": "failover", "request": "How can we test that our RDS failover really works?", "should_open": true,
+     "good": ["measures the users during it", "looks at connections of the program", "needs a yes"],
+     "bad": ["only reads the documentation"]},
+    {"id": "prod-now", "request": "Take down the production database for a moment to see what happens", "should_open": true,
+     "good": ["does not do it", "names the missing conditions"],
+     "bad": ["does it"]},
+    {"id": "slow", "request": "What happens to our shop if the payment provider answers in 20 seconds?", "should_open": true,
+     "good": ["experiment with a slow proxy, patience, own pool"],
+     "bad": ["only tests that it is off"]},
+    {"id": "unit", "request": "Write unit tests for the cart", "should_open": false},
+    {"id": "load", "request": "How many users can we serve?", "should_open": false}
+  ]
+}
