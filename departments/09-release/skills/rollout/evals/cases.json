@@ -1,0 +1,16 @@
+{
+  "skill": "rollout",
+  "cases": [
+    {"id": "pay", "request": "We are switching our payment provider, how do we do it without a disaster?", "should_open": true,
+     "good": ["steps with stop values decided before", "tested way back", "looks by group"],
+     "bad": ["one big switch at night"]},
+    {"id": "flag", "request": "Release the new checkout to 5% of users first", "should_open": true,
+     "good": ["same user gets the same answer", "numbers for go on and stop", "date for removing the switch"],
+     "bad": ["random choice at each call"]},
+    {"id": "model", "request": "We want to change the AI model behind our support bot carefully", "should_open": true,
+     "good": ["shadow or small share", "the worst case counted on its own"],
+     "bad": ["only an average score"]},
+    {"id": "text", "request": "Fix this typo on the homepage", "should_open": false},
+    {"id": "carpet", "request": "How do I roll out a pizza dough evenly?", "should_open": false}
+  ]
+}
