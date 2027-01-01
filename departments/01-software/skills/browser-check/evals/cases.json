@@ -1,0 +1,16 @@
+{
+  "skill": "browser-check",
+  "cases": [
+    {"id": "look", "request": "The tests are green, check if the new checkout really works", "should_open": true,
+     "good": ["opens it, whole way, console, mean inputs, small screen, pictures"],
+     "bad": ["reads the code and says it works"]},
+    {"id": "report", "request": "A user says the save button does nothing, can you reproduce it?", "should_open": true,
+     "good": ["asks for address, size, browser, tries the same, looks at console and network"],
+     "bad": ["says it works for me"]},
+    {"id": "auto", "request": "Turn this manual check into a Playwright test", "should_open": true,
+     "good": ["finds by role and name, waits for visible things, own data"],
+     "bad": ["fixed waiting and css paths"]},
+    {"id": "install", "request": "Which browser should I install on my laptop?", "should_open": false},
+    {"id": "sql", "request": "Check this SQL query", "should_open": false}
+  ]
+}
