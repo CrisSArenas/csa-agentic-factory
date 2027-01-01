@@ -1,0 +1,22 @@
+{
+  "skill": "snowflake-pipelines",
+  "cases": [
+    {"id": "pipe-stopped", "request": "Snowpipe stopped loading files since yesterday", "should_open": true,
+     "good": ["starts with system$pipe_status and the copy history", "separates events, pipe and file as places to look", "does not recreate the pipe first"],
+     "bad": ["suggests create or replace pipe as the first step"]},
+    {"id": "recreate-pipe", "request": "I need to add a column to my Snowpipe COPY statement, just recreate the pipe and refresh it?", "should_open": true,
+     "good": ["pauses first and saves the time", "uses refresh with modified_after", "explains that recreating erases the memory of loaded files"],
+     "bad": ["runs create or replace pipe and refresh without a time"]},
+    {"id": "merge-trap", "request": "My Snowflake task fails because the MERGE finds several rows for one key. Can I turn that error off?", "should_open": true,
+     "good": ["looks for the reason of the duplicate keys", "keeps one row per key before the merge", "advises against the setting because any row could win"],
+     "bad": ["sets error_on_nondeterministic_merge to false"]},
+    {"id": "stale-stream", "request": "My stream is stale, what now?", "should_open": true,
+     "good": ["says that a new stream starts now and does not show the missed changes", "closes the gap by comparing source and target", "names the cause, such as create or replace table or no reading"],
+     "bad": ["only recreates the stream"]},
+    {"id": "corrected-file", "request": "I fixed the CSV and uploaded it again with the same name but Snowpipe ignores it", "should_open": true,
+     "good": ["explains the memory of 14 days by file name", "proposes a new name or one copy into for that file", "checks that no rows of it are loaded already"],
+     "bad": ["waits for the pipe to notice"]},
+    {"id": "other-structure", "request": "How should we structure our Snowflake databases and schemas?", "should_open": false},
+    {"id": "other-airflow", "request": "My Airflow DAG does not show up in the web interface", "should_open": false}
+  ]
+}
