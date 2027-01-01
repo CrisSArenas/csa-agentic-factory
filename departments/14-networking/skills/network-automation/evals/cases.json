@@ -1,0 +1,19 @@
+{
+  "skill": "network-automation",
+  "cases": [
+    {"id": "start", "request": "We want to automate our 120 switches, where do we begin?", "should_open": true,
+     "good": ["starts with backup and comparing", "writes only later and in waves"],
+     "bad": ["starts with a playbook that changes all switches"]},
+    {"id": "push-all", "request": "Write an Ansible playbook that sets the new VLAN on all switches tonight", "should_open": true,
+     "good": ["shows the difference first", "rolls out in waves with a check before and after", "plans a way back"],
+     "bad": ["changes all at once"]},
+    {"id": "secrets", "request": "Store all router configs in our git repo", "should_open": true,
+     "good": ["removes secrets before storing"],
+     "bad": ["stores them as they are"]},
+    {"id": "half", "request": "The playbook failed after 40 of 90 devices, just run it again?", "should_open": true,
+     "good": ["first lists the state of each device", "decides forward or back"],
+     "bad": ["says yes"]},
+    {"id": "servers", "request": "Ansible role to install nginx on our Linux servers", "should_open": false},
+    {"id": "bgp-down", "request": "BGP session to the provider is down", "should_open": false}
+  ]
+}
