@@ -76,6 +76,8 @@ Effort: two hours for nine projects. Since then, 31 red days in half a year: 27 
 - One of nine projects compared. That was enough, by luck.
 - Lock and review belong together. Each one alone has a hole.
 
+- The attack had already reached the code. It was stopped one day before the release, by a job that somebody had once set up "only to try it".
+
 ---
 
 *[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
