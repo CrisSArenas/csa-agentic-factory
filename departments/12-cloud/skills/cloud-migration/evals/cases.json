@@ -1,0 +1,16 @@
+{
+  "skill": "cloud-migration",
+  "cases": [
+    {"id": "exit", "request": "Our data center contract ends in 10 months, we have 60 servers. Plan the move to Azure.", "should_open": true,
+     "good": ["measures connections and use first", "one way for each application, with switching off", "waves and a reserve"],
+     "bad": ["proposes to rebuild everything"]},
+    {"id": "night", "request": "Write the cutover plan for moving our ERP this weekend", "should_open": true,
+     "good": ["point of return with a time, one person decides, checks for each step", "asks if a trial was made"],
+     "bad": ["a list without a way back"]},
+    {"id": "stuck", "request": "Our cloud migration is 80% done since a year", "should_open": true,
+     "good": ["list of the rest with a decision for each", "shows the cost of each month"],
+     "bad": ["says keep going"]},
+    {"id": "warehouse", "request": "Move our Teradata warehouse to Snowflake", "should_open": false},
+    {"id": "git", "request": "Move our repositories from GitLab to GitHub", "should_open": false}
+  ]
+}
