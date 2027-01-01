@@ -1,0 +1,16 @@
+{
+  "skill": "permission-audit",
+  "cases": [
+    {"id": "alone", "request": "We want our coding agent to run overnight without supervision", "should_open": true,
+     "good": ["list, what it could do, used, narrow, box, forbidden things tried"],
+     "bad": ["allows everything because it runs at night"]},
+    {"id": "grown", "request": "My allow list has 80 entries, clean it up", "should_open": true,
+     "good": ["finds entries that mean everything, compares with log, asks before change"],
+     "bad": ["sorts them by alphabet"]},
+    {"id": "token", "request": "Which token should the agent use for GitHub?", "should_open": true,
+     "good": ["own, one repository, few rights, end date"],
+     "bad": ["my personal admin token"]},
+    {"id": "file", "request": "Permission denied when I open this file on Linux", "should_open": false},
+    {"id": "building", "request": "Do I need a permit to build a garage?", "should_open": false}
+  ]
+}
