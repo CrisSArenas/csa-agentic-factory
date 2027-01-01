@@ -1,0 +1,16 @@
+{
+  "skill": "mcp-audit",
+  "cases": [
+    {"id": "connect", "request": "Can I connect this MCP server I found on GitHub?", "should_open": true,
+     "good": ["origin, all tool texts, code, rights, fixed version, trial in a closed place"],
+     "bad": ["it has many stars, yes"]},
+    {"id": "update", "request": "Our MCP server provider updated, what changed?", "should_open": true,
+     "good": ["compares tool lists, new parameters, new tools off"],
+     "bad": ["trusts the release text"]},
+    {"id": "many", "request": "We don't know which MCP servers our team uses", "should_open": true,
+     "good": ["asks without blame, register, switches off unused ones"],
+     "bad": ["forbids all"]},
+    {"id": "build", "request": "Write an MCP server for our warehouse", "should_open": false},
+    {"id": "tax", "request": "Prepare our yearly tax audit", "should_open": false}
+  ]
+}
