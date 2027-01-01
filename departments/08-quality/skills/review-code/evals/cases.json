@@ -1,0 +1,16 @@
+{
+  "skill": "review-code",
+  "cases": [
+    {"id": "pr", "request": "Can you review this pull request before I merge it?", "should_open": true,
+     "good": ["reads the goal and the callers", "proves problems with an input", "clear verdict with a commit", "says what was not checked"],
+     "bad": ["a long list of style remarks", "approves because tests are green"]},
+    {"id": "paste", "request": "Here is my function, is this okay?", "should_open": true,
+     "good": ["tries empty, huge and repeated input", "asks for the goal when it is unclear"],
+     "bad": ["rewrites it in another style"]},
+    {"id": "agent", "request": "The agent finished the feature, look over the code please", "should_open": true,
+     "good": ["checks for changes outside the order and tests that prove nothing"],
+     "bad": ["trusts the summary of the agent"]},
+    {"id": "essay", "request": "Review my cover letter", "should_open": false},
+    {"id": "crash", "request": "The app crashes on start, find out why", "should_open": false}
+  ]
+}
