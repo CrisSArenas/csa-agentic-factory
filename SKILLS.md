@@ -24,14 +24,14 @@
 
 | Name | What it does |
 |---|---|
-| [`api-design`](departments/01-software/skills/api-design/SKILL.md) | Designs an API that is easy to use correctly and hard to use wrongly. |
-| [`architecture`](departments/01-software/skills/architecture/SKILL.md) | Chooses a structure for a system that fits its real needs and keeps costly decisions visible. |
-| [`browser-check`](departments/01-software/skills/browser-check/SKILL.md) | Opens the real app in a browser and proves that a flow works, with evidence. |
-| [`build`](departments/01-software/skills/build/SKILL.md) | Builds a feature in small working steps, each one checked before the next. |
-| [`debugging`](departments/01-software/skills/debugging/SKILL.md) | Finds the real cause of a bug with a step-by-step method. |
-| [`frontend`](departments/01-software/skills/frontend/SKILL.md) | Builds interfaces that are clear, consistent and complete in every state. |
-| [`refactor`](departments/01-software/skills/refactor/SKILL.md) | Improves the structure of code without changing what it does, in small safe steps. |
-| [`test-first`](departments/01-software/skills/test-first/SKILL.md) | Writes a failing test before the code so you know that the test and the code both work. |
+| [`api-design`](departments/01-software/skills/api-design/SKILL.md) | Designs interfaces that others depend on: calls from the user's view, rights, errors, repeats, lists, versions and changes that break nobody, for REST, GraphQL, gRPC, events, webhooks and libraries. |
+| [`architecture`](departments/01-software/skills/architecture/SKILL.md) | Decides the shape of a system from needs with numbers: parts, owners of data, borders, what happens on bad days, and which choice can wait. |
+| [`browser-check`](departments/01-software/skills/browser-check/SKILL.md) | Opens the running program in a real browser and does what a user would do: whole way, console, network, wrong inputs, double clicks, small screen, keyboard, with pictures as proof. |
+| [`build`](departments/01-software/skills/build/SKILL.md) | Builds a clear task in thin working slices: looks at what exists, writes the least code that does it, proves each step, and hands back a change that contains only this task. |
+| [`debugging`](departments/01-software/skills/debugging/SKILL.md) | Finds the real cause of a fault before anything is changed: make it repeatable, make it small, ask what changed, write down possible causes and test them one at a time, then repair at the source and lock it with a test. |
+| [`frontend`](departments/01-software/skills/frontend/SKILL.md) | Builds screens that people understand at once: one main thing per screen, real words, all states, keyboard and small screens, calm layout with few sizes and colors, forms that forgive. |
+| [`refactor`](departments/01-software/skills/refactor/SKILL.md) | Changes the form of code without changing what it does, in small steps that stay green, so that the next change becomes easy. |
+| [`test-first`](departments/01-software/skills/test-first/SKILL.md) | Builds behavior in small steps with a test that fails first, then the least code, then tidying, so that each test has proven that it can catch the fault. |
 
 ## 02 Data engineering
 
