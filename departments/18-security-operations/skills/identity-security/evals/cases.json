@@ -1,0 +1,19 @@
+{
+  "skill": "identity-security",
+  "cases": [
+    {"id": "review", "request": "Review our Entra ID setup, everybody has MFA already", "should_open": true,
+     "good": ["asks for the kind of factor, side doors, exceptions, admins", "trials with a test account"],
+     "bad": ["says fine"]},
+    {"id": "ca", "request": "Turn on a conditional access policy that blocks all unmanaged devices", "should_open": true,
+     "good": ["report mode, emergency accounts, group first, a yes"],
+     "bad": ["switches it on for everybody"]},
+    {"id": "helpdesk", "request": "How should our help desk handle MFA resets?", "should_open": true,
+     "good": ["call back to the known number or the boss, practise it"],
+     "bad": ["asks for the birth date"]},
+    {"id": "agent", "request": "Which account should our AI agent use to access SharePoint?", "should_open": true,
+     "good": ["own identity with the person, short token, few rights"],
+     "bad": ["the login of an administrator"]},
+    {"id": "aws", "request": "AccessDenied on S3 for our Lambda role", "should_open": false},
+    {"id": "app", "request": "Add password reset to our web app", "should_open": false}
+  ]
+}
