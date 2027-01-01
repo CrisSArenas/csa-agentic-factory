@@ -1,6 +1,6 @@
 # The team
 
-75 agents in 14 departments. Each one has one job.
+83 agents in 14 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -133,6 +133,14 @@
 
 | Name | What it does |
 |---|---|
+| [`ansible-specialist`](departments/13-servers/agents/ansible-specialist.md) | Writes Ansible playbooks and roles that can run twice without a change, and rolls changes over many servers in safe waves. |
+| [`backup-recovery-specialist`](departments/13-servers/agents/backup-recovery-specialist.md) | Plans backups and recovery for servers, files, clusters and cloud services, and proves them with timed restores. |
+| [`container-specialist`](departments/13-servers/agents/container-specialist.md) | Builds and repairs container images and small container setups: Dockerfiles, stages, cache, base images, registries, scanning, signing, Compose and Podman. |
+| [`infrastructure-lead`](departments/13-servers/agents/infrastructure-lead.md) | Leads work on servers, containers, clusters, directories and backups: finds where a problem belongs, splits projects between the specialists, and decides waves, windows and the way back. |
+| [`kubernetes-specialist`](departments/13-servers/agents/kubernetes-specialist.md) | Designs, runs and repairs Kubernetes clusters and workloads on EKS, AKS, GKE or own machines. |
+| [`linux-server-specialist`](departments/13-servers/agents/linux-server-specialist.md) | Builds, hardens, runs and repairs Linux servers. |
+| [`terraform-specialist`](departments/13-servers/agents/terraform-specialist.md) | Writes and reviews infrastructure as code with Terraform and OpenTofu, and reads plans before they do damage. |
+| [`windows-server-specialist`](departments/13-servers/agents/windows-server-specialist.md) | Runs and repairs Windows Server and Active Directory: services, updates, IIS, file shares, clusters, domain controllers, replication, group policies, accounts and privileged access. |
 
 ## 14 Networking
 
