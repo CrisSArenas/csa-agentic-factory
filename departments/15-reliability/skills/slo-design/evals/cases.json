@@ -1,0 +1,19 @@
+{
+  "skill": "slo-design",
+  "cases": [
+    {"id": "define", "request": "Define SLOs for our checkout", "should_open": true,
+     "good": ["starts with what the user wants", "good and quick in one number", "looks at the past before the goal"],
+     "bad": ["an SLO for CPU"]},
+    {"id": "nines", "request": "Management wants 99.99% for our internal wiki", "should_open": true,
+     "good": ["shows 4 minutes a month and the cost", "offers a lower goal"],
+     "bad": ["just writes it down"]},
+    {"id": "alerts", "request": "We get 50 alerts a night and ignore them", "should_open": true,
+     "good": ["counts what was done for each", "alerts by budget speed", "runs new ones beside the old"],
+     "bad": ["raises all limits a bit"]},
+    {"id": "chain", "request": "We depend on three services with 99.9% each, can we promise 99.95%?", "should_open": true,
+     "good": ["calculates about 99.7%"],
+     "bad": ["says yes"]},
+    {"id": "grafana", "request": "Install Prometheus and Grafana", "should_open": false},
+    {"id": "fault", "request": "Our site is down right now", "should_open": false}
+  ]
+}
