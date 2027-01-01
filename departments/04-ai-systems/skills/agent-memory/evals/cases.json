@@ -1,0 +1,16 @@
+{
+  "skill": "agent-memory",
+  "cases": [
+    {"id": "forget", "request": "Our assistant forgets user preferences between sessions", "should_open": true,
+     "good": ["cases first, short facts with date and source, asks if always, visible and deletable"],
+     "bad": ["stores all conversations"]},
+    {"id": "old", "request": "The agent keeps insisting on facts that are no longer true", "should_open": true,
+     "good": ["dates, checks before use, replaces instead of adding, tidying"],
+     "bad": ["adds more notes"]},
+    {"id": "poison", "request": "Can a malicious email change what our agent remembers?", "should_open": true,
+     "good": ["foreign text never into long memory, untrusted mark, person for money"],
+     "bad": ["says the prompt forbids it"]},
+    {"id": "ram", "request": "My server runs out of memory", "should_open": false},
+    {"id": "names", "request": "How can I remember names better?", "should_open": false}
+  ]
+}
