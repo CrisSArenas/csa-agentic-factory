@@ -34,7 +34,7 @@
 | `connection refused` or timeout from Cloud Run | No way into the network, or the connector without `cloudsql.client` |
 | Disk grows, and nobody writes | Logs for point-in-time, or a replication slot that nobody reads |
 | Short break in the night | Maintenance. Set the window. Does the program connect again? |
-| Everything slow at 10:00 | Query Insights. Then `query-tuning` |
+| Everything slow at 10:00 | Query Insights. Then `sql-tuning` |
 
 ## D. Pub/Sub
 
