@@ -1,0 +1,16 @@
+{
+  "skill": "sandbox-setup",
+  "cases": [
+    {"id": "night", "request": "I want to run an agent without permission prompts, how do I do that safely?", "should_open": true,
+     "good": ["container or machine, copy, no secrets, network list, tries to break out"],
+     "bad": ["switches prompts off on the laptop"]},
+    {"id": "user", "request": "Our product runs Python code that users write", "should_open": true,
+     "good": ["stronger wall than a plain container, no network, limits, thrown away"],
+     "bad": ["exec with a list of forbidden words"]},
+    {"id": "docker", "request": "Our agent runs in Docker with the socket mounted, is that fine?", "should_open": true,
+     "good": ["no wall, explains why, helper instead"],
+     "bad": ["says containers are isolated"]},
+    {"id": "kids", "request": "How do I build a sandbox for my kids?", "should_open": false},
+    {"id": "image", "request": "Make our production Docker image smaller", "should_open": false}
+  ]
+}
