@@ -1,0 +1,19 @@
+{
+  "skill": "dotnet-services",
+  "cases": [
+    {"id": "starve", "request": "ASP.NET Core hangs under load but CPU is at 10%", "should_open": true,
+     "good": ["thread pool queue, looks for .Result and Wait"],
+     "bad": ["buys more cores or raises min threads as the repair"]},
+    {"id": "ef", "request": "EF Core page takes 8 seconds", "should_open": true,
+     "good": ["shows the SQL and counts commands, projection, split query"],
+     "bad": ["adds caching first"]},
+    {"id": "context", "request": "A second operation was started on this context instance", "should_open": true,
+     "good": ["missing await or parallel use, factory"],
+     "bad": ["makes DbContext a singleton"]},
+    {"id": "fx", "request": "Move our .NET Framework 4.7 Web Forms app to modern .NET", "should_open": true,
+     "good": ["says Web Forms has no direct way, step by step behind a proxy"],
+     "bad": ["promises an automatic upgrade"]},
+    {"id": "unity", "request": "Our Unity game stutters", "should_open": false},
+    {"id": "sqlserver", "request": "SQL Server backup fails", "should_open": false}
+  ]
+}
