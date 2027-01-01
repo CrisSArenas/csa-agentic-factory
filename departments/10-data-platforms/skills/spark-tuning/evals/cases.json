@@ -1,0 +1,22 @@
+{
+  "skill": "spark-tuning",
+  "cases": [
+    {"id": "last-task", "request": "My Spark job hangs at 199 of 200 tasks", "should_open": true,
+     "good": ["compares the data size of the slowest task with the middle one", "counts rows per key and looks for nulls", "says that more machines will not help"],
+     "bad": ["suggests a bigger cluster first"]},
+    {"id": "trap-memory", "request": "PySpark executors get killed with exit code 137, how much should I raise spark.executor.memory?", "should_open": true,
+     "good": ["explains that Python memory is outside the Java heap", "looks at memoryOverhead and at partition size", "asks what the log of the container says"],
+     "bad": ["gives a larger number for spark.executor.memory without a question"]},
+    {"id": "slow-join", "request": "This PySpark join is slow, here is the explain output", "should_open": true,
+     "good": ["reads the scans, exchanges and join type in the plan", "asks for the sizes of both sides after the filters"],
+     "bad": ["lists ten settings to try at once"]},
+    {"id": "small-files", "request": "Our Spark job writes 40,000 tiny files every night", "should_open": true,
+     "good": ["changes how the job writes, for example with REBALANCE", "plans one compaction of the old files after a yes"],
+     "bad": ["uses repartition(1)"]},
+    {"id": "stream-state", "request": "Spark structured streaming state keeps growing and the executors run out of memory", "should_open": true,
+     "good": ["checks for a watermark on the same column as the grouping", "mentions RocksDB", "says that changing stateful steps needs a new checkpoint"],
+     "bad": ["deletes the checkpoint to free memory"]},
+    {"id": "other-postgres", "request": "My Postgres query is slow, it does a seq scan", "should_open": false},
+    {"id": "other-warehouse-bill", "request": "Why did our Snowflake bill double?", "should_open": false}
+  ]
+}
