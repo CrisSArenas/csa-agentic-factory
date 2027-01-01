@@ -29,7 +29,3 @@ denied_hosts:
 - Highest speed: *requests per second*
 - Test accounts: *where to find them. No passwords in this file*
 - How to stop: *stop signal*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

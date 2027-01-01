@@ -59,7 +59,3 @@ Instruments: App Launch, Time Profiler, Hangs. At the start only what the first 
 ## G. Works here, and not there
 
 Region (`1,5` or `1.5`: use `.formatted()` and parse with a fixed language for the server), 12-hour clock, other calendar, largest text, no network at the first start, parents' control, company phones, VPN, full storage.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

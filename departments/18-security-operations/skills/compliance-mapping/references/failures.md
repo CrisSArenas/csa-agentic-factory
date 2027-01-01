@@ -50,7 +50,3 @@ Don't discuss for an hour. Is the fact true? Then: cause (not "forgotten", but w
 ## I. Compliant, and hacked
 
 Possible. The frameworks are a floor. So each year one question to the security people, without the auditor: "How would you attack us?" The answer goes to the top of the list of risks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

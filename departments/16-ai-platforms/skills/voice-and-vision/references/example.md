@@ -87,7 +87,3 @@ The reception said something that nobody had measured: "It is quieter in the roo
 - The pause was the largest mistake, and the waiting for silence was the largest part of it.
 - The name was difficult, and it was not needed.
 - The mistake came from life (twins), and not from the technology.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

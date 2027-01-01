@@ -102,7 +102,3 @@ When you can guess the next answer rightly. Not when the list is empty. Mostly a
 | [references/questions.md](references/questions.md) | You look for the right question |
 | [references/failures.md](references/failures.md) | Answers do not help, people disagree |
 | [references/example.md](references/example.md) | "I need a dashboard" |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

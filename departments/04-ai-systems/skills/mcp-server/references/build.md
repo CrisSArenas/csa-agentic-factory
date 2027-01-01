@@ -78,7 +78,3 @@ async def test_unknown_article_helps():
 In memory, without a network, and **without** the login. That needs an own test over HTTP.
 
 By hand: `uv run mcp dev server.py` opens the Inspector.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

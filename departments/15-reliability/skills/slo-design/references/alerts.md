@@ -74,7 +74,3 @@ List of the last 90 days: how often, and what was done? "Nothing" three times in
 ## Checked
 
 Checked on 2027-01-01: [alarms on SLOs](https://sre.google/workbook/alerting-on-slos/), [alarms in Prometheus](https://prometheus.io/docs/practices/alerting/), [names of HTTP metrics](https://opentelemetry.io/docs/specs/semconv/http/http-metrics/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -59,7 +59,3 @@ The verdict comes first, because many people read only the first line. Each bloc
 ## Small changes
 
 For ten lines you do not need the whole form. Two sentences are enough: the verdict, and what you tried. But also for ten lines: open the callers.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

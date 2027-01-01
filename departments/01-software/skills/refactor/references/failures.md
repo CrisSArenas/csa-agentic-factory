@@ -43,7 +43,3 @@ Somebody did not like the style. Two days, and nobody gets anything from it. Exc
 ## K. Generated "improvement"
 
 An agent was told: "Clean up this file." 600 changed lines, other names, other errors, a case is missing. Give it: one kind of step, one file, tests green without a change, difference below 100 lines. And then the next.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

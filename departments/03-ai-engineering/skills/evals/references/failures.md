@@ -49,7 +49,3 @@ Judge by a small model, if it agrees well enough with people. Keep answers and j
 ## Never finished
 
 Building the eval has taken two months. Begin with 30 cases in a table, judged by hand, on one afternoon. You will learn more than from any framework.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

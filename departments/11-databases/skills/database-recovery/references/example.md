@@ -105,7 +105,3 @@ The owner looked at ten orders of customers who had called.
 - The time zone would have made it two hours wrong.
 - The rehearsal prevented 212,000 wrong mails.
 - Going back "completely" would have been easier, and would have cost 340 real orders.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

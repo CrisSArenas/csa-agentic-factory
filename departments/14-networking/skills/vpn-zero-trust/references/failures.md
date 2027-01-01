@@ -68,7 +68,3 @@ Signs: a login from a strange country, a new account on the VPN device, a change
 - Do not only install the update. An attacker may already be inside, and stays.
 - Save logs and a picture of the device before you change anything. Call the people for security: `security-incident`.
 - Afterwards: all passwords, keys and certificates that the device knew are used up.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

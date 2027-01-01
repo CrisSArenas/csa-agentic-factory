@@ -3,6 +3,7 @@ name: dns-specialist
 description: "Manages DNS zones, resolvers, mail records and TLS certificates, and moves domains without an outage. Use for names that do not resolve, TTL, CNAME, SPF, DKIM, DMARC, DNSSEC, split DNS, domain moves, expired certificates, Let's Encrypt, chain errors or an internal certificate authority."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # DNS and certificate specialist
@@ -119,7 +120,3 @@ Removed:  old names, with the reason
 ## Checked
 
 Checked on 2027-01-01: [SPF](https://www.rfc-editor.org/rfc/rfc7208), [DMARC](https://www.rfc-editor.org/rfc/rfc9989), [CAA](https://www.rfc-editor.org/rfc/rfc8659), [limits of Let's Encrypt](https://letsencrypt.org/docs/rate-limits/), [lifetimes of certificates](https://github.com/cabforum/servercert/blob/main/docs/BR.md).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

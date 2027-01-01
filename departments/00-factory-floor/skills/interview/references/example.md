@@ -87,7 +87,3 @@ Decides:       Nora
 - "Show me last Monday" brought the real goal.
 - "Live" meant "on time".
 - The case of the holiday came because the suggestion had **real names** in it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

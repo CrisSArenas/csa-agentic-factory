@@ -97,7 +97,3 @@ First the test that shows the fault. Red. Then repair. Otherwise you do not know
 | [references/failures.md](references/failures.md) | Tests that lie, annoy, or catch nothing |
 | [references/by-language.md](references/by-language.md) | One test, the clock, the database, random values |
 | [references/example.md](references/example.md) | A rule for parking fees, step by step |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

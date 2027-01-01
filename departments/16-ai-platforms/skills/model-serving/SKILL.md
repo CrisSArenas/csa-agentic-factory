@@ -119,7 +119,3 @@ Curve, one server killed under load, a very long input, 200 at once. What do use
 | [references/decisions.md](references/decisions.md) | Settings, several models, scaling, routing, safety |
 | [references/failures.md](references/failures.md) | Slow, dies, wrong answers |
 | [references/example.md](references/example.md) | 50 users, one card, 19 seconds |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

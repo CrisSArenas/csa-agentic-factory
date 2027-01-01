@@ -84,7 +84,3 @@ And then really: in month six, somebody opened the wrong file. In accounting. ED
 - One sentence, understood by a baker, moved more than 60 pages.
 - Three cuts, seven days: and the worst case was gone.
 - The foreman knew the router. Nobody had asked him.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

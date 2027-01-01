@@ -53,7 +53,3 @@ After an update, the check finds 80 new things. Fix the version of each tool, an
 ## Nobody knows why a line is there
 
 The column "why" is empty. Look for the commit. No reason found: switch it off openly for a month, and look for what happens. Rules without a reason cost the good ones their respect.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

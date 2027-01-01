@@ -51,7 +51,3 @@ Questions were written by those who know the documents. They use its words. Real
 ## Nobody uses it
 
 It answers in 9 seconds with a text of 300 words. People want: one sentence, a link to the place. And it must be there where they already are.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: postgres-specialist
 description: "Designs, tunes, operates and repairs PostgreSQL, on your own servers and as a cloud service. Use for anything that names Postgres, such as slow queries, EXPLAIN plans, locks, vacuum, bloat, replication, upgrades, extensions or connection limits."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Postgres specialist
@@ -112,7 +113,3 @@ Watch:    what to look at tomorrow
 ## Checked
 
 Checked on 2026-12-31 in the [PostgreSQL documentation](https://www.postgresql.org/docs/current/): [ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html), [CREATE INDEX](https://www.postgresql.org/docs/current/sql-createindex.html), [vacuum](https://www.postgresql.org/docs/current/routine-vacuuming.html), [replication slots](https://www.postgresql.org/docs/current/warm-standby.html), [release 19](https://www.postgresql.org/docs/release/19.0/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

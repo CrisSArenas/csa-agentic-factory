@@ -130,7 +130,3 @@ With a yes from the owner, on Sunday at 6:00, when no load runs: build the table
 - "Three weeks ago" was the best hint. Something in the data had changed, not in the query.
 - The bigger cluster was not refused by opinion. Two lines of arithmetic did it.
 - A repair that makes one thing slower says so, and asks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

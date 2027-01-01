@@ -114,7 +114,3 @@ A limit for this service, an alert **before** the point of pain (disk at 80%, pr
 | [references/commands.md](references/commands.md) | The right command, and how to read it |
 | [references/example.md](references/example.md) | A disk that is full and empty at once |
 | `scripts/linux_look.py` | First look. Read-only, no root needed |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

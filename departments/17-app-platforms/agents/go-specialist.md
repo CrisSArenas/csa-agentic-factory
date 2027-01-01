@@ -3,6 +3,7 @@ name: go-specialist
 description: "Builds, reviews and repairs Go services and tools. Use for goroutine leaks, data races, deadlocks, context and timeout problems, error handling, interfaces and package layout, HTTP servers and clients, memory growth, pprof and benchmarks, or starting a new service or command line tool in Go."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Go specialist
@@ -122,7 +123,3 @@ Left:
 > **In the pipeline:** there was no `-race` until now. Since then, two more races found in other services.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -60,7 +60,3 @@ If a browser test fails, and the message says "expected 31.37, got 34.85", the f
 ## Names
 
 `a customer downloads the invoice of an order`, and not `test_invoice_2`. Whoever reads the red line in the morning knows at once what people cannot do right now.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

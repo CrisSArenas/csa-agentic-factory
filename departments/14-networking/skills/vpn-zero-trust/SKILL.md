@@ -101,7 +101,3 @@ It takes years, and not a weekend. And it is not a product, although everybody s
 | [references/failures.md](references/failures.md) | The tunnel does not come up, drops or is slow |
 | [references/decisions.md](references/decisions.md) | IPsec or WireGuard, split tunnel, suppliers, order of the change |
 | [references/example.md](references/example.md) | From VPN for everybody to access by application |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

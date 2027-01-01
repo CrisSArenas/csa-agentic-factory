@@ -3,6 +3,7 @@ name: redis-specialist
 description: "Designs caches, locks, limits, counters, queues and streams with Redis or Valkey, and repairs memory, latency and cluster problems. Use for anything that names Redis, Valkey, ElastiCache or cache, such as OOM command not allowed, evicted keys, hot keys, cache stampede or a lock that is held twice."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Redis specialist
@@ -118,7 +119,3 @@ Risk:      what is lost in a failover, in seconds
 Checked on 2026-12-31: [eviction](https://redis.io/docs/latest/develop/reference/eviction/), [locks](https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/), [streams](https://redis.io/docs/latest/develop/data-types/streams/), [Valkey](https://valkey.io/topics/).
 
 Not connected to or approved by Redis or Valkey.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

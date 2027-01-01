@@ -61,7 +61,3 @@ T4 trial: limits of the provider -----------------------> decides about T6
 ```
 
 The longest chain decides the time. More agents do not make it shorter.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -111,7 +111,3 @@ A clone of production is production data. Same rules, same deletion duties.
 
 - **Cause:** on an external volume, Snowflake has no fail-safe, and other tools can write to the folder.
 - **Repair:** from the versions in your cloud storage, if you switched them on. Check that today, not on the day you need it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -84,7 +84,3 @@ git fetch /tmp/work/job-17 job-17:agent/job-17   # only commits, no hooks, no se
 ```
 
 Look at it: files with rights to run, links, `.github`, `.vscode`, `package.json` scripts. Only then run it outside.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

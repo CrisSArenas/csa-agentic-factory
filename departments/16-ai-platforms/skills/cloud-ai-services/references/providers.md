@@ -52,7 +52,3 @@ Each answer with a link and a date, in one document. The person for data protect
 ## Checked
 
 Checked on 2027-01-01: [Bedrock: protection of data](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html), [Bedrock: counting tokens](https://docs.aws.amazon.com/bedrock/latest/userguide/quotas-token-burndown.html), [Bedrock: life of models](https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html), [Converse](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html), [Foundry: data](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy), [Foundry: retirements](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements), [Foundry: limits](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits), [Google Cloud: nothing kept](https://cloud.google.com/vertex-ai/generative-ai/docs/vertex-ai-zero-data-retention), [Google Cloud: shared capacity](https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

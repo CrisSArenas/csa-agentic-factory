@@ -37,7 +37,3 @@ They want a certain form. Good: make the form out of your two pages. Not the oth
 ## Fear
 
 After an hour of thinking about attacks, everything seems hopeless. End with: what is already good, and the one thing that helps most this week.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

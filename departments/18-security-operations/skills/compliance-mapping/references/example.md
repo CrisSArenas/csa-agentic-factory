@@ -75,7 +75,3 @@ In month 11, a laptop was stolen, with access to the test system. Closed after 2
 - 136 demands became 31 measures.
 - "Exists" 24, "lived" 15, "shown" 6. Only the middle number is security.
 - The account of 7 months was found by one question: "show me".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

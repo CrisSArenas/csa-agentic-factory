@@ -115,7 +115,3 @@ Goroutines 45 to 70. Memory 95 MB. Nightly restart removed. The job spreads its 
 - "Memory leak" was a goroutine leak. One number showed it.
 - The calculation did not fit, and that led to the job.
 - `_` had hidden the most important sentence: "too many requests".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

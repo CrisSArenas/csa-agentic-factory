@@ -72,7 +72,3 @@ One page. Under "did not work": larger model, re-ranking for numbers, weights. I
 - The baseline was 61 and not "around 70". Everything before was compared with a wrong number.
 - Reading 35 mistakes decided on the order. The favorite idea brought 1.
 - 93% on the work pile, 87% in truth. Said, and not hidden.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

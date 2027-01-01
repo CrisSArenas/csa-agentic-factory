@@ -80,7 +80,3 @@ The next test of the pipeline: fixed on purpose. It was red, as wanted.
 - The going back was done right. Only its end was missing.
 - After five days, the repair was a risk too, and went in four steps.
 - Anna was not the cause. A step that only lives in one head is the cause.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

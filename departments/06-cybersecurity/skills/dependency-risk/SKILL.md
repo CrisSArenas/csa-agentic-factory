@@ -101,7 +101,3 @@ Normal updates each week, in small portions, **some days after** they appeared. 
 | [references/triage.md](references/triage.md) | 140 entries: what counts? |
 | [references/failures.md](references/failures.md) | No repair, taken over, cannot be updated |
 | [references/example.md](references/example.md) | 63 entries, and a package with a similar name |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

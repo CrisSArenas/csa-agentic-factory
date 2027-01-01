@@ -77,7 +77,3 @@ The person in support who noticed the 8 May number: "That can't be right, we hav
 - Twice "learned" at strength 6, and it came a third time.
 - The strong repair cost a day, and found six faults that nobody knew.
 - Fewer rules were followed better than many.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

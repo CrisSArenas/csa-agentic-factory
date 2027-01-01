@@ -57,7 +57,3 @@ A layer (Vector, Cribl, OpenTelemetry Collector, Fluent Bit) that shortens, tran
 ## Checked
 
 Checked on 2027-01-01: [Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overview), [its move to the Defender portal](https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-defender-portal), [Wazuh](https://documentation.wazuh.com/current/getting-started/index.html), [OCSF](https://ocsf.io/), [Elastic Common Schema](https://www.elastic.co/docs/reference/ecs).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

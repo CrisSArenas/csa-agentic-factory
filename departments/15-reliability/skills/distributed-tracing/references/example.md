@@ -69,7 +69,3 @@ And an alarm of a new kind: **more than 30 equal spans in one trace**. It has fo
 - Five correct dashboards, and no answer. One trace, and after ten minutes it was clear.
 - The empty space told something too.
 - The comparison with a quick one showed which attribute matters.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

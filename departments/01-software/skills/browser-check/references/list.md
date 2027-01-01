@@ -56,7 +56,3 @@ Long words, two lines in a button, missing picture, dark, 200%. Does something j
 ## After a large change
 
 The five ways that earn money: find, buy, pay, log in, get help. Each one completely, with one real-looking person.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

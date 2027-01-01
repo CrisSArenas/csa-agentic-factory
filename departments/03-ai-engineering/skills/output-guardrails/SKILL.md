@@ -98,7 +98,3 @@ How many blocked, why, were they right? Each week, 20 by hand.
 | [references/approval.md](references/approval.md) | When and how a person decides |
 | [references/failures.md](references/failures.md) | Let through, blocked wrongly, breaks |
 | [references/example.md](references/example.md) | Refunds by chat |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

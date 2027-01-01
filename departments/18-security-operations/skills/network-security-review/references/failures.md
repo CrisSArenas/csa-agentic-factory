@@ -50,7 +50,3 @@ Own router under the desk, mobile stick in the hall, a cloud tunnel by a develop
 ## H. Suppliers
 
 "Needs access day and night, without a second factor, otherwise no warranty." Look into the contract. Offer: jump computer, opened by a call, recording. Most agree, when they hear that others do it like this.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

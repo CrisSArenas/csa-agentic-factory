@@ -72,7 +72,3 @@ strip = "symbols"
 ## Checked
 
 Checked on 2027-01-01: [editions](https://doc.rust-lang.org/edition-guide/), [how a good interface looks](https://rust-lang.github.io/api-guidelines/), [Tokio and blocking code](https://tokio.rs/tokio/topics/bridging).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -100,7 +100,3 @@ Customer without an order. Refund. Two addresses. Order changed afterwards. Same
 | [references/history.md](references/history.md) | Values of today, of back then, of all times |
 | [references/failures.md](references/failures.md) | Numbers that do not fit, and why |
 | [references/example.md](references/example.md) | "Revenue in May": three reports, three numbers |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

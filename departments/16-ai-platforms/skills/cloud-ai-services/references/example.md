@@ -83,7 +83,3 @@ The last one: when an error happened, the program wrote the complete request. Th
 - "Frankfurt" was the door, and not the room.
 - One number, `max_tokens`, decided if the cheaper limit was enough.
 - The leak was not in the AI service at all. It was in the error log.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

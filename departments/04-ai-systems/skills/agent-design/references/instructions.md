@@ -58,7 +58,3 @@ Fixed part at the top, the same for all runs (cache). Job of today below. Long k
 ## Changing
 
 Like code: version, case for which the line exists, all cases again. After half a year: what can go? With each new model first take away, then add.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

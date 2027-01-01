@@ -55,7 +55,3 @@ Do not build an average. Put both findings side by side, with proof. One proven 
 ## The reviewer is also the builder
 
 This happens in one-person projects. Help yourself: leave time in between, read the change in another view, start from the last file, and let a fresh agent review without your explanation. Write openly that there was no independent person.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

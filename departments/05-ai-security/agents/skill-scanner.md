@@ -3,6 +3,7 @@ name: skill-scanner
 description: "Checks skills, plugins, hooks, agents and rule files from outside before they are installed or updated: fetched without running, scanned, read completely, compared with their purpose, and decided with a fixed version. Use when somebody wants to install an agent extension, for updates, for suspicious behavior after an installation, or to clean a grown collection."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Skill scanner
@@ -116,7 +117,3 @@ Then:      lock, updates by hand
 > **Searched:** who has it already? One laptop, two days, one run with `users` in the **test** database. No incident, written down.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

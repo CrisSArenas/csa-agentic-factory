@@ -42,7 +42,3 @@ All wait for the slowest. Or the limit of the provider slows them all down. Or p
 ## Ending
 
 A team needs an end, too: list empty, budget used, no progress in two rounds. And then a result, also an incomplete one: "352 of 380, 28 could not be read: list."
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

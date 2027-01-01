@@ -70,7 +70,3 @@ Refund:    27/30 -> 27/30. Wrong promises 0 -> 0 (real rate up to 1.7%)
 Price:     0.011 -> 0.013     Time p95: 4.1 -> 4.4 s
 Decision:  ...
 ```
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

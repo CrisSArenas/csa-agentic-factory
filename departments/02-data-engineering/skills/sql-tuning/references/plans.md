@@ -54,7 +54,3 @@ Other questions: how many partitions or bytes were read out of how many? Is the 
 ## Look at the distance
 
 Where estimate and truth are far apart, all decisions above are guesswork. Repair this first: statistics (`ANALYZE`), columns that hang together (`CREATE STATISTICS`), functions around columns, old numbers after a large load.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

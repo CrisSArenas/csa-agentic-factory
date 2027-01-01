@@ -70,7 +70,3 @@ Bicep: only Azure, no state to care for, new things on the first day. Terraform:
 ## Checked
 
 Checked on 2027-01-01: [choosing compute](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree), [zones](https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview), [managed identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview), [way out of a network](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access), [Flex Consumption](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan), [end of Azure Cache for Redis](https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq), [Well-Architected](https://learn.microsoft.com/en-us/azure/well-architected/pillars).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: test-engineer
 description: "Builds tests that catch real faults: protects old code before it is changed, closes gaps in risky places, makes flaky or slow suites trustworthy, and proves tests by breaking the code. Use for code without tests, before refactoring, after faults that no test saw, for concurrency and money rules, flaky tests, slow pipelines, or to judge tests an agent wrote."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Test engineer
@@ -116,7 +117,3 @@ Still unprotected: ...
 > **Handed over:** the fault with 10 pieces: 1,900 orders, difference 4,120. Decision by sales.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

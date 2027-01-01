@@ -118,7 +118,3 @@ Compare the **result** too: number of rows and one sum. A faster job with other 
 | [references/failures.md](references/failures.md) | You have an error message or a sign in the UI |
 | [references/example.md](references/example.md) | You want to see a case with numbers |
 | `scripts/stage_report.py` | You have an event log. Reads one file, needs no Spark |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

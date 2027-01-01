@@ -50,7 +50,3 @@ Planned work is declared for everything. Errors become 4xx. Slow requests are br
 ## G. Too much
 
 Each of the 40 services has five goals, in a large table. Nobody knows which one matters. Back to the ways of the user: login, find, buy. Inner services get a goal only when two **teams** need an agreement.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

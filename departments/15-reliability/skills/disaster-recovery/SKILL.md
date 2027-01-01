@@ -104,7 +104,3 @@ New system: does not go live without a line in the list. Person leaves: list cha
 | [references/plan.md](references/plan.md) | Template for the plan and the first 24 hours |
 | [references/failures.md](references/failures.md) | Why plans do not work |
 | [references/example.md](references/example.md) | A game at the table, Monday 7:00 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

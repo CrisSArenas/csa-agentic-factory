@@ -85,7 +85,3 @@ And the old interface? Tried the same: `cust=4412`. Comes. For six years. So tha
 - The log said what the interface must do. The Word file had said what it can do.
 - Two partners and a sheet of paper found the fault with the seconds.
 - The test with a foreign key found a hole in the new one **and** in the old one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

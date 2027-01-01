@@ -54,7 +54,3 @@ If it got out of hand: it is an incident. Lead, messages, review. Say openly tha
 ## Nothing was found
 
 Three times? Good. Then larger, or another kind: slow instead of dead, two at once, without the expert. Or the sentence was too soft: "the system goes on somehow".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

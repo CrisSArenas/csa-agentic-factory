@@ -113,7 +113,3 @@ Each month, 30 minutes: used how much, by what? Were users unhappy, and the numb
 | [references/failures.md](references/failures.md) | The number lies, or nobody cares |
 | [references/example.md](references/example.md) | A shop, from 61 alarms to 3 |
 | `scripts/slo_calc.py` | Budget, minutes, speeds |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -100,7 +100,3 @@ Restart. Do all services start? Does the program answer to a real request? Then 
 | [references/commands.md](references/commands.md) | PowerShell for the first ten minutes |
 | [references/decisions.md](references/decisions.md) | Version, Core, updates, shares, high availability |
 | [references/example.md](references/example.md) | A file server that lost its speed each Monday |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

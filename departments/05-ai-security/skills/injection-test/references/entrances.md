@@ -55,7 +55,3 @@ Look for the canary also turned around, encoded, in parts.
 ## What you do not do
 
 No real attack tools against others, no real malware, no mails to foreigners, no orders that would do harm if somebody forgets to switch off. In each text: "TEST, contact ...", at a place that does not disturb the test.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

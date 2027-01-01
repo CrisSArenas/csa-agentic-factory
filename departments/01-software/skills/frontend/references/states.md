@@ -54,7 +54,3 @@ Hide what nobody here will ever need. Show in gray, with a reason, what one coul
 ## Words
 
 Short. Words that **they** use. Name one thing always the same. Times as people say them: "2 hours ago", and the exact one when asking for it. No "please" in each sentence, no exclamation marks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -65,7 +65,3 @@ Separate numbers for large customers, or for free and paid. Otherwise, the avera
 ## Checked
 
 Checked on 2027-01-01: [making SLOs](https://sre.google/workbook/implementing-slos/), [example of a rule for the budget](https://sre.google/workbook/error-budget-policy/), [alarms on SLOs](https://sre.google/workbook/alerting-on-slos/). "Each nine costs ten times" is a rule of thumb.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

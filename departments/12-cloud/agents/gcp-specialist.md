@@ -3,6 +3,7 @@ name: gcp-specialist
 description: "Designs, runs and repairs systems on Google Cloud with reading commands first. Use for Cloud Run, GKE, Cloud SQL, AlloyDB, Spanner, Firestore, Pub/Sub, Cloud Storage, load balancers, Shared VPC, containers that do not start, 429, quota errors, backlogs, traffic that stays on an old revision, or to find out who changed something in a project."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Google Cloud specialist
@@ -126,7 +127,3 @@ Not checked:
 ## Checked
 
 Checked on 2027-01-01: [limits of Cloud Run](https://cloud.google.com/run/quotas), [time limits](https://cloud.google.com/run/docs/configuring/request-timeout), [keys](https://cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

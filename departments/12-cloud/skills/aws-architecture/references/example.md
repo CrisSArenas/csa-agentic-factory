@@ -96,7 +96,3 @@ The complaints: many without a ticket, and nobody about the page. It showed a pl
 - The smallest limit stood in the contract of the payment provider.
 - The waiting room made a small heart enough. No Kubernetes, no second region.
 - Four trials found two mistakes that no review had seen.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

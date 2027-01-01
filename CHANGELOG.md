@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The long credit line at the end of every file is gone. Skills and agents name the author and the license in their header, other pages end with a short copyright line
+- The minimum lengths for skills are lower by the words of that line
+- A "built with" badge for those who would like to show it
+
 ## 2.0.0 (2027-01-01)
 
 From ten departments to nineteen, and from short notes to complete kits.
@@ -36,4 +42,4 @@ The first version.
 
 ---
 
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
+© 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)

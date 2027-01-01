@@ -80,7 +80,3 @@ The night: 22:00. Point of return at 1:30. At 0:50, the sums did not fit: 3 cent
 - 15 servers moved nowhere. They were switched off.
 - "Not now" for building new made the date possible.
 - Two months of reserve were used for three weeks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

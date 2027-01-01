@@ -97,7 +97,3 @@ Name, commit, license, tested for what, **not** for what, result, date, owner, w
 | [references/decisions.md](references/decisions.md) | Licenses, sizes, open or closed, formats |
 | [references/failures.md](references/failures.md) | Strange answers, loading, languages |
 | [references/example.md](references/example.md) | Tickets in five languages, on one laptop |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

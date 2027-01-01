@@ -78,7 +78,3 @@ Over version 6, as recommended: it reported 23 places with old settings. Without
 - The list of faults decided the order, and not the list of errors.
 - Logging first, then refusing. The partner would have been down otherwise.
 - The number may only fall. That is why it reached 0.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

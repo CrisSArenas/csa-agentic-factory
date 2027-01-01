@@ -94,7 +94,3 @@ Each important failure -> case in `evals`, with its state.
 | [references/numbers.md](references/numbers.md) | Daily numbers, alarms, brakes |
 | [references/failures.md](references/failures.md) | Reading a run, typical pictures |
 | [references/example.md](references/example.md) | Success fell from 88 to 71% |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -70,7 +70,3 @@ A ticket: 3 to 10. A feature: 10 to 40. If you have more than 60, group them by 
 - Is every sentence of the spec covered by at least one number, or marked as explanation?
 - Are limits and error cases among them?
 - Did the owner see the assumptions?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

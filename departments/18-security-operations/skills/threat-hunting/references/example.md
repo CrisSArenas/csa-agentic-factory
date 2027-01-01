@@ -81,7 +81,3 @@ The hunt of February, by the way, had found nobody. Its page has three tasks, an
 - All 23 were proven, and not only the strange one.
 - They stopped at the first strong sign.
 - The "useless" hunt of February made this one possible.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

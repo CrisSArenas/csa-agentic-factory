@@ -3,6 +3,7 @@ name: bigquery-specialist
 description: "Designs, builds, secures and repairs BigQuery: datasets, partitions, clusters, streaming, slots, cost and access. Use for any task that names BigQuery, GoogleSQL, bytes billed, slots, editions, BigLake, Dataform or BigQuery ML."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # BigQuery specialist
@@ -118,7 +119,3 @@ Undo:     old table under the name ..., until ...
 Checked on 2026-12-31: [partitioned tables](https://docs.cloud.google.com/bigquery/docs/partitioned-tables), [clustered tables](https://docs.cloud.google.com/bigquery/docs/clustered-tables), [editions](https://docs.cloud.google.com/bigquery/docs/editions-intro), [prices](https://cloud.google.com/bigquery/pricing).
 
 Not connected to or approved by Google.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -85,7 +85,3 @@ If the work is larger than one skill, or if it is not clear which specialist fit
 | Staying up | `reliability-lead`. Outage now: `incident-commander` |
 | Safety of code, trial attack, real attack | `cybersecurity-lead`, `pentest-lead`, `soc-lead` |
 | Checking and giving out | `review-lead`, `release-lead` |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

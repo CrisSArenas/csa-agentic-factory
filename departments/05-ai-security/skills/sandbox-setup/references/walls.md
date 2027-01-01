@@ -39,7 +39,3 @@ What is allowed inside and goes through an allowed way: agent sends the code to 
 ## Choose
 
 Take the strongest that the team really uses. A perfect machine that nobody starts protects less than a container that is always on.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -65,7 +65,3 @@ Get-SmbServerConfiguration | Select RequireSecuritySignature, EnableSMB1Protocol
 ## Checked
 
 Checked on 2027-01-01: [Zeek](https://docs.zeek.org/en/current/), [Suricata](https://docs.suricata.io/en/latest/), [zero trust (NIST SP 800-207)](https://csrc.nist.gov/pubs/sp/800/207/final).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

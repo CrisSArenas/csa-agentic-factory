@@ -84,7 +84,3 @@ Count all of it: double running, people, training, network, tools, and the parts
 Each maker has its own guide and tools for translating SQL and checking data. Use them for the syntax. They will not tell you what to retire.
 
 Checked on 2026-12-31: [BigQuery](https://docs.cloud.google.com/bigquery/docs/migration/migration-overview), [Databricks](https://docs.databricks.com/aws/en/migration/), [Snowflake](https://docs.snowflake.com/en/migrations/README). The method in this kit is our own. It does not come from these pages.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

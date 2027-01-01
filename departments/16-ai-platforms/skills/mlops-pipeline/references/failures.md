@@ -59,7 +59,3 @@ The results lie in a table. The people in sales have their own list. So ask in s
 ## I. Groups
 
 Overall better, and worse for one group. The average hides it. So the gate has groups. If you may not store a feature (origin, for example), ask the responsible person how to check for it. Not checking is no solution.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

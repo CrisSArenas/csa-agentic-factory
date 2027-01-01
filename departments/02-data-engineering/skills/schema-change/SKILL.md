@@ -101,7 +101,3 @@ Double writing, switch, old code, documentation.
 | [references/readers.md](references/readers.md) | Who uses this column? |
 | [references/failures.md](references/failures.md) | It hangs, it was wrong, back |
 | [references/example.md](references/example.md) | One address becomes several |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -70,7 +70,3 @@ Found something? Do not delete it. Take the network away (in the cloud: an empty
 - Passwords that change each 30 days: people write them on paper. Long ones, without a fixed change, and a second factor.
 - Accounts locked after 3 tries: anybody can lock out everybody. Slow down instead of locking.
 - 60 alerts a day: nobody looks at number 61, which is the real one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

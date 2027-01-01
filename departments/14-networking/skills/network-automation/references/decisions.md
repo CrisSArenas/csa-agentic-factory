@@ -79,7 +79,3 @@ Never both parts of a redundant pair in the same wave.
 ## Checked
 
 Checked on 2027-01-01: [Ansible for networks](https://docs.ansible.com/projects/ansible/latest/network/getting_started/index.html), [NETCONF](https://www.rfc-editor.org/rfc/rfc6241), [RESTCONF](https://www.rfc-editor.org/rfc/rfc8040), [NAPALM](https://napalm.readthedocs.io/), [NetBox](https://netboxlabs.com/docs/netbox/), [Batfish](https://batfish.readthedocs.io/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -93,7 +93,3 @@ Anything with secrets goes into its own workflow, which starts only from the mai
 | `pull_request_target` with a checkout of the change | Code from strangers with secrets |
 | `${{ github.event.pull_request.title }}` inside `run:` | A title becomes a command. Pass it through `env:` |
 | `permissions: write-all` | Each action in the run may change everything |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

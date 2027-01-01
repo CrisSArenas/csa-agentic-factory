@@ -54,7 +54,3 @@ For agents of **different companies or teams** that should talk to each other wi
 ## Checked
 
 Checked on 2027-01-01: [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview), [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/), [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview), [Google ADK](https://google.github.io/adk-docs/), [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview), [Pydantic AI](https://ai.pydantic.dev/), [MCP](https://modelcontextprotocol.io/specification/latest), [A2A](https://a2a-protocol.org/latest/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

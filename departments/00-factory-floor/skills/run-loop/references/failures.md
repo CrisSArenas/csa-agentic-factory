@@ -60,7 +60,3 @@ Installed packages, called a service, sent mails from a test. In a loop, each mi
 ## I. It works, and nobody notices that it has stopped working
 
 A weekly upkeep loop that has failed since March with exit code 2. An alarm for "has not run", as for each other job.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

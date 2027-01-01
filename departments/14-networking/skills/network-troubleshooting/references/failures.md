@@ -129,7 +129,3 @@ If the first byte is the slow part, stop looking at the network. Give the number
 ## Checked
 
 2026-12-31: [PMTUD](https://www.rfc-editor.org/rfc/rfc1191) and [for IPv6](https://www.rfc-editor.org/rfc/rfc8201), [DNS negative answers](https://www.rfc-editor.org/rfc/rfc2308), [DNS over TCP](https://www.rfc-editor.org/rfc/rfc7766), [TCP](https://www.rfc-editor.org/rfc/rfc9293), [Linux TCP settings](https://docs.kernel.org/networking/ip-sysctl.html), [connection table](https://docs.kernel.org/networking/nf_conntrack-sysctl.html), [Windows ports](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/default-dynamic-port-range-tcpip-chang), [HTTP codes](https://www.rfc-editor.org/rfc/rfc9110), [two address families](https://www.rfc-editor.org/rfc/rfc8305), [certificate lifetimes](https://github.com/cabforum/servercert/blob/main/docs/BR.md).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

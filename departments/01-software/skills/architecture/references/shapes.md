@@ -54,7 +54,3 @@ Order: reserve, pay, send. There is no common transaction. So steps with a **cou
 ## Modules that stay modules
 
 Own folder, one public entrance, own tables with a common beginning of the name, and a check in the pipeline: nobody imports from the inside of another one. Later, a module can become a service in weeks. A tangle cannot.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

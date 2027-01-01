@@ -103,7 +103,3 @@ Only after the decision of the owner, and with date and reason. Afterwards, the 
 | [references/proof.md](references/proof.md) | Which proof fits which promise |
 | [references/failures.md](references/failures.md) | Vague, contradicting or old specs, disputes |
 | [references/example.md](references/example.md) | Checking an export feature |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

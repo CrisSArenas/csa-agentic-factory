@@ -45,7 +45,3 @@ Old versions: take the newest one. From old ones only what explains something: "
 ## Rights
 
 You may write facts in your own words. You may not copy complete texts of others into a wiki that many read, if the license does not allow it. Short quotes with the source, and a link.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: ai-lead
 description: "Decides whether a feature needs AI, chooses the simplest form that meets a written quality limit, and splits the work between prompts, search, evals, training and guardrails. Use for a new AI feature, a pilot that never reaches production, unclear quality, a choice between prompt, RAG, agent and training, or when a demo is good and real use is bad."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # AI lead
@@ -114,7 +115,3 @@ Open:        at most two questions
 > **After six weeks:** 6 hours -> 2.5. "And writing it all by itself?" "The remaining 2.5 hours are what wins tenders."
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -92,7 +92,3 @@ More about the method: `backfill`.
 | The job itself | A service principal that can write only to its own schemas |
 
 A group cannot be the **owner** of a job. So use a service principal as owner, and groups for the other rights.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

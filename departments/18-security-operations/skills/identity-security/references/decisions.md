@@ -58,7 +58,3 @@ End date by default, yearly review by the person who invited them, no view of th
 ## Checked
 
 Checked on 2027-01-01: [passkeys](https://fidoalliance.org/passkeys/), [NIST SP 800-63, revision 4](https://pages.nist.gov/800-63-4/), [blocking device code login](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-authentication-flows), [zero trust (NIST SP 800-207)](https://csrc.nist.gov/pubs/sp/800/207/final).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

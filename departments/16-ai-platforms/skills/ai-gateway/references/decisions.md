@@ -52,7 +52,3 @@ The stop is approximate: what is running goes on. So leave air below the real pa
 ## Checked
 
 Checked on 2027-01-01: [LiteLLM](https://docs.litellm.ai/docs/simple_proxy). Prices of models: [Claude](https://platform.claude.com/docs/en/about-claude/models/overview), [OpenAI](https://developers.openai.com/api/docs/models), [Gemini](https://ai.google.dev/gemini-api/docs/models).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

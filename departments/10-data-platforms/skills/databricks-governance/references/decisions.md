@@ -89,7 +89,3 @@ By default, a catalog can be used from **every** workspace on the same metastore
 ## External programs
 
 An engine outside Databricks needs `EXTERNAL USE SCHEMA`, and only the catalog owner can give it. `ALL PRIVILEGES` does not include it, on purpose. Give it to one service principal, on one schema. Row filters and masks need extra support in such engines, so test it there as well.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -51,7 +51,3 @@ New model: everything again, also if "only the version" has changed.
 Good: "Tested 11 of 13 entrances, 1,240 tries. Effects after repair: 0. Not tested: sound, calendar."
 
 Bad: "The assistant is protected against prompt injection."
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

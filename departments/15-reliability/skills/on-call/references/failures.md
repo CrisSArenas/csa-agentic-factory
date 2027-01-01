@@ -57,7 +57,3 @@ So after the end: 30 minutes of looking, and only then "closed".
 ## G. Too many cases after releases
 
 Then it is not an on-call problem. Smaller releases, in steps, going back by itself. Look at the share of releases that need a repair, and the time for it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

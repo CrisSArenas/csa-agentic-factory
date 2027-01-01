@@ -87,7 +87,3 @@ If you already run one of them well, stay. Choose new by support, by what your c
 ## Checked
 
 Checked on 2026-12-31: [online DDL](https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html), [metadata locks](https://dev.mysql.com/doc/refman/8.4/en/metadata-locking.html), [isolation levels](https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html), [deadlocks](https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html), [semi-synchronous replication](https://dev.mysql.com/doc/refman/8.4/en/replication-semisync.html), [delayed replication](https://dev.mysql.com/doc/refman/8.4/en/replication-delayed.html), [upgrade paths](https://dev.mysql.com/doc/refman/8.4/en/upgrade-paths.html), [downgrading](https://dev.mysql.com/doc/refman/8.4/en/downgrading.html), [InnoDB settings](https://dev.mysql.com/doc/refman/8.4/en/innodb-parameters.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -117,7 +117,3 @@ Without the tool: a file `BOARD.md` with the columns task, owner, state, needs, 
 | [references/tasks.md](references/tasks.md) | Writing tasks, states, files, risk |
 | [references/failures.md](references/failures.md) | The board lies, is full, or is ignored |
 | [references/example.md](references/example.md) | Three days, two agents, one crash |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

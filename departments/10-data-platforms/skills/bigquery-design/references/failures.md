@@ -82,7 +82,3 @@ Usually not a missing table. The job runs in another location than the dataset. 
 | A table was replaced by mistake | `CREATE OR REPLACE` or a load with truncate | Query `FOR SYSTEM_TIME AS OF` inside the time travel window: 7 days by default, 2 at least |
 | It is older than the window | It is in fail-safe for 7 more days | Call Google support at once. The copy must end before the 7 days are over |
 | Suddenly everybody sees all rows | The last row policy is gone, usually after a replace | Take the access to the table away first. Then repair. See [security](security.md) |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

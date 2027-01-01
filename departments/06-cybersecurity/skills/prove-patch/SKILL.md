@@ -97,7 +97,3 @@ Quickly, and the text of the commit neutral. Details after the users could updat
 | [references/release.md](references/release.md) | Order, telling people, older versions |
 | [references/failures.md](references/failures.md) | Test does not become red, repair breaks things |
 | [references/example.md](references/example.md) | Downloading invoices of others |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

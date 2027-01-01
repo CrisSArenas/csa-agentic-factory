@@ -67,7 +67,3 @@ Machines that sent each day, and nothing for two days. Agent switched off?
 - Small window first, then 30 days
 - Two or three signs together are much stronger than one
 - Export the rest into a table with the columns: explanation, proof, by whom
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

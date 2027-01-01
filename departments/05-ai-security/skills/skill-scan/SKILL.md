@@ -98,7 +98,3 @@ Exactly this commit. Without hooks and rights that nobody needs. Automatic updat
 | [references/decide.md](references/decide.md) | Judging, report, large collections |
 | [references/failures.md](references/failures.md) | Unclear finds, already installed |
 | [references/example.md](references/example.md) | A plugin with 46 skills |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

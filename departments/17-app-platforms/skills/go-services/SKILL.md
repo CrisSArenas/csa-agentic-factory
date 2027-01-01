@@ -118,7 +118,3 @@ Tables of cases, `t.Parallel()`, `t.Context()`, `httptest`. With time and gorout
 | [references/failures.md](references/failures.md) | Leak, race, deadlock, memory, surprises |
 | [references/decisions.md](references/decisions.md) | Versions, libraries, generics, structure |
 | [references/example.md](references/example.md) | 41,000 goroutines |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

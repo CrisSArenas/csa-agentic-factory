@@ -120,7 +120,3 @@ The old table stays for 14 days. The dashboard reads a view, so going back is on
 - The request named a solution. The contract and the profile named the problem.
 - The slow query was a sign of wrong data. Making it fast would have hidden the error for longer.
 - Writing the refresh mode down turned a silent cost into an error message on the first day.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

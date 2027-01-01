@@ -78,7 +78,3 @@ Tried for interest: three "lawyers" who discuss, on the same 20. Found 24 of 27,
 - 380 loops in code, two small orders, one comparison of text. No boss.
 - Comparing quotes by code caught every invention.
 - "0 of 40" was calculated on, and not taken for "nothing missed".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

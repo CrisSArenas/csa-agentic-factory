@@ -67,7 +67,3 @@ Wish: "May it answer appointment requests alone?" New look at the picture: way o
 - Half an hour of drawing took away the most dangerous tool, before the release.
 - A counted use (388 of 412) showed that it was not even needed.
 - "0 of 50" here is no luck: the tool does not exist.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -64,7 +64,3 @@ On file and mail servers for others: yes. Otherwise, a tool that watches **behav
 ## Checked
 
 Checked on 2027-01-01: [settings of the SSH server](https://man.openbsd.org/sshd_config), [protection in systemd](https://man7.org/linux/man-pages/man5/systemd.exec.5.html), [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks). The judgement of effect is our own.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -67,7 +67,3 @@ The most useful question of the year: **which metrics are used in no dashboard a
 ## Checked
 
 Checked on 2027-01-01: [state of OpenTelemetry](https://opentelemetry.io/status/), [names for HTTP](https://opentelemetry.io/docs/specs/semconv/http/http-metrics/), [names in Prometheus](https://prometheus.io/docs/practices/naming/), [native histograms](https://prometheus.io/docs/specs/native_histograms/), [the four numbers](https://sre.google/sre-book/monitoring-distributed-systems/), [good dashboards](https://grafana.com/docs/grafana/latest/dashboards/build-dashboards/best-practices/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

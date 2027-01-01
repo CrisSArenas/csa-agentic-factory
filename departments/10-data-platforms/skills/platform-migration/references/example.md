@@ -106,7 +106,3 @@ The last two lines changed the plan for the next wave.
 - 658 differences had three causes. Group them before you begin to repair.
 - The comparison found a mistake in the **old** system.
 - Nobody knows all spreadsheets. Plan for the call at 7:20.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

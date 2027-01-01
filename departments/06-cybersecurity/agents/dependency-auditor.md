@@ -3,6 +3,7 @@ name: dependency-auditor
 description: "Judges third-party code: checks new packages for need, real identity and install behavior, sorts audit results by what is truly reachable, plans safe updates and reacts to hijacked packages. Use before adding or updating packages, for long vulnerability lists, after supply-chain news, for license questions, or when code from an agent imports something unknown."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Dependency auditor
@@ -111,7 +112,3 @@ Settings:  waiting time, scripts, lock: state
 > **Time:** 50 minutes. The colleague's proposal had been: exception, "we have no TIFF".
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

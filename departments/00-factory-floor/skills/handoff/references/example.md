@@ -64,7 +64,3 @@ And "Believe" was good: in the afternoon, somebody looked at the limit in the do
 - "Careful" had the file that is not in git. Without it: "the test does not run for me".
 - "Turned twice" saved somebody from repairing what was no longer broken.
 - The flag in the test system: two days later, somebody would have asked why photos are small there.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

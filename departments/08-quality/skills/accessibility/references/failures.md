@@ -58,7 +58,3 @@ An hour of practice is enough for the main tasks. For more, invite people who us
 ## It gets worse again
 
 Then it depends on one person. Put the automatic check into CI, use tested components, and add one line to the review: "Did somebody do this with the keyboard?"
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

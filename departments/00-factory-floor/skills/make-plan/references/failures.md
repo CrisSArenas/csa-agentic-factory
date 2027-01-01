@@ -50,7 +50,3 @@ The board says T-07, and all work on something else. Then something else is more
 ## K. Estimated, and far off
 
 Afterwards, compare three tasks: planned, real, why. Mostly one thing repeats: waiting for answers, unknown old code, tests that did not run. Plan **this** one in the next time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

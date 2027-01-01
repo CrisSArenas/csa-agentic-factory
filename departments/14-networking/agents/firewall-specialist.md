@@ -3,6 +3,7 @@ name: firewall-specialist
 description: "Writes, reviews, cleans and repairs firewall rules, security groups, network ACLs and host firewalls, by log and not by guess. Use to open or close a port, for any-any rules, old rule sets, audits, blocked traffic, iptables, nftables, Windows Firewall, pfSense, FortiGate, Palo Alto or cloud security groups."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Firewall specialist
@@ -116,7 +117,3 @@ Found:   dangerous rules nearby, as a list
 ## Checked
 
 Checked on 2027-01-01: [security groups in AWS](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html), [network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html), [NIST SP 800-41](https://csrc.nist.gov/pubs/sp/800/41/r1/final).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

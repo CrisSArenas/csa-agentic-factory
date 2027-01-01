@@ -88,7 +88,3 @@ C: two weeks, half of the support people with the new one. How much is changed b
 - The dangerous task was the one without a test.
 - The new model was "worse", because it obeyed better.
 - The check by code caught more than the larger model.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

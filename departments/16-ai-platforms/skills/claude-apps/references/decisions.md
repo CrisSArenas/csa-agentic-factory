@@ -67,7 +67,3 @@ Claude is available directly, and through AWS, Google Cloud and Microsoft Foundr
 ## Checked
 
 Checked on 2027-01-01: [models](https://platform.claude.com/docs/en/about-claude/models/overview), [cache](https://platform.claude.com/docs/en/build-with-claude/prompt-caching), [tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs), [Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview), [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

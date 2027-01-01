@@ -93,7 +93,3 @@ A table with one line for each kind. That is mostly the basis of what the law as
 | [references/requests.md](references/requests.md) | Seeing and deleting, models, backups |
 | [references/failures.md](references/failures.md) | It was in the log, somebody was recognized |
 | [references/example.md](references/example.md) | "Anonymous" trips of rental bicycles |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

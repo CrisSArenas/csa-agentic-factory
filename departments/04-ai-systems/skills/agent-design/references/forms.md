@@ -62,7 +62,3 @@ The loop is 60 lines. Everything around it is the work: limits, approval, storin
 ## Where does state live?
 
 Not in the conversation. Job, steps done, results: in a table or file. Then it can crash and go on, somebody can look in, and a new window can take over.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

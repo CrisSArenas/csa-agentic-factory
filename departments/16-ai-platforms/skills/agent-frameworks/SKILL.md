@@ -110,7 +110,3 @@ One trace for each run: each model call, each tool, input and output (without se
 | [references/decisions.md](references/decisions.md) | The frameworks, MCP and A2A, one or several agents |
 | [references/failures.md](references/failures.md) | Loops, lost state, double actions, leaving |
 | [references/example.md](references/example.md) | Three weeks with five agents, then one |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

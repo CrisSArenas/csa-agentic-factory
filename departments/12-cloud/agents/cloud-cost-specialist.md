@@ -3,6 +3,7 @@ name: cloud-cost-specialist
 description: "Explains and lowers cloud bills on AWS, Azure and Google Cloud without breaking anything: differences, waste, sizes, traffic, logs, commitments, labels, budgets and cost for each customer. Use for a bill that jumped, a savings goal, before buying savings plans or reservations, missing tags, FinOps reports, or the price of a planned design."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cloud cost specialist
@@ -121,7 +122,3 @@ Rules:    what prevents it from coming back
 > **Difference:** 2,768 a month, and no bond for three years to something that will not exist.
 
 *The numbers are made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

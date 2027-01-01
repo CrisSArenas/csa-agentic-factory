@@ -56,7 +56,3 @@ A table with sums by day instead of 400 million rows for each click. Price: it i
 ## Cost in the warehouse
 
 Filter on the partition, only needed columns, not `SELECT *`, small preview with `LIMIT` does **not** save bytes in BigQuery. Materialize what is calculated twelve times a day.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -78,7 +78,3 @@ What nobody had thought of: the **printer** on floor 2 sends scans as mail, dire
 - The agency knew 9 of 20 needed records. The export and the log knew the rest.
 - Asking both sides by script costs 20 minutes, and found the one dot.
 - Nobody worked on a weekend.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

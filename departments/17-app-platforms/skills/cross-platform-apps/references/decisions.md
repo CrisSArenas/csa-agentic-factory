@@ -51,7 +51,3 @@ Keep logic free of the framework: normal functions, in own files. Then a screen 
 ## Checked
 
 Checked on 2027-01-01: [React Native](https://reactnative.dev/docs/getting-started), [its architecture](https://reactnative.dev/architecture/landing-page), [Expo](https://docs.expo.dev/), [speed in Flutter](https://docs.flutter.dev/perf/best-practices), [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

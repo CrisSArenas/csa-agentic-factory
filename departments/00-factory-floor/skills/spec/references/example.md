@@ -75,7 +75,3 @@ One stopped: "C6: where do I see that an invoice was cancelled?" A good question
 - The most expensive line was eight words about other customers.
 - One open question with a name and a date was worth more than three pages.
 - The check after four weeks showed a wrong decision, and not a fault of the builder.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -63,7 +63,3 @@ Write where the time goes, until the sum is right:
 | **Sum** | **1,000** | **100 %** |
 
 Up to 10 percent unknown is fine. More means: look further, before you change anything.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

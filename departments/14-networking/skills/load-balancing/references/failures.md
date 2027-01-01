@@ -64,7 +64,3 @@ The session is in the memory of one server. Each release, each restart, each cha
 | Old content after a release | Long life without changing names. Names with a hash for files, short life for pages |
 | Almost nothing is stored | Cookies or changing parameters in each address. Look at the answer header that tells hit or miss |
 | The attack reaches the servers anyway | They can be reached directly. Allow only the CDN |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

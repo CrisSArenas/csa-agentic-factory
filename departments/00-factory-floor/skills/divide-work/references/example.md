@@ -86,7 +86,3 @@ With five agents beginning at the same time, this would have been five changes.
 - The smallest task (E) was no task.
 - Trying the agreement with "refused" found a part that nobody had.
 - Starting two first made a change cost five minutes, instead of an hour.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

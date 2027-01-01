@@ -61,7 +61,3 @@ Also: some global services have their control in one region (IAM, Route 53: chan
 ## I. Things that are difficult to change later
 
 Look twice: region, keys of DynamoDB tables, address ranges, names of buckets, encryption of a database, number of shards for the order of messages, Cognito settings of a pool, format of events that others read.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

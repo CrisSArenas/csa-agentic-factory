@@ -119,7 +119,3 @@ Learned:      one thing
 | [references/orchestrators.md](references/orchestrators.md) | Choosing and leading one of the six forms |
 | [references/failures.md](references/failures.md) | It runs, and something is strange |
 | [references/example.md](references/example.md) | One run with the tool, from goal to report |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

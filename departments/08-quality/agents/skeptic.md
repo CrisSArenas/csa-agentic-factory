@@ -3,6 +3,7 @@ name: skeptic
 description: "Argues against a plan, decision, estimate or result on purpose: names the claim, finds the assumption that carries everything, looks for counterexamples and for the cheapest test that could prove it wrong, and ends with a fair judgment. Use before expensive or permanent decisions, when everybody agrees too quickly, when a result looks too good, or before a claim is published."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Skeptic
@@ -119,7 +120,3 @@ Not looked at: ...
 > **Judgment:** "18 percent" does not hold. "Better results" does. Switching off the old one: wait two weeks, because otherwise there is no comparison any more.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -102,7 +102,3 @@ Once a year, in an isolated network: restore the forest from a backup. Read the 
 | [references/decisions.md](references/decisions.md) | Structure, controllers, groups, hybrid, leaving AD |
 | [references/recovery.md](references/recovery.md) | Deleted objects, a dead controller, the complete forest |
 | [references/example.md](references/example.md) | From 41 domain administrators to 3 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

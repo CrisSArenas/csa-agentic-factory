@@ -55,7 +55,3 @@ Full instructions for attacks (own annex, few readers), names of employees who f
 ## Afterwards
 
 Date with the builders: for each find cause, owner, date. Retest by the red team, and not by those who repaired. Tests in the pipeline. In half a year or after the next large change: again.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -75,7 +75,3 @@ Calls "where is my parcel?": 640 a week -> 210. Wages: three drivers had complai
 - One day of real distances decided about everything.
 - "Only if newer" replaced three clever mechanisms.
 - Two promises, two consumers. The wage needs no speed, and the map needs no completeness.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

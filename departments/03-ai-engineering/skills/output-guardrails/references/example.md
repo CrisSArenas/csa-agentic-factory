@@ -74,7 +74,3 @@ And the text check: does the answer contain that money comes, and the tool has n
 - Best check: took the amount away from the model.
 - The limit for **all together** protects against what nobody has thought of.
 - Attacks go directly to the tool. So they are quick, and always the same.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

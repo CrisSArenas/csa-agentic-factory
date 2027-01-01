@@ -70,7 +70,3 @@ And each of them is a switch that was **tried**.
 ## Checked
 
 Checked on 2027-01-01: [chains of failures](https://sre.google/sre-book/addressing-cascading-failures/), [patience and repeating](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

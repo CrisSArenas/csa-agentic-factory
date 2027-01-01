@@ -109,7 +109,3 @@ From another part of the world: time to the first byte. Twice: is it from the ca
 | [references/decisions.md](references/decisions.md) | Platform, storage, limits, leaving |
 | [references/failures.md](references/failures.md) | Stale, slow, cut off, expensive |
 | [references/example.md](references/example.md) | 96 dollars became 2,100 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

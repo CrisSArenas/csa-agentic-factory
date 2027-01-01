@@ -95,7 +95,3 @@ The alert by **speed** is the best of them. 95% of a slowly filling disk are two
 - `df` and `du` disagree: then a deleted file is open, or something is hidden.
 - A number that does not fit the story is a present. Follow it.
 - The last line of the report became important. There were addresses in the log.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

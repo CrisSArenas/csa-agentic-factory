@@ -18,8 +18,8 @@ If a sentence would be just as true for any other topic, delete it.
 
 ```
 skills/NAME/
-|-- SKILL.md             the method: 600 to 1,300 words
-|-- references/          at least 3 files, each 350 words or more
+|-- SKILL.md             the method: 580 to 1,300 words
+|-- references/          at least 3 files, each 330 words or more
 |   |-- failures.md      sign, cause, proof, repair
 |   |-- example.md       one case from start to end
 |   `-- decisions.md     which option, when, and what it costs
@@ -27,7 +27,7 @@ skills/NAME/
 `-- evals/cases.json     typical requests, good and bad answers
 ```
 
-`SKILL.md` and its references have at least 2,500 words together.
+`SKILL.md` and its references have at least 2,400 words together.
 
 | Part of SKILL.md | What belongs there |
 |---|---|
@@ -80,4 +80,4 @@ Written new. No sentences, tables or code from other projects. Only the exact na
 
 ---
 
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
+© 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)

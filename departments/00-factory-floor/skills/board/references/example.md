@@ -87,7 +87,3 @@ On Tuesday, a1 had "quickly" made the logo in the mail larger. Nobody knew it. O
 - The crash cost ten minutes.
 - "Stuck" with a calculation got an answer in one sentence.
 - The only trouble came from the only thing that did not stand there.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

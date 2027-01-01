@@ -88,7 +88,3 @@ tests:
         alertname: ShopDown
         exp_alerts: [{ exp_labels: { job: shop, severity: page } }]
 ```
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

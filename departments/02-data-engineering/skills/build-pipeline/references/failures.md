@@ -39,7 +39,3 @@ They have their own work. Agree on a contract: columns, kinds, key, time, messag
 ## Nobody knows what it does
 
 1,400 lines of SQL from 2019. Write down what comes in and what goes out. Take one day, and go through it backwards from a number that somebody knows. Then cut it up, step by step, old and new side by side, equal to the cent.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

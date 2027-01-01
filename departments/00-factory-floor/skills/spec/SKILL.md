@@ -101,7 +101,3 @@ The template is [SPEC.md](https://github.com/CrisSArenas/csa-agentic-factory/blo
 | [references/checks.md](references/checks.md) | You write checks, or "done" is vague |
 | [references/failures.md](references/failures.md) | The spec is too long, too vague, or ignored |
 | [references/example.md](references/example.md) | A complete one, with what it prevented |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

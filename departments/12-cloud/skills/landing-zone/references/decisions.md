@@ -76,7 +76,3 @@ One, for almost everybody. A second one doubles: knowledge, rules, login, networ
 ## Which region?
 
 Law and contract first. Then distance to the users. Then: does it have the services that you need, and three zones? Then the price. A second region only for the backup at first.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

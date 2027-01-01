@@ -70,7 +70,3 @@ On the computer: `gpresult /h report.html /scope computer` (and `user`). It name
 | New policy linked to everything | Often minutes before the encryption |
 
 Do not log in there with an administrator account "to look". Take the network away, save the facts, `security-incident`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

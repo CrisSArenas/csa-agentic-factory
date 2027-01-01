@@ -83,7 +83,3 @@ Last complete review: 2027-01-01
 4. Can it be fulfilled without helping the product? If this is easy, choose something else.
 
 Three times yes and then no: take it in.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

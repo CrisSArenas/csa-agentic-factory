@@ -123,7 +123,3 @@ Compare full weeks with the same work: cost, number of queries, and waiting time
 | [references/failures.md](references/failures.md) | You see a sign, an error, or numbers that do not fit |
 | [references/example.md](references/example.md) | You want to see a plan with numbers |
 | `scripts/*.sql` | You need the numbers. Written from the official column lists. They need a BigQuery project |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

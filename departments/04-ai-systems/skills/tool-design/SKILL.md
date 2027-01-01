@@ -94,7 +94,3 @@ Give it to an agent with the three jobs, without help. Read. Change names and te
 | [references/inside.md](references/inside.md) | Rights, limits, twice, approval, code |
 | [references/failures.md](references/failures.md) | Wrong tool, wrong values, flood |
 | [references/example.md](references/example.md) | 31 tools become 6 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

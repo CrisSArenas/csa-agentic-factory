@@ -40,7 +40,3 @@ Ten helpers, each knows a piece, nobody knows the whole. The one who decides mus
 ## Never begins anew
 
 People hold on to a long session: "It knows so much by now." Mostly it knows the wrong attempts. Notes, new window, and it is better within minutes.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

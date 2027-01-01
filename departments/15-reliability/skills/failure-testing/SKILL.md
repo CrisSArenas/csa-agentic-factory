@@ -103,7 +103,3 @@ After the repair the same again. What passed twice by hand runs each week in the
 | [references/decisions.md](references/decisions.md) | Where, how large, tools, game day |
 | [references/failures.md](references/failures.md) | What is mostly found, and experiments that went wrong |
 | [references/example.md](references/example.md) | The switch-over that took 9 minutes |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

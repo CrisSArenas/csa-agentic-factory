@@ -109,7 +109,3 @@ One source of truth: a tool such as NetBox, or a file in git with a check in the
 | [references/failures.md](references/failures.md) | Overlap, full subnet, strange routes |
 | [references/example.md](references/example.md) | A complete plan, with the arithmetic |
 | `scripts/ip_plan.py` | Check a plan, find free blocks |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -68,7 +68,3 @@ It no longer exists. Assistant -> your own settings in code. Thread -> Conversat
 ## Checked
 
 Checked on 2027-01-01: [moving to Responses](https://developers.openai.com/api/docs/guides/migrate-to-responses), [structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs), [retirements](https://developers.openai.com/api/docs/deprecations).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

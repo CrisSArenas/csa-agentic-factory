@@ -41,7 +41,3 @@ What holds: resolved and then compared, allowed instead of forbidden, parameters
 ```
 
 Went through? Then it was not one hole, but the **cause** is at the wrong place. Back to step 1, and not a third check at a third door.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

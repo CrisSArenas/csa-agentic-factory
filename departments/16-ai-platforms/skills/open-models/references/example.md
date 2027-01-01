@@ -72,7 +72,3 @@ Since then: the file comes from our store, with a checksum, and at the start the
 - The largest one was no better, and three times slower.
 - 11 lines with words of the trade brought more than a larger model.
 - The self-test at the start has stopped two wrong installations since.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

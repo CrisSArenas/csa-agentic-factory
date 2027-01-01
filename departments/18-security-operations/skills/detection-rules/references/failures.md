@@ -48,7 +48,3 @@ A colored table with ATT&CK, 80% green. But green means: "there is a rule with t
 ## G. Rules in the head of one person
 
 Changed by mouse, without a history. So git: rule, test, steps, reason for each exception. Pull request with a second person. The pipeline checks the form, runs the tests, and brings it into the system.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

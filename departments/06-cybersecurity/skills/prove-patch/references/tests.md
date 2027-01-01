@@ -44,7 +44,3 @@ Keep the message of the red one: does it fail because of the **hole** (200 inste
 ## Collection
 
 Own folder `tests/security/`, runs each time. Name describes the rule, and not the number of the report. Number as a comment, when it is public.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -76,7 +76,3 @@ That alone proves little, because the bad version was also ready at first. So we
 - "OOMKilled" was the sign. The cause was one step deeper.
 - "Ready" was not accepted as proof.
 - The last line of the report is honest, and became the next task.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

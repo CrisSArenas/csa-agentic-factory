@@ -100,7 +100,3 @@ alter warehouse bi_wh set resource_monitor = team_bi;
 ```
 
 Write down the old values first: `show warehouses;` and `show parameters for warehouse bi_wh;`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

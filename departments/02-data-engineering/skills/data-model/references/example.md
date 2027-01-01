@@ -87,7 +87,3 @@ One line. And "first bought in May" too, because `first_ordered_on` stands at th
 - One order on a sheet of paper solved what three meetings could not.
 - One fault, two definitions. Only the first one is repaired, the second ones get names.
 - "Nearly fits" (294) was followed to the end.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

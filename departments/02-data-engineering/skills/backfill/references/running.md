@@ -63,7 +63,3 @@ Trial: 1 day = 4 minutes. 99 days = 6.6 hours, one after the other. Four at the 
 ## Somebody must be there
 
 At the beginning, and for the first tenth. Then it runs by itself, stops by itself at the first unexplained thing, and says so.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

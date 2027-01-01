@@ -119,7 +119,3 @@ One number says little. What counts is the direction, and if it is one partition
 | [references/failures.md](references/failures.md) | You have lag, an exception, or messages that are lost or repeated |
 | [references/example.md](references/example.md) | You want to see a case of lag from start to end |
 | `scripts/lag_compare.py` | You have two saved outputs. Reads files, no connection |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

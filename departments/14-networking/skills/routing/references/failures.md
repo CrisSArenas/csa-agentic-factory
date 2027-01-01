@@ -66,7 +66,3 @@ Between inner neighbors: routes that you learned from one are not passed to the 
 ## H. After the repair
 
 Is the traffic back on the good way, in **both** directions? Look at the counters of the links, and not only at the tables. And take away the help routes of the night. Each one is the riddle of next year.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

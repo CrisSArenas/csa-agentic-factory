@@ -106,7 +106,3 @@ Stop. Your picture is wrong. Draw it new, or give it to a fresh agent, **without
 | [references/failures.md](references/failures.md) | Kinds of faults, and where they mostly come from |
 | [references/tools.md](references/tools.md) | Commands for your language, git, services |
 | [references/example.md](references/example.md) | Wrong by one cent, on some days |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

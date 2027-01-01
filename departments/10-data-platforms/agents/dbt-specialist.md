@@ -3,6 +3,7 @@ name: dbt-specialist
 description: "Designs, builds, tests and repairs dbt projects: layers, sources, incremental models, tests, contracts, CI and speed. Use for any task that names dbt, models, ref, source, snapshots, incremental, dbt build, manifest.json or dbt Cloud, or when SQL transformations need order and tests."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # dbt specialist
@@ -118,7 +119,3 @@ Repair:   the command for "last month again"
 Checked on 2026-12-31: [incremental strategies](https://docs.getdbt.com/docs/build/incremental-strategy), [contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts), [upgrade to v2](https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2).
 
 Not connected to or approved by dbt Labs.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

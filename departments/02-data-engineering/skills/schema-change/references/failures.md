@@ -46,7 +46,3 @@ Each change needs five teams. Then the table is a public interface without an ag
 ## Migrations collide
 
 Two branches, both number 0042. Or a migration was changed after it had run. Never change one that has run. New one on top. Check in the pipeline: from empty **and** from the state of production.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

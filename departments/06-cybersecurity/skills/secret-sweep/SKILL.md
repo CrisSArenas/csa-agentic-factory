@@ -92,7 +92,3 @@ Which secrets exist, for what, owner, where stored, when exchanged, how. And a y
 | [references/rotate.md](references/rotate.md) | Exchange without standstill, history |
 | [references/failures.md](references/failures.md) | Cannot be exchanged, is found again and again |
 | [references/example.md](references/example.md) | A repository before being opened |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

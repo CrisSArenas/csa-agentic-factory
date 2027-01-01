@@ -116,7 +116,3 @@ Names instead of addresses, groups instead of lists, one file in git, a review b
 | [references/failures.md](references/failures.md) | It should work and does not, or the other way round |
 | [references/example.md](references/example.md) | Cleaning a rule base with 312 rules |
 | `scripts/rules_check.py` | Reads a CSV with rules |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

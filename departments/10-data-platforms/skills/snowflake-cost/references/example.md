@@ -84,7 +84,3 @@ No complaints about speed. A rule was added: a new clustering key needs a query 
 - The loudest idea was "tune the queries". The numbers said something else.
 - Each change stands alone, so each one can be undone alone.
 - Two of the five changes save nothing today. They stop the next surprise.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

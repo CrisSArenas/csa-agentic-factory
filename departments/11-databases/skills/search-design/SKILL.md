@@ -109,7 +109,3 @@ Run step 2 again with the new index. Look at the searches that became **worse**,
 | [references/example.md](references/example.md) | You want to see a complete case with a rebuild |
 
 Not connected to or approved by Elastic or the OpenSearch project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

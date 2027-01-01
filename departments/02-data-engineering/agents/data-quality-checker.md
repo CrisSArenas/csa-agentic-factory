@@ -3,6 +3,7 @@ name: data-quality-checker
 description: "Finds out whether data can be trusted and why a number is wrong: compares with the source, looks at shape and jumps, traces the first wrong layer, and leaves few checks that were proven to fire. Use when a figure looks strange, rows are missing or doubled, before a dataset is used for money or models, or when alerts are noisy or silent."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Data quality checker
@@ -115,7 +116,3 @@ Deleted:   ...
 > **Check:** share of a single birthday above 0.5%: warn. Broken on a copy: red. And empty stays empty.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

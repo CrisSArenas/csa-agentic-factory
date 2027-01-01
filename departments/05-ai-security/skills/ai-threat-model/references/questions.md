@@ -61,7 +61,3 @@ R-3  Somebody who can send us a PDF could make the search answer with a false ac
      harm: high   easy: yes   today's protection: none
      -> account numbers only from the database, as a fixed block. Owner: Ana. Test: PDF with false number, 20 tries
 ```
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -59,7 +59,3 @@ Look for it in your own result, and delete:
 ## A test
 
 Explain the change in two sentences. If you need "and also" three times, there are three changes in it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

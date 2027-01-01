@@ -68,7 +68,3 @@ Seven requests, and never more than one skill open at a time.
 ## And in the afternoon
 
 One of them came back. The export as CSV had begun as "small". After an hour: 40,000 lines, names with commas, and the customer opens it in a program that turns long numbers into `4.7E+12`. Third surprise, so back to this skill. New path: `spec`, ten lines, with a real file of the customer as a check. Ready the next day, at the first try.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

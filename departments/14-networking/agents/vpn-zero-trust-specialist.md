@@ -3,6 +3,7 @@ name: vpn-zero-trust-specialist
 description: "Builds and repairs secure access for staff, administrators, suppliers and sites with IPsec, WireGuard, client VPN and access by identity. Use for tunnels that fail or drop, remote work, supplier access, split tunnel, ZTNA, privileged access, or a plan to replace the VPN."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # VPN and zero trust specialist
@@ -124,7 +125,3 @@ Emergency: way, who, last test
 Checked on 2027-01-01: [IKEv2](https://www.rfc-editor.org/rfc/rfc7296), [WireGuard](https://www.wireguard.com/quickstart/), [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final).
 
 Not connected to or approved by the makers of these products.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

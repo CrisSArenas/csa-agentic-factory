@@ -78,7 +78,3 @@ Settings and help: 14 simple screens, twice. Now tried with Compose Multiplatfor
 - The proposal was for the screens, and the pain was in the rules.
 - The 1,900 examples were worth more than the common code.
 - A small harmless piece first has answered all questions of the sceptical ones.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

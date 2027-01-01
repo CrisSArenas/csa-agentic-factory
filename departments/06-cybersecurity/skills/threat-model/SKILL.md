@@ -89,7 +89,3 @@ Save as `THREAT-MODEL.md`, two pages. Orders for the audit come from it. Look ag
 | [references/questions.md](references/questions.md) | Six questions with examples and protections |
 | [references/failures.md](references/failures.md) | Too large, no agreement, lies in the drawer |
 | [references/example.md](references/example.md) | A booking system for doctors |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

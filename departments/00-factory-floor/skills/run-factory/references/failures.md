@@ -49,7 +49,3 @@ The board is the truth: who has which task, what was proven? Claims end by thems
 - You no longer know what runs
 
 Ending is no defeat. Take what is ready, write down what was learned, and go on with one agent.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

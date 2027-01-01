@@ -108,7 +108,3 @@ Small steps. Two years without one: then it is a project of weeks.
 | [references/decisions.md](references/decisions.md) | The frameworks, sharing logic, updates, leaving |
 | [references/failures.md](references/failures.md) | One platform only, slow, builds, updates |
 | [references/example.md](references/example.md) | Two apps, one logic, and what stayed apart |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

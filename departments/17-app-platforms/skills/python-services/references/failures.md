@@ -73,7 +73,3 @@ Loop blocked? `PYTHONASYNCIODEBUG=1` writes "Executing ... took 2.3 seconds".
 | Memory rises | Worker lives forever | End after N tasks, then search |
 | Runs twice each night | Two copies of the planner | Exactly one, or a lock |
 | Old code works on | Workers were not restarted with the release | Part of the release |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

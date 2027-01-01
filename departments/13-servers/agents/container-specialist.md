@@ -3,6 +3,7 @@ name: container-specialist
 description: "Builds and repairs container images and small container setups: Dockerfiles, stages, cache, base images, registries, scanning, signing, Compose and Podman. Use for slow builds, images that are too large, containers that exit or ignore stop, root containers, secrets in layers, scanner findings, exec format error, or Docker ports that bypass the firewall."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Container specialist
@@ -119,7 +120,3 @@ Left out: what, and why
 ## Checked
 
 Checked on 2027-01-01: [good habits for building](https://docs.docker.com/build/building/best-practices/), [safety of the engine](https://docs.docker.com/engine/security/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

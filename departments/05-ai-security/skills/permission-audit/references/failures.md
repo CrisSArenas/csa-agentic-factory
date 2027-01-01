@@ -44,7 +44,3 @@ First withdraw, then analyze. Everything that was within reach counts as taken, 
 ## Again after three months
 
 It has grown again. Normal. Look at what came **new**, and why. If it is always the same: it belongs into the standard, narrow.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

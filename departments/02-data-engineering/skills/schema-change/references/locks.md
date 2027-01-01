@@ -52,7 +52,3 @@ FROM pg_stat_activity WHERE state <> 'idle' ORDER BY since DESC;
 ```
 
 Before: does something run that is older than a minute? Then wait.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

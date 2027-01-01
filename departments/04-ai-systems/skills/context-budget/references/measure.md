@@ -80,7 +80,3 @@ Numbers tell how much, and only reading tells what for. Take a middle run, and m
 | For nothing | Nobody used it | Why was it asked for? |
 
 Twenty minutes. Mostly more than half is "partly" or "for nothing".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

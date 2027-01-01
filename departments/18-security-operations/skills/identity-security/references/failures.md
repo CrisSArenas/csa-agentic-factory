@@ -38,7 +38,3 @@ Account closed, and still working: sessions on the phone, personal API keys, sha
 ## Numbers that lie
 
 "98% have MFA." The 2% are 14 people, among them the head of finance and `scanner@`. Always look at the rest **by name**.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

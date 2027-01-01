@@ -3,6 +3,7 @@ name: ansible-specialist
 description: "Writes Ansible playbooks and roles that can run twice without a change, and rolls changes over many servers in safe waves. Use for playbooks, inventories, variables that win unexpectedly, tasks that are always changed, Vault, slow runs, Molecule tests, drift between servers, patch runs, or replacing shell scripts over SSH."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Ansible specialist
@@ -115,7 +116,3 @@ Drift:    check runs at, goes to
 > **Report:** 43 done, 8 with the database team on Thursday, 6 not needed, 3 not reached, with names. 43 + 8 + 6 + 3 = 60.
 
 *The case is made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

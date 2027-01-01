@@ -43,7 +43,3 @@ Five changes, and most of the ways are gone. This is the sentence for management
 ## Would somebody notice?
 
 For each way: at which step would which alarm come? "At none" makes a small way large. Often a rule is ready quicker than the repair: `detection-rules`, starter set.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

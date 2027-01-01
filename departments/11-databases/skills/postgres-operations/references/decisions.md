@@ -96,7 +96,3 @@ Checked on 2026-12-31 for PostgreSQL 19, in the official pages: [versions](https
 Not checked: limits of managed services, and `pg_repack`. Look at the page of your provider.
 
 Not connected to or approved by the PostgreSQL project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

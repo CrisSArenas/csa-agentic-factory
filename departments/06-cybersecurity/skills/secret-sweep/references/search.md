@@ -53,7 +53,3 @@ S-04  cloud key, ends with ...7Q2F     src/legacy/upload.py:14 (commit 2021-03-0
 ## Who knew it?
 
 Beside each real find stands who could see it, and since when: public, company, team, one person. It decides about the order, and about how far back you read the logs.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

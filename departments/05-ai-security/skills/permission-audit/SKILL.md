@@ -94,7 +94,3 @@ Each right has an owner and a reason. In three months again, takes half an hour 
 | [references/narrow.md](references/narrow.md) | From wide to narrow, with examples |
 | [references/failures.md](references/failures.md) | It no longer works, or it still goes through |
 | [references/example.md](references/example.md) | 74 rules of a coding agent |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

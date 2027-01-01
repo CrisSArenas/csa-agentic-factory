@@ -86,7 +86,3 @@ We chose: up to 20,000 pieces exact, above that with the vector index and scanni
 - The complaint of three customers was worth more than the good average.
 - Question 1 (index) came before question 2 (model). Otherwise, the team would have bought a new model or a new store, and kept the mistake.
 - The best repair was to use **less** vector index.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

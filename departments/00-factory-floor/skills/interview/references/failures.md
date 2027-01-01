@@ -48,7 +48,3 @@ The read-back belongs into `SPEC.md` or onto the board, and not only into the ch
 ## J. Asked the wrong way
 
 An agent that asks in the middle of the night, and waits until the morning, has lost eight hours. So before a long piece of work: collect everything that could stop you, and ask it **once**, at the beginning. For the rest: take the choice that can be undone, write it down, go on.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

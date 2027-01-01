@@ -129,7 +129,3 @@ Plus: a file that is too large, the program stopped (own friendly page with 502 
 | [references/failures.md](references/failures.md) | You have a number: 502, 504, 413 ... |
 | [references/decisions.md](references/decisions.md) | Which server, cache, limits, websockets, TLS |
 | [references/example.md](references/example.md) | 502 only on some requests |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

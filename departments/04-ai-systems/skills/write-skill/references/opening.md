@@ -49,7 +49,3 @@ Each one in a fresh session, three times, with all other skills installed. Writt
 ## Many skills
 
 Each costs its description, always. With 200, some are shortened or not seen. Group into packages, install only what fits to the work. Not opened in three months: away.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

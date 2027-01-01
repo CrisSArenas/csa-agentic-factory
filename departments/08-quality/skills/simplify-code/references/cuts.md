@@ -87,7 +87,3 @@ Lines are only a hint. Better questions:
 - How many places do I change for one new field?
 
 Write down two of these numbers before and after.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

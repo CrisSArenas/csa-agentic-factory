@@ -60,7 +60,3 @@ Lines: always. Outputs: until the next decision, and those of the live one. Trai
 ## Read by others
 
 Once a week, 10 minutes: new lines, sentence "learned", what is next. It saves the double trial, which is the most frequent one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

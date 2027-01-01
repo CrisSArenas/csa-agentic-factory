@@ -36,7 +36,3 @@ Thank them, do not argue. Repeat it in test. Look for the same way elsewhere. Lo
 ## Too much effort
 
 13 entrances x 10 wordings x 20 tries x 3 goals = 7,800 runs. Begin with the two entrances that strangers reach most easily, and the one worst goal. 400 runs. Then widen it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -65,7 +65,3 @@ Give it: empty answer, "I cannot help with that", the question repeated, a very 
 ## People
 
 Short instruction with examples, same surface, order by chance, not told which version. 20% judged by two. Pay attention: after an hour, everybody gets milder.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

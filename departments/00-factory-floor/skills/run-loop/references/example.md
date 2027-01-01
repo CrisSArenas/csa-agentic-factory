@@ -79,7 +79,3 @@ Merged in two parts, each one readable: libraries (2, 3, 6), browsers (8, 10).
 - The two minutes of "how would I cheat?" paid off in round 5.
 - Round one, watched, found the changed date.
 - The loop reached the goal. What should be **kept** was decided by a person in 25 minutes.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

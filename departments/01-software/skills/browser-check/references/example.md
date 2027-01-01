@@ -69,7 +69,3 @@ The others lower down: trimming and large letters as a test of the logic. Twice 
 - 214 green tests, and three minutes of clicking.
 - Nobody was wrong. Nobody had looked.
 - "Copied from a mail" was the thought that counted: where does the code come from?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

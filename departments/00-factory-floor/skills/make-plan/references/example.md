@@ -75,7 +75,3 @@ The first plan had said: 5 days. It would have been 5 days until the evening on 
 - Task 3 did "nothing", and carried all others.
 - Each step could be the last one for a while.
 - "Remove the old one" has become "never completely". The plan could bear that.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

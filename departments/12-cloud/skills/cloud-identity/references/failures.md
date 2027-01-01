@@ -73,7 +73,3 @@ Find it in CloudTrail: `errorCode`, `userIdentity`, `requestParameters`. An enco
 ## G. Locked out
 
 Login of the company is down, or a rule was wrong: emergency account. Cannot be found? Then the support of the provider, with documents of the company. It takes days. So: try the emergency account **today**.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

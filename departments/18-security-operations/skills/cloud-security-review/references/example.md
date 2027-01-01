@@ -83,7 +83,3 @@ Eight weeks later, the same ways again: 0 of 5.
 - The most dangerous thing lay in the account that nobody had named.
 - No single point was red in the tool. The **way** was.
 - It was not tried out, and still proven enough to act.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

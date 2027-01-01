@@ -44,7 +44,3 @@ Card runs over the weekend, nobody looks. Limit for time, switch off at the end,
 ## Stop rule
 
 Three runs, no clear gain over the prompt: end. Write down what was learned, above all about the data. This is a good result, and cheaper than the fourth run.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

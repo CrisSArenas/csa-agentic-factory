@@ -47,7 +47,3 @@ They take it literally. What is missing, they fill with something usual. So, mor
 ## I. No time for a spec
 
 Then five lines. Goal. Three checks: normal, wrong, not allowed. Not included. That takes ten minutes, and is 80% of the use.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -65,7 +65,3 @@ Only if words are not enough. Show a part, and not the whole window. Invented da
 ## Language
 
 Is the reader not a native speaker? Use common words, always the same word for the same thing, no jokes that need a culture. Technical words are explained at the first place, or linked.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

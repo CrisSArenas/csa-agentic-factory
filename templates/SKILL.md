@@ -29,7 +29,3 @@ description: "What it does in one sentence. Use when ..., in words people really
 - Did the work get better with it than without it?
 - Does it open for five real requests, and stay closed for five similar ones?
 - Did you scan it with `factory scan`?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

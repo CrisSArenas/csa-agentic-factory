@@ -78,7 +78,3 @@ From the program (console): `nameresolver shopdb.database.windows.net`. Must sho
 | Azure SQL database | Restore of a deleted one, within the time of the backups |
 | App Service | About 30 days: `az webapp deleted list` |
 | Resource group | No. Each thing by its own way |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

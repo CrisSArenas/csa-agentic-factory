@@ -89,7 +89,3 @@ In the browser, with real data, with the keyboard, in the dark. `browser-check`.
 | [references/states.md](references/states.md) | Texts for empty, error, loading, done |
 | [references/failures.md](references/failures.md) | People give up, or click wrongly |
 | [references/example.md](references/example.md) | A form with 23 fields |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

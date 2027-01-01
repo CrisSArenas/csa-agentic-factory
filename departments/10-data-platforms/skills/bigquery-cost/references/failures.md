@@ -93,7 +93,3 @@ Loads and exports use a free shared pool. If someone assigned the job type `PIPE
 | A holiday week was compared | It looks like success | The same weekdays, and the number of queries beside it |
 | On-demand fell, and slots rose | The cost moved | Add all five boxes together |
 | The old pipeline still runs beside the new one | You pay twice | The end date of the old one is part of the change |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

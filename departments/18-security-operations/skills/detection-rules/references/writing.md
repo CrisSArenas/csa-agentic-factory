@@ -78,7 +78,3 @@ Baits (canaries) are the cheapest rules with the fewest false alarms. Begin with
 ## Checked
 
 Checked on 2027-01-01: [Sigma rules](https://sigmahq.io/docs/basics/rules.html), [Sigma specification](https://github.com/SigmaHQ/sigma-specification), [ATT&CK, version 20](https://attack.mitre.org/resources/updates/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

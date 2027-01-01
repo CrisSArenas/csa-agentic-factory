@@ -69,7 +69,3 @@ The code is not the only thing that can break. Ask also: would anything turn red
 - a job did not run at all?
 
 Here tests are often the wrong tool. Then a check at the start or an alarm belongs there, see `observability`. Write down which net is responsible for which kind of mistake.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

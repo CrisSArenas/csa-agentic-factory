@@ -3,6 +3,7 @@ name: injection-tester
 description: "Tests the owner's AI system for hidden instructions with harmless goals: canaries, fake tools, all entrances, many wordings, effects in logs, causes outside the prompt and lasting tests. Use before launch, after a new tool, source or model, to verify a fix, or when a strange tool call suggests that foreign text steered an agent."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Injection tester
@@ -115,7 +116,3 @@ Can still be steered to: ... (harmless because ...)
 > **Beside it:** 3 more old invoices with such lines. Given to accounting, not judged.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

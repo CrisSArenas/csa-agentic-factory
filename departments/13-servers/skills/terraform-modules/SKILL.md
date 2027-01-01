@@ -115,7 +115,3 @@ Each night a plan that only looks (`-detailed-exitcode`, code 2 means: there is 
 | [references/failures.md](references/failures.md) | Strange plan, state, import, moving, providers |
 | [references/example.md](references/example.md) | A plan that wanted to replace the database |
 | `scripts/plan_check.py` | Finds dangerous lines in a plan. Reads one file |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

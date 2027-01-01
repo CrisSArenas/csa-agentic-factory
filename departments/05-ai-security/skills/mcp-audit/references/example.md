@@ -79,7 +79,3 @@ Asked in the team, with "nobody gets into trouble": 9 servers on 14 laptops, 2 o
 - Stars of another project.
 - A friendly sentence about time zones was the way out.
 - The question to the team found two that were already connected.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

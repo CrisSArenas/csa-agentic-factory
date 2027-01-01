@@ -135,7 +135,3 @@ Deploy the last good commit. This brings back the **jobs**, not the data. Write 
 ## Secrets
 
 Never in the YAML, not even in a variable with a default. Put them into a secret scope, and let the run-as identity read it. Do not print them: secrets are **not** hidden in the output streams of the driver on classic compute.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

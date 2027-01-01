@@ -100,7 +100,3 @@ Everything that shall block: somebody tries to disprove it, without your reasoni
 | [references/findings.md](references/findings.md) | Writing finds, severity, tone |
 | [references/failures.md](references/failures.md) | Too large, dispute, under pressure |
 | [references/example.md](references/example.md) | Six lines for sharing |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

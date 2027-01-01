@@ -69,7 +69,3 @@ Switch on BFD for important links where something in between can hide a dead lin
 ## Checked
 
 Checked on 2027-01-01: [BGP](https://www.rfc-editor.org/rfc/rfc4271), [no routes without a rule](https://www.rfc-editor.org/rfc/rfc8212), [safe operation of BGP](https://www.rfc-editor.org/rfc/rfc7454), [validation with RPKI](https://www.rfc-editor.org/rfc/rfc6811). Times and trust values are common defaults. Look at your device.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

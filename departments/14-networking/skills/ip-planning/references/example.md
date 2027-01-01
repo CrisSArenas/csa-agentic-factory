@@ -98,7 +98,3 @@ New range beside the old one on the router. Names in the DNS changed, TTL 300 si
 - The question "what must really talk?" saved a large project.
 - The arithmetic for the cluster took 5 minutes. The wrong size would have meant a new cluster.
 - The plan was wrong by seven devices. The logs knew it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

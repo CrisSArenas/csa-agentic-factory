@@ -86,7 +86,3 @@ Same pattern: `grep "1 - discount"`: 5 places. Invoice PDF: shows 11.09, good. *
 - "Does it explain everything?" separated the cause from three that only fitted.
 - The repair was: calculate **less**.
 - The tolerance of five cents had switched off the only alarm.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: cloud-security-specialist
 description: "Reviews AWS, Azure and Google Cloud for ways an attacker could really take, and helps to contain incidents there. Use for cloud security audits, Prowler or Security Hub results, public exposure, privilege escalation paths, leaked cloud keys, forgotten accounts, pipeline roles, logging gaps, guardrails, or the cloud part of a security incident."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cloud security specialist
@@ -126,7 +127,3 @@ Made and deleted again:
 > **Lasting:** no more user keys. Scanner before each push. Alarm for new users.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

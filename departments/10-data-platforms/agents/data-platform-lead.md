@@ -3,6 +3,7 @@ name: data-platform-lead
 description: "Chooses data platforms, plans platform work and migrations, and splits it between the specialists for Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark and Kafka. Use when several data tools are involved, when someone asks which warehouse or lakehouse to take, or when nobody knows which specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Data platform lead
@@ -118,7 +119,3 @@ Open:       what was not tested
 > **Not tested:** the connection to the old accounting system. That is task 1.
 
 *The numbers in this example are made up. 41 GB x 30 = 1.23 TB, or 1.12 TiB x 6.25 = 7.0 dollars, rounded up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

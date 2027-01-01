@@ -58,7 +58,3 @@ Both sides show a certificate. Check, one after the other:
 - An old device does not know a new root. Typical: old Android, old Java, printers, payment terminals. Ask the authority for another chain, or update the device.
 - Your own root ends in two years, and it is fixed inside 400 devices. Begin now. That is a project, and not a renewal.
 - Pinning in an app: the app accepts only one certificate. When it changes, all installed apps stop. Pin, if at all, two keys, and the one of the authority rather than the one of the server.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

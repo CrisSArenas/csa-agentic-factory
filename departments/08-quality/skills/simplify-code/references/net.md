@@ -70,7 +70,3 @@ Before something is deleted:
 ## When the net is thick enough
 
 Break the code on purpose in the place you want to touch. Does a test turn red? Then begin. If everything stays green, the net has a hole exactly there.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

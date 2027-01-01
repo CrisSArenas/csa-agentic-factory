@@ -110,7 +110,3 @@ The old machine, by the way, charged 21 for 26 hours. It gave the free time **an
 - Three questions came from writing expected values, and not from thinking.
 - A test that was green at once was made red on purpose.
 - The turned lines found a missing test that 100% coverage would not have shown.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

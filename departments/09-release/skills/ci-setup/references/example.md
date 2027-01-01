@@ -77,7 +77,3 @@ The owner set the rule for the main branch: pull request, both checks, also for 
 - First trustworthy, then quick. A quick lottery is still a lottery.
 - Most of the time was lost in tests that checked the same thing twice.
 - The most important find came from the trial to break it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

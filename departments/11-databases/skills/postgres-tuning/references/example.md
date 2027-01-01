@@ -100,7 +100,3 @@ Customer 905 was the worst: it read until the end of the table, because there wa
 - There was no wrong setting and no wrong statistic. The planner made a reasonable bet and lost it.
 - The value with **no** result was the slowest one. Always test it.
 - The price was measured too: each insert costs 0.02 ms more.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

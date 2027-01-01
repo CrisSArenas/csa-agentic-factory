@@ -18,7 +18,3 @@ Put the same commands in `checks` in `.factory/config.json`.
 ## Only the owner may change
 
 This file, the limits, the tests that protect them, and the checks in the configuration.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

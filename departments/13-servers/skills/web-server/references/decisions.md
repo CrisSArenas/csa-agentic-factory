@@ -69,7 +69,3 @@ One place. At the edge, if all sites have the same. In the program, if the CSP n
 ## Checked
 
 Checked on 2027-01-01: [nginx as a proxy](https://nginx.org/en/docs/http/ngx_http_proxy_module.html), [limits](https://nginx.org/en/docs/http/ngx_http_limit_req_module.html), [cache headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching), [TLS settings](https://ssl-config.mozilla.org/), [Caddy](https://caddyserver.com/docs/). The limits are starting points. Count first.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

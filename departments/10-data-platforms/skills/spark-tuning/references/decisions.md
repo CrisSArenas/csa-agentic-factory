@@ -93,7 +93,3 @@ Choose the number of shuffle partitions **before** the first start. It is part o
 Checked on 2026-12-31 with Spark 4.3: [SQL tuning](https://spark.apache.org/docs/latest/sql-performance-tuning.html), [memory](https://spark.apache.org/docs/latest/tuning.html), [settings](https://spark.apache.org/docs/latest/configuration.html), [web UI](https://spark.apache.org/docs/latest/web-ui.html), [EXPLAIN](https://spark.apache.org/docs/latest/sql-ref-syntax-qry-explain.html), [hints](https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select-hints.html), [ANALYZE TABLE](https://spark.apache.org/docs/latest/sql-ref-syntax-aux-analyze-table.html), [streaming](https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html), [what a stream may not change](https://spark.apache.org/docs/latest/streaming/additional-information.html), [migration](https://spark.apache.org/docs/latest/sql-migration-guide.html). The flag `isFinalPlan` is described by [Databricks](https://docs.databricks.com/aws/en/optimizations/aqe).
 
 Not connected to or approved by the Apache Software Foundation.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

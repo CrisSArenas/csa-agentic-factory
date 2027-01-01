@@ -95,7 +95,3 @@ Before: what will change, by how much, from when on. After: done, sums, what is 
 | [references/compare.md](references/compare.md) | Before, after, explain the difference |
 | [references/failures.md](references/failures.md) | Too slow, half, wrong, sent out |
 | [references/example.md](references/example.md) | 99 days with the wrong time zone |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

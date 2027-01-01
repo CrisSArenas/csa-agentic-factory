@@ -60,7 +60,3 @@ Do not repair, and do not clean up. Look at the history: who wrote what, and how
 - Iceberg: roll back to a snapshot with the procedure of your engine
 
 Both change the table, so ask the owner. And first **stop the scheduled cleanup**.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

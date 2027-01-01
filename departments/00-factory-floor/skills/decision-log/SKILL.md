@@ -92,7 +92,3 @@ Twice a year, ten minutes: where has the reason gone away?
 | [references/writing.md](references/writing.md) | Small or large, how to decide well, examples |
 | [references/failures.md](references/failures.md) | The log does not help, or is fought over |
 | [references/example.md](references/example.md) | A limit that was nearly "repaired" |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

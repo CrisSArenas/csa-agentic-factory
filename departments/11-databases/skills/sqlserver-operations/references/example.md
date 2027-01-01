@@ -83,7 +83,3 @@ And the nightly job now looks at the page density first, and rebuilds only what 
 - The waits said "disk". The cause was one plan.
 - The quick repair was chosen with a look at **who** it would harm.
 - The force was removed. A forgotten force is the next riddle.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

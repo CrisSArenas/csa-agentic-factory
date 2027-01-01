@@ -39,7 +39,3 @@ Adapt each one to your house. Order: most useful first.
 ## Checked
 
 Checked on 2027-01-01: [MITRE ATT&CK, version 20](https://attack.mitre.org/resources/updates/) for names and descriptions of techniques, [D3FEND](https://d3fend.mitre.org/) for defenses.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

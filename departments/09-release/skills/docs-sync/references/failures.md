@@ -46,7 +46,3 @@ A real key, a name of a customer, an internal address. Replace the key first, th
 ## Generated docs that nobody understands
 
 A list of 300 functions with the comment "gets the value" is complete, and useless. Keep it for looking up, and write five instructions for the most common tasks by hand.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

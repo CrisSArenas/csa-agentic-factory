@@ -73,7 +73,3 @@ Calculate before you buy: 24 access points x 25 W = 600 W. A switch with 370 W b
 ## Checked
 
 Checked on 2027-01-01: [problems with spanning tree, by Cisco](https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/10556-16.html). Commands and defaults differ between makers and versions. Look them up for your device before you type.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

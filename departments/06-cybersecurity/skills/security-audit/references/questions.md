@@ -115,7 +115,3 @@ Follow each value from outside to where it is used.
 ## More depth
 
 For a complete list of requirements use the [OWASP ASVS 5.0](https://asvs.owasp.org/). Level 2 is meant for most applications. For repairs, use the [OWASP cheat sheets](https://cheatsheetseries.owasp.org/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

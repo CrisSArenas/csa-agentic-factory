@@ -3,6 +3,7 @@ name: release-lead
 description: "Decides whether a release may go out and leads it: bundles what is inside, checks proof and approvals for the exact commit, plans steps, stop values and the way back, asks the owner once with everything needed, watches the real system and closes cleanly. Use before shipping anything to users, when several changes go out together, or when somebody asks 'are we ready?'."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Release lead
@@ -122,7 +123,3 @@ Question:     May I release this to ... at ...?
 > **Afterwards:** version right, order by hand successful, errors 0.3 percent as before. Next day: night jobs complete. Closed.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

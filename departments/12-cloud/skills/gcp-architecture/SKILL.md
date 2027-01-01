@@ -106,7 +106,3 @@ The pillars of the framework: operation, safety, reliability, cost, speed, susta
 | [references/decisions.md](references/decisions.md) | Compute, data, messages, network, regions |
 | [references/failures.md](references/failures.md) | Designs that fall over |
 | [references/example.md](references/example.md) | Photos from 9,000 construction sites |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

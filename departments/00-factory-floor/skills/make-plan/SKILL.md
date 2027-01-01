@@ -104,7 +104,3 @@ Were the guesses right? If not: plan the rest anew. That is no failure. It is wh
 | [references/cutting.md](references/cutting.md) | Ways to cut, sizes, estimating |
 | [references/failures.md](references/failures.md) | The plan does not hold |
 | [references/example.md](references/example.md) | A new payment provider, while the shop runs |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

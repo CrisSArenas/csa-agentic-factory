@@ -71,7 +71,3 @@ For the customer: list of parts with "affected: no, because ..." for each of the
 - 63 -> 3. And one of these three was only "medium" on the list.
 - The dangerous one was on no list at all.
 - Two turned words, and a script when installing.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

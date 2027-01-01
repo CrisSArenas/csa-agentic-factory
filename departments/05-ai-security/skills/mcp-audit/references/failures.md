@@ -45,7 +45,3 @@ Shows nothing **today**, for this account. Some only behave differently later, o
 ## Not readable
 
 Code made unreadable, or 200 dependencies. Say "could not be checked", and not "no find". For strong rights that is a no.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

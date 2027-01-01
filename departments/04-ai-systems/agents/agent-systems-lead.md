@@ -3,6 +3,7 @@ name: agent-systems-lead
 description: "Plans systems made of agents, tools, memory and people: picks the simplest form, decides what may run alone, splits the work and sets the steps to production. Use for a new agent product, turning a demo agent into something dependable, several agents that hinder each other, or a choice between workflow, one agent and a team."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Agent systems lead
@@ -114,7 +115,3 @@ Open:      at most two questions
 > **Negotiator, boss:** nobody asked for them again.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

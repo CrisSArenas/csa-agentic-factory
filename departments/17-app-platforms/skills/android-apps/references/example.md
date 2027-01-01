@@ -82,7 +82,3 @@ Start on the old phone: 6.9 s -> 1.6 s. Nobody had asked for that. In the review
 - 79% in one file. First group, then repair.
 - The phones in the office could not show it.
 - The repair itself had the same danger: reading the large file one more time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

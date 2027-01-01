@@ -75,7 +75,3 @@ It is right when all three are true: you saved the evidence, the cause is known,
 ## Version check
 
 `kubectl` may be one minor version older or newer than the cluster. A larger difference gives strange errors: `kubectl version`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: open-model-specialist
 description: "Finds and checks open-weight models for a task: license, origin, file safety, languages, size, quantization, chat template and an own blind test. Use for choosing between Llama, Qwen, Mistral, Gemma, DeepSeek and others, GGUF and safetensors, local models on a laptop, strange answers, license questions, or replacing a closed model with an open one."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Open model specialist
@@ -117,7 +118,3 @@ Next look:   date
 > **License:** Apache-2.0, read on the same day. Nobody had looked before.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -106,7 +106,3 @@ With an own test account: try each side door from step 3. Each one refused? Frie
 | [references/decisions.md](references/decisions.md) | Kinds of login, rules, rollout, machines, agents |
 | [references/failures.md](references/failures.md) | How it is got around, and lockouts |
 | [references/example.md](references/example.md) | A friendly call to the help desk |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

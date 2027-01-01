@@ -57,7 +57,3 @@ At night: collect, tell the customer honestly "Somebody will look at it tomorrow
 ## Start
 
 First everything by a person, for two to four weeks. Count by kind. Then let go kind by kind, those with the fewest corrections first, with a limit per day. One step back must be one setting.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

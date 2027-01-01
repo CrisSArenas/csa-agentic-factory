@@ -1,6 +1,6 @@
 # Make your own
 
-You may adapt everything for your own work. Keep the credit to Cristian Arenas, as the [license](../LICENSE) and the [NOTICE](../NOTICE) file ask.
+You may adapt everything for your own work. When you share a copy, keep the copyright notices, the [license](../LICENSE) and the [NOTICE](../NOTICE) file.
 
 ## A new agent
 
@@ -28,4 +28,4 @@ Put your own skills in `.claude/skills/` and your agents in `.claude/agents/`. U
 
 ---
 
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
+© 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)

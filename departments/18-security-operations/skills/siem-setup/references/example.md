@@ -85,7 +85,3 @@ The demand was "a SIEM". What he wanted was to sleep well.
 - 6 GB, and not 180.
 - The bait with two hours of work brought the only real hit.
 - The bad points of the trial convinced more than a clean report.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

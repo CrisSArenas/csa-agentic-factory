@@ -61,7 +61,3 @@ Several runs at once: all against the **same** baseline, and afterwards a run wi
 ## When is it finished?
 
 Compare what could still come with what it costs. From 91 to 93 in three weeks? Perhaps the next task is worth more.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -72,7 +72,3 @@ Few, and with a reason: no public storage, encryption on, tags, no deletion of d
 ## Checked
 
 Checked on 2027-01-01: [state in S3 and its lock](https://developer.hashicorp.com/terraform/language/backend/s3), [secrets in the state](https://developer.hashicorp.com/terraform/language/manage-sensitive-data), [moved blocks](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring), [tests](https://developer.hashicorp.com/terraform/language/tests), [encrypted state in OpenTofu](https://opentofu.org/docs/language/state/encryption/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

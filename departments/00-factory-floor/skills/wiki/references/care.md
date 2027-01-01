@@ -55,7 +55,3 @@ Don't delete silently: "Is over since 2026-04. New: ..." After half a year, away
 ## Large one day?
 
 From some hundred pages, search by words is no longer enough. Then `rag` **over the pages**, and not over the sources: they are short, clean, and have links. So the wiki becomes the best base for a search by AI.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

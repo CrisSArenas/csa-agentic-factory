@@ -55,7 +55,3 @@ Plus a rule in the database that each request only sees its `owner` (row level s
 ## Between agents
 
 A helper does not write into long memory. It hands facts back, and **one** place decides. Otherwise ten helpers write the same thing in ten ways.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

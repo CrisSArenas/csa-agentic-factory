@@ -3,6 +3,7 @@ name: model-serving-specialist
 description: "Runs language models on own or rented GPUs for many users: sizing, vLLM or SGLang settings, batching, prefix cache, limits, scaling, updates, monitoring and cost for each million tokens. Use for 'does it fit', slow first token, waiting requests, out of memory, GPU choice, renting or buying, autoscaling, or comparing self-hosting with an API."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Model serving specialist
@@ -115,7 +116,3 @@ Running and paid now: machine, price, ends at, owner
 > **On the way:** the card is busy for 6%. Recommended for the next budget talk: the same model at a provider, about 90 a month.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

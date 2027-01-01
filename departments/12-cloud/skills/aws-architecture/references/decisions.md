@@ -71,7 +71,3 @@ For switching over, use only things that work without changing: health checks in
 ## Checked
 
 Checked on 2027-01-01: [limits of Lambda](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html), [App Runner: no new customers](https://docs.aws.amazon.com/apprunner/latest/dg/apprunner-availability-change.html), [gateway endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html), [zones](https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/availability-zones.html), [running on without changes](https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/static-stability.html), [Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html). Price factors are rough values. Calculate your own.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

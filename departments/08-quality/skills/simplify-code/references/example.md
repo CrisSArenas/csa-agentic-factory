@@ -79,7 +79,3 @@ The owner said about the question: "Write an error to the log." This came as its
 - Of four strange things, three had a good reason. Without asking, two of them would have been deleted.
 - The red test in step 4 was worth more than all green ones: an alarm would have fallen silent.
 - Nothing clever was needed. Nearly all the gain came from deleting.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

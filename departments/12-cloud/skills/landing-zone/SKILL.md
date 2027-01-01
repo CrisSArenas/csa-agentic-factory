@@ -108,7 +108,3 @@ As a normal developer, try: switch on a server in a forbidden region, make stora
 | [references/providers.md](references/providers.md) | The same thing in AWS, Azure, Google |
 | [references/failures.md](references/failures.md) | A rule blocks too much, moving old things in |
 | [references/example.md](references/example.md) | From one account with 340 things to order |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

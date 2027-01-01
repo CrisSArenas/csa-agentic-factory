@@ -81,7 +81,3 @@ At about 12 changes per second, 9,600 products changed during step 3. They were 
 
 - Comparing the counts found the 14 deleted products. Without it, customers could have ordered them.
 - The one worse search is in the report. An average would have hidden it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

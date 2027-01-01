@@ -54,7 +54,3 @@ It will find each hole in the checker. Tests that one can delete, a format that 
 ## Afterwards
 
 Merge, or load the addition beside it? Quantize: measure **after** it again. Card: base model with version, data, settings, seed, results by group, for what it is **not**.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

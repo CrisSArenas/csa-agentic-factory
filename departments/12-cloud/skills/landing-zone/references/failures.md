@@ -61,7 +61,3 @@ Somebody clicked in the console of the base. In the base, this is worse than els
 | A rule that nobody can explain |
 | The platform team answers more than 20 tickets a day |
 | A new account costs more than 50 each month while it is empty. Look at what the base puts into each one |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

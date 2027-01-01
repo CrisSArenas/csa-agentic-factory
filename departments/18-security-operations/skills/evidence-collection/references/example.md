@@ -94,7 +94,3 @@ And the same value is in the notebook of Friday, and in the mail to the second p
 - The most important file existed only in the memory.
 - The effect stood before the cause: two time zones.
 - The hole was no lack of evidence. It **was** evidence.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

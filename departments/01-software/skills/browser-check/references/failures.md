@@ -38,7 +38,3 @@ It can read the structure of the page, and not see that the text is white on whi
 ## Production
 
 Only with a yes, test account, nothing that sends or pays. Is a test order needed? Agreed with those who pack it, and a name that everybody knows: "TEST - do not send".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

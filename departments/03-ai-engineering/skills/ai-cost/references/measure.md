@@ -61,7 +61,3 @@ price of a run 0.142     price of a RESULT 0.178
 ```
 
 If a change lowers the run to 0.11 and the usable ones to 1,500, then the result costs 0.213. More expensive.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

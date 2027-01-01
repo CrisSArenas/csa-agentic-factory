@@ -149,7 +149,3 @@ A second round finds new things. One clean round does not prove that the code is
 | [references/failures.md](references/failures.md) | The audit gives too much, too little or strange results |
 | [references/example.md](references/example.md) | You want to see a finding from start to end |
 | `scripts/audit.py` | Units, coverage and check of the findings |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

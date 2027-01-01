@@ -106,7 +106,3 @@ After the repair, the same ways. Then as a rule that prevents it: organization p
 | [references/paths.md](references/paths.md) | Typical ways of attackers, and how to cut them |
 | [references/failures.md](references/failures.md) | Reviews without an effect, wrong finds |
 | [references/example.md](references/example.md) | 1,184 points and one test page |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

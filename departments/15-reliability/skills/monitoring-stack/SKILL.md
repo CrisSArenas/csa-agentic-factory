@@ -114,7 +114,3 @@ Break something on purpose in the test system: program off, slow database, full 
 | [references/promql.md](references/promql.md) | The queries that one needs, with traps |
 | [references/failures.md](references/failures.md) | No data, too much, wrong numbers |
 | [references/example.md](references/example.md) | 11,400 a month became 3,100 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

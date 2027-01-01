@@ -81,7 +81,3 @@ And a new line in the test: the trial data gets one customer with 50,000 invoice
 - The flat line was a true fact, and not the cause.
 - More receivers would have made it worse.
 - "Resolves by itself" had a trend. Three points were enough to see it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: database-lead
 description: "Chooses database engines, plans database work and splits it between the engine specialists. Use when a new product needs a database, when several engines are involved, when nobody knows which specialist fits, or before a move from one engine to another."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Database lead
@@ -114,7 +115,3 @@ Open:       what was not tested
 > **Saved:** two systems that somebody would have to keep in step at night.
 
 *The numbers in this example are made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

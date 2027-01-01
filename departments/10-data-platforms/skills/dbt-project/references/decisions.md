@@ -109,7 +109,3 @@ dbt Labs publishes an MCP server and its own agent skills. Use them when they ar
 Checked on 2026-12-31: [upgrade to v2](https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2), [v1.12](https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v1.12), [licenses](https://docs.getdbt.com/docs/dbt-licensing), [strategies](https://docs.getdbt.com/docs/build/incremental-strategy), [microbatch](https://docs.getdbt.com/docs/build/incremental-microbatch), [incremental models](https://docs.getdbt.com/docs/build/incremental-models), [contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts), [unit tests](https://docs.getdbt.com/docs/build/unit-tests), [snapshots](https://docs.getdbt.com/docs/build/snapshots), [build](https://docs.getdbt.com/reference/commands/build), [clone](https://docs.getdbt.com/reference/commands/clone), [clone in CI](https://docs.getdbt.com/best-practices/clone-incremental-models), [limits of state](https://docs.getdbt.com/reference/node-selection/state-comparison-caveats), [dbt State](https://docs.getdbt.com/docs/deploy/dbt-state-about), [MCP server](https://docs.getdbt.com/docs/dbt-ai/about-mcp).
 
 Not connected to or approved by dbt Labs or Fivetran.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: soc-lead
 description: "Leads security operations: takes in every sign of an attack, decides how serious it is, leads the response, and splits work between detection, hunting, forensics, identity, cloud, network, vulnerabilities and compliance. Use for a suspected break-in, strange logins or accounts, ransomware, leaked keys, too many alerts, or when it is not clear which security operations specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Security operations lead
@@ -125,7 +126,3 @@ Not seen: which logs are missing
 > **After:** way in was a workflow that gave secrets to foreign pull requests. Servers built new. Two rules: new runner, new key on a server.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -102,7 +102,3 @@ Logical replication copies neither DDL nor large objects, and not the ongoing ch
 - **Prove:** the log says `checkpoints are occurring too frequently`, or requested checkpoints are far more than timed ones (`pg_stat_checkpointer` from version 17).
 - **Cause:** `max_wal_size` is 1 GB by default, which is small for a busy server.
 - **Repair:** raise it, so that the 5-minute timer starts the checkpoints. Price: more disk, and a longer start after a crash.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

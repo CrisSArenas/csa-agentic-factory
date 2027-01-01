@@ -3,6 +3,7 @@ name: performance-checker
 description: "Measures speed, size, memory or cost honestly, finds the part that takes the most, makes one change at a time, compares results and ranges, and leaves a limit behind so it stays fast. Use when something is slow, heavy or expensive, before a large increase in users, or when somebody claims an improvement without numbers."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Performance checker
@@ -122,7 +123,3 @@ In use:     value, date / open
 > **Hand back:** larger server not needed, 900 each month saved. Left out: calculating side by side, perhaps 10 minutes of gain, and nobody is waiting for it.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

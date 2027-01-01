@@ -117,7 +117,3 @@ Same query, same data, three runs without the result cache (`set enable_result_c
 | `scripts/*.sql` | You need numbers. Read-only. They need a Redshift connection |
 
 Not connected to or approved by Amazon Web Services.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -50,7 +50,3 @@ Three skills, written by yourself, in a repository with review: git is enough, r
 6. Somebody reads what it did
 
 Number 3 is the cheapest, and it only makes sense together with 2 and 4. Number 5 helps even if all others have failed. If you only have time for two things this week: 2 and 5.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

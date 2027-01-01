@@ -3,6 +3,7 @@ name: edge-platform-specialist
 description: "Builds and repairs web applications on Vercel, Cloudflare, Netlify and Fly.io: functions, caching, regions, edge storage, previews, limits and bills. Use for stale or mixed-up pages, function timeouts, slow pages far from the database, Workers, KV, D1, R2, Durable Objects, environment variables, a surprise bill, robots, or choosing between these platforms."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Edge platform specialist
@@ -119,7 +120,3 @@ Open:
 ## Checked
 
 Checked on 2027-01-01: [Vercel functions](https://vercel.com/docs/functions/limitations), [Vercel budget](https://vercel.com/docs/spend-management), [Cloudflare storage](https://developers.cloudflare.com/workers/platform/storage-options/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

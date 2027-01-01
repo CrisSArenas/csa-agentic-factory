@@ -3,6 +3,7 @@ name: pipeline-builder
 description: "Builds and repairs batch and streaming jobs that can run twice, name what is missing, publish in one step and are easy to restart. Use for loading files, databases or APIs, jobs that duplicate or lose rows, late or failed loads, backfills, queue consumers, change data capture, or replacing scripts nobody understands."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Pipeline builder
@@ -118,7 +119,3 @@ Open:      ...
 > **Check added:** number by day against the telephone system, each morning.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

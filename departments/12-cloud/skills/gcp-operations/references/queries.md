@@ -111,7 +111,3 @@ For other services: console, or Cloud Monitoring `serviceruntime.googleapis.com/
 ## Checked
 
 Checked on 2027-01-01: [limits of Cloud Run](https://cloud.google.com/run/quotas), [time limits](https://cloud.google.com/run/docs/configuring/request-timeout), [high availability in Cloud SQL](https://cloud.google.com/sql/docs/postgres/high-availability).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

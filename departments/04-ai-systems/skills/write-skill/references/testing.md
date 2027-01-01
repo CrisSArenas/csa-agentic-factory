@@ -56,7 +56,3 @@ Own tests: normal, empty, broken, large. Runs on all systems of your people? Say
 ## Numbers over time
 
 How often opened, how often was the job good, how long? After a new model: run with and without again. Some skills become superfluous. That is good news.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

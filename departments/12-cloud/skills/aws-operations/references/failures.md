@@ -78,7 +78,3 @@ Cost Explorer is a day late. Quicker: what was created today, in **all** regions
 ## I. Everything is refused at once
 
 A new SCP, a boundary, a rotated secret, a KMS key that was switched off or is waiting to be deleted (`aws kms describe-key`: `PendingDeletion`). This can be stopped: `cancel-key-deletion`, with a yes.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

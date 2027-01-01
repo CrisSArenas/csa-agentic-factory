@@ -53,7 +53,3 @@ Two weeks of work for 40 a month. First multiply: share x possible saving x pric
 ## Nobody is responsible
 
 Each feature has an owner who sees its curve. What belongs to everybody belongs to nobody.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -59,7 +59,3 @@ All commands here only read, unless it says **changes**.
 | The number in `XPENDING` grows | Workers die, or forget `XACK` | `XAUTOCLAIM` in each worker, and an alert |
 | The same message fails again and again | Nobody reads the number of deliveries | A second stream for bad messages |
 | Messages are missing | `MAXLEN` was smaller than the delay, or eviction | Compare the oldest id with the last one that was read |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -61,7 +61,3 @@ Version 7, tested on 2026-03-12 by ..., large test: 11 h 20 min until the ground
 ```
 
 An honest number that is too long is worth more than a nice one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

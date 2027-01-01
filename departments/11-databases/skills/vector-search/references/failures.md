@@ -56,7 +56,3 @@ There is almost never an error message. So measure first which of the three ques
 - **Prove:** the rated questions, with **exact** search for both models. Otherwise you compare index settings.
 - **Then:** a second column, fill it, measure, switch for a small part of the users, and keep the old one for some weeks.
 - Changing the model means embedding everything again. Calculate the price and the time first: number of pieces x tokens each x price.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

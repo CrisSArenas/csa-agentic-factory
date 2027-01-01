@@ -79,7 +79,3 @@ The last line is a price. It was named, and accepted by the owner of the dashboa
 - "Only doubled" was true for the data, and wrong for the files.
 - The query was innocent. The cause was a setting in the writer, changed two weeks before somebody complained.
 - The order of the repair matters: first stop the cause, then clean up.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -79,7 +79,3 @@ First two measurements, some minutes apart (`scripts/lag_compare.py`). Then find
 | One broker has much more load | The leaders are not spread evenly, or one partition is hot |
 | No controller, or a change each minute | The controller nodes: network, slow disks. Their majority must live |
 | Everything is slow, and the disks are quiet | The quota of a client, or the network |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

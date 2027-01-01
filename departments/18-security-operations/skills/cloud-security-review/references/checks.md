@@ -79,7 +79,3 @@ gcloud asset search-all-iam-policies --scope=organizations/ORG --query='policy:(
 ## Checked
 
 Checked on 2027-01-01: [Prowler](https://docs.prowler.com/), [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks), [CIS Controls 8.1](https://www.cisecurity.org/controls/v8-1).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -103,7 +103,3 @@ Keys older than 90 days. Rights without use for 90 days. Identities without an o
 | [references/decisions.md](references/decisions.md) | Ways, dangerous rights, policies for each cloud |
 | [references/example.md](references/example.md) | From one key in the CI to administrator, and closed |
 | `scripts/policy_check.py` | Finds dangerous lines in an AWS policy. Reads one file |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

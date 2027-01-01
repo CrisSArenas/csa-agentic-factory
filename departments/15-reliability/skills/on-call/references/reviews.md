@@ -68,7 +68,3 @@ Once a quarter, put all cases side by side: how found, which kind of cause, how 
 ## Checked
 
 Checked on 2027-01-01: [culture of reviews](https://sre.google/workbook/postmortem-culture/), [answering to incidents](https://sre.google/workbook/incident-response/), [notification within 72 hours](https://www.edpb.europa.eu/sme-data-protection-guide/data-breaches_en), [NIS2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

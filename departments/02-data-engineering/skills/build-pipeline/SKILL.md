@@ -104,7 +104,3 @@ Kill it in the middle. Run it twice. Empty file. Yesterday's file again. A new c
 | [references/patterns.md](references/patterns.md) | Full, by piece, merge, order, size |
 | [references/failures.md](references/failures.md) | Missing, double, late, half |
 | [references/example.md](references/example.md) | 43 stores, one file each night |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

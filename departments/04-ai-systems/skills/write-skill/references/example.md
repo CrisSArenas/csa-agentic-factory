@@ -76,7 +76,3 @@ Head of support: 26 releases a year x 34 minutes = 14.7 hours.
 - Zero of nine corrections were about what the long skill explained.
 - The list of what was left out made people trust it.
 - "File missing? Stop" is worth more than each style rule.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

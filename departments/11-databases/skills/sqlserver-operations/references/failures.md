@@ -89,7 +89,3 @@ Errors 823, 824 and 825 mean that a page could not be read correctly. **825 is t
 | Error 40501, 40613 or 49918 | Temporary. The app must try again with a pause |
 | Steady slowness, and a limit is at 100% | The size is too small for processor, log or reading. `sys.dm_db_resource_stats` shows an hour |
 | Good in the morning, bad at noon, in a serverless or elastic pool | It wakes up, or a neighbor in the pool uses the share |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

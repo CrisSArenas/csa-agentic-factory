@@ -72,7 +72,3 @@ What did you see, when, what did you do? Ask on the same day, kindly. Write it d
 ## Checked
 
 Checked on 2027-01-01: [guide for forensics (NIST SP 800-86)](https://csrc.nist.gov/pubs/sp/800/86/final), [order of collecting (RFC 3227)](https://www.rfc-editor.org/rfc/rfc3227), [Velociraptor](https://docs.velociraptor.app/), [Volatility 3](https://volatility3.readthedocs.io/en/latest/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: redshift-specialist
 description: "Designs, tunes, operates and repairs Amazon Redshift, provisioned or Serverless, with its keys, queues, Spectrum and data sharing. Use for any task that names Redshift, distribution or sort keys, WLM, RPU, Spectrum, DS_BCAST_INNER or a warehouse on AWS that is slow or full."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Redshift specialist
@@ -120,7 +121,3 @@ Undo:    exact steps, old table kept until ...
 Checked on 2026-12-31: [distribution](https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html), [automatic workload management](https://docs.aws.amazon.com/redshift/latest/dg/automatic-wlm.html), [Serverless](https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-serverless.html).
 
 Not connected to or approved by Amazon Web Services.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

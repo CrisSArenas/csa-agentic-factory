@@ -66,7 +66,3 @@ Then no message goes out without the persons responsible for privacy and law. In
 ## Tone
 
 Calm and concrete. "We are sorry" is good, once. "A small number of users" only if you have counted. "Everything is under control" makes people nervous.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

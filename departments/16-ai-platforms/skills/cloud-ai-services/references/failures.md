@@ -58,7 +58,3 @@ Region on the other side of the world. Global endpoint, this time far away. Cach
 ## G. Retirement overlooked
 
 The model answers with an error, on a day that was in a mail to somebody who left. So: address of a group, list of models with dates each Monday, and never the last possible day.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

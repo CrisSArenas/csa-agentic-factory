@@ -3,6 +3,7 @@ name: network-architect
 description: "Designs networks for offices, data centers, branches and clouds: zones, addresses, redundancy, connections and the plan for the move. Use for new sites, hybrid or multi-cloud connections, network segmentation, CIDR plans, IPv6, mergers, or when a grown network needs a clear structure."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Network architect
@@ -120,7 +121,3 @@ Open:       assumptions that somebody must confirm
 ## Checked
 
 Checked on 2027-01-01: [private addresses](https://www.rfc-editor.org/rfc/rfc1918), [zero trust architecture](https://csrc.nist.gov/pubs/sp/800/207/final).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

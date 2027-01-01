@@ -46,7 +46,3 @@ Browser: WebRTC, with a short token that **your** server makes. Server to server
 ## Checked
 
 Checked on 2027-01-01: [ways for voice agents at OpenAI](https://developers.openai.com/api/docs/guides/voice-agents), [realtime](https://developers.openai.com/api/docs/guides/realtime), [Gemini Live](https://ai.google.dev/gemini-api/docs/live). Models for voice change quickly: several older ones of OpenAI end in January and February 2027, see the [list of retirements](https://developers.openai.com/api/docs/deprecations).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

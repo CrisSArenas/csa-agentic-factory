@@ -91,7 +91,3 @@ One function `load_for_account(id, account)`. The old function without an accoun
 - The list of files that were left out contained one of the three findings.
 - The best repair removed the possibility to make the mistake again.
 - Exit code 1 means that a serious finding is confirmed. The line INCOMPLETE stays until all units are read, so nobody can forget the three that are open.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

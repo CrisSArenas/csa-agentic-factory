@@ -80,7 +80,3 @@ Use the way of the project: one commit for each pull request, or all of them. On
 ## Pull requests by agents
 
 Say that an agent wrote it, if the project wants to know this. Ask for the real output of the commands, and not for "tests pass". Compare the files which were changed with the order: what else came along?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -81,7 +81,3 @@ Each commit makes files and a version. A commit every 10 seconds makes 8,640 ver
 ## Checked
 
 Checked on 2026-12-31: [Delta documentation](https://docs.delta.io/), [vacuum and history](https://docs.delta.io/delta-utility/), [deletion vectors](https://docs.delta.io/delta-deletion-vectors/), [UniForm](https://docs.delta.io/delta-uniform/), [clustering](https://docs.delta.io/delta-clustering/), [Iceberg maintenance](https://iceberg.apache.org/docs/latest/maintenance/), [settings](https://iceberg.apache.org/docs/latest/configuration/), [partitions](https://iceberg.apache.org/docs/latest/partitioning/), [schema changes](https://iceberg.apache.org/docs/latest/evolution/), [specification](https://iceberg.apache.org/spec/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

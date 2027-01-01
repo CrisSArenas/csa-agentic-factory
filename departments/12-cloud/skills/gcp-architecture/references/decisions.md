@@ -75,7 +75,3 @@ Terraform is the usual one here. Google keeps good modules and blueprints. Look 
 ## Checked
 
 Checked on 2027-01-01: [time limits in Cloud Run](https://cloud.google.com/run/docs/configuring/request-timeout), [its limits](https://cloud.google.com/run/quotas), [high availability in Cloud SQL](https://cloud.google.com/sql/docs/postgres/high-availability), [framework](https://cloud.google.com/architecture/framework), [federation](https://cloud.google.com/iam/docs/workload-identity-federation).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

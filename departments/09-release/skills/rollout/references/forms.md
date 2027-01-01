@@ -67,7 +67,3 @@ After each step, the previous version still works. More in `schema-change`.
 ## What cannot be released in steps
 
 Mails to all, prices on paper, deletion, an app that users have installed. Here only the trial beforehand helps: a small group first, a second person reads it, and a delay during which you can still stop it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

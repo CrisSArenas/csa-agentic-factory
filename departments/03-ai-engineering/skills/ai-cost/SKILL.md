@@ -96,7 +96,3 @@ Price for each result as a curve. A jump after a release: look at once.
 | [references/cache.md](references/cache.md) | Reusing the beginning, and why it does not work |
 | [references/failures.md](references/failures.md) | Bill explodes, savings go wrong |
 | [references/example.md](references/example.md) | An agent for 9,300 a month |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

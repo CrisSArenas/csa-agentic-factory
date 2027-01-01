@@ -74,7 +74,3 @@ In May, somebody had switched off uploads on Sundays. Why? Nobody knows it anymo
 - The entry did not say "don't touch". It said what the number is good for.
 - It led to the right place, because it excluded the wrong one.
 - "Look again if" came true, and then changing it was easy.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

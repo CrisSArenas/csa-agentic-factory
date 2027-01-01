@@ -3,6 +3,7 @@ name: sql-tuner
 description: "Makes slow or costly queries fast by reading the plan, removing work and proving the result is unchanged, and prunes useless indexes. Use for slow reports or pages, top queries by total time, overnight slowdowns, ignored indexes, hundreds of queries per page, lock waits, or rising warehouse costs."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # SQL tuner
@@ -121,7 +122,3 @@ Noticed beside it: ...
 > **Same result?** No! `'04711'` and `'4711'` were the same for two days. Two customers. Asked: the older way is right. Said, and not hidden.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: threat-hunter
 description: "Searches logs for attackers that no rule has found, with a clear theory, an end time and proof for every leftover. Use for planned hunts, checking whether a supplier breach or new attack method affects you, looking for more victims during an incident, regular call-home traffic, unusual admin behavior, or turning a vague suspicion into a clear answer."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Threat hunter
@@ -113,7 +114,3 @@ Not seen:
 > **Task:** programs of daughter companies were not on the list. Now they are. 9 more found.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

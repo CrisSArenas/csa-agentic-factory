@@ -45,7 +45,3 @@ They print the **smallest** example that fails. Take it over as a normal test.
 ## In the pipeline
 
 All, side by side, in random order, with the seed in the output, so that one can repeat it. Nothing skipped without a task. Above five minutes: look at the ten slowest.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

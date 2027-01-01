@@ -84,7 +84,3 @@ Parcel questions: 473 a day. 241 alone, 196 as a draft, 36 by people. First answ
 - "Does everything" became one job, one chain, one program.
 - All first mistakes were tools, and the model stayed the same.
 - What it cannot do, nobody can talk it into.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

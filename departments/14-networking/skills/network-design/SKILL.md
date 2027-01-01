@@ -108,7 +108,3 @@ Old and new side by side, one zone after the other, each with a way back. Move t
 | [references/decisions.md](references/decisions.md) | Shape, redundancy, links, cloud, wireless |
 | [references/failures.md](references/failures.md) | An existing design behaves strangely, or for a review |
 | [references/example.md](references/example.md) | You want to see a complete small design |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

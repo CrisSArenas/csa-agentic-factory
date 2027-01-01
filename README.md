@@ -169,8 +169,16 @@ No database, no server, no telemetry. One Python file and plain Markdown.
 
 ---
 
-## License and credit
+## License
 
 Copyright 2026 **Cristian Arenas**. Licensed under the [Apache License 2.0](LICENSE).
 
-You may use, change and share it, also at work. When you share it or a changed version, you must keep the copyright and credit notices in the files and the [NOTICE](NOTICE) file, and say what you changed. To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CITATION.cff).
+Use it, change it and share it, also at work. The license explains what to keep when you share a copy: the copyright notices, the license and the [NOTICE](NOTICE) file. To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CITATION.cff).
+
+Built something with it? If you like, show it in your README:
+
+[![Built with CSA Agentic Factory](https://img.shields.io/badge/built_with-CSA_Agentic_Factory-0b7285)](https://github.com/CrisSArenas/csa-agentic-factory)
+
+```
+[![Built with CSA Agentic Factory](https://img.shields.io/badge/built_with-CSA_Agentic_Factory-0b7285)](https://github.com/CrisSArenas/csa-agentic-factory)
+```

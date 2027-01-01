@@ -61,7 +61,3 @@ No leak in the classic sense, but: a `HashMap` that nobody empties, channels wit
 ## G. Unsafe and C
 
 Crash without a message, strange values: `cargo +nightly miri test`. At the border to C: who frees it, can it be null, how long, which thread, may a panic get out (no)? `bindgen` makes the declarations, and you make the safe surface.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

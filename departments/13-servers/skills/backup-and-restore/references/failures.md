@@ -65,7 +65,3 @@ The normal time is days to weeks, and not hours. Say that on the first day.
 - Personal data must be deleted, and it is locked. Plan before: short times, or an own key for each customer. Throw the key away, and it is deleted.
 - 40 TB locked by mistake for 7 years. So first with a day.
 - Keeping for longer than the law allows is also a fault.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

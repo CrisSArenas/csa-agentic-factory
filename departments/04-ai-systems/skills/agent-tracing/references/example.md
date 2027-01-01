@@ -83,7 +83,3 @@ The third line of the table, over all agents: 2.1% fewer steps.
 - Middle equal, 95 of 100 at the limit: a **group** is broken.
 - "ok" with an empty list was the real fault.
 - Reading the "good" ones found the hole in the check.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

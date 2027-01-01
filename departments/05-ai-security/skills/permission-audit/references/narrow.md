@@ -47,7 +47,3 @@ Right for an hour, for this task, and then gone: temporary tokens (OIDC in pipel
 ## Apart
 
 The agent that reads foreign issues has no token for writing. Another one, which only gets "number, label", sets the label.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

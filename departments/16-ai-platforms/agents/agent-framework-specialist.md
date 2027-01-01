@@ -3,6 +3,7 @@ name: agent-framework-specialist
 description: "Builds agents that survive restarts, wait for approvals and can be understood, with or without a framework. Use for choosing or leaving LangGraph, OpenAI Agents SDK, Claude Agent SDK, Google ADK, Microsoft Agent Framework or Pydantic AI, for loops, lost state, double actions, multi-agent designs, MCP or A2A connections, and agents that are too slow or expensive."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Agent framework specialist
@@ -121,7 +122,3 @@ Open:
 ## Checked
 
 Checked on 2027-01-01: [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview), [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview), [MCP](https://modelcontextprotocol.io/specification/latest).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

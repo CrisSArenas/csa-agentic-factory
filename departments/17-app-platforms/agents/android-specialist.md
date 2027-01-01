@@ -3,6 +3,7 @@ name: android-specialist
 description: "Builds, repairs and releases Android apps with Kotlin and Jetpack Compose. Use for recomposition problems, state lost after process death, coroutines and lifecycle, crashes and ANRs, WorkManager, Room migrations, R8 issues, target SDK and 16 KB page deadlines, Play Console warnings or rejections, and slow start on cheap phones."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Android specialist
@@ -120,7 +121,3 @@ Left:
 ## Checked
 
 Checked on 2027-01-01: [target version](https://developer.android.com/google/play/requirements/target-sdk), [vitals](https://developer.android.com/topic/performance/vitals).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

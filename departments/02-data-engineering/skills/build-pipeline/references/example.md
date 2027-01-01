@@ -78,7 +78,3 @@ And store 12: the computer stays on now. That cost a telephone call.
 - The sign (bread) led to the time zone of the truth: day of arrival or day of sale.
 - "Missing ones are named" was worth more than being complete.
 - The refused lines were twice right, and the rule was wrong.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

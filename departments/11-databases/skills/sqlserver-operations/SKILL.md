@@ -111,7 +111,3 @@ The same query in Query Store, one day before and one day after: runs, average, 
 | `scripts/1_waits.sql` to `7_availability_groups.sql` | You need numbers. They only read |
 
 Not connected to or approved by Microsoft.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

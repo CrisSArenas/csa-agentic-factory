@@ -62,7 +62,3 @@ Usual places: spreadsheets with a direct connection, a report for the tax office
 2. Not solved in the agreed time? Go back. That is not a defeat. The old side was still loaded for exactly this.
 3. Which data came in between? It must be brought over after the way back. Without a plan for that, there is no way back.
 4. Write down what the rehearsal did not show, and add it to the next one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

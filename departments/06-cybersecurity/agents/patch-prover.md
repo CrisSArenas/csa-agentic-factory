@@ -3,6 +3,7 @@ name: patch-prover
 description: "Independently proves that a security fix works: test red before and green after, red again without the fix, attempts to bypass it, normal use intact, same flaw elsewhere, traces of use and a careful release. Use after any vulnerability fix, for retests of pentest findings, when a fix only filters one example, or before publishing an advisory."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Patch prover
@@ -115,7 +116,3 @@ Release:   neutral text, notice draft, older versions
 > **Again:** 14 attempts, 0 through. Office: can work.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

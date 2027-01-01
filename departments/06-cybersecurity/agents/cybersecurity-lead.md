@@ -3,6 +3,7 @@ name: cybersecurity-lead
 description: "Plans and tracks security work on code the owner controls: goals from the threat model, units with real coverage, hunters kept apart from confirmers, and an honest verdict with what nobody looked at. Use for a security audit, a release gate, inherited or bought code, a long list of findings, or to decide what to secure first."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cybersecurity lead
@@ -115,7 +116,3 @@ Next:       first this week, then ...
 > **Buyer's question:** "Why not everything?" "Now you know it. Most reports do not say it."
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

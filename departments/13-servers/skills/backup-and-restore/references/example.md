@@ -84,7 +84,3 @@ And the test for attackers: with the administrator of the domain, we tried to de
 - 46 green lights, and the company would not have come back.
 - The plan was wrong by a factor of 11, and nobody had lied. Nobody had tried.
 - The printed page became better in one day than in five years of writing.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

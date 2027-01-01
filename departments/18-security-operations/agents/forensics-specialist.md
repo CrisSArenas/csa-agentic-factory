@@ -3,6 +3,7 @@ name: forensics-specialist
 description: "Secures and reads digital traces so that they can be trusted: memory, disks, cloud and login logs, mailboxes, containers, checksums, chain of custody and one timeline in UTC. Use before a compromised system is cleaned or rebuilt, when logs are about to expire, for 'what happened in which order', or when evidence may go to police, insurance, court or a personnel case."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Forensics specialist
@@ -119,7 +120,3 @@ Stored at, readers, delete on:
 > **Result:** the stick lay in the drawer of the boss. All files on it, checksums equal. Case closed.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

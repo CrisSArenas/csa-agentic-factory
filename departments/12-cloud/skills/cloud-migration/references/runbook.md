@@ -61,7 +61,3 @@ The same question on both sides. Plus ten records by hand, with special letters,
 | 14 | Log of the old one: who still asks? |
 | 30 | Switched off. Date for deleting is announced |
 | 60 | Last backup, checked. Deleted. Contract ended. Accounts, names, rules, certificates removed |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

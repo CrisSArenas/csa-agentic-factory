@@ -100,7 +100,3 @@ What, why, how tried, what not. Everything else that you have noticed: onto the 
 | [references/edges.md](references/edges.md) | What one forgets: inputs, others, twice, rights |
 | [references/failures.md](references/failures.md) | The change gets large, strange, or is not finished |
 | [references/example.md](references/example.md) | 612 lines, and then 48 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -96,7 +96,3 @@ The task was handed over, and no worker took it. After **600 seconds** (`task_qu
 3. Are there more connections than the database can carry? With PostgreSQL, put PgBouncer in front.
 
 Sources: [troubleshooting](https://airflow.apache.org/docs/apache-airflow/stable/troubleshooting.html), [questions and answers](https://airflow.apache.org/docs/apache-airflow/stable/faq.html), [command line](https://airflow.apache.org/docs/apache-airflow/stable/cli-and-env-variables-ref.html). Checked on 2026-12-31.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

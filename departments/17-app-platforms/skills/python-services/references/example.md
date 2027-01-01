@@ -93,7 +93,3 @@ Tested with two calls after each other: the second one is empty. Repaired: `seen
 - Processor 15%, and still full: **one** loop was waiting.
 - The first repair was one word, and bought time for the right one.
 - A daily restart can hide a fault. After a repair, look for what now comes to light.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

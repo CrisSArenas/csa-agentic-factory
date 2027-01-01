@@ -3,6 +3,7 @@ name: tracker
 description: "Gives an honest picture of a running job from the board, files and check results: what is done, moving, stuck, late or repeating itself, and what the owner must decide. Use during runs with several agents, for a quick status, when a run is quiet for too long, before a meeting, or when reports and reality seem to differ."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Tracker
@@ -119,7 +120,3 @@ Direction:    at this speed ready tomorrow noon, if T-05 is solved today
 > Not what they wanted to hear. At 15:35 it was green. At 18:00, the customer would have noticed it.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

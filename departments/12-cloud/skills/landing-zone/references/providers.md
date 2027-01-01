@@ -55,7 +55,3 @@
 ## Checked
 
 Checked on 2027-01-01: [AWS: accounts and folders](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/recommended-ous-and-accounts.html), [AWS: organization](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_best-practices.html), [SCP](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html), [RCP](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html), [root access](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-enable-root-access.html), [Azure landing zone](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/), [Azure: second factor](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication), [Azure: way out](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access), [Google: landing zones](https://cloud.google.com/architecture/landing-zones), [Google: safe from the start](https://cloud.google.com/resource-manager/docs/secure-by-default-organizations).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

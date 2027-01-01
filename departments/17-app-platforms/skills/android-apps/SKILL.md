@@ -117,7 +117,3 @@ Logic with JUnit and Turbine. Compose tests for important screens. Room with rea
 | [references/release.md](references/release.md) | Deadlines, signing, steps, refusals |
 | [references/decisions.md](references/decisions.md) | Compose or views, libraries, modules, versions |
 | [references/example.md](references/example.md) | 2.3% ANR, and a hidden app |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

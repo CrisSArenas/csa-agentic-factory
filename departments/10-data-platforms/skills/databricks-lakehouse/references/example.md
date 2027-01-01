@@ -99,7 +99,3 @@ On day two the run stopped with `UnknownFieldException`: the shop had added `gif
 - A layer was left out, with a reason, and not forgotten.
 - The bad rows were counted against the input. "No errors" alone would have hidden 3,600 events.
 - The stop on day two was planned. A surprise and a planned stop look the same in the log.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

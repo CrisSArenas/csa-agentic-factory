@@ -76,7 +76,3 @@ After that, all 14 floor switches, two each evening, with saved configuration an
 - The log knew it five weeks ago. Nobody had looked, and no alarm was set.
 - The setting that caused it had once been the repair for something else.
 - The price was five times two minutes for 80 people: 800 minutes, and one new switch for nothing.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

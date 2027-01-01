@@ -87,7 +87,3 @@ Each one: what, why, price, when to look again. Thirty to fifty words. More is s
 ## Collecting them
 
 A list in `docs/decisions/README.md`: number, title, state. Nothing else. Who is new reads the titles in five minutes, and then knows the project better than after a week in the code.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

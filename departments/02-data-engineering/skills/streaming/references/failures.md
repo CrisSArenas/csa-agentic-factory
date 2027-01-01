@@ -58,7 +58,3 @@ Setting back the mark of the **real** group at noon: then mails go out to everyb
 ## It was not worth it
 
 Three people look after Flink, for a report at 7:00. Measure: who looks at it within the first minute? Nobody? Batch.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

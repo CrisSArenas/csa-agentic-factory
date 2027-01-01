@@ -78,7 +78,3 @@ After 40 days, without any question to the old one: off, and not deleted. After 
 - Three weeks of looking prevented one very bad Monday.
 - Half of the things did not move at all.
 - Running beside each other found a mistake that had been there for years.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

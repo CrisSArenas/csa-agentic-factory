@@ -72,7 +72,3 @@ Ask first: must the **networks** be connected, or only some services?
 ## Checked
 
 Checked on 2027-01-01: [private IPv4](https://www.rfc-editor.org/rfc/rfc1918), [shared space](https://www.rfc-editor.org/rfc/rfc6598), [examples](https://www.rfc-editor.org/rfc/rfc5737), [private IPv6](https://www.rfc-editor.org/rfc/rfc4193), [/31 links](https://www.rfc-editor.org/rfc/rfc3021), [/127 links](https://www.rfc-editor.org/rfc/rfc6164), [AWS subnets](https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html), [Azure networks](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-faq).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -64,7 +64,3 @@ GET _cluster/allocation/explain
 | New changes were overwritten by old data | The copy came later than the change | Copy with `op_type: create`, so that it only adds what is missing |
 | The new index has strange types | It was not created before the copy, so the types were guessed | Mapping and settings are **not** copied. Create the index first |
 | A short moment without hits | The alias was removed in one call and added in another | Both actions in one call, with `must_exist` on the `remove` |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

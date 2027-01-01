@@ -60,7 +60,3 @@ CI of the provider stands still, and something urgent has to go out. Decide befo
 ## The bill rises
 
 Look at: combinations, runs without cancelling, night runs for dead projects, expensive machines, tests that hang until the time limit. Usually one of them is half of the bill.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

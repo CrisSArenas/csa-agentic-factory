@@ -59,7 +59,3 @@ Output of one is input of the other. An order can travel along with it. Only pas
 ## Secrets
 
 Search the output for known forms (keys, IBAN, numbers of cards) before it goes out. Last net. Better: the model never gets them.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

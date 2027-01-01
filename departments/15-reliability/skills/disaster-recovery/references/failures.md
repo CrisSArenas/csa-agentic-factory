@@ -58,7 +58,3 @@ After four hours, the system is there, and 300 orders lie on paper. Who types th
 ## I. The plan gets old
 
 One line in three places: new system needs an entry, leaving needs a change, contract needs a number. And a date at which it becomes **invalid**: 12 months after the last test.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

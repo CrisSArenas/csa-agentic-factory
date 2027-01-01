@@ -53,7 +53,3 @@ Since a year "connecting". Stop. Take the first five sources, the first ten rule
 ## H. Blind without noticing
 
 Cloud accounts that were added later. A bought company. Linux servers without an agent. Once a month: list of everything that exists (cloud, directory, network) against the list of what sends. The difference is the work for the next month.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

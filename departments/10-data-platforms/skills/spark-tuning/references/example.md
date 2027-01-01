@@ -109,7 +109,3 @@ The cluster goes back to 10 machines. The owner said yes to the change of the co
 - "Twice the machines, same time" was not a failed try. It was the best hint.
 - The best repair was not a setting. It was the question: do these rows need this join at all?
 - The sums were compared, and not only the time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

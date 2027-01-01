@@ -90,7 +90,3 @@ Tokens at the first step as a number in the pipeline. It only grows, if nobody l
 | [references/patterns.md](references/patterns.md) | Files, helpers, notes, compressing |
 | [references/failures.md](references/failures.md) | Forgets, mixes up, lost in the summary |
 | [references/example.md](references/example.md) | Moving 140 files |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

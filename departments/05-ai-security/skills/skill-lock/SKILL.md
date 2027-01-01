@@ -96,7 +96,3 @@ Each locked skill is one that somebody has to read again at each update. Not ope
 | [references/limits.md](references/limits.md) | What a fingerprint does not see, and what in addition |
 | [references/failures.md](references/failures.md) | Red, and what now |
 | [references/example.md](references/example.md) | One line in a skill for reviews |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

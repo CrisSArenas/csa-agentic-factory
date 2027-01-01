@@ -59,7 +59,3 @@ In long runs: every 10 to 20 steps, and after each new beginning, one line at th
 ## Cut the work so that it fits
 
 Best of all: portions that are finished within half a window. 140 files = 14 portions of 10. `divide-work`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

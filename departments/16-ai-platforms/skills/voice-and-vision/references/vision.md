@@ -61,7 +61,3 @@ Describing what somebody wears: fine. Who is it, which mood, origin, health: no.
 ## Checked
 
 Checked on 2027-01-01: [pictures with Claude](https://platform.claude.com/docs/en/build-with-claude/vision), [AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

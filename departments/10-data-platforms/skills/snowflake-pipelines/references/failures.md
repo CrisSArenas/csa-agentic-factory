@@ -132,7 +132,3 @@ After a repair, `execute task ... retry last` (**changes**) continues from the f
 ## H. Dynamic tables
 
 See "Dynamic tables" in the failures page of `snowflake-design`. For a fast answer run `scripts/4_dynamic_tables.sql`. Always repair the highest failing table in the chain. The ones below recover alone, except those that were suspended by hand.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

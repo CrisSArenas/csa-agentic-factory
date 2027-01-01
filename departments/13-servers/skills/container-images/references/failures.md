@@ -80,7 +80,3 @@ Found in `docker history`, or by a scanner (`trivy image --scanners secret`):
 2. Who could load the image, and since when? Registry log.
 3. Build without it. Delete old tags, with a yes.
 4. Is it in git too?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

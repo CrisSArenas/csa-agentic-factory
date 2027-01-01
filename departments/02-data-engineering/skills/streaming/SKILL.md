@@ -100,7 +100,3 @@ Kill it in the middle. Send the same 1,000 twice. Stand still for an hour, and c
 | [references/windows.md](references/windows.md) | Counting over time, late ones, joining streams |
 | [references/failures.md](references/failures.md) | Backlog, stuck, missing, wrong |
 | [references/example.md](references/example.md) | Live position of 300 vans |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

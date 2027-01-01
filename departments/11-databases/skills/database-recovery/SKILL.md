@@ -109,7 +109,3 @@ Make a fresh full backup. Put the retention back later. Keep the damaged copy fo
 | [references/example.md](references/example.md) | You want to see a wrong `DELETE` from start to end |
 
 Not connected to or approved by the makers of these databases.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

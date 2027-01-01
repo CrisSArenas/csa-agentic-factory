@@ -55,7 +55,3 @@ File is missing, cannot be read, folder wrong. Not "probably fine". In a script 
 ## Nobody has time to read the difference
 
 Then the difference is too large. Smaller updates, more often, or fewer skills. 40 changed lines are read by everybody. 4,000 by nobody, whatever stands in the commit.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -60,7 +60,3 @@ Signs: 40 tools, two people, and each upgrade needs three weeks. Write for each 
 ## H. Recovery
 
 "We have GitOps, so we can build everything again." True for programs. Not for: volumes, secrets that exist only in the cluster, certificates with limits at the authority, the load balancer address that a partner has allowed, and the GitOps tool itself. Practise it in an empty cluster. The first time takes a day.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

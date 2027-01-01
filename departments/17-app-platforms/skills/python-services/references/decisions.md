@@ -57,7 +57,3 @@ Service: container with two stages, `uv sync --frozen --no-dev`. Tool for people
 ## Checked
 
 Checked on 2027-01-01: [versions of Python](https://devguide.python.org/versions/), [free threads](https://docs.python.org/3/howto/free-threading-python.html), [uv](https://docs.astral.sh/uv/), [ruff](https://docs.astral.sh/ruff/), [async in FastAPI](https://fastapi.tiangolo.com/async/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

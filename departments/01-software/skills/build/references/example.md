@@ -84,7 +84,3 @@ Is the cache missing? 30,000 users, 12 favorites on average = 360,000 lines. Que
 - Both did what was ordered. Only one of them one wants to have in the house.
 - "Is there something similar?" took four minutes, and decided everything.
 - One edge was seen, and left open on purpose. That is also an answer.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

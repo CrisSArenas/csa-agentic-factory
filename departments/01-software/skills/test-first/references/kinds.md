@@ -48,7 +48,3 @@ Then one sees: it is about the country.
 ## How much?
 
 Percent of covered lines shows what is **not** tested. It does not show that something is tested well: a line can be run, without anybody looking at the result. Goal: each rule, each edge, each fault that has happened. Whether the tests are good is shown by mutations (`test-audit`).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -67,7 +67,3 @@ Did a stranger change it? Call the registrar, save all logs, and tell the people
 ## H. Changed by accident
 
 The zone is in git? Then back in a minute. If not: ask for the old one in history services for DNS, in old exports, in the cache of a resolver that still knows it. And today, put it into git.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

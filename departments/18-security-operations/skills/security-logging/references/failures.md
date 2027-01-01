@@ -49,7 +49,3 @@ Who can delete? The same people who administrate the systems? Then it is no proo
 ## H. Demand of an audit
 
 "Logs are kept for 12 months" is written in the policy. Show a line from eleven months ago, **fetched** within a day. Many cannot. Try it before the auditor does.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

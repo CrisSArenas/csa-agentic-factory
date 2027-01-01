@@ -157,7 +157,3 @@ After 10 minutes without progress (default), the status says `ProgressDeadlineEx
 ## Checked
 
 2026-12-31, for the supported versions 1.36 to 1.38: [pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/), [resources](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/), [debug services](https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/), [DNS](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/), [network policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/), [storage classes](https://kubernetes.io/docs/concepts/storage/storage-classes/), [taints](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/), [node pressure](https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/), [deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/), [API server settings](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

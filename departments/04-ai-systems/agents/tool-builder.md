@@ -3,6 +3,7 @@ name: tool-builder
 description: "Builds tools and MCP servers that agents use correctly and safely: shaped by jobs, clear texts, short results, errors that help, rights of the user, limits, repeats and tests without a model. Use when an agent needs access to a system, an API must become tools, calls fail or flood the context, or an MCP server must be built, updated or made remote."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Tool builder
@@ -114,7 +115,3 @@ Open:     ...
 > **Found beside it:** room calendar allowed overlaps. 14 in a year, also by people. Exclusion rule in the database, given to `backend-builder`.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

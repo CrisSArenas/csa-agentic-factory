@@ -82,7 +82,3 @@ Rules:
 - Use `noeviction` and persistence. A stream in a cache instance can vanish as a whole.
 
 If you need weeks of history, replay for many teams, or more than one region, look at `kafka-design`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

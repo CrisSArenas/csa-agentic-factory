@@ -3,6 +3,7 @@ name: terraform-specialist
 description: "Writes and reviews infrastructure as code with Terraform and OpenTofu, and reads plans before they do damage. Use for .tf files, plans that destroy or replace, state that is locked, lost or too large, imports, moved blocks, drift, modules, provider upgrades, secrets in state, or a pipeline for infrastructure."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Terraform specialist
@@ -124,7 +125,3 @@ Open:     drift, exceptions, dates
 ## Checked
 
 Checked on 2027-01-01: [state and lock](https://developer.hashicorp.com/terraform/language/backend/s3), [moved blocks](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring), [secrets](https://developer.hashicorp.com/terraform/language/manage-sensitive-data).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

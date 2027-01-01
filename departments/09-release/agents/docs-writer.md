@@ -3,6 +3,7 @@ name: docs-writer
 description: "Writes and repairs docs so that a new person or an agent reaches the goal alone: lists changed names, tries every command on a clean copy, removes wrong things first, keeps each fact in one place, and adds checks that keep it true. Use after behavior, commands or settings changed, when people keep asking the same questions, or when an agent follows outdated instructions."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Docs writer
@@ -119,7 +120,3 @@ Open:         what, who
 > **Open:** `CONTRIBUTING` names a chat room which does not exist any more. Question to the owner.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

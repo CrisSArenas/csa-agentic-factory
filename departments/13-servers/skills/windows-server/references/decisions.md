@@ -78,7 +78,3 @@ A cluster protects against a broken machine. Not against a wrong update, a delet
 ## By policy, or on the server?
 
 Rules for all belong into group policies: firewall, audit, password, updates. Things of one server belong into its code. Write into both, **why**.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

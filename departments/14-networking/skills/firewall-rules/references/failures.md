@@ -62,7 +62,3 @@ Ask the firewall itself: most have a test ("which rule would this packet take?")
 | Groups inside groups inside groups | Look at the **complete** list of addresses. Somebody has put a whole network into it |
 | 40 rules for one application | One group for the application, two rules |
 | Rules were changed by hand, and git knows nothing | Compare each night, and report |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

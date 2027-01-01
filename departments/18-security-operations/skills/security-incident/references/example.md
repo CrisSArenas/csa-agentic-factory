@@ -80,7 +80,3 @@ Watched: no further attempt with success. 9 people with CVs have written, all go
 - The same address, asked for **all** accounts, showed it.
 - They waited two hours with the cut, so that everything ended in the same minute.
 - The customer who called got a present. That call was worth more than each tool.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

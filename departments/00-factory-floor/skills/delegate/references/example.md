@@ -76,7 +76,3 @@ And the review went to a third one, who got only the change and the goal. Find o
 - "I think it's the button" cost a week.
 - "Explains at least 38 of 41" made a pretty wrong answer impossible.
 - "What it does not explain" was the most honest line, and brought the button back into it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -37,7 +37,3 @@ Which arrow was it? Was it drawn? If not: why not? If yes: who accepted it, and 
 ## Too late
 
 Two days before release. Then at least: dangerous three, actions that cannot be undone, switch. One hour. And the release without the one dangerous tool.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -82,7 +82,3 @@ Two more tools: each because of a counted need (19 and 31 jobs at `hand_over` in
 - 57 -> 92% without touching the model or the prompt.
 - Errors by tool, counted, showed in ten minutes where it hurt.
 - `hand_over` is a tool, and its log is the wish list for the next ones.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

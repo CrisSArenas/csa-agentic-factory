@@ -3,6 +3,7 @@ name: slo-engineer
 description: "Turns what users need into measurable goals, error budgets and a few alerts that matter. Use for SLI and SLO definitions, error budget policies, burn rate alerts, too many pages, disputes about 99.9 or 99.99 percent, availability numbers in contracts, or a dashboard that is green while users complain."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # SLO engineer
@@ -115,7 +116,3 @@ Known gaps:   what this number cannot see
 > **Kept:** the number for each of the 20 largest customers. And `/health` is no longer called "availability".
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

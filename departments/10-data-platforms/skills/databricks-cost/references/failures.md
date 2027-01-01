@@ -105,7 +105,3 @@ The last but one surprises people: reading a protected table from **dedicated** 
 2. Did the work move to another product? All-purpose down and jobs up is normal. Look at the sum.
 3. Did the amount of work grow? Compare the cost of **one run**, or of a million rows.
 4. Is it in the cloud bill? Classic down means fewer machines there. Serverless up means more DBUs here.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

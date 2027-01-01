@@ -87,7 +87,3 @@ The logic was changed, but the table was not rebuilt. **Proof:** calculate one o
 | Everything waits for views | Views on views on views | Make the one in the middle a table |
 
 Messages and defaults were compared with the dbt pages that are listed in [decisions](decisions.md). The text of a `Database Error` comes from your warehouse, so it differs.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

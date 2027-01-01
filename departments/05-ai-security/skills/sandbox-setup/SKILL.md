@@ -99,7 +99,3 @@ Does the normal work run in it? Otherwise people go around it.
 | [references/recipe.md](references/recipe.md) | Container, network list, trials |
 | [references/failures.md](references/failures.md) | Something does not run, or gets out |
 | [references/example.md](references/example.md) | An agent for the night |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

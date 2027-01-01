@@ -91,7 +91,3 @@ The head of marketing missed "how did you hear of us". Now it stands on the page
 - "Better design" was: ask for less.
 - 41% in one field. Without numbers by field, one would have painted beautifully.
 - The question "what happens if this is missing?" deleted 14 fields.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

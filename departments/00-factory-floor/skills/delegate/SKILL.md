@@ -107,7 +107,3 @@ Done with proof, or stuck with the reason.
 | [references/briefs.md](references/briefs.md) | Writing a brief, by kind of task |
 | [references/failures.md](references/failures.md) | What comes back is wrong, vague, or too much |
 | [references/example.md](references/example.md) | The same task, two briefs |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

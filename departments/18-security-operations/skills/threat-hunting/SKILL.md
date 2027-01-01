@@ -97,7 +97,3 @@ Theory, sources, time, queries, what was looked at, result, **what we could not 
 | [references/queries.md](references/queries.md) | Patterns for finding rare things |
 | [references/failures.md](references/failures.md) | Hunts that bring nothing, wrong conclusions |
 | [references/example.md](references/example.md) | A regular visitor |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

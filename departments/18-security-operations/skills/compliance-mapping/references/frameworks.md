@@ -39,7 +39,3 @@ ISO the first time: 6 to 12 months, with 0.5 to 1 person. SOC 2 type 2: 3 to 6 m
 ## Checked
 
 Checked on 2027-01-01: [NIS2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive), [DORA](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en), [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act), [SOC 2](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2), [PCI DSS](https://www.pcisecuritystandards.org/document_library/), [CIS Controls](https://www.cisecurity.org/controls/v8-1), [NIST CSF](https://www.nist.gov/cyberframework).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

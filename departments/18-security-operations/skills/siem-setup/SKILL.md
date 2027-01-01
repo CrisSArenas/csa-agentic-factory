@@ -104,7 +104,3 @@ Once a quarter a played attack, unannounced for those who look (the lead knows i
 | [references/decisions.md](references/decisions.md) | Products, price models, service provider, moving |
 | [references/failures.md](references/failures.md) | Late, missing, too much, too dear |
 | [references/example.md](references/example.md) | The first 90 days of a small company |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

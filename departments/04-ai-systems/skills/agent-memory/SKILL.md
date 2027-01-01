@@ -103,7 +103,3 @@ The ten cases, with and without memory. And ten others: does it disturb?
 | [references/writing.md](references/writing.md) | Good notes, when to write, tidying up |
 | [references/failures.md](references/failures.md) | Wrong, old, planted, too much |
 | [references/example.md](references/example.md) | An assistant for a travel office |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

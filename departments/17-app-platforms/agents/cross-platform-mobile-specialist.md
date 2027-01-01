@@ -3,6 +3,7 @@ name: cross-platform-mobile-specialist
 description: "Chooses, builds and repairs apps that share code between iOS and Android with React Native and Expo, Flutter, Kotlin Multiplatform or .NET MAUI. Use for the native or shared decision, faults on only one platform, janky lists and animations, native modules, over-the-air updates, framework upgrades that are stuck, or sharing business logic between two native apps."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cross-platform mobile specialist
@@ -119,7 +120,3 @@ Left:
 > **Left:** the iPhone had loaded them too, only quicker. Its battery thanks as well.
 
 *The case is made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

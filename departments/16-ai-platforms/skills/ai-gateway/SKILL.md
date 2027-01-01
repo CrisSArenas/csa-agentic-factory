@@ -114,7 +114,3 @@ Each Monday to the teams: cost, cost for each task, share from cache, errors, mo
 | [references/failures.md](references/failures.md) | Translation, double repeating, wrong numbers |
 | [references/example.md](references/example.md) | 23 keys, and one Sunday |
 | `scripts/usage_report.py` | Cost by team, model, program from a log file |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -81,7 +81,3 @@ The line with the question: date in the first line of the prompt. Repaired in te
 - The Sunday cost 8,140. The gateway cost eight days. But the report pays for it each week.
 - "Saving" nearly became four times as expensive, because of a translation.
 - Key `max_neu` was the worst find, and it had nothing to do with money.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

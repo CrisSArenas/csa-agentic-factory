@@ -36,7 +36,3 @@ For each thing that one shows: must it be there, or is it nice? Recommendations,
 ## After the walk
 
 The picture mostly has one box less and two lines of text more. If it has five boxes more: look again. Protection against each day of this table is not the goal. Knowing is.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

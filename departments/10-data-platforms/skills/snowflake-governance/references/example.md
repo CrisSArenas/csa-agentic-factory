@@ -95,7 +95,3 @@ The owner agreed to 1 and 2 at once, and to the rest in order.
 - "14 of 14" was a correct number and the wrong question.
 - The tool needed one right, and had received all of them.
 - A policy that is not active yet can be tested. Use that.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

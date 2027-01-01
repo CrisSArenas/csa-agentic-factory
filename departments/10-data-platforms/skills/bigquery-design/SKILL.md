@@ -128,7 +128,3 @@ Grant to groups, on the dataset. For parts of a table choose between authorized 
 | [references/security.md](references/security.md) | Some people may not see everything |
 | [references/example.md](references/example.md) | You want to see a full design with numbers |
 | `scripts/partition_health.sql` | Partition count, size and skew for one dataset. Only reads |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

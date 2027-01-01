@@ -73,7 +73,3 @@ Passing needs SPF **or** DKIM, for the **same** domain as in the sender's addres
 ## Checked
 
 Checked on 2027-01-01: [negative answers](https://www.rfc-editor.org/rfc/rfc2308), [CAA](https://www.rfc-editor.org/rfc/rfc8659), [SPF](https://www.rfc-editor.org/rfc/rfc7208), [DMARC](https://www.rfc-editor.org/rfc/rfc9989) (new standard of May 2026), [DNSSEC](https://www.rfc-editor.org/rfc/rfc9364), [HTTPS and SVCB records](https://www.rfc-editor.org/rfc/rfc9460). The TTL values are common practice.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -81,7 +81,3 @@ After these seven steps: 79%. Then two hours for the cheap points: 88%. For the 
 - 61% and 79% say little. "9 minutes unnoticed" and "40 seconds" say everything.
 - The second half of the work is for the case that the first half has failed.
 - The outgoing rule stopped the attack, and it was also what told us about it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

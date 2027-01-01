@@ -64,7 +64,3 @@ Let the harm decide:
 - **Pure looks:** one look
 
 If you run out of time, write what was left out. Ten promises with real proof and ten with "not checked" are worth more than twenty with "looks fine".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

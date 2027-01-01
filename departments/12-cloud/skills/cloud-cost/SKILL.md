@@ -105,7 +105,3 @@ The same numbers, a complete month later. And: answer times and errors as before
 | [references/failures.md](references/failures.md) | Hidden costs, line by line |
 | [references/example.md](references/example.md) | 23% more, explained in an hour |
 | `scripts/cost_diff.py` | Compares two months from CSV files. Nothing is sent |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

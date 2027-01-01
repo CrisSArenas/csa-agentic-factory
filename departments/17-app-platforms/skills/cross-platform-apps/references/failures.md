@@ -60,7 +60,3 @@ The same rules as native. In addition: two worlds keep a picture or a listener. 
 ## G. Nobody feels responsible for native things
 
 The app lives for a year, then a store rule comes, and nobody knows Xcode. So: one person per system, by name, also if it is only for two days a month.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

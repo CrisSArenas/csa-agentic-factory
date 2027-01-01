@@ -66,7 +66,3 @@ With date and origin. What the person says **now** wins.
 | Long | Shorten, or into the wiki |
 
 A model can propose it, for shared memory a person looks at it. Count before and after: 140 -> 60 is normal.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

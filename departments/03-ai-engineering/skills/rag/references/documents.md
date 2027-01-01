@@ -58,7 +58,3 @@ With the check sum: only calculate anew what has changed.
 ## Contradictions
 
 Two valid documents say different things. Not the task of the model to decide. Show both with date and source, and report it to the owners. That alone has been worth it for many companies.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

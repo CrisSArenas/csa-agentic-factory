@@ -79,7 +79,3 @@ Rights: people into groups, groups into groups for resources, and only these on 
 ## H. Time
 
 More than 5 minutes of difference to the domain, and logins fail. `w32tm /query /status`. Virtual machines must not get their time from the host **and** from the domain.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

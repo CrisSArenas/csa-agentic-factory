@@ -62,7 +62,3 @@ Below 20% real over a month: repair or take away. Never rang **and** not tried f
 - Lists of bad addresses as an alarm. For looking backwards.
 
 After these 20, the next ones come from: your own incidents, what your industry meets, and hunts.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

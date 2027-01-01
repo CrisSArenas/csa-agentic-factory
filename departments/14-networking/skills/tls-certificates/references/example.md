@@ -83,7 +83,3 @@ Test: a certificate with 6 days was installed on a test name. The alarm came aft
 - The check must look at what the customer sees.
 - Three quarters of the certificates had been unknown.
 - The proposal to switch off the check came after three minutes. Under pressure, somebody always proposes it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

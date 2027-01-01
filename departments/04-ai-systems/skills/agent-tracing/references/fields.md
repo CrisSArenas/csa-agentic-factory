@@ -58,7 +58,3 @@ Numbers: always, for all. Contents: all failures and expensive ones, 1 to 10% of
 ## Write must not disturb
 
 Besides the work, in bundles, with a limit. If the store for traces is down, the agent goes on. But: for actions that change something there is a second, firm record (audit). There: no record, no action.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

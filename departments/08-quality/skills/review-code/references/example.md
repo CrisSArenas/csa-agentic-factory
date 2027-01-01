@@ -71,7 +71,3 @@ Second look: only the new lines and the callers. Verdict for commit `b8e1f02`: r
 - "Tested, works" meant one case.
 - The worst problem was in a line that looked harmless: loading the order.
 - Following the code by hand removed one wrong finding before it cost trust.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: sqlserver-specialist
 description: "Designs, tunes, operates and repairs SQL Server, Azure SQL Database and Managed Instance with waits, Query Store and plans. Use for anything that names SQL Server, T-SQL, Azure SQL, SSMS, a deadlock victim, parameter sniffing, tempdb, log full or availability groups."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # SQL Server specialist
@@ -118,7 +119,3 @@ Left:     forced plans or hints, with an end date
 Checked on 2026-12-31: [Query Store](https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store), [parameter sensitivity](https://learn.microsoft.com/en-us/sql/relational-databases/performance/parameter-sensitive-plan-optimization), [online index operations](https://learn.microsoft.com/en-us/sql/relational-databases/indexes/guidelines-for-online-index-operations), [DBCC CHECKDB](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-checkdb-transact-sql).
 
 Not connected to or approved by Microsoft.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

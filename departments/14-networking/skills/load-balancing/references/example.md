@@ -75,7 +75,3 @@ The last line had been the most dangerous one. The check asked the database. One
 - More errors at night than at noon: that one fact removed half of the theories.
 - The tempting repair, repeating, would have charged some customers twice.
 - 0.05% was hiding a much larger danger, which only the tests showed.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

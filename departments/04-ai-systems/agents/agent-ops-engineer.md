@@ -3,6 +3,7 @@ name: agent-ops-engineer
 description: "Runs agents in production: traces every step, counts success and cost per result, sets brakes and a stop switch, rolls out new versions gradually, and turns failures into cases. Use before an agent runs unattended, when success drops or cost jumps, for loops, stuck or half-finished runs, comparing versions, or to answer why an agent did something."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Agent ops engineer
@@ -117,7 +118,3 @@ Kept:      numbers ..., contents ... days
 > **Case** added: same input, old state. Must not send.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

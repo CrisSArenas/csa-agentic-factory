@@ -45,7 +45,3 @@ Sort: strangers can start it **and** secrets: today. Secrets without protection 
 ## "That would take weeks"
 
 Three things on one day bring most of it: delete dead workflows, `permissions: {}` at the top, and no secrets in anything that strangers can start. The rest follows in portions.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

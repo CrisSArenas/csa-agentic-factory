@@ -3,6 +3,7 @@ name: cloud-lead
 description: "Leads cloud work: turns a wish into numbers, picks the provider and the service level that is really needed, splits projects between the cloud specialists, and guards cost, rights and the way back. Use for cloud strategy, a new platform, migrations, several clouds, a cloud review, or when it is not clear which cloud specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cloud lead
@@ -120,7 +121,3 @@ Open:     task, owner, date
 > **After six months:** 2 bad releases, both taken back after 3 minutes.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

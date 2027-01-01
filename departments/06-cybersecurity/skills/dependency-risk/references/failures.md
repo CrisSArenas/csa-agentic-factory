@@ -53,7 +53,3 @@ Nobody can check them all. Begin where it pays:
 5. From today on: each **new** one is checked
 
 After a quarter, the dangerous part is known, and the rest gets smaller by itself.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

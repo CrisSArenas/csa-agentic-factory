@@ -51,7 +51,3 @@ Agents like to repeat the order as a result. Take away the report, and work only
 ## After the check, it changed again
 
 Then your result is out of date for the parts that changed. Use the numbers: which promises does the new change touch? Repeat only these.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

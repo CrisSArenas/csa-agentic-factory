@@ -87,7 +87,3 @@ If several documents have the same distance, exact search and index may choose d
 ## When to measure again
 
 After each change of the index, the version, the model or the filter. When the data has grown by half. And once a week by itself, with the same questions, and an alert below the target.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

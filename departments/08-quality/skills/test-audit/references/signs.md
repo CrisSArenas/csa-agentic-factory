@@ -62,7 +62,3 @@ If an unreliable test cannot be repaired today: put it into its own list that ru
 | Does the other service still answer as expected? | Own check, outside the normal run |
 
 Many large tests feel safe, and are slow and unreliable. Only small ones are quick, and miss that the parts do not fit together.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

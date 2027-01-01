@@ -66,7 +66,3 @@ The teams were not asked. They got new tools without learning, and now they do e
 ## H. Law
 
 Personal data in another country, or with a new supplier: contract for processing, list of sub-suppliers, perhaps an assessment. Before the trial move with real data, and not after. And at the end: a proof that the old place has deleted it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

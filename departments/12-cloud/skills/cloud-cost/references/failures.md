@@ -69,7 +69,3 @@ Cleaned in spring, the same in autumn. Cause: cleaning, and no rule. For each th
 | The machine is smaller, and there are now more of them |
 | Deleted, but the snapshots remain |
 | Another team grew at the same time. So always calculate for each customer or order |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

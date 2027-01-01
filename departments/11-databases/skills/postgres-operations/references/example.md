@@ -101,7 +101,3 @@ minus 20% of the disk as reserve     -100 GB
 - "No limit" is a default. Nobody had decided it.
 - The dangerous command was the right one, but only after the owner said that the consumer was gone.
 - The last line of the report is the next task.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

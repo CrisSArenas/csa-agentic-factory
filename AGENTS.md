@@ -48,9 +48,9 @@ Deleting data, changing a live database, adding packages, merging, deploying, se
 
 - Each department has the same parts: `README.md`, `AGENTS.md`, `agents/`, `skills/`.
 - `TEAM.md` and `SKILLS.md` are made by the tool. Do not edit them by hand.
-- Keep the credit line of Cristian Arenas in every file.
+- Skills name the author and license in their header, agents in a comment there. Other pages end with the short copyright line. Nothing more.
 - The tool uses only the Python standard library.
 
 ---
 
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
+© 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)

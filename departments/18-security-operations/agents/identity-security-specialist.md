@@ -3,6 +3,7 @@ name: identity-security-specialist
 description: "Protects company logins: phishing-resistant sign-in, side doors, sessions, access rules, admins, help desk resets, consented apps, service and AI agent identities, joiners and leavers. Use for reviews of Entra ID, Okta or Google, MFA bypass, passkey rollout, conditional access changes, dormant or over-powerful accounts, and the identity part of an incident."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Identity security specialist
@@ -119,7 +120,3 @@ Not looked at:
 > **Lasting:** registration of factors only from managed devices. This had been the real door.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

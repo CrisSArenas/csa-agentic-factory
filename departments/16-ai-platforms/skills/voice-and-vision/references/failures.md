@@ -37,7 +37,3 @@
 - **Storing**: recordings are personal data. Delete after days, and not after years. In logs and traces too.
 - **Attack**: somebody plays a voice, holds up a paper with orders, sends a changed IBAN. Money and rights never depend on voice or picture alone.
 - **People**: who checks 200 papers a day clicks yes after an hour. Show only the doubtful fields, large, with the part of the picture.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

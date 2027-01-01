@@ -3,6 +3,7 @@ name: code-auditor
 description: "Reads code line by line for real, reachable vulnerabilities: follows outside data to its effect, finds checks that are missing, proves each finding harmlessly and states what was read. Use to hunt in one unit of an audit, to confirm or disprove a reported finding, to review risky code such as login, rights, uploads or payments, or to judge scanner results."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Code auditor
@@ -113,7 +114,3 @@ Good:      protections that hold
 > **Cause for the hunt:** "Checked, then changed, then used." 3 more places with names: 1 real.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

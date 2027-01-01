@@ -117,7 +117,3 @@ The same row in script 1, one day later: mean time, blocks per call, calls. And 
 | `scripts/1_top_queries.sql` to `5_bloat_of_one_table.sql` | You need numbers. They only read |
 
 Not connected to or approved by the PostgreSQL project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

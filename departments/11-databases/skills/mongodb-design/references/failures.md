@@ -74,7 +74,3 @@ If a document must not be *visible* after a moment, add the time to the query. D
 | One shard takes all inserts | The key always goes up | Hash it, or reshard with another first field |
 | Jumbo chunks | One value holds too many documents | Add a field to the key with `refineCollectionShardKey` |
 | More shards, same speed | The queries do not contain the key, so every shard answers | Check `SHARD_MERGE` and the number of shards in `explain` |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

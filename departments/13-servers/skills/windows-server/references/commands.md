@@ -90,7 +90,3 @@ Get-SmbOpenFile | Where-Object Path -like '*budget*' | Select-Object ClientUserN
 ## Checked
 
 Checked on 2027-01-01: [what is new in Windows Server 2025](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-windows-server-2025), [hotpatch](https://learn.microsoft.com/en-us/windows-server/get-started/hotpatch), [Windows LAPS](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview), [life cycle](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

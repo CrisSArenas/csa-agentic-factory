@@ -3,6 +3,7 @@ name: threat-modeler
 description: "Draws how a system really works, marks where trust changes, names realistic attackers and finds the few risks that matter, each with protection, owner and test. Use before building or changing systems with accounts, data, files or money, before an audit or pentest, after an incident, or when a new partner, app or interface is connected."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Threat modeler
@@ -116,7 +117,3 @@ Look again at: ...
 > **After five months:** partner was taken over. Strangers had tried 11 of our addresses with it. Read: invoices of 14 customers, known exactly, told the same day.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

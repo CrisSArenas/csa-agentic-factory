@@ -73,7 +73,3 @@ It is the one of the proxy in front. `real_ip`. And with it: limits by address c
 ## Reload without effect
 
 Error in the configuration: nginx keeps the old one, and says it only in the log. Old workers live on, as long as somebody is connected (`worker_shutdown_timeout`). Another file than you think: `nginx -T | head`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

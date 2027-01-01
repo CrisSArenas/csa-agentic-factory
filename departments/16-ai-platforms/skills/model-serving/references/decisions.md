@@ -51,7 +51,3 @@ Below about 15% busy. No people for the night. A model that changes each month. 
 ## Checked
 
 Checked on 2027-01-01: [vLLM](https://docs.vllm.ai/en/latest/), [its settings](https://docs.vllm.ai/en/latest/configuration/optimization.html), [its metrics](https://docs.vllm.ai/en/latest/usage/metrics.html), [SGLang](https://docs.sglang.ai/), [state of TGI](https://huggingface.co/docs/text-generation-inference/index), [Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

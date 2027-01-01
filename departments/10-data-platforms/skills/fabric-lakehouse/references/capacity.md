@@ -90,7 +90,3 @@ Spark has a second limit: one CU gives two Spark cores, with up to three times a
 ## Checked
 
 Checked on 2026-12-31: [throttling](https://learn.microsoft.com/en-us/fabric/enterprise/throttling), [kinds of operations](https://learn.microsoft.com/en-us/fabric/enterprise/fabric-operations), [metrics app](https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app-compute-page), [surge protection](https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection), [overage](https://learn.microsoft.com/en-us/fabric/enterprise/capacity-overage-overview), [pause](https://learn.microsoft.com/en-us/fabric/enterprise/pause-resume), [resize](https://learn.microsoft.com/en-us/fabric/enterprise/scale-capacity), [on-demand billing](https://learn.microsoft.com/en-us/fabric/enterprise/on-demand-billing), [the same for Spark](https://learn.microsoft.com/en-us/fabric/data-engineering/autoscale-billing-for-spark-overview), [Spark queue](https://learn.microsoft.com/en-us/fabric/data-engineering/spark-job-concurrency-and-queueing), [licenses](https://learn.microsoft.com/en-us/fabric/enterprise/licenses), [Direct Lake limits](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

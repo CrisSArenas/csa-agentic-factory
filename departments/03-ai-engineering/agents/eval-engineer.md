@@ -3,6 +3,7 @@ name: eval-engineer
 description: "Builds test sets and graders that people can trust, compares versions case by case, separates luck from progress and turns production faults into cases. Use before launch or a change of prompt, model or search, when a model is used as judge, when scores and user complaints disagree, or when nobody can define what good means."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Eval engineer
@@ -113,7 +114,3 @@ Price:     run, per case. Command: ...
 > **Result:** the new version would have gone live as "equal". It wrote more beautifully, and had more wrong numbers.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -67,7 +67,3 @@ Opening encrypted traffic to look inside: possible for the devices of the compan
 ## Checked
 
 Checked on 2027-01-01: [security groups in AWS](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html), [network ACLs in AWS](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html), [firewall guide of NIST, SP 800-41](https://csrc.nist.gov/pubs/sp/800/41/r1/final). The numbers of days are common practice, and no rule.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

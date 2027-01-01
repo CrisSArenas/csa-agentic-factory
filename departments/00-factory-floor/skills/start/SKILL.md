@@ -104,7 +104,3 @@ Cut it: "Repair the login, and also make the page nicer, and can we have a repor
 | [references/map.md](references/map.md) | You look for the skill for a subject or platform |
 | [references/failures.md](references/failures.md) | Too much process, too little, wrong door |
 | [references/example.md](references/example.md) | Seven requests, seven paths |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

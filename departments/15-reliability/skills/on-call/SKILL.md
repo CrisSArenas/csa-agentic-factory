@@ -98,7 +98,3 @@ Number of cases, at night, real or not, time until somebody answers, until it is
 | [references/reviews.md](references/reviews.md) | The talk after a case, and tasks that are really done |
 | [references/failures.md](references/failures.md) | The group gets tired, cases get chaotic |
 | [references/example.md](references/example.md) | 11 cases in a week became one |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

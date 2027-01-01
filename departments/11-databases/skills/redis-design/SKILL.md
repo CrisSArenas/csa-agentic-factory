@@ -113,7 +113,3 @@ On a test system: fill the memory, stop the primary under load, and start with a
 | [references/example.md](references/example.md) | You want to see a complete case |
 
 Not connected to or approved by Redis or the Valkey project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

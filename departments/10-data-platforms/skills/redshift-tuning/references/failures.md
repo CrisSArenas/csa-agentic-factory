@@ -114,7 +114,3 @@ group by 1 order by 2 desc limit 5;
 - Moving to Serverless turns interleaved keys into compound keys.
 - Python functions inside Redshift lose support after 30 June 2026, in steps. Look for them before you blame a version: `select proname from pg_proc p join pg_language l on l.oid = p.prolang where l.lanname = 'plpythonu';`
 - System views keep about a week. Before a change, save the numbers you want to compare with.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

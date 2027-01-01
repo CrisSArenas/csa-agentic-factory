@@ -59,7 +59,3 @@ next day 10:00  236 orders, all fine    -> step 3, 10 %   by: Ana
 ```
 
 Five lines are enough. In an incident, they are worth gold.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

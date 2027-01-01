@@ -106,7 +106,3 @@ The five pillars: reliability, safety, cost, operation, speed. The largest risk 
 | [references/decisions.md](references/decisions.md) | Compute, data, messages, entrance, SKU traps, regions |
 | [references/failures.md](references/failures.md) | Designs that fall over |
 | [references/example.md](references/example.md) | A portal for patients, without one password |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

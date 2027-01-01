@@ -63,7 +63,3 @@ A small fixed team for base and tools, and the **owner of each application** for
 ## Checked
 
 Checked on 2027-01-01: [the seven ways (AWS)](https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html), [Application Migration Service](https://docs.aws.amazon.com/mgn/latest/ug/what-is-application-migration-service.html), [EU Data Act](https://digital-strategy.ec.europa.eu/en/policies/data-act).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

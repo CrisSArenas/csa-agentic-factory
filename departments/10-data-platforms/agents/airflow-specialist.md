@@ -3,6 +3,7 @@ name: airflow-specialist
 description: "Designs, writes, tests and repairs Airflow Dags and keeps the scheduler healthy, for Airflow 3, Astronomer, MWAA and Cloud Composer. Use for any task that names Airflow, DAG, operator, sensor, XCom, backfill, catchup, or tasks that are stuck in queued or up for retry."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Airflow specialist
@@ -119,7 +120,3 @@ Tested:   twice, broken, in the past
 Checked on 2026-12-31: [Dag runs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html), [upgrade to 3](https://airflow.apache.org/docs/apache-airflow/stable/installation/upgrading_to_airflow3.html), [questions and answers](https://airflow.apache.org/docs/apache-airflow/stable/faq.html).
 
 Not connected to or approved by the Apache Airflow project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

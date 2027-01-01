@@ -109,7 +109,3 @@ Order, who decides, where keys are, telephone numbers, the first five commands. 
 | [references/decisions.md](references/decisions.md) | Levels, tools, places, locks, cost, cloud services |
 | [references/failures.md](references/failures.md) | Backup or restore does not work, after an attack |
 | [references/example.md](references/example.md) | The test in which 9 hours became 4 days |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

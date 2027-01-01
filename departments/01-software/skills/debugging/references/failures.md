@@ -51,7 +51,3 @@ Don't repeat until green. Run the one 100 times alone, and then with all others,
 - Who has worked with the wrong numbers?
 - Why did no test and no alarm see it? `learn`
 - Take out your traces: outputs, switches, test data
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

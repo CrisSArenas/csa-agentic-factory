@@ -90,7 +90,3 @@ Then the tests as a guest and from the X-ray zone: 10 inner addresses, IPv4 and 
 - The question was about switches. The answer was a table with 11 flows.
 - "Two providers" had to mean two **ways**.
 - The test found two faults that no drawing had shown.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

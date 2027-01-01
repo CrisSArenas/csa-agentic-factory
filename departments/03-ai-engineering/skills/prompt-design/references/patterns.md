@@ -55,7 +55,3 @@ Order: instruction, pieces with number and source, question. "Answer only from t
 ## Hostile inputs
 
 Text from outside can contain orders. Prompt helps a little. Real protection: the model may **do** little, and the result is checked. `injection-test`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

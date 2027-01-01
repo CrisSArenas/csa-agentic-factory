@@ -74,7 +74,3 @@ Ollama also offers models **in the cloud**. Look at the name of the model, if th
 ## Checked
 
 Checked on 2027-01-01: [licenses at Hugging Face](https://huggingface.co/docs/hub/repositories-licenses), [safetensors](https://huggingface.co/docs/safetensors/index), [GGUF](https://huggingface.co/docs/hub/gguf), [what open source AI means (OSI)](https://opensource.org/ai/open-source-ai-definition), [Ollama](https://docs.ollama.com/), [llama.cpp](https://github.com/ggml-org/llama.cpp).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

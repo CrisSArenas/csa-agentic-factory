@@ -67,7 +67,3 @@ Rules with: group of the person, state of the device, sensitivity of the applica
 ## Checked
 
 Checked on 2027-01-01: [IKEv2](https://www.rfc-editor.org/rfc/rfc7296), [WireGuard](https://www.wireguard.com/quickstart/), [zero trust architecture, NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final). Packet sizes are common starting values. Measure your own.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

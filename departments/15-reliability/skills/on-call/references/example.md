@@ -74,7 +74,3 @@ Task: the program does not start without this setting, and the release goes back
 - Nobody had counted for two years.
 - The restart had hidden the leak, each time.
 - People who do not know the service tested the pages. That is who stands there at night.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -95,7 +95,3 @@ So the most valuable part was not the sending. It was the readable difference.
 - Doing it by hand first found the telephone system.
 - The readable difference saved a site.
 - One rule more after each mistake. That is how the check became good.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

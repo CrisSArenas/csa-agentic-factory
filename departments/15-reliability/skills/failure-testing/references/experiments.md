@@ -69,7 +69,3 @@ More exact is a small proxy between two services (Toxiproxy): slow, cut off, han
 ## The cheapest ten for the beginning
 
 One copy dies. Database switches. A needed service slow. The same, hanging. Queue stands. Message twice. Disk full. Certificate ends. Alarm arrives. Going back. That is one afternoon each, and most teams find something in six of them (our estimate).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

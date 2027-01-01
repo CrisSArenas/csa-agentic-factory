@@ -97,7 +97,3 @@ A test account of `web-analytics` asks for `shop.events`, and is refused. Good.
 - The request said "partitioned by day". That was right, and saved far less than the second question did.
 - The best cluster order was wrong as long as both questions used the same table.
 - The refused user was tested, and the test found a real mistake in our own design.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

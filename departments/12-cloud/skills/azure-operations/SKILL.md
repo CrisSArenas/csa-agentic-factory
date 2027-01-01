@@ -101,7 +101,3 @@ The same number, a real request, an alarm that would have been earlier.
 | [references/queries.md](references/queries.md) | KQL, Resource Graph and CLI for reading |
 | [references/failures.md](references/failures.md) | App Service, containers, Functions, SQL, network, login |
 | [references/example.md](references/example.md) | Every day at 10:04, the app stands still |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

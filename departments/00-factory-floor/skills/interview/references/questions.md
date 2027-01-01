@@ -74,7 +74,3 @@ Two of them are mostly enough: the one who uses it, and the one who decides. If 
 ## After the answer
 
 Answer in one line what follows from it: "Good, then the login falls away, and we save two days." This shows that the question had a reason. The next ones are answered more gladly.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

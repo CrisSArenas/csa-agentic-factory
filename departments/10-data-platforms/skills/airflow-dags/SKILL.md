@@ -125,7 +125,3 @@ An alert for failed tasks is not enough. A Dag that never started sends nothing.
 | [references/failures.md](references/failures.md) | Something does not start, hangs or has the wrong date |
 | [references/example.md](references/example.md) | You want to see a case of "stuck in queued" |
 | `scripts/dag_lint.py` | Review of Dag files. Reads text only, needs no Airflow |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

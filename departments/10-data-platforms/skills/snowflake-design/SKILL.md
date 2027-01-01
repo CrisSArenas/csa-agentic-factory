@@ -129,7 +129,3 @@ Load real data twice, and compare counts, sums and keys. Run the five most impor
 | `scripts/1_tables.sql` | Step 2. Read-only. It needs a Snowflake account |
 
 Not connected to or approved by Snowflake.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

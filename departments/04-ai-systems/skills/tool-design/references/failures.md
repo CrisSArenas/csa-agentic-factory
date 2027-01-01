@@ -44,7 +44,3 @@ Parameter renamed: old prompts, old examples, running conversations break. New b
 ## Foreign tools
 
 Their descriptions go into your window. They can contain orders, and can change tomorrow. `mcp-audit`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

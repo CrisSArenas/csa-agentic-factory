@@ -89,7 +89,3 @@ Test environment: cache emptied, 640 requests at once.
 - "Goes by itself after five minutes" was the best hint. It can be calculated.
 - Processor low, requests high: look at what **waits**.
 - The nightly restart had put 400 clocks to the same minute.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

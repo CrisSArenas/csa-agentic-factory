@@ -83,7 +83,3 @@ For web and application servers, the third is the goal. For databases and old pr
 ## Checked
 
 Checked on 2027-01-01: [Ubuntu releases](https://ubuntu.com/about/release-cycle), [Red Hat life cycle](https://access.redhat.com/support/policy/updates/errata), [services in systemd](https://man7.org/linux/man-pages/man5/systemd.service.5.html), [their protection](https://man7.org/linux/man-pages/man5/systemd.exec.5.html), [journal settings](https://man7.org/linux/man-pages/man5/journald.conf.5.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

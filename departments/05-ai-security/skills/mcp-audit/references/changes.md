@@ -58,7 +58,3 @@ What you would like to see from others: fixed versions, short list of what it re
 | Tool is gone | Who used it? |
 
 The new list only becomes `approved.json` after somebody has read the difference. Never let a program store it by itself.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

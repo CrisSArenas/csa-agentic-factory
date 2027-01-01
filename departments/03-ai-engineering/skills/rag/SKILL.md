@@ -97,7 +97,3 @@ Questions without hits are the list of missing documents. Each week, read 20.
 | [references/search.md](references/search.md) | Keywords, meaning, joining, re-ranking, filters |
 | [references/failures.md](references/failures.md) | Wrong answer: where is the fault? |
 | [references/example.md](references/example.md) | A help desk with 1,900 pages |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -115,7 +115,3 @@ A scoped thing in a singleton lives forever. Turn on the check: `ValidateScopes`
 | [references/decisions.md](references/decisions.md) | Versions, libraries, leaving .NET Framework, native |
 | [references/failures.md](references/failures.md) | Messages, threads, memory, EF, network |
 | [references/example.md](references/example.md) | Processor at 8%, and nothing works |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

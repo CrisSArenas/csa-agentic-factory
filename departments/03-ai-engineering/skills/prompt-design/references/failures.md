@@ -41,7 +41,3 @@ After five tries without progress, stop. Is the right knowledge in there? Is the
 ## Nobody knows which one is live
 
 Prompt in a web page, in the code, in a table. One place, version, and the version goes into each log line.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

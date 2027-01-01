@@ -59,7 +59,3 @@ Good: network services, tools, infrastructure, many connections. Less: much calc
 ## Checked
 
 Checked on 2027-01-01: [releases](https://go.dev/doc/devel/release), [Go 1.27](https://go.dev/doc/go1.27), [finding races](https://go.dev/doc/articles/race_detector), [memory and GC](https://go.dev/doc/gc-guide), [comments in reviews](https://go.dev/wiki/CodeReviewComments).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

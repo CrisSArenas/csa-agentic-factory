@@ -103,7 +103,3 @@ Were files lost between 14:05 and 14:12? `list` shows 2 files from that time. Bo
 - The limit of 3 failures turned a data error into a delay.
 - File name and row number in raw made an exact repair possible.
 - The fastest answer, one setting for the merge, was the worst one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

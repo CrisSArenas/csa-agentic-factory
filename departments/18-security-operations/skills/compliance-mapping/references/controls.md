@@ -46,7 +46,3 @@ Fits to:  ISO annex A (numbers), SOC 2 CC6 (numbers), NIS2 art. 21 ...
 ## Evidence
 
 A file that says: what, when, from which system, by which query, complete list and not only good examples. Protected against changes (`evidence-collection` has a script for that). Personal data as short as possible.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

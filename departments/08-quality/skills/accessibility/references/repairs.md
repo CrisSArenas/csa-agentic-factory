@@ -99,7 +99,3 @@ Tabs, menus, selection with search, tree. First look for a tested component. If 
 ## Signing in
 
 Allow pasting and password managers. Do not demand that people solve a puzzle or remember something without offering another way. (3.3.8)
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

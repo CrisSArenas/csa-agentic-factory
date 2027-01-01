@@ -57,7 +57,3 @@ Places that are always forgotten:
 | The firewall is closed, and a service is reachable | It was closed for IPv4 only |
 | A computer has five addresses | Normal: link-local, stable, temporary. Logs need the time to find the person |
 | Devices get an address that you did not plan | Somebody sends router advertisements. Switch on the protection for that in the switches |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -91,7 +91,3 @@ Resource monitors do not stop any of this.
 | Comparing a holiday week | It looks like a saving | Same weekdays, same work |
 | Times in the local zone | Days do not match the bill | Set the session to UTC |
 | Adaptive warehouses in the idle query | The value is empty, and it looks like 100% idle | The script leaves them out. Use `QUERY_METERING_HISTORY` |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

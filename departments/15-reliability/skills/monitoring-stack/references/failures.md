@@ -59,7 +59,3 @@ Nobody can tell if something is wrong: no line for "normal", no comparison with 
 ## G. It was down together with the system
 
 The same cluster, the same login, the same DNS, the same cloud account. The most important alarm must come from **outside**: one test each minute from another provider. That costs a few euros.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

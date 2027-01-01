@@ -73,7 +73,3 @@ Each Monday: list of questions without hits goes to the department. In the first
 - "It invents" was: it does not find.
 - 1,160 pages thrown away brought more than any technique.
 - Nobody had been looking for the rights. One question from 60 real ones showed it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

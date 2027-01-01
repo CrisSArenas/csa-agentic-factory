@@ -46,7 +46,3 @@ Parts are tested, and the seam is not. One complete way through everything is mi
 ## J. Test data of real people
 
 Not allowed, and not needed. Invent them, or make them unrecognizable: `data-privacy`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

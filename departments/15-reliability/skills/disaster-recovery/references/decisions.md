@@ -64,7 +64,3 @@ What applies to you is for your lawyer to say.
 ## Checked
 
 Checked on 2027-01-01: [guide for planning (NIST SP 800-34)](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final), [NIS2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

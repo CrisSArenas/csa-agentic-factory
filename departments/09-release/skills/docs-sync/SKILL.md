@@ -96,7 +96,3 @@ Check links in CI, run important examples automatically, create lists of setting
 | [references/failures.md](references/failures.md) | Everything is old, nobody writes, several versions |
 | [references/example.md](references/example.md) | A quick start with five holes |
 | `scripts/check_docs.py` | Broken links and old words |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

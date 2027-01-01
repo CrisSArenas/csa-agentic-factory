@@ -75,7 +75,3 @@ Learned:       "after 3 days" had no owner, because it is no page and no button.
 - The security review found ids that each normal test had passed.
 - The comparison at the end found what no task had.
 - The last mistake was found by a person who clicked on it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

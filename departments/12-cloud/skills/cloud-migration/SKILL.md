@@ -109,7 +109,3 @@ Off, 30 days of waiting, final backup, deleted, contract ended. Only now it is r
 | [references/runbook.md](references/runbook.md) | The plan for the night |
 | [references/failures.md](references/failures.md) | What is forgotten, and a move that is stuck |
 | [references/example.md](references/example.md) | 74 servers in eight months |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -84,7 +84,3 @@ After half a year: 84% of questions go to the provider. The own card is busy for
 - 12 at the same time, and not 300 people.
 - The largest model was hardly better than one with a seventeenth of its size.
 - The sentence "may not leave the house" was ten years old.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -58,7 +58,3 @@ Signed, with a time in it (against playing it again). Sent again with growing pa
 ## A library
 
 The same rules. In addition: few public names, sensible defaults, the simple thing with one call, errors as own types, nothing global, does not print anything by itself.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

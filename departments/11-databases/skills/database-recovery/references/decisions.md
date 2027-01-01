@@ -84,7 +84,3 @@ A green automatic test each night is good. It does not replace the person who re
 - People use their own accounts for production, with reading as the normal case.
 - The account that **writes** backups cannot delete them.
 - Dangerous commands run with a second person, or through a reviewed script.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

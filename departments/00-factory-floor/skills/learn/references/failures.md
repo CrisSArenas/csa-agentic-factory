@@ -60,7 +60,3 @@ Ten minutes, with everybody who was there:
 From the answers **one** change, with a name and a date. The others onto the board, if they are still important in a week.
 
 Number 4 mostly becomes a skill or a command. Number 3 a check. Number 2 another order in the next plan.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

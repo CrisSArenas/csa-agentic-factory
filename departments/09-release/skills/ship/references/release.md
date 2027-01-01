@@ -71,7 +71,3 @@ Missing things make no error. Therefore compare amounts, and not only errors.
 ## A good time
 
 When the people who can repair it are there, and few users are. Not before holidays, and not at the same time as a change by others. If Friday evening is dangerous, then often the way back is missing. This is the better thing to repair.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

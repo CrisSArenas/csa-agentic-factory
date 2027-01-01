@@ -76,7 +76,3 @@ That ended the matter in one telephone call.
 - 220 GB, and the smallest part had the answers.
 - The trial took a morning, and decided about everything.
 - The own program was blind. Nobody had seen that, because "we log everything".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

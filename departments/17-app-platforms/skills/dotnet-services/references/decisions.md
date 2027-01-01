@@ -54,7 +54,3 @@ Server GC takes memory for speed, one heap for each core. Many small pods: Works
 ## Checked
 
 Checked on 2027-01-01: [support of .NET](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core), [what is new in .NET 11](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/overview), [good habits for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices), [quick questions with EF Core](https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying), [Aspire](https://aspire.dev/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -89,7 +89,3 @@ Step 4 found 212 orders with a difference. They had received events during the c
 - The index alone would have cut 6,400 to 20. But the largest order would still have broken some weeks later.
 - The query was tested with the worst customer. The average looked healthy.
 - The step without a way back came last, and after a real restore.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

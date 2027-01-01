@@ -87,7 +87,3 @@ Who repairs it when the main branch is red? Rule: repair or take back within one
 | [references/speed.md](references/speed.md) | Cache, parallel, what runs when, cost |
 | [references/failures.md](references/failures.md) | Only red in CI, random, no rights, main is red |
 | [references/example.md](references/example.md) | From 38 to 7 minutes |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

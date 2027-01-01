@@ -92,7 +92,3 @@ Is the value better than the limit for four weeks? Pull the limit up. Each quart
 | [references/guard.md](references/guard.md) | Quiet ways around it, exceptions, old debt |
 | [references/failures.md](references/failures.md) | Ignored, too slow, gamed, emergency |
 | [references/example.md](references/example.md) | An old project, no stop on the first day |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

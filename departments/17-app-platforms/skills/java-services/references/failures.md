@@ -63,7 +63,3 @@ Open with JDK Mission Control: processor, waiting, locks, allocation, pauses. Fi
 ## G. After an upgrade
 
 `ClassNotFoundException: javax...`: now `jakarta`. `NoSuchMethodError`: two versions of a library, `mvn dependency:tree -Dverbose`. JSON looks different: new Jackson. Settings are ignored: renamed, `spring-boot-properties-migrator` tells it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

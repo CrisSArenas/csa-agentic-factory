@@ -41,7 +41,3 @@ R3  A former employee can log in to the admin page (shared password, unchanged s
 ## Sorting
 
 Three steps each are enough. Harm: bad, very bad, end of the company. Easy: anybody, somebody with knowledge, with much effort. No multiplying with decimals. If you argue for long between two: both are on the list, done.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

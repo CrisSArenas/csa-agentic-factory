@@ -86,7 +86,3 @@ And: photos do not need 4 MB. The phone makes them 1.5 MB, without a visible dif
 - The phone sends directly to the storage. This one line removed the largest box.
 - The price was storage, and it was decided by the age.
 - The switch of the database worked. The program did not.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

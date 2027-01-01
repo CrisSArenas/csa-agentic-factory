@@ -3,6 +3,7 @@ name: monitoring-specialist
 description: "Builds and repairs monitoring: metrics, logs, traces, dashboards, PromQL, collectors, alert routing, labels, retention and cost with Prometheus, Grafana, OpenTelemetry, Datadog or cloud tools. Use for blind spots, missing or wrong numbers, cardinality explosions, log bills, broken traces, unreadable dashboards, or alerts that did not fire."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Monitoring specialist
@@ -122,7 +123,3 @@ Blind still: what nobody sees
 ## Checked
 
 Checked on 2027-01-01: [alarms in Prometheus](https://prometheus.io/docs/practices/alerting/), [state of OpenTelemetry](https://opentelemetry.io/status/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

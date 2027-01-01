@@ -116,7 +116,3 @@ Compare the same weekdays before and after, with the same amount of work. Report
 | [references/failures.md](references/failures.md) | You see a sign and want the cause and the repair |
 | [references/example.md](references/example.md) | You want to see a finished plan |
 | `scripts/*.sql` | You need the numbers. They need a Snowflake account |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

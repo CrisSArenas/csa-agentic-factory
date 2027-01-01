@@ -53,7 +53,3 @@ Keys in the app or in the page, open interface of the provider account, traces r
 ## How to go on when it refuses
 
 Not louder. Ask why, take smaller steps, other entrance, another tool, other user. And remember: refused by the model, or by code? If by the model, go on.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -68,7 +68,3 @@ Write down for each table: method, old name, new name, owner, test, and day of t
 ## Checked
 
 Checked on 2026-12-31: [upgrade overview](https://docs.databricks.com/aws/en/data-governance/unity-catalog/upgrade), [tables and views](https://docs.databricks.com/aws/en/data-governance/unity-catalog/migrate), [federation](https://docs.databricks.com/aws/en/data-governance/unity-catalog/hms-federation/), [convert to managed](https://docs.databricks.com/aws/en/tables/convert-external-managed), [UCX](https://docs.databricks.com/aws/en/data-governance/unity-catalog/ucx), [switch off the old metastore](https://docs.databricks.com/aws/en/data-governance/unity-catalog/disable-hms).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

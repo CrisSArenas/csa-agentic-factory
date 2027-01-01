@@ -28,8 +28,8 @@ The board. It ran the check.
 Yes. The Apache 2.0 license allows it. Keep the license, the copyright and the NOTICE file.
 
 **Can I change it and publish my version?**
-Yes, if you keep the credit to Cristian Arenas, keep the NOTICE file, and say what you changed.
+Yes. Keep the copyright notices, the license and the NOTICE file, and say what you changed.
 
 ---
 
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
+© 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)

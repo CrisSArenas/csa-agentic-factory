@@ -51,7 +51,3 @@
 ## The owner wants to hear "it is secure"
 
 - **Say:** "We read 82 of 96 files. We found two serious problems, and both are repaired and tested. These 14 files were not reviewed. A later audit can find more." Never sign more than that.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

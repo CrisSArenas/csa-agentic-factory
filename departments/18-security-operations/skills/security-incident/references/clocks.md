@@ -54,7 +54,3 @@ Never: "no data were affected", as long as you do not know it. It comes back.
 ## Checked
 
 Checked on 2027-01-01: [GDPR article 33](https://gdpr-info.eu/art-33-gdpr/), [NIS2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive), [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act), [DORA](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en), [NIST SP 800-61, revision 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

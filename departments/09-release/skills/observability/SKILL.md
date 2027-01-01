@@ -87,7 +87,3 @@ Each month: alerts without an action are deleted, missing ones added. After each
 | [references/alerts.md](references/alerts.md) | What rings, thresholds, first step |
 | [references/failures.md](references/failures.md) | Flood, cost, blind spots, key in the log |
 | [references/example.md](references/example.md) | A job that had been silent for nine days |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

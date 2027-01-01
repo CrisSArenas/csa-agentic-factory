@@ -76,7 +76,3 @@ Costs: 7.8 times fewer words of instruction. Was nice, and was not the point.
 - The sentence came from a dispute between two people, and not from a technique.
 - "One is a flooded flat, the other one a phone call" replaced a dozen rules.
 - Two of three "worse" ones were mistakes in the cases.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

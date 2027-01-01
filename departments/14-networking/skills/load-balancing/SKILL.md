@@ -102,7 +102,3 @@ Under load: kill one server hard, stop one softly, make one slow (not dead), and
 | [references/failures.md](references/failures.md) | 502, 503, 504, uneven load, lost sessions |
 | [references/decisions.md](references/decisions.md) | Method, regions, CDN, limits, own or from the cloud |
 | [references/example.md](references/example.md) | Random 502 errors, one in two thousand |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

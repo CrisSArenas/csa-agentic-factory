@@ -52,7 +52,3 @@ Some decisions concern people, money, contracts. They do not belong here. But wr
 ## L. An agent reads it, and takes it for an order
 
 A decision of 2023 says "we do not use queues". The agent keeps to it, although the reason is gone. So each large entry has "look again if", and an agent that stumbles over an old entry says: "0009 is against it. Its reason was X. Is this still true?" It does not overturn it by itself, and does not obey it blindly.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

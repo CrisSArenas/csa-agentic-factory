@@ -67,7 +67,3 @@ All four done. In the second trial of going back, it failed: a migration in betw
 - Going back took 7 minutes (10:44 to 10:51). The other 24 went into noticing, deciding and looking for a right.
 - "First back, then search" was the best decision of the day.
 - The silent damage was smaller than the loud one, and worse for the trust.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -41,7 +41,3 @@ One person corrects the tone, and for all others it changes too. Scope: whose wi
 ## It knows me too well
 
 Technically possible, and people find it strange. Use what they told you **for this**. Do not bring up what they mentioned by the way.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -101,7 +101,3 @@ Name in **one** setting. Date of retirement in the calendar. Second choice tried
 | [references/change.md](references/change.md) | New version, retirement, second provider |
 | [references/failures.md](references/failures.md) | The choice was wrong |
 | [references/example.md](references/example.md) | Reading 30,000 invoices a month |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

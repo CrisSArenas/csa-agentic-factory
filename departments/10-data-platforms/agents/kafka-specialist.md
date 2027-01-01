@@ -3,6 +3,7 @@ name: kafka-specialist
 description: "Designs topics, keys, partitions, consumers and schemas for Apache Kafka and compatible services, and repairs lag, duplicates, lost events and rebalancing. Use for any task that names Kafka, Confluent, MSK, Redpanda, consumer lag, offsets, KRaft, Kafka Connect or dead letter topics."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Kafka specialist
@@ -124,7 +125,3 @@ Tested:    the four tests
 Checked on 2026-12-31: [design](https://kafka.apache.org/documentation/#design), [topic settings](https://kafka.apache.org/documentation/#topicconfigs), [consumer settings](https://kafka.apache.org/documentation/#consumerconfigs), [KRaft](https://kafka.apache.org/documentation/#kraft).
 
 Not connected to or approved by the Apache Kafka project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -62,7 +62,3 @@ Found something? Then it was visible for everybody with access. Change the token
 ## G. Nobody uses it
 
 The most frequent one. Once in two weeks, 20 minutes, the team opens the three slowest traces of the week together. After a month, everybody can do it, and three things were repaired.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -75,7 +75,3 @@ Six people -> two, who look at the unsure ones. The others: negotiations with su
 - More than a third needed no model.
 - The small one is 28 times cheaper per call, and 2.5 times more expensive in the end.
 - The better check in code made the choice of the model nearly unimportant.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

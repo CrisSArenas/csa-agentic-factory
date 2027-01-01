@@ -3,6 +3,7 @@ name: memory-designer
 description: "Designs what agents remember and forget: proves the need with cases, separates state, rules, wishes and experience, writes short dated facts, keeps users apart, cleans up, and manages long work across windows. Use when an agent forgets or believes outdated facts, context fills up, long jobs lose the thread, memory leaks between users, or planted facts are a risk."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Memory designer
@@ -120,7 +121,3 @@ Not remembered on purpose: ...
 > **After two weeks:** 23 -> 2.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

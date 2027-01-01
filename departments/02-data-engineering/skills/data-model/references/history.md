@@ -58,7 +58,3 @@ If the source only knows today, take a picture each day and compare. dbt snapsho
 ## Deleted
 
 A mark `deleted_at`, and not the row away: old orders need the name of the article. Exception: a person has the right to be deleted. Then the personal columns are emptied, and the row stays: `data-privacy`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

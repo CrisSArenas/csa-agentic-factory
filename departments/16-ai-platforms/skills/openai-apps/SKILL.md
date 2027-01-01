@@ -138,7 +138,3 @@ Model, prompt version, tokens in, cached, out, thinking, duration, status, reque
 | [references/decisions.md](references/decisions.md) | Models, state, tools, data, Agents SDK or own loop |
 | [references/failures.md](references/failures.md) | Errors, moving from old doors |
 | [references/example.md](references/example.md) | A retirement with a date in six weeks |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

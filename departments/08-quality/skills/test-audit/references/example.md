@@ -73,7 +73,3 @@ Each new test was seen red. The table of the accounting office was red at two of
 - Expected values belong to somebody who can calculate without the program.
 - A randomly red test had reported the real bug for months. It was simply started again each time.
 - One of the holes did not need a test, but an alarm.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -102,7 +102,3 @@ Two first. Do the agreement and the cut hold? Then the others.
 | [references/contracts.md](references/contracts.md) | Agreeing on what crosses the seam |
 | [references/failures.md](references/failures.md) | Collisions, waiting, parts that do not fit |
 | [references/example.md](references/example.md) | Five agents, and why it became three |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

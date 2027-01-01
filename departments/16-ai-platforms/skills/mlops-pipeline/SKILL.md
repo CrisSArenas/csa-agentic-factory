@@ -107,7 +107,3 @@ By time (monthly) or when the truth gets worse. By itself through the same gate.
 | [references/decisions.md](references/decisions.md) | Tools, batch or live, measures, retraining |
 | [references/failures.md](references/failures.md) | It got worse, other numbers than in the notebook |
 | [references/example.md](references/example.md) | Spoiled milk: 31% became 12% |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

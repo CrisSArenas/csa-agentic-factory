@@ -3,6 +3,7 @@ name: java-specialist
 description: "Builds and repairs JVM services in Java or Kotlin, mostly Spring Boot. Use for transactions that do nothing, JPA and N+1 problems, Hikari timeouts, hanging threads, virtual threads, OutOfMemoryError and container memory, GC pauses, slow start, Testcontainers, or upgrades of Java and Spring Boot."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Java specialist
@@ -112,7 +113,3 @@ Left:     same pattern, end dates
 > **Prevent:** rule in ArchUnit for calls of own transactional methods.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

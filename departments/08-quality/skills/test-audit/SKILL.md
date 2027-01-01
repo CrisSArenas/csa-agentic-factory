@@ -94,7 +94,3 @@ Each new or repaired test was seen **red** once, for the right reason.
 | [references/signs.md](references/signs.md) | Empty, unreliable and slow tests, with repairs |
 | [references/failures.md](references/failures.md) | Huge collection, no time, no tests, dispute |
 | [references/example.md](references/example.md) | 1,140 green tests and a wrong invoice |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

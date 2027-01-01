@@ -96,7 +96,3 @@ These can slow it down or stop it for a moment. Ask first in production.
 ## Checked
 
 Checked on 2027-01-01: [pressure values](https://docs.kernel.org/accounting/psi.html), [memory settings of the kernel](https://docs.kernel.org/admin-guide/sysctl/vm.html), [services in systemd](https://man7.org/linux/man-pages/man5/systemd.service.5.html), [their protection](https://man7.org/linux/man-pages/man5/systemd.exec.5.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

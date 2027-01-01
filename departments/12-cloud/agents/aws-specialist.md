@@ -3,6 +3,7 @@ name: aws-specialist
 description: "Designs, runs and repairs systems on AWS with reading commands first. Use for architecture on Lambda, ECS, EKS, RDS, Aurora, DynamoDB, S3, SQS or CloudFront, for tasks that stop, throttling, 5xx, timeouts in a VPC, queue backlogs, limits, or to find out who changed something in an AWS account."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # AWS specialist
@@ -126,7 +127,3 @@ Not checked:
 ## Checked
 
 Checked on 2027-01-01: [App Runner](https://docs.aws.amazon.com/apprunner/latest/dg/apprunner-availability-change.html), [endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html), [running on without changes](https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/static-stability.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

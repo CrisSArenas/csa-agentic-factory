@@ -83,7 +83,3 @@ Price: 6 more machines for 3 weeks: 420. Ten days of work.
 - The day with the 30 ms question was worth more than all machines.
 - The test found one pool that no one had thought of.
 - The system at 800 was the most important test.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: data-lead
 description: "Plans data work from the question somebody must decide, splits it between modeling, pipelines, checks and tuning, and keeps one definition for each shared number. Use for a new report or dataset, a warehouse project, several sources joined, when numbers differ between teams, or when it is unclear which data specialist or platform is needed."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Data lead
@@ -112,7 +113,3 @@ Open:        at most two questions
 > **Result:** she moved 30,000 of vouchers from two cities to three others. The dashboard with 12 tiles was never built.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

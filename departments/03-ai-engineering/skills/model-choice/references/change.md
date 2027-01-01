@@ -55,7 +55,3 @@ Not B: 2 wrong promises. Not C: data outside of the EU
 Look again: new version, more than 5,000 mails a day, or 2027-07
 Second choice: B with the lock in code, tried 2027-01-09
 ```
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

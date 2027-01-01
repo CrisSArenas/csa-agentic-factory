@@ -79,7 +79,3 @@ Types such as binary, GUID or nested ones are not supported. Both sides of a rel
 | There are two items with the same name | They were not paired | Check the pairs before you press deploy |
 
 **Never test a cleanup through a shortcut.** Deleting the shortcut is harmless. Deleting a folder **inside** it deletes the original, if you have the rights.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

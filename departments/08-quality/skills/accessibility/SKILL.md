@@ -93,7 +93,3 @@ The same way, the same tools. Then the automatic check into CI, and the keyboard
 | [references/failures.md](references/failures.md) | Design, foreign parts, disputes, old products |
 | [references/example.md](references/example.md) | An order form that nobody could send |
 | `scripts/contrast.py` | Contrast of two colors, with the limits |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

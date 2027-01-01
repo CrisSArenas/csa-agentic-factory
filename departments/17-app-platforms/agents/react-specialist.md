@@ -3,6 +3,7 @@ name: react-specialist
 description: "Builds and repairs React and Next.js applications. Use for state that is out of sync, useEffect loops, hydration errors, server and client components, data loading and caching, forms and server functions, slow lists or typing, large bundles, React Compiler, and upgrades of React or Next.js."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # React specialist
@@ -113,7 +114,3 @@ Left:
 > **Said openly:** wrong notes can already be in the data. Question to the database: 41 customers have notes that are equal to another one's, and were changed within two seconds. List handed over.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

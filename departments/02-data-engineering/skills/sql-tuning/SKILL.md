@@ -104,7 +104,3 @@ Before, after, why. Otherwise somebody "simplifies" it next year.
 | [references/rewrites.md](references/rewrites.md) | Patterns that slow down, and indexes |
 | [references/failures.md](references/failures.md) | Slow overnight, index ignored, sometimes slow |
 | [references/example.md](references/example.md) | An order list with 9 seconds |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

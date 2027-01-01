@@ -85,7 +85,3 @@ The next fault, five weeks later: payment with one kind of card. The line "order
 - The most expensive line contained the largest hole.
 - 82% came from three services, and 69% of the series from one label.
 - It became cheaper, and it finds more. Both, because somebody asked: who reads this?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

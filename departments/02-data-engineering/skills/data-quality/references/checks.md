@@ -62,7 +62,3 @@ results: run_id | table | check | day | value | limit | state | owner
 ```
 
 With it you can see later which checks help.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

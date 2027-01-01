@@ -82,7 +82,3 @@ Study has appeared, with a thank-you. Two years later, an account of an employee
 - "Names are out" was tried out in ten minutes, and it was wrong.
 - The receiver did not need persons. Ask first what for.
 - A request from outside led to less data inside. That helped two years later.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

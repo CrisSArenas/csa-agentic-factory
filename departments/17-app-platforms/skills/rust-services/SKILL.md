@@ -108,7 +108,3 @@ Beside the code, plus `tests/` from outside. `proptest` for rules, `cargo-fuzz` 
 | [references/failures.md](references/failures.md) | Messages of the compiler, async, panics, build |
 | [references/decisions.md](references/decisions.md) | Rust or not, crates, async or threads, size and speed |
 | [references/example.md](references/example.md) | A quick service that stood still |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -54,7 +54,3 @@ A model for predictions gives an answer, even if a column is suddenly empty. Che
 ## Nobody owns it
 
 "Data quality is the matter of the data team." They can **show** it. Only the one who types it in can make it right. Show each department its own list, kindly, with what it costs them.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

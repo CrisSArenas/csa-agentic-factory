@@ -86,7 +86,3 @@ The last line was the most important one for the owner. It was tested by really 
 - The rhythm was the clue. An error with the same rhythm as an expiry is almost never a lack of size.
 - Random expiry would not have helped, because there was only one key.
 - The quick repair came first, and was clearly called that.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

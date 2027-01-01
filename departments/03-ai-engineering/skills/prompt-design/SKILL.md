@@ -98,7 +98,3 @@ In the repository, with version, model, result, and for each strange rule the ca
 | [references/patterns.md](references/patterns.md) | Extract, classify, judge, write, several steps |
 | [references/failures.md](references/failures.md) | Sign, cause, remedy |
 | [references/example.md](references/example.md) | A prompt with 61 rules becomes one with 14 lines |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

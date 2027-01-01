@@ -61,7 +61,3 @@ Attacks on npm are daily life. So: lock file, `npm ci`, no install scripts by de
 ## Checked
 
 Checked on 2027-01-01: [TypeScript news](https://devblogs.microsoft.com/typescript/), [7.0](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/), [6.0](https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/), [settings](https://www.typescriptlang.org/tsconfig/), [Node versions](https://nodejs.org/en/about/previous-releases), [TypeScript in Node](https://nodejs.org/api/typescript.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

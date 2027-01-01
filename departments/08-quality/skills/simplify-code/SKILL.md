@@ -89,7 +89,3 @@ When the next step is only taste, or saves three lines and costs a new idea.
 | [references/net.md](references/net.md) | Pinning the behavior before you cut |
 | [references/failures.md](references/failures.md) | No tests, unknown reason, dispute, outside users |
 | [references/example.md](references/example.md) | 212 lines become 61 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

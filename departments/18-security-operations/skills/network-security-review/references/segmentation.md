@@ -48,7 +48,3 @@ Data out: the hall sends, nobody fetches. Updates: by hand, or over a checked pl
 ## When is it enough?
 
 When the sentence is true: "If a laptop is taken, we lose this laptop, and what this person could do. Not more." Then the next euro is better spent on login and backup.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

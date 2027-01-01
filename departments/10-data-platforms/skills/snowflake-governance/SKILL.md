@@ -119,7 +119,3 @@ Everything above is code in git. Run the scripts each month. Compare with the la
 | `scripts/*.sql` | Step 1. They only read, and need a Snowflake account |
 
 Not connected to or approved by Snowflake.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

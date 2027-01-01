@@ -85,7 +85,3 @@ One thing worked that should not: from the test account, the images in `shared` 
 - Nine accounts, and not fourteen. Each one had an answer to "what for?"
 - Two weeks of watching saved the website.
 - The attempt at the end found the one thing that was not in any list.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

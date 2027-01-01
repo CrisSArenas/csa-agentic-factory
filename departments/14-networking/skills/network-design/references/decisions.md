@@ -71,7 +71,3 @@ Plan addresses for it today, also if you switch it on later. Computers already s
 ## Checked
 
 Checked on 2027-01-01: [private addresses](https://www.rfc-editor.org/rfc/rfc1918), [VXLAN](https://www.rfc-editor.org/rfc/rfc7348), [IPv6 in companies](https://www.rfc-editor.org/rfc/rfc7381), [zero trust](https://csrc.nist.gov/pubs/sp/800/207/final). Limits such as 100 people or 50% are rules of thumb.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -68,7 +68,3 @@ For difficult questions: search as a tool, several times, with own words. Finds 
 ## Which embedding model?
 
 Test two or three with your 50 questions, in your language. Not by a ranking. Store: `vector-search`. Below some 100,000 pieces nearly everything is fast enough, also PostgreSQL.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

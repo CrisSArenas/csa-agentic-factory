@@ -103,7 +103,3 @@ Ten become the first cases for `evals`. Trace: `agent-tracing`. First draft, the
 | [references/instructions.md](references/instructions.md) | Writing instructions, asking, stopping |
 | [references/failures.md](references/failures.md) | Loops, gives up, lies, does too much |
 | [references/example.md](references/example.md) | Late parcels |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

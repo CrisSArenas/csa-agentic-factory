@@ -106,7 +106,3 @@ Embeddings are weak with codes, names and numbers. Run a word search beside it, 
 | `scripts/recall.py` | You have two files with ids. It only reads files |
 
 Not connected to or approved by pgvector, PostgreSQL, Elastic, OpenSearch, Qdrant or Pinecone.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

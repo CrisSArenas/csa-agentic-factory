@@ -91,7 +91,3 @@ Version 19 has the extension `pg_plan_advice`. Before you force a plan, repair t
 Checked on 2026-12-31, for versions 14 to 19: [EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html), [query settings](https://www.postgresql.org/docs/current/runtime-config-query.html), [memory settings](https://www.postgresql.org/docs/current/runtime-config-resource.html), [index types](https://www.postgresql.org/docs/current/indexes-types.html), [indexes on several columns](https://www.postgresql.org/docs/current/indexes-multicolumn.html), [CREATE INDEX](https://www.postgresql.org/docs/current/sql-createindex.html), [statistics](https://www.postgresql.org/docs/current/sql-createstatistics.html), [prepared statements](https://www.postgresql.org/docs/current/sql-prepare.html), [partitions](https://www.postgresql.org/docs/current/ddl-partitioning.html), [release 18](https://www.postgresql.org/docs/release/18.0/), [release 19](https://www.postgresql.org/docs/release/19.0/).
 
 Quarter of the memory, 1.1 to 2, and half to three quarters are common starting values, and not official limits.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

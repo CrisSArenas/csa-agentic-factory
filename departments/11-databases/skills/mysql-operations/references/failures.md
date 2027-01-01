@@ -85,7 +85,3 @@ Normal replication is **asynchronous**. The source does not wait. Semi-synchrono
 ## F. After a crash
 
 The server repairs itself from its redo log. If it does not start, save a copy of the **whole** data folder before you try anything. `innodb_force_recovery` is a way to get data out, and not a way to run. Values of 4 and more can damage data for good. See `database-recovery`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

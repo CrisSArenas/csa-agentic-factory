@@ -3,6 +3,7 @@ name: frontend-builder
 description: "Builds screens and flows that people understand, with real words, all states, keyboard and phone, and looks at them in a browser before calling them done. Use for pages, forms, lists, dashboards, empty and error states, turning a design into code, repairing layout, or when a page looks generic or users get stuck."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Frontend builder
@@ -119,7 +120,3 @@ Left open:
 > **Map:** went behind a link. After four weeks: used by 2 of 40.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

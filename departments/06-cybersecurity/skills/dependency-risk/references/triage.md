@@ -41,7 +41,3 @@ If each week 50 red ones appear and nobody looks: gate in the pipeline only for 
 ## Tell it in one sentence
 
 For those who pay: "63 entries, 3 concern us, all three are repaired since Tuesday. 11 remain on purpose, the list with reasons is attached." Nobody needs more, and nobody is calmed by less.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

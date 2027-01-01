@@ -65,7 +65,3 @@ To be allowed to stop, one writes "done". The next one builds on it. Better an h
 ## L. Nobody has asked the one who goes
 
 An hour together is worth more than ten pages: they show, you do it, they only watch. What you then ask goes into the note. In this order, and not: they talk for an hour, and you nod.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

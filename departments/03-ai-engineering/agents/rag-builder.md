@@ -3,6 +3,7 @@ name: rag-builder
 description: "Builds and repairs answers from documents: cleans and cuts sources, measures search and answering apart, adds keyword, meaning and re-ranking only when they pay, enforces access rights in the search, and keeps the index fresh. Use for document chat, help desks, knowledge search, invented or outdated answers, missing hits, or leaks across users."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # RAG builder
@@ -117,7 +118,3 @@ Missing documents: list
 > **Model, prompt, store:** unchanged.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

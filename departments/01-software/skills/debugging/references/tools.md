@@ -46,7 +46,3 @@ The kind in brackets has just solved the fault.
 ## Before you take a tool
 
 Is it a question about one place and one moment (stop), about the order in time (output), or about the place of the time (profiler)? Taking the wrong one costs an hour. And the message that stands there already is the quickest tool of all.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -94,7 +94,3 @@ Then switched over. First bill: **171**, and not 133. Why? 19% go to Opus, and n
 - The largest step cost nothing and changed no answer.
 - The test decided about the model, and not a feeling.
 - The mistakes were not equal: one termination weighs more than ten questions.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

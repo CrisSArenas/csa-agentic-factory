@@ -61,7 +61,3 @@ Once a year: can it be built as a container? `next build` with `output: standalo
 ## Checked
 
 Checked on 2027-01-01: [Vercel functions](https://vercel.com/docs/functions/limitations), [Vercel budget and stop](https://vercel.com/docs/spend-management), [Vercel ISR](https://vercel.com/docs/incremental-static-regeneration), [Workers limits](https://developers.cloudflare.com/workers/platform/limits/), [Cloudflare storage](https://developers.cloudflare.com/workers/platform/storage-options/), [D1](https://developers.cloudflare.com/d1/platform/limits/), [KV](https://developers.cloudflare.com/kv/concepts/how-kv-works/), [R2 prices](https://developers.cloudflare.com/r2/pricing/), [from Pages to Workers](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/), [Netlify functions](https://docs.netlify.com/build/functions/configuration/), [Fly.io settings](https://fly.io/docs/reference/configuration/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

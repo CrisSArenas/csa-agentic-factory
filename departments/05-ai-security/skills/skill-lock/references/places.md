@@ -85,7 +85,3 @@ Write the two names into the file for owners of your repository (`CODEOWNERS` on
 ## Several machines
 
 Each one compares with the list from the repository, and not with one that it has made itself. A machine that makes its own list after starting approves whatever is there at this moment.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

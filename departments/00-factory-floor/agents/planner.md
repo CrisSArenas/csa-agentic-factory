@@ -3,6 +3,7 @@ name: planner
 description: "Turns a goal or spec into small ordered tasks with an owner, files, needs, a check and a risk, after looking at the real code. Use before building anything with more than one step, when several agents will work in parallel, when a running plan no longer fits, or to find out what is unknown and dangerous before somebody starts."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Planner
@@ -114,7 +115,3 @@ No way back: T-09, needs a yes
 > **Missing in the spec:** what happens with a company account whose only administrator leaves?
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

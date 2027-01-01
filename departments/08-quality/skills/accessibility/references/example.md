@@ -68,7 +68,3 @@ Whole way with the keyboard: 1 minute 50. With NVDA and the screen switched off:
 - The worst problem was a component that had been built with much effort. The simple field was better for everybody.
 - One repair in the shared component helped 32 forms: this one and 31 others.
 - Not tested: VoiceOver on the phone. This stands in the report.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

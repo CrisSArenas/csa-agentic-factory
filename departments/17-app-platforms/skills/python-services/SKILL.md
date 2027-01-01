@@ -108,7 +108,3 @@ Tests, type check (`pyright` or `mypy`, or the quick new ones), a real request, 
 | [references/failures.md](references/failures.md) | Hangs, slow, memory, imports, packages |
 | [references/example.md](references/example.md) | Health check red, each day at 11 |
 | `scripts/service_check.py` | Finds the usual traps. Only reads |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -74,7 +74,3 @@ Trained anew twice. Saved 14,000, spent 7,900. And the sellers correct the categ
 - Cache and batch alone brought two thirds, in half a day.
 - Joining nine double categories helped **every** model.
 - Nearly half of the "mistakes" were wrong labels.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

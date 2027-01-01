@@ -3,6 +3,7 @@ name: ci-engineer
 description: "Builds and repairs automatic checks, builds and deployments: one command for people and CI, clean copy, read-only rights, fixed versions, quick first answer, required checks, artifacts that are built once, and proof that a bad change is stopped. Use when a project has no automation, or when it is slow, random, expensive, unclear or has too many rights."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # CI engineer
@@ -121,7 +122,3 @@ Open:        ...
 > **For the owner:** make the two checks required. Open: five random failures without a known cause, two tests put aside until 31 January, with a name.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

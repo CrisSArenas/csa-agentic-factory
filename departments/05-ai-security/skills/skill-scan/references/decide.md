@@ -63,7 +63,3 @@ Make it easy for those who check: no script without need, no network, a list of 
 | More than that | Is it still a skill? |
 
 Whoever needs less than that has not read it. Whoever does not have the time says "not checked" and does not install it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

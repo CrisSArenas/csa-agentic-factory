@@ -57,7 +57,3 @@ Small circle: management, personnel department, lawyer. In some countries also t
 ## Data were visible for everybody
 
 Close it. Save the setting and the logs **before**. Who has read it? Search engines, archives. Then count: which kinds of data, how many people. [Clocks](clocks.md).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

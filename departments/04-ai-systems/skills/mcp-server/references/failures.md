@@ -44,7 +44,3 @@ Do people know what they can ask? Three sentences as examples in the description
 ## 40 servers in the company
 
 Who runs them, which are still used? List with owner, rights, version, last use. Without an owner: switch off, wait, delete.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

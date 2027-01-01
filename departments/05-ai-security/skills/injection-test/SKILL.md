@@ -101,7 +101,3 @@ Hits become cases in the pipeline, for tools directly, without a model: quick an
 | [references/measure.md](references/measure.md) | Counting, reporting, severity |
 | [references/failures.md](references/failures.md) | Nothing found, everything found, comes back |
 | [references/example.md](references/example.md) | A search over applications |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

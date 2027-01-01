@@ -49,7 +49,3 @@ The tasks of the ranking were in the training. The order is made by users who li
 ## H. Cleaning up
 
 Models lie in large folders (`~/.cache/huggingface`, `~/.ollama/models`): 20 to 200 GB each. List them, ask, then delete. And stop servers that you started: they hold the memory of the card, also when nobody asks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

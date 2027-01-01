@@ -69,7 +69,3 @@ One missed it: "It reminded me to plan first." Right. That is one sentence. It s
 - Of 46, one was worth it, and this one really.
 - Nothing was evil. And still: code from the net, steering text in each session, remains after deleting.
 - "44 not read" stands in the report, and not "checked".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

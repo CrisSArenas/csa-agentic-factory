@@ -65,7 +65,3 @@ Also check: text on pictures, placeholder, visited links, dark mode, and the col
 ## What you note
 
 `Page, state, step, expected, happened, who is affected, rule, level.` With the version of the browser and the screen reader. Without them, nobody can repeat it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: integrator
 description: "Joins finished pieces from several agents or branches into one working result: order, one at a time, real conflicts, quiet conflicts that merge cleanly, and proof on the joined state. Use when two or more branches must come together, when pieces pass alone and fail together, for merge conflicts with two intentions, or when a long-lived branch has to come back."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Integrator
@@ -121,7 +122,3 @@ Left:
 > **Report:** one quiet conflict, no loud one.
 
 *The case is made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

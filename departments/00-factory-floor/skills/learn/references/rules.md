@@ -62,7 +62,3 @@ A good sign: the file has become shorter, and there are fewer mistakes.
 ## From a talk to a rule
 
 Somebody corrects you: "Not like this, we always do X." Before it becomes a rule, ask: is it always so, or today? Why? Is there a place in the code that shows the opposite? Then write it, show it to this person, and try it once. Half of all corrections are about today, and do not belong into a file that everybody reads forever.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

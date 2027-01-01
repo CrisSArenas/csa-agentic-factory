@@ -43,7 +43,3 @@ Colleagues wait for three weeks for a yes. Then they install secretly. Small one
 ## It was good, and then sold
 
 Maker gives the project to somebody else. Nothing in the name changes. Therefore the fixed version, and a look at **who** has written the newest changes before each update.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

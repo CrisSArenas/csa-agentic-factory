@@ -48,7 +48,3 @@ Region or kind is sold out. Ask for other regions, older kinds, other providers.
 ## G. The error of the card itself
 
 `Xid` in `dmesg`, results with `NaN`, one of eight is slower. Count by number of the error, take it out, give it back. With long training: save every 30 minutes, and try if it can be **loaded** again.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

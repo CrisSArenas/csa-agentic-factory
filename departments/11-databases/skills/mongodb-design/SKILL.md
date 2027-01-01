@@ -112,7 +112,3 @@ Add the new field or collection, write to both, copy old data in small batches, 
 | [references/example.md](references/example.md) | You want to see a complete case |
 
 MongoDB publishes an official MCP server. Use it for reading when it is installed, with a read-only user. Not connected to or approved by MongoDB.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

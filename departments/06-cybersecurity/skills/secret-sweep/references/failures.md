@@ -45,7 +45,3 @@ Reading **what**? Customer data, code, other secrets? Costs: a key for reading c
 ## The report itself
 
 Somebody has copied the complete output of the scanner into the ticket. Now it lies there too. Delete, count as visible, and next time `--redact`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

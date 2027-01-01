@@ -56,7 +56,3 @@ Day 12  02:40  scan-service gives consent for an app. From now on he reads every
 Day 23  07:55  four mails with a false bank account
         08:14  a customer calls
 ```
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

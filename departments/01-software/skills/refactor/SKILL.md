@@ -96,7 +96,3 @@ Now. Otherwise you will never know if it was worth it.
 | [references/large.md](references/large.md) | Over many files, weeks, teams |
 | [references/failures.md](references/failures.md) | Stuck, red, or worse than before |
 | [references/example.md](references/example.md) | Nine places for one kind of payment |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

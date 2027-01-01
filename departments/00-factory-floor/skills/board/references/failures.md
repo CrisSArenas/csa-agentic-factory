@@ -54,7 +54,3 @@ It waits for an input, or a server never ends. The tool has a time limit (`round
 ## L. The board is right, and nobody believes it
 
 Once the board was wrong, and since then everybody asks in the chat. Clean it completely, on one morning, with everybody. Then answer only with the board for a week.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

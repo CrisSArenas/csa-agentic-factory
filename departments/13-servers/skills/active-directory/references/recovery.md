@@ -62,7 +62,3 @@ Write down what was missing. The first time, it is mostly: the DSRM password, th
 ## Checked
 
 Checked on 2027-01-01: [recovery guide for the forest](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-guide), [recycle bin](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/active-directory-recycle-bin). The times are our own estimates.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

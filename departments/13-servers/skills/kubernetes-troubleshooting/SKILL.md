@@ -135,7 +135,3 @@ One of these: an alert on the sign you saw, a limit or probe that fits, a check 
 | [references/decisions.md](references/decisions.md) | You must choose limits, probes, a rollback or a debug method |
 | [references/example.md](references/example.md) | You want to see a complete case |
 | `scripts/triage.py` | First look at a namespace. Read-only |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

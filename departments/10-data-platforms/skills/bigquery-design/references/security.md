@@ -82,7 +82,3 @@ Personal data has its own rules for purpose and deletion. Use `data-privacy` for
 ## Checked
 
 Checked on 2026-12-31: [row policies](https://docs.cloud.google.com/bigquery/docs/row-level-security-intro), [good practice for them](https://docs.cloud.google.com/bigquery/docs/best-practices-row-level-security), [column access](https://docs.cloud.google.com/bigquery/docs/column-level-security-intro), [authorized views](https://docs.cloud.google.com/bigquery/docs/authorized-views), [time travel](https://docs.cloud.google.com/bigquery/docs/time-travel), [editions](https://docs.cloud.google.com/bigquery/docs/editions-intro).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

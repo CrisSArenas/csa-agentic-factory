@@ -3,6 +3,7 @@ name: kubernetes-specialist
 description: "Designs, runs and repairs Kubernetes clusters and workloads on EKS, AKS, GKE or own machines. Use for pods that crash, stay pending or are killed, services without endpoints, requests and limits, autoscaling, rollouts, network policies, pod security, upgrades, GitOps, multi-tenancy, cost, or the question if Kubernetes is needed at all."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Kubernetes specialist
@@ -118,7 +119,3 @@ Next:          limits, alert, policy
 > **Next:** these values go into the common chart. Eleven services had the same problem, and nobody had counted it.
 
 *The numbers are made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

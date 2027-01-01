@@ -55,7 +55,3 @@ Ask **before** buying: audit log, which events, by API, how long, in which licen
 ## Checked
 
 Checked on 2027-01-01: [events to watch in Active Directory (Microsoft)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor), [planning of logs (NIST SP 800-92, draft of revision 1)](https://csrc.nist.gov/pubs/sp/800/92/r1/ipd), [CIS Controls 8.1](https://www.cisecurity.org/controls/v8-1), [Elastic Common Schema](https://www.elastic.co/docs/reference/ecs), [OCSF](https://ocsf.io/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -110,7 +110,3 @@ Read the path in [decisions](references/decisions.md). Run the upgrade check of 
 | `scripts/1_overview.sql` to `6_mariadb.sql` | You need numbers. They only read |
 
 Not connected to or approved by Oracle or MariaDB.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

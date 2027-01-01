@@ -75,7 +75,3 @@ Plan files contain them too. Do not keep them as an artifact that everybody can 
 
 - New main version: read the guide for upgrades, test first, and alone in its own pull request.
 - Another result on the laptop and in the pipeline: `.terraform.lock.hcl` is missing in git, or has only the hash for one system: `terraform providers lock -platform=linux_amd64 -platform=darwin_arm64`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

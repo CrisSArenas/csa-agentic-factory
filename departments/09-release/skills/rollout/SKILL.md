@@ -90,7 +90,3 @@ All users, one week calm. Then take out the switch and the old way, with a date 
 | [references/numbers.md](references/numbers.md) | Choosing values, how long to wait |
 | [references/failures.md](references/failures.md) | Few users, unclear numbers, stuck, pressure |
 | [references/example.md](references/example.md) | New payment provider, stopped at 10 percent |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

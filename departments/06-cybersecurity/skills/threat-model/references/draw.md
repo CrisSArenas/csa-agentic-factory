@@ -59,7 +59,3 @@ And: nobody at all. Mistake, fire, provider is gone.
 ## Check the picture
 
 Let somebody who was not there explain it aloud, following one way with the finger: "The patient clicks, then ...". Where they hesitate, something is missing or wrong. Then take a photo, and write the date on it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

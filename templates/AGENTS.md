@@ -35,7 +35,3 @@ Deleting data, changing the database, new packages, deploying, sending messages,
 ## Good to know
 
 *Surprises in this project that cost someone time. Delete lines that are no longer true.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

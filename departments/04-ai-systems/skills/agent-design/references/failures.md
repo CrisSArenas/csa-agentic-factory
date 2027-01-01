@@ -46,7 +46,3 @@ It is not lying, it writes the most likely text at the end of a job: "All tests 
 ## Too careful, after an incident
 
 Everything needs approval now, and nobody uses it. Sort by harm: what can be taken back goes alone. `output-guardrails`, approval.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

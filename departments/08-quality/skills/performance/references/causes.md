@@ -80,7 +80,3 @@ Never save personal answers in a shared place. In doubt `Cache-Control: no-store
 | Nicer loops | Small |
 
 These are rough experiences for ordering the ideas, and no promises. Your measurement decides.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

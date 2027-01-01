@@ -81,7 +81,3 @@ A small one for each release: 5 minutes, the same load, compared with the last o
 ## Checked
 
 Checked on 2027-01-01: [kinds of tests in k6](https://grafana.com/docs/k6/latest/testing-guides/test-types/), [open and closed model](https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

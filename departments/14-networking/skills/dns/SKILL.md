@@ -109,7 +109,3 @@ Zones in git, with review and a check (octoDNS, DNSControl, Terraform). Then the
 | [references/failures.md](references/failures.md) | Error codes, old answers, mail, takeover |
 | [references/decisions.md](references/decisions.md) | Records, TTL, split DNS, DNSSEC, resolvers |
 | [references/example.md](references/example.md) | Moving a domain with website and mail |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -73,7 +73,3 @@ It is not enough when: two machines, releases without a pause, several teams.
 ## Checked
 
 Checked on 2027-01-01: [good habits for building](https://docs.docker.com/build/building/best-practices/), [several stages](https://docs.docker.com/build/building/multi-stage/), [secrets in a build](https://docs.docker.com/build/building/secrets/), [safety of the engine](https://docs.docker.com/engine/security/), [rootless](https://docs.docker.com/engine/security/rootless/). Sizes are rough values.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

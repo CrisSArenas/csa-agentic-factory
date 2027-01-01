@@ -39,7 +39,3 @@ Everything hangs together, the clock and the database are fixed inside. Test fro
 ## An agent wrote the tests
 
 Look for: tests that repeat the code line by line, stand-ins for everything, expected values copied from the output, adapted tests after a change. Ask the agent to break the code and show which test turns red. Without that output, the tests do not count.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -97,7 +97,3 @@ The code was wrong for two years. Below 128, nobody saw it. Since the strike at 
 - The others said "nothing arrives", and that was the key.
 - "Nothing was changed" and "since two weeks" were both true.
 - The larger pipe was offered first by everybody. It would have repaired nothing.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

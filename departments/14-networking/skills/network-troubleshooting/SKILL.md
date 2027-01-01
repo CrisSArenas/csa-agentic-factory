@@ -127,7 +127,3 @@ One sentence: *"The return route for 10.20.0.0/16 is missing on the core router,
 | [references/decisions.md](references/decisions.md) | You must choose a repair, or change something remote |
 | [references/example.md](references/example.md) | You want to see a complete case |
 | `scripts/netcheck.py` | First test from any machine with Python |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

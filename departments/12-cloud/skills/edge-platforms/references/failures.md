@@ -71,7 +71,3 @@ First: which route, which visitors (`user-agent`, country)? Then block at the en
 ## I. Going back did not help
 
 The code is the old one, and the database is the new one. Or the cache is still full of the new one. So each change of the database is made in two steps: first add, release, and remove a week later.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

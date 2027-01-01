@@ -51,7 +51,3 @@ The sign-in log goes back 30 days, and the break-in was 45 days ago. This cannot
 ## H. The collector was seen
 
 If the attacker is still inside, he may see your login, your tool, your ticket. Work from the host, from the cloud, from central logs. Not from the affected machine. And no case name like "hack server 3" in the common calendar.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: data-modeler
 description: "Designs tables that answer questions without traps: what one row is, proven keys, history only where somebody asks for it, shared numbers and names. Use for new analytics or application tables, star schemas, changing attributes over time, joins that multiply rows, merging the same customer from two systems, or reviewing a model before it is built."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Data modeler
@@ -114,7 +115,3 @@ Not in it: ... on purpose
 > **Difference:** lost in May: 412 by the simple way, 268 real.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -101,7 +101,3 @@ More in [changes](references/changes.md).
 | [references/failures.md](references/failures.md) | Found something, strange behavior, no source |
 | [references/example.md](references/example.md) | A server for calendars |
 | [scripts/compare_tools.py](scripts/compare_tools.py) | Compares two lists of tools |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

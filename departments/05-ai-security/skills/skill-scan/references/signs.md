@@ -54,7 +54,3 @@ Compiled, compressed, made unreadable, minified without a source. For a skill th
 Go through the instructions once more, and carry them out in your head, with full rights, in **your** project. At each step write: what is read, what is written, what goes out? Three columns. With honest skills, the last column is empty or obvious.
 
 Then do the same as somebody who wants to do harm: which line would you change so that nobody notices it in a review? Is something like that already there?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

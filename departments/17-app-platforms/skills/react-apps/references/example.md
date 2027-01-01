@@ -81,7 +81,3 @@ Playwright: the API is replaced. The answer for "sho" comes after 900 ms, "shoes
 - Two of four states were calculated things.
 - "Letters get lost" and "wrong results" had two causes.
 - The repair was mostly deleting.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -78,7 +78,3 @@ The header `traceparent` ([W3C Trace Context](https://www.w3.org/TR/trace-contex
 ## How long
 
 Short for searching (14 to 30 days), longer only for what the law or security requires. Ask the owner, and delete automatically.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

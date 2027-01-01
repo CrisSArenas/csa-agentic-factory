@@ -64,7 +64,3 @@ Do not pass on: stack, SQL, keys, paths. The model can show it to the user. Own 
 ## Testing
 
 As any function: right, wrong, foreign, twice, limit, other side away. Without a model, in milliseconds. And then with a model.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

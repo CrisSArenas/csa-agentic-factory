@@ -33,7 +33,3 @@ What the result looks like
 - Could an existing agent do this?
 - Does it have only the tools it needs?
 - Would two people agree about when it is finished?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

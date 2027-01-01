@@ -95,7 +95,3 @@ A small share first. Card of the model: data, settings, result, limits. Date for
 | [references/training.md](references/training.md) | Settings, curves, sizes |
 | [references/failures.md](references/failures.md) | Worse, forgets, learned by heart |
 | [references/example.md](references/example.md) | 1.2 million short texts a month |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -118,7 +118,3 @@ Follow [migration](references/migration.md). Order: people and groups, storage, 
 Databricks publishes its own agent skills and MCP servers. Use them for live access when they are installed.
 
 Not connected to or approved by Databricks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

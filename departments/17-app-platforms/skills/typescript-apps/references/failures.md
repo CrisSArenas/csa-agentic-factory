@@ -56,7 +56,3 @@ Read from the **bottom**: the last line says what really does not fit.
 ## F. Slow check
 
 `tsc --extendedDiagnostics`: how many files? Mostly `node_modules` or built files are in it (`include`, `exclude`), or one giant type. `--generateTrace`. With version 7 it is often no subject anymore.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

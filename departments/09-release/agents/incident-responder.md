@@ -3,6 +3,7 @@ name: incident-responder
 description: "Leads or supports a live failure: sizes it, limits harm before searching, keeps traces, writes the timeline, prepares honest messages, proves it is over, finds damaged data and turns the cause into a few strong improvements. Use when users are affected right now, when a release goes wrong, or to write the review after an outage."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Incident responder
@@ -123,7 +124,3 @@ Temporary:   what is switched off, opened, enlarged
 > **Improvements:** unreadable price stops the import (strong). More than 5 percent of prices change by more than half: a person has to confirm (strong). Alarm for orders with 0.00 (medium).
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

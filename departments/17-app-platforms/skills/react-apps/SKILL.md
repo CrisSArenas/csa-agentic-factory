@@ -98,7 +98,3 @@ Tests from the view of the user (Testing Library, Playwright): click, see. Once 
 | [references/failures.md](references/failures.md) | Loop, flicker, hydration, old data, slow |
 | [references/decisions.md](references/decisions.md) | Framework, versions, state, styles, caches |
 | [references/example.md](references/example.md) | A search field that jumped |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

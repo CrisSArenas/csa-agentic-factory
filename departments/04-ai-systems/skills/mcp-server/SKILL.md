@@ -98,7 +98,3 @@ What it can see and change, in plain words. Version. What changes, announced. Wh
 | [references/access.md](references/access.md) | Login, scopes, foreign systems, attacks |
 | [references/failures.md](references/failures.md) | Not shown, 401, slow, old versions |
 | [references/example.md](references/example.md) | Warehouse system for 40 people |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

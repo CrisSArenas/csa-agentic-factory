@@ -59,7 +59,3 @@ For difficult things, let it think before the answer: with the setting of the pr
 ## Tone
 
 It writes as you write. A prompt full of lists yields lists.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

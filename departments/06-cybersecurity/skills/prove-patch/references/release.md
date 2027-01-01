@@ -45,7 +45,3 @@ Which ones do you still care for? Repair there too, by an own test run: code is 
 ## Learn
 
 Why did nobody notice it? Is there a place at which this **kind** becomes impossible: query always with owner, a library, a check in the pipeline? One of these is worth more than five repaired places.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

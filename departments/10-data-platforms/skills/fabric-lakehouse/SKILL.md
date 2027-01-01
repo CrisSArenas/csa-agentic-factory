@@ -114,7 +114,3 @@ Git and deployment pipelines move definitions, and **never data or permissions**
 | [references/capacity.md](references/capacity.md) | Throttling, sizing, or "what happens when we are over 100%" |
 | [references/failures.md](references/failures.md) | You have a message or a wrong result |
 | [references/example.md](references/example.md) | You want to see a complete case |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

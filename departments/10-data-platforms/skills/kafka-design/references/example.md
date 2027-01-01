@@ -85,7 +85,3 @@ The bad order was corrected with the partner, and sent in again from the dead le
 - The sum of the lag hid the story. The table by partition told it at once.
 - The first action was neither the repair nor the cause. It was to win time.
 - 12 partitions x 850 = 10,200 events a second are now possible. The load is 300. Nobody spoke of 48 again.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

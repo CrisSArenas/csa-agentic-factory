@@ -53,7 +53,3 @@ Column 3 is the work. Write it as a sentence that starts with "could": "could de
 ## What was used?
 
 Logs of the agent, log of the cloud, "last used" at tokens, log of the database by user. Nothing there? Turn it on now, look again in a month.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

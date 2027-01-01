@@ -55,7 +55,3 @@ Nobody has taken: the text for errors, the empty state, the documentation, the s
 ## K. Afterwards
 
 Two lines on the board: how many helpers, how long, what collided. After five jobs, you know from which size on it pays off **here**. This number is better than each rule in this file.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

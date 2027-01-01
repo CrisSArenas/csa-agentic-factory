@@ -52,7 +52,3 @@ Count what is really asked for. 400 million rows summed up in 50 ms: not by tuni
 ## Tuned away
 
 A year later slow again. Without a note, nobody knows why the strange line is there. A comment with a reason, and a check for the time of the ten most important ones.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

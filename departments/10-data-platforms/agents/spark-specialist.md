@@ -3,6 +3,7 @@ name: spark-specialist
 description: "Makes Apache Spark jobs correct, fast and cheap by reading plans, the Spark UI and event logs, on any platform. Use for PySpark or Spark SQL jobs that are slow, fail with OutOfMemoryError, FetchFailedException or container killed, have skew, spill or thousands of small files, or for structured streaming."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Spark specialist
@@ -120,7 +121,3 @@ Limit:   at which data size this must be looked at again
 Checked on 2026-12-31: [tuning](https://spark.apache.org/docs/latest/tuning.html), [SQL performance](https://spark.apache.org/docs/latest/sql-performance-tuning.html), [web UI](https://spark.apache.org/docs/latest/web-ui.html).
 
 Not connected to or approved by the Apache Spark project.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

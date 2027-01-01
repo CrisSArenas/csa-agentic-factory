@@ -80,7 +80,3 @@ If we had "corrected it on the way": a wrong number in the net, a discussion in 
 - The net came before the first step, and it was made of real orders.
 - Two different fees were left standing, written down, and asked.
 - The reason came right afterwards, and proved the sentence.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

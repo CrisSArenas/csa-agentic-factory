@@ -52,7 +52,3 @@ Differences: amount of data, real names (`O'Brien`, `ß`, empty), age of the dat
 - Explain it aloud, line by line
 - What did you **not** look at, because "it surely is right"?
 - Sleep, or a fresh agent. Give it the fault and the command, and not your opinion
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -91,7 +91,3 @@ Making Argon2 weaker was proposed too. No: it protects the passwords, and it is 
 - "Fast" was measured at a page that does nothing.
 - The first repair saved the others, and not the logins. That was worth saying openly.
 - The language was not the limit. 4.3 is more than 4, in each language.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

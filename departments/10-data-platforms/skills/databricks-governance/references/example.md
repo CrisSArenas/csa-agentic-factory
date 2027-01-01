@@ -94,7 +94,3 @@ Done in this order, with a yes for each step: owners, tags, a wait of ten minute
 - The first test was green, and the design was still wrong. The second run showed it.
 - "One different value" was the proof. It took one query, and not a discussion.
 - The two open points are in the report, and not hidden in a ticket.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

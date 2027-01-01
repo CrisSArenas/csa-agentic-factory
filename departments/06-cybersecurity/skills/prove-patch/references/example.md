@@ -79,7 +79,3 @@ Check in the pipeline: no query on tables with `customer_id` without it, excepti
 - "Fixed" after 20 minutes, and 4 of 10 attempts went through.
 - Deleting the unsafe function found all places.
 - Without step 10, nobody would have known of the night in March.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

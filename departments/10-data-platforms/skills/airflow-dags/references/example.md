@@ -89,7 +89,3 @@ Three nights without a failure, and the same number of files and rows as on the 
 - The state named the responsible part. Nobody had to read the code of the failed tasks.
 - Two causes worked together. The sensors filled the slots, and the setting turned the waiting into failures.
 - A bigger limit is not more capacity.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

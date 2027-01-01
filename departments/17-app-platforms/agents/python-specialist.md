@@ -3,6 +3,7 @@ name: python-specialist
 description: "Builds and repairs Python services, jobs and command line tools. Use for FastAPI or Django, blocked event loops, hanging workers, slow endpoints, memory growth, dependency and import problems, uv and packaging, typing, Celery and background jobs, free-threaded Python questions, or upgrades of Python, Django or Pydantic."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Python specialist
@@ -117,7 +118,3 @@ Left:
 > **Note:** the square fits exactly. Then one knows that it is the only cause.
 
 *The case is made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

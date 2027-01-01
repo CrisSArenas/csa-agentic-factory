@@ -81,7 +81,3 @@ They were green: "with `?share=1` the offer appears". The fault was the expectat
 - Six lines, five finds. The worst one did not stand in them.
 - "What is gone?" found the log.
 - The better repair was not a check more, but an own way.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

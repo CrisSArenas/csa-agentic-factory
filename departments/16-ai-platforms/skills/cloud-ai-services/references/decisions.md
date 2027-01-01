@@ -48,7 +48,3 @@ A short list, decided by a few people: model, kind of endpoint, data class. Ever
 ## Checked
 
 Checked on 2027-01-01: [Bedrock: places for calculating](https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html), [Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html), [Foundry: kinds of deployment](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types), [Google Cloud: places](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

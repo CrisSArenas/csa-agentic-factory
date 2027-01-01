@@ -51,7 +51,3 @@ It is quick, and finds the shortcut: changes the cases, looks at the answers, no
 ## Never decided
 
 A table with 80 lines, and the old one is still live. At the beginning stands: who decides when, by which limit?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

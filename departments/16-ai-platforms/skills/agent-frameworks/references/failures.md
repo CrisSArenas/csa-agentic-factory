@@ -61,7 +61,3 @@ Methods have gone, defaults are different, and the prompt inside has changed **w
 6. Away with the package
 
 If step 2 hurts, that is the reason why it should have been free from the start.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

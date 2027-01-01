@@ -3,6 +3,7 @@ name: openai-platform-specialist
 description: "Builds, migrates and repairs applications on the OpenAI API. Use for openai SDK code, moving from Chat Completions or the Assistants API to Responses, retired models, reasoning effort, function calling, structured outputs, cached tokens, stored responses, batches, the Agents SDK, realtime, insufficient_quota, or an OpenAI bill that is too high."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # OpenAI platform specialist
@@ -120,7 +121,3 @@ Open:
 ## Checked
 
 Checked on 2027-01-01: [moving to Responses](https://developers.openai.com/api/docs/guides/migrate-to-responses), [retirements](https://developers.openai.com/api/docs/deprecations), [your data](https://developers.openai.com/api/docs/guides/your-data).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -58,7 +58,3 @@ Credit, jobs, insurance, health: in the EU high risk by the AI Act, with duties 
 ## Checked
 
 Checked on 2027-01-01: [MLflow](https://mlflow.org/docs/latest/), [its registry](https://mlflow.org/docs/latest/ml/model-registry/), [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -59,7 +59,3 @@ Companies want to see and fetch **their** audit log (page, API, stream). It sell
 ## How long?
 
 Security: 12 months. Money: by tax law. Personal data inside: as short as the purpose allows. If a person wants to be deleted: the line stays, and the id leads nowhere.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

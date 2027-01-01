@@ -71,7 +71,3 @@ Number 2 is at place 61. 410 calls x 3 ms = 1.2 seconds a day.
 - 99.97% of the work was for rows that nobody saw: 50 of 184,000.
 - The wrong estimate had a reason from 2021.
 - The number itself was strange. 204 days of open orders is no matter of SQL.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

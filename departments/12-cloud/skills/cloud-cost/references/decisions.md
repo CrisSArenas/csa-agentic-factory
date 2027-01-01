@@ -64,7 +64,3 @@ Three columns: normal month, busiest month, ten times as much. For each: what ri
 ## Checked
 
 Checked on 2027-01-01: [Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html), [budgets in AWS](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html), [budgets in Google Cloud](https://cloud.google.com/billing/docs/how-to/budgets), [FOCUS](https://focus.finops.org/focus-specification/), [FinOps framework](https://www.finops.org/framework/), [price of NAT](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html). Shares are rules of thumb.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

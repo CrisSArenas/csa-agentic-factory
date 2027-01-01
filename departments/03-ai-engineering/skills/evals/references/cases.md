@@ -61,7 +61,3 @@ If work pile 95% and hidden pile 81%: learned by heart.
 - Right answers get old: price lists, rules. `valid_until`
 - A case that always passes, in each version, for a year: into the small quick pile, or away
 - Version of the cases is written at each result. Different cases: numbers cannot be compared
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

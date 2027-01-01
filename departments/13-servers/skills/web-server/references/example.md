@@ -96,7 +96,3 @@ With 0.81% before, we would have expected 184,000 x 0.0081 = 1,490. Zero is no l
 - The average was harmless, and the checkout was not.
 - The time 0.001 s told more than the error text.
 - GET was ill too, and nginx hid it politely.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

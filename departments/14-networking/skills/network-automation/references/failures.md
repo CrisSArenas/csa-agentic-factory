@@ -61,7 +61,3 @@ Some devices have the new state, and others the old one.
 ## I. Nobody uses it
 
 The most common failure of all. Signs: one person, 4,000 lines, no one else dares. Begin again with the smallest thing that takes work away from a **colleague**. Ask him which one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

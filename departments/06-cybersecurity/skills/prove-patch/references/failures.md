@@ -37,7 +37,3 @@ It lies in the public collection, and the version is not out. Keep it in the clo
 ## Who confirms?
 
 Not the builder. Small team: the other one. Alone: a fresh agent with only the sentence of the cause and the repaired code: "Get around it."
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

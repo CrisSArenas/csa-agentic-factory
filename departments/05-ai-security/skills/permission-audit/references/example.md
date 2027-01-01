@@ -78,7 +78,3 @@ Ana's token, by the way, was older than the company's present name.
 - One line of 74 was "everything".
 - "Nothing ever happened" was true, and told nothing about the next night.
 - The fifth trial found what no list had shown.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

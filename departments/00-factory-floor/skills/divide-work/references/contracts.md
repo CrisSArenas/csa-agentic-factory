@@ -69,7 +69,3 @@ Ten minutes: take a filled example, and go through it from both sides. "I get th
 | Another company | Written, with versions, and a time until old versions end |
 
 The further away the other side is, the more must be written, because asking costs more.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

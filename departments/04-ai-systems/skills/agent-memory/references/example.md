@@ -78,7 +78,3 @@ Customers can see theirs in their account. 37 looked, 4 deleted something.
 - "Remember everything" cost a customer within a month.
 - 21 of 64 things belonged into a system that existed.
 - One question ("always?") was worth more than any search.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

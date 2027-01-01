@@ -43,7 +43,3 @@ It takes two to three times as long as planned, and the old one goes on living a
 ## K. Design by committee
 
 14 boxes, one for each person in the room. Somebody must own it. Others say what hurts them. One decides.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

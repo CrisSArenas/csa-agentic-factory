@@ -87,7 +87,3 @@ The last line matters. We opened one message, not ICMP for everybody.
 - "Small works, large hangs" pointed to the cause before the first command.
 - The chain test was green. That was useful too, because it removed four suspects in a few seconds.
 - The quick repair at the server would have hidden the problem until the next office.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

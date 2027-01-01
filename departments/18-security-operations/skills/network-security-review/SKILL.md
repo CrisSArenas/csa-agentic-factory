@@ -99,7 +99,3 @@ From zone A, try to reach zone B: a table with expected and real. Both direction
 | [references/segmentation.md](references/segmentation.md) | The first four zones, and how to get there |
 | [references/failures.md](references/failures.md) | What breaks, and what only looks safe |
 | [references/example.md](references/example.md) | One laptop in accounting |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

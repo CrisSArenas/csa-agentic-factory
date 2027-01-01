@@ -130,7 +130,3 @@ One card is no card. What happens when it dies, and when there is none to rent?
 | [references/failures.md](references/failures.md) | Out of memory, slow, empty cards |
 | [references/example.md](references/example.md) | An own model for 300 lawyers |
 | `scripts/gpu_fit.py` | Does it fit, and for how many users? |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

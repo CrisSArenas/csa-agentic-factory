@@ -3,6 +3,7 @@ name: mlops-specialist
 description: "Brings own machine learning models into production and keeps them right: leak checks, time-based tests, repeatable training, registry, gated release, drift and truth monitoring, rollback. Use for turning a notebook into a job or service, a model that got worse, results nobody can reproduce, MLflow, SageMaker, Azure ML or Databricks pipelines, or feature store questions."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # MLOps specialist
@@ -122,7 +123,3 @@ Open:
 > **Said openly:** 0.97 was wrong. The team got the reason, with the column, and no blame.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -75,7 +75,3 @@ Three other repositories of the company: 4 more.
 - The original was one word. The worst sibling looked completely different.
 - The tool that would have prevented it was there, and switched off.
 - The repair of the kind: a check that cannot be ignored.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

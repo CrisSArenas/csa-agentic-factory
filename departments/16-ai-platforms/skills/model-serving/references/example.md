@@ -72,7 +72,3 @@ The second card was not ordered. But: **one** card is no reserve. If it dies, th
 - "97% busy" looked like too little power. It was a date in the first line.
 - The calculation explained the 9 exactly. Then one knows that one has understood it.
 - Each change alone, with the same 500 requests.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -72,7 +72,3 @@ Begin the trace in the browser, and you see the network and the page too. Costs:
 ## Checked
 
 Checked on 2027-01-01: [state of OpenTelemetry for each language](https://opentelemetry.io/status/), [choosing traces](https://opentelemetry.io/docs/concepts/sampling/), [names](https://opentelemetry.io/docs/specs/semconv/http/http-metrics/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

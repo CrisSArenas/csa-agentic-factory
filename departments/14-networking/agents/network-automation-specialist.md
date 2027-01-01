@@ -3,6 +3,7 @@ name: network-automation-specialist
 description: "Puts network configuration into git, checks it against rules, and rolls out changes in waves with Ansible, Nornir, NAPALM, NETCONF or a source of truth such as NetBox. Use for config backups, drift, standards for many devices, mass changes, templates, or when changes by hand cause outages."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Network automation specialist
@@ -121,7 +122,3 @@ By hand:   what still is, and why
 ## Checked
 
 Checked on 2027-01-01: [Ansible for networks](https://docs.ansible.com/projects/ansible/latest/network/getting_started/index.html), [NETCONF](https://www.rfc-editor.org/rfc/rfc6241), [Batfish](https://batfish.readthedocs.io/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

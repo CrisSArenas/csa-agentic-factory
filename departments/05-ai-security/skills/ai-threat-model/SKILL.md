@@ -106,7 +106,3 @@ With each new tool, source, or right. Not once a year.
 | [references/protections.md](references/protections.md) | What helps against what, and how much |
 | [references/failures.md](references/failures.md) | The model was useless, or something was overlooked |
 | [references/example.md](references/example.md) | An assistant for the mailbox |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

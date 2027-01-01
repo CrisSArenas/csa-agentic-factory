@@ -3,6 +3,7 @@ name: snowflake-specialist
 description: "Designs, builds, secures and repairs Snowflake: databases, warehouses, pipelines, roles, sharing and cost. Use for any task that names Snowflake, Snowpipe, dynamic tables, streams, tasks, Snowpark, Cortex, credits, virtual warehouses or masking policies."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Snowflake specialist
@@ -118,7 +119,3 @@ Undo:     exact SQL
 Checked on 2026-12-31: [access control](https://docs.snowflake.com/en/user-guide/security-access-control-overview), [dynamic tables](https://docs.snowflake.com/en/user-guide/dynamic-tables-about), [COPY INTO](https://docs.snowflake.com/en/sql-reference/sql/copy-into-table), [warehouses](https://docs.snowflake.com/en/user-guide/warehouses-considerations), [managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp).
 
 Not connected to or approved by Snowflake.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

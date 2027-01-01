@@ -89,7 +89,3 @@ Work: 4 days.
 - The wish was "smaller model". It would have cost quality and saved less.
 - Largest single step: one line at the wrong place.
 - Fewer, smaller results made it cheaper, faster, and not worse.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

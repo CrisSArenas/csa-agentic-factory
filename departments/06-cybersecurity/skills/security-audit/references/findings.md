@@ -86,7 +86,3 @@ Severity is not the order. First come:
 - Is this one bug, or three names for the same one?
 
 Checked on 2026-12-31: [CVSS 4.0](https://www.first.org/cvss/v4-0/user-guide), [Semgrep](https://docs.semgrep.dev/faq/overview), [CodeQL terms](https://github.com/github/codeql-cli-binaries/blob/main/LICENSE.md), [OSV-Scanner](https://google.github.io/osv-scanner/usage/), [CWE Top 25 of 2026](https://cwe.mitre.org/top25/archive/2026/2026_cwe_top25.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

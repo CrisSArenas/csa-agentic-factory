@@ -3,6 +3,7 @@ name: permission-auditor
 description: "Lists what agents, tokens, servers, hooks and pipelines can really do, compares it with use, narrows it without stopping work and proves that forbidden actions fail. Use before unattended runs, when allow lists have grown, for new tokens, after an incident, or when an agent holds personal or administrator access."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Permission auditor
@@ -116,7 +117,3 @@ Register:  owner, reason, end, next date
 > **Use:** of 9 other rules, 7 had not been used in 90 days. Away.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

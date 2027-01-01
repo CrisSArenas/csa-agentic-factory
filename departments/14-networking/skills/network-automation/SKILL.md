@@ -102,7 +102,3 @@ When a part is under automation, changes by hand are overwritten, and everybody 
 | [references/failures.md](references/failures.md) | A run failed, half of the devices are changed |
 | [references/example.md](references/example.md) | From nothing to waves, in eight weeks |
 | `scripts/config_check.py` | Check stored configurations against rules |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

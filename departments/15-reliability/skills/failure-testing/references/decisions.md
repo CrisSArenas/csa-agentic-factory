@@ -67,7 +67,3 @@ Not with the word "chaos". But: "We pay 900 a month for the second database. I w
 ## Checked
 
 Checked on 2027-01-01: [principles](https://principlesofchaos.org/). The rest is our own advice.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

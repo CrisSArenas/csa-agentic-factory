@@ -69,7 +69,3 @@ Mail as in [compare](compare.md). Answer of a shop leader: "Finally. I had plann
 - Points job by `updated_at`: 412,880 sales twice. Found by asking who listens.
 - The expectation was written before. So 1,904 was a confirmation, and not a riddle.
 - The technically right day was **not** changed, because it was signed.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

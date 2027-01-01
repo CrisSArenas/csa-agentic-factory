@@ -3,6 +3,7 @@ name: compliance-specialist
 description: "Maps security requirements to one short list of real measures with owners and evidence, and prepares audits and customer answers honestly. Use for ISO 27001, SOC 2, NIS2, DORA, PCI DSS, GDPR security, Cyber Resilience Act, CIS Controls, gap analysis, audit samples, policies, supplier checks, risk lists, or security questionnaires."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Compliance specialist
@@ -118,7 +119,3 @@ Open to the lawyer: ...
 > **Library:** corrected. And 11 other answers without evidence: looked at, 3 corrected.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

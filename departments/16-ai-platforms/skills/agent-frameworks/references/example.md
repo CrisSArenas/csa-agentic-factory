@@ -81,7 +81,3 @@ Half a year later: returns with pictures, a carrier that answers after three day
 - The roles came from a video, and not from the task.
 - The traces showed that the work was good, and the talking was not.
 - The framework came later, for a reason that had not existed at the beginning.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

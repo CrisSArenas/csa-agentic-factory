@@ -58,7 +58,3 @@ Everything that differs between test and production comes from outside. Each run
 ## ETL or ELT?
 
 Load first, change afterwards in the warehouse: today the normal case. Changing **before** only for: personal data that may not get in, or volume that one does not want to pay for.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

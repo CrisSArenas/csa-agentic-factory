@@ -79,7 +79,3 @@ The practise showed: the backup server was a member of the domain. After an atta
 - "It needs domain admin" was wrong in 18 of 19 cases.
 - Everything was first watched, and then forbidden.
 - The most important find came from the practise, and not from a list.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

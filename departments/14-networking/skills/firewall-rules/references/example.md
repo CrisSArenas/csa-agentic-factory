@@ -87,7 +87,3 @@ And for the future: the rules are in git. The build refuses a rule without an ow
 - 74 rules did nothing, and everybody had believed in them.
 - "No hits" does not mean "not needed". Two of 96 would have been dangerous to lose.
 - Deny with log, and then wait for the end of the month.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

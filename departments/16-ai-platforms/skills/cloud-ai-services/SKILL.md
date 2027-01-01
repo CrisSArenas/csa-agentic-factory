@@ -122,7 +122,3 @@ Each cloud has its own dates, and they are different from those of the maker. Al
 | [references/providers.md](references/providers.md) | Bedrock, Foundry, Google Cloud side by side |
 | [references/failures.md](references/failures.md) | 429, refused, region, filters |
 | [references/example.md](references/example.md) | An insurance company and the word "EU" |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

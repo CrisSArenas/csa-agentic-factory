@@ -106,7 +106,3 @@ Log Analytics costs for what comes in, and for some tables also for reading. Alw
 ## Checked
 
 Checked on 2027-01-01: [ports for outgoing connections](https://learn.microsoft.com/en-us/azure/app-service/troubleshoot-intermittent-outbound-connection-errors), [way out of a network](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access), [locks](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources), [second factor for changes](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

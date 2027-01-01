@@ -65,7 +65,3 @@ The page with the 34 points was deleted. Four of them became questions for the r
 - The lines came from real failures. So nobody had to be convinced.
 - Today's value as the limit made it possible to begin at once.
 - The most useful hour was the one in which everything was broken on purpose.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -14,14 +14,14 @@ CSA Agentic Factory is written and maintained by one person: **Cristian Arenas**
 You may copy and change it under the [Apache License 2.0](LICENSE). When you share your version:
 
 1. Keep the [LICENSE](LICENSE) and the [NOTICE](NOTICE) file.
-2. Keep the copyright and credit lines in the files.
+2. Keep the copyright notices in the files.
 3. Say in each changed file that you changed it.
 4. Do not present it as made or approved by Cristian Arenas.
 
-A good credit line:
+A common way to mention it:
 
 > Based on [CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas.
 
 ---
 
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
+© 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)

@@ -96,7 +96,3 @@ Each time it did not help: a line changed, and not ten added. Date at things tha
 | [references/testing.md](references/testing.md) | With and without, pressure, numbers |
 | [references/failures.md](references/failures.md) | Is not opened, not followed, gets old |
 | [references/example.md](references/example.md) | Release notes of a team |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -50,7 +50,3 @@ Written by hand, and then the code changed. Make it from the code, or the code f
 ## K. Agents as users
 
 More and more callers are AI agents. They read the description literally, and try. So: clear descriptions **when** to use it, errors that say what to do, no dangerous call without a second step, limits for each key.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

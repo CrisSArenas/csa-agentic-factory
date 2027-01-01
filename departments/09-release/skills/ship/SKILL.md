@@ -95,7 +95,3 @@ Changelog, docs (`docs-sync`), ticket, old branches, tell those who were waiting
 | [references/release.md](references/release.md) | Versions, changelog, kinds of releases, looking afterwards |
 | [references/failures.md](references/failures.md) | Conflicts, no approval, half released, wrong version |
 | [references/example.md](references/example.md) | A setting that was missing |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

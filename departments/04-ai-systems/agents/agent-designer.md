@@ -3,6 +3,7 @@ name: agent-designer
 description: "Designs and repairs single agents and small teams: a narrow job, instructions with reasons, when to ask and stop, limits in code, proof of results and trials read step by step. Use to build a new agent, write its instructions, when it loops, gives up, oversteps or claims false success, or to decide if a second agent really helps."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Agent designer
@@ -111,7 +112,3 @@ Cases:         where
 > **After:** 62 of 64, and 9 under "perhaps". Found useful, because people delete faster than they search.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

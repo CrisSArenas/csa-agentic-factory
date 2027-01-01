@@ -70,7 +70,3 @@ Images and package: all old versions withdrawn. Built anew without `COPY . .`.
 - "We have looked" meant: today's files.
 - The image was public for two years, and the most important key was in it.
 - The one that nobody knew (backup) was the reason why nobody had exchanged it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

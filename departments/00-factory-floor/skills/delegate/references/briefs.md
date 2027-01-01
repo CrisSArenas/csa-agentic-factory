@@ -70,7 +70,3 @@ Return:    changed files, output of the test, three example lines with invented 
 1. What would a lazy helper do with this, and would I accept it?
 2. Which sentence could be understood in two ways?
 3. How do **I** see in two minutes whether it is right?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

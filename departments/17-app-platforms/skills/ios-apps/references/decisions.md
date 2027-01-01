@@ -45,7 +45,3 @@ Ask after the first use, with the use in words. Token changes: send it at each s
 ## Checked
 
 Checked on 2027-01-01: [dates of Apple](https://developer.apple.com/news/upcoming-requirements/), [rules for review](https://developer.apple.com/app-store/review/guidelines/), [privacy manifest](https://developer.apple.com/documentation/bundleresources/privacy-manifest-files), [moving to Swift 6](https://www.swift.org/migration/documentation/migrationguide/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

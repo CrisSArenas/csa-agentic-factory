@@ -3,6 +3,7 @@ name: mysql-specialist
 description: "Designs, tunes, operates and repairs MySQL and MariaDB, including InnoDB, replication, table changes without downtime and upgrades. Use for anything that names MySQL, MariaDB, Aurora MySQL or InnoDB, such as slow queries, deadlocks, Lock wait timeout, replication errors or ALTER TABLE."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # MySQL specialist
@@ -115,7 +116,3 @@ Proof:    before and after
 Checked on 2026-12-31: [MySQL 8.4 manual](https://dev.mysql.com/doc/refman/8.4/en/), [online table changes](https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html), [releases and LTS](https://dev.mysql.com/doc/refman/9.7/en/mysql-releases.html).
 
 Not connected to or approved by Oracle or MariaDB.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

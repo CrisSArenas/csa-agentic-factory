@@ -70,7 +70,3 @@ Three alarms, independent of each other: the tool that renews reports an error, 
 ## Checked
 
 Checked on 2027-01-01: [lifetimes, CA/Browser Forum](https://github.com/cabforum/servercert/blob/main/docs/BR.md), [limits of Let's Encrypt](https://letsencrypt.org/docs/rate-limits/), [its profiles](https://letsencrypt.org/docs/profiles/), [renewal information (ARI)](https://www.rfc-editor.org/rfc/rfc9773), [use of TLS](https://www.rfc-editor.org/rfc/rfc9325), [CAA](https://www.rfc-editor.org/rfc/rfc8659).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

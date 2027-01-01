@@ -47,7 +47,3 @@ Read the number of the rule. Mostly it is one of: 2.1 (crash, missing test accou
 4. Serious fault: switch off from the server, **then** repair, ask for a quick review
 
 Each app version lives for years. Count which ones are still used, before the server drops something.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

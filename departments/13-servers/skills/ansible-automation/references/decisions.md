@@ -69,7 +69,3 @@ An own user for Ansible, with a key or better a short certificate, reachable onl
 ## Checked
 
 Checked on 2027-01-01: [waves and limits](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_strategies.html), [check and diff](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html), [Vault](https://docs.ansible.com/ansible/latest/vault_guide/vault.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

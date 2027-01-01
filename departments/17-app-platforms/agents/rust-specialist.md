@@ -3,6 +3,7 @@ name: rust-specialist
 description: "Builds and repairs Rust services, libraries and tools. Use for borrow checker and lifetime errors, Send and async problems with Tokio, blocked runtimes, panics and unwrap, error design, unsafe and FFI, build time and binary size, crates and features, performance work, or deciding if a part should be written in Rust."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Rust specialist
@@ -121,7 +122,3 @@ Left:     unwraps, same pattern
 > **Left:** 50 requests for the same missing value ask the database 50 times. `moka` with `try_get_with` solves it: a new crate, question to the owner.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -96,7 +96,3 @@ SELECT * FROM sales_prod.bronze.order_lines_raw WHERE order_day = '2026-03-08';
 - "Exactly twice" pointed to a repeat. A factor of 1.3 would point somewhere else.
 - The retry was not the mistake. The append was.
 - A green run was accepted by everyone for weeks, because nobody had asked what green means.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

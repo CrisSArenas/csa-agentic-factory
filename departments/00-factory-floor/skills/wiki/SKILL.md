@@ -104,7 +104,3 @@ Somebody new gets the ten questions and the wiki. What do they find within ten m
 | [references/care.md](references/care.md) | Order, size, cleaning up |
 | [references/failures.md](references/failures.md) | Nobody uses it, wrong facts |
 | [references/example.md](references/example.md) | A club, 41 documents, 9 pages |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

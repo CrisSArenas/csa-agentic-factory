@@ -49,7 +49,3 @@ Order: save the old settings, set the timer, change, test **with a new connectio
 - The way goes through a provider or partner: send them the time in UTC, both addresses, the port, and the captures of both ends
 - You would have to weaken a protection to go on
 - You see signs of an attack: unknown connections, changed DNS records, or a certificate nobody ordered. Change nothing, save the facts, and call the person for security
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

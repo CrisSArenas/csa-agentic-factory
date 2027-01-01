@@ -49,7 +49,3 @@ Stop at once, that is why there is a stop button. Note the value at which it bro
 ## Everybody wants to rewrite it
 
 "In another language it would be ten times faster." Ask for the table of parts. If 80 percent is waiting for the database, a new language saves at most the other 20 percent.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

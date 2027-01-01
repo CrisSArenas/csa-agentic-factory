@@ -105,7 +105,3 @@ TestFlight -> staged release over 7 days -> look at crashes each day -> stop if 
 | [references/release.md](references/release.md) | Signing, TestFlight, review, privacy, dates |
 | [references/decisions.md](references/decisions.md) | SwiftUI or UIKit, structure, storage, lowest version |
 | [references/example.md](references/example.md) | The app that forgot orders |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

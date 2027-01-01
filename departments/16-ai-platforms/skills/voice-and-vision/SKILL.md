@@ -103,7 +103,3 @@ Share finished alone, by field how often people correct, time until the first so
 | [references/vision.md](references/vision.md) | Papers, tables, counting, size, faults |
 | [references/failures.md](references/failures.md) | You have a sign, and look for the cause |
 | [references/example.md](references/example.md) | A telephone robot for a dentist |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

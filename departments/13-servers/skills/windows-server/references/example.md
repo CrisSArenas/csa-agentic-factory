@@ -76,7 +76,3 @@ The last two, together. The setting was called "incremental", and was off by def
 - Comparing Monday with Tuesday was more valuable than any absolute number.
 - The beginning of the complaints had a date. It led to the program.
 - The offer for 40,000 had been written without one measurement.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

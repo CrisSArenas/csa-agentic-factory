@@ -91,7 +91,3 @@ journalctl -u NAME -b --no-pager | tail -50
 ## H. The clock
 
 Wrong by minutes: logins (Kerberos, one-time codes) and certificates fail, and logs do not fit together. `chronyc tracking`. Virtual machines after a pause are typical.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

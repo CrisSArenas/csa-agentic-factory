@@ -93,7 +93,3 @@ The alarms about disks did not disappear. "Full in less than 3 days" writes a ti
 - The worst fault was invisible, because "200" was believed.
 - The budget was empty on the first day. This made the plan for the next two weeks.
 - Fewer alarms found **more** faults.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

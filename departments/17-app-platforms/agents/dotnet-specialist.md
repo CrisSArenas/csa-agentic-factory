@@ -3,6 +3,7 @@ name: dotnet-specialist
 description: "Builds and repairs .NET and C# services with ASP.NET Core and EF Core. Use for hangs with low CPU, thread pool starvation, .Result deadlocks, DbContext lifetime errors, slow EF queries, HttpClient and port exhaustion, memory growth, background services, or moving from .NET Framework or an unsupported .NET version."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # .NET specialist
@@ -121,7 +122,3 @@ Left:     same pattern, licenses, end dates
 ## Checked
 
 Checked on 2027-01-01: [support of .NET](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

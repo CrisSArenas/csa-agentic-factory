@@ -70,7 +70,3 @@ Region of the project for App Engine and Firestore. Keys in Spanner and Bigtable
 ## J. Too many projects, or too few
 
 Everything in one: limits are shared, rights are wide. One for each tiny service: nobody has an overview. Application x stage is the right middle.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

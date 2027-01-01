@@ -63,7 +63,3 @@ Give a fresh agent only the docs and a task: "Set it up and create the first ord
 ## Writing down the result
 
 At the top of the page or in a list: "Tried on 2027-01-12 with version 5.2, Ubuntu 24.04, 6 minutes." This tells readers how much they can trust it, and tells you what is due again.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

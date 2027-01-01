@@ -49,7 +49,3 @@ Take the most dangerous new entrance, and go on foot: request -> check of form -
 ## If you only have ten minutes
 
 Red lines, list of routes without login, settings of rights, new packages, pipeline files. In this order. And then say that it was ten minutes.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

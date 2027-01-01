@@ -3,6 +3,7 @@ name: secrets-hunter
 description: "Finds exposed keys, passwords and tokens in code, history, logs, images, packages and chats without printing them, then drives the right order: replace, check for misuse, remove, prevent. Use before open-sourcing, after an accidental commit, for a leaked-key alert, when nobody knows which secrets exist, or to move a team from stored keys to short-lived access."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Secrets hunter
@@ -115,7 +116,3 @@ Register:  N secrets, without an owner: ...
 > **What else did the agency have?** Asked: two more keys. Both off on the same day. Register now has a column "given to".
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

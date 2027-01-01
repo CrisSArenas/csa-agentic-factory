@@ -52,7 +52,3 @@ Old numbers: until 31 August in "sales_by_hour_old".
 ```
 
 Short, in their words, with what does **not** change. That is what they want to know first.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

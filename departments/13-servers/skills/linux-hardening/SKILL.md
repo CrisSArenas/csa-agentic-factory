@@ -120,7 +120,3 @@ Take CIS level 1 or the one of your distribution, with OpenSCAP or Lynis. Do not
 | [references/decisions.md](references/decisions.md) | What brings how much, SSH ways, baselines, containers |
 | [references/failures.md](references/failures.md) | Locked out, service is broken, signs of a break-in |
 | [references/example.md](references/example.md) | One server, before and after, with an attack as a test |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

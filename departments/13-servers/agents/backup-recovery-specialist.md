@@ -3,6 +3,7 @@ name: backup-recovery-specialist
 description: "Plans backups and recovery for servers, files, clusters and cloud services, and proves them with timed restores. Use for backup strategy, RPO and RTO, immutable or offline copies, ransomware protection, failed backup jobs, lost files, disaster recovery plans and tests, or when nobody knows if the backups can be restored."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Backup and recovery specialist
@@ -118,7 +119,3 @@ Next:    task, owner, date
 > **Prevent:** people may no longer delete the top folder, and shadow copies run every two hours.
 
 *The case is made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

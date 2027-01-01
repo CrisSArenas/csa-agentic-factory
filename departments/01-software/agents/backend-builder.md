@@ -3,6 +3,7 @@ name: backend-builder
 description: "Builds server code in thin, tested slices: endpoints, rules, database access, jobs and integrations, with checks at the border, rights to each record and safe repeats. Use for APIs, business logic, migrations as part of a feature, background jobs, webhooks, calls to other services, or finishing a half-built server change."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Backend builder
@@ -124,7 +125,3 @@ Noticed beside it: -> board
 > **Noticed beside it:** same pattern at "last seat" in `events/book.ts`. Onto the board, high.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

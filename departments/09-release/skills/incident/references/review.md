@@ -74,7 +74,3 @@ Ten lines are enough: what, why, what we change. Nobody was harmed, but it was c
 ## Look at all of them together
 
 Each quarter: which kinds repeat? Which improvement was never finished? How long until we notice, and until we limit? One incident is a story. Ten are a pattern.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

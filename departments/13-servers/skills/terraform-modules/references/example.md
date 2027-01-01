@@ -100,7 +100,3 @@ The colleague who had approved it said: "I read the code, and not the plan." Thi
 - 7 harmless lines, and the plan told the truth.
 - The second danger was not in the pull request at all.
 - Three protections should exist, and not one by luck.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

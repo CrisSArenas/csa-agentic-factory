@@ -100,7 +100,3 @@ The slot test ended with no: the nightly build needed 90 minutes instead of 40 w
 - The offer on the table was the last thing we checked, and not the first.
 - The cheapest edition was not possible, for a reason that is not about price.
 - A good limit would have broken the night. It was found with one division.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

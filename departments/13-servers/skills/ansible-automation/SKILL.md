@@ -126,7 +126,3 @@ Each night with `--check --diff`. A difference is an alert: somebody did somethi
 | [references/failures.md](references/failures.md) | Not reachable, always changed, wrong value, slow |
 | [references/decisions.md](references/decisions.md) | Ansible or something else, push or pull, structure, Vault |
 | [references/example.md](references/example.md) | 180 servers, and a wave that stopped in time |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

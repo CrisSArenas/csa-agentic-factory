@@ -131,7 +131,3 @@ Each call: model, tokens in, from the cache, out, duration, `stop_reason`, reque
 | [references/decisions.md](references/decisions.md) | Models, effort, doors, cache, long conversations |
 | [references/failures.md](references/failures.md) | 400, 429, 529, cache, cut off, refusals, tools |
 | [references/example.md](references/example.md) | Sorting mails: from 2,900 to 171 a month |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -102,7 +102,3 @@ We expected 6,550. The same number of rows was loaded, and 3% more queries were 
 - "Make the clusters smaller" would have saved a little, and hidden both mistakes.
 - The unpopular line was not the cause. It showed where the cause was.
 - The line was explained to the last dollar before anything was changed. A rest that nobody can explain is the next surprise.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

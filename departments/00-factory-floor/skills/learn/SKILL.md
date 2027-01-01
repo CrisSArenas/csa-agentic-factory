@@ -92,7 +92,3 @@ What went surprisingly well? Why? Can we make it a habit, or a template?
 | [references/rules.md](references/rules.md) | Writing, testing and throwing away rules for agents |
 | [references/failures.md](references/failures.md) | It comes back, although we have "learned" |
 | [references/example.md](references/example.md) | Three times the same mail to the wrong people |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

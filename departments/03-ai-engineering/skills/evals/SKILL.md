@@ -96,7 +96,3 @@ Each real fault from production becomes a case. Keep a part hidden, which nobody
 | [references/failures.md](references/failures.md) | The eval says good, and the users say bad |
 | [references/example.md](references/example.md) | Two prompts for support mails |
 | [scripts/compare_runs.py](scripts/compare_runs.py) | Compares two runs case by case |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

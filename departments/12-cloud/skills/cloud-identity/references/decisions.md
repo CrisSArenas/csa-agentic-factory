@@ -71,7 +71,3 @@ A list with 4,000 lines that a boss confirms with one click is worth nothing. Be
 ## Checked
 
 Checked on 2027-01-01: [good habits for AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html), [how AWS decides](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html), [finding a refusal](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html), [Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html), [managed identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview), [PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure), [good habits for Azure roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices), [keys of service accounts](https://cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys), [federation in Google Cloud](https://cloud.google.com/iam/docs/workload-identity-federation), [deny policies](https://cloud.google.com/iam/docs/deny-overview), [OIDC in GitHub Actions](https://docs.github.com/en/actions/concepts/security/openid-connect).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

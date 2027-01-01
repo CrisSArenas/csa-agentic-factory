@@ -58,7 +58,3 @@ Then as a number in use: share of input that came from the cache. In an agent wi
 ## Not the same: storing answers
 
 Same question -> stored answer, without a model. Only if the same right, same data, same language, same state. Key contains all of it. An answer with data of Ana must never go to Ben.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

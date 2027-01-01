@@ -51,7 +51,3 @@ The most difficult one. If the source does not say it: take the list of all keys
 3. What does empty mean?
 4. May these data leave there at all? Personal?
 5. Who picks up the telephone at 6:00?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -100,7 +100,3 @@ aws service-quotas list-service-quotas --service-code lambda --query 'Quotas[].[
 ## Checked
 
 Checked on 2027-01-01: [limits of Lambda](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html), [visibility in SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html), [AWS Health](https://docs.aws.amazon.com/health/latest/ug/what-is-aws-health.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

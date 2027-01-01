@@ -60,7 +60,3 @@ zizmor in the pipeline. In the first half year 6 new finds in proposals, all fro
 - Private -> public changes who is "a stranger". The same file becomes a hole.
 - The hole at the agent was an ordinary one: text in a command.
 - Nine dead workflows were the easiest part of the repair.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

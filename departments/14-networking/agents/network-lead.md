@@ -3,6 +3,7 @@ name: network-lead
 description: "Leads network work: finds which layer a problem belongs to, splits changes between the network specialists, and decides the order, the time window and the way back. Use when a network topic has several parts, when teams blame each other, when a site moves, or when it is not clear which network specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Network lead
@@ -109,7 +110,3 @@ Learned:  one thing for the next time
 > **Time:** 12 minutes. The change of the firewall that was planned for tonight was cancelled.
 
 *The numbers in this example are made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

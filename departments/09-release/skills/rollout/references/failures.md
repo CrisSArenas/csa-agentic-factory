@@ -50,7 +50,3 @@ Happens. Go back as at each other step, then `incident`. Afterwards ask: which n
 ## The test persons get it all the time
 
 If always the same people get everything first, they get used to mistakes, or leave. Mix the name of the switch into the choice, see [forms](forms.md).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -60,7 +60,3 @@ Server components that are async: with Playwright.
 ## Checked
 
 Checked on 2027-01-01: [React versions](https://react.dev/versions), [React news](https://react.dev/blog), [compiler](https://react.dev/learn/react-compiler/introduction), [server components](https://react.dev/reference/rsc/server-components), [the hole of December 2025](https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components), [caching in Next.js](https://nextjs.org/docs/app/getting-started/caching), [data safety in Next.js](https://nextjs.org/docs/app/guides/data-security), [upgrades of Next.js](https://nextjs.org/docs/app/guides/upgrading).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

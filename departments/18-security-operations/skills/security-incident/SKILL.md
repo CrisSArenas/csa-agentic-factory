@@ -106,7 +106,3 @@ Within two weeks. How in, why not seen, what made it large, what made it long? A
 | [references/clocks.md](references/clocks.md) | Whom to tell, until when |
 | [references/failures.md](references/failures.md) | What goes wrong in a case, and why he comes back |
 | [references/example.md](references/example.md) | One mailbox, and what hung on it |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

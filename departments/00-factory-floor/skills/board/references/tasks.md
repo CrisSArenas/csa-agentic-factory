@@ -83,7 +83,3 @@ For the next days: 5 to 20. Everything else belongs to where you collect ideas, 
 | "Deploy" | "Version 1.8 runs for everybody" |
 
 One can say yes or no to each on the right side. On the left side, nobody ever knows if it is ready.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

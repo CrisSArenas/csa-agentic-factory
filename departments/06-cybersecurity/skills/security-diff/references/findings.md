@@ -57,7 +57,3 @@ Pass after: F1 repaired, and the built file comes out of the pipeline.
 Strangers can read the proposal? Then a serious find does **not** go into the comments, but to the responsible person in private, and the proposal is held with a neutral sentence: "Needs a talk before we merge." Afterwards the repair, then the explanation.
 
 In a closed team: directly at the line, so that it is repaired where it is discussed.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

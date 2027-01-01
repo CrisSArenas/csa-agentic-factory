@@ -53,7 +53,3 @@ Then this is enough: logs as JSON into a file with an end date, one address `/he
 ## Nobody looks at the page
 
 Perhaps it answers no question. Ask the people on duty which three things they look at first. Build this page, and delete the others.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -60,7 +60,3 @@ Better: "So far we see no sign that ... We have looked at ... We have not yet lo
 ## H. Nothing was learned
 
 Report written, filed away. Three months later the same. At most seven tasks, each with a name, date, and somebody who asks. First the door, then the alarm, then the time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

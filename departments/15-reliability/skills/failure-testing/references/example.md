@@ -85,7 +85,3 @@ Since then each first Tuesday of the month. After half a year, one was red: a ne
 - Four of six were wrong, and were sure.
 - The sentence had numbers. Without them, somebody would have said: "It came back. Good."
 - The first find was the most expensive nine minutes that never happened.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

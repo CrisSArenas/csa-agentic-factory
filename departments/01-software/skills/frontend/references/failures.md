@@ -50,7 +50,3 @@ The page could be about anything. What is special about this product, in one pic
 ## Argued about taste
 
 "I don't like the blue." Lead it back: which one thing shall the person do here, and who has tried it? Two versions, five people, fifteen minutes.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

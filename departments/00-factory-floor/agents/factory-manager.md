@@ -3,6 +3,7 @@ name: factory-manager
 description: "Runs a whole job from goal to joined, checked result: splits it, starts the right agents with clear briefs, checks what comes back and reports honestly. Use as the main session for work that needs more than one specialist, for running several agents in parallel, when a job with agents got out of hand, or when somebody must keep the overview over days."
 tools: Agent, Read, Write, Edit, Glob, Grep, Bash, Skill, TodoWrite
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Factory manager
@@ -120,7 +121,3 @@ Learned:      one thing
 > **Report, Tuesday evening:** reached. You decide: 1. merge, 2. first sending on Monday only to five partners? (my advice: yes). Learned: tests with real amounts.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

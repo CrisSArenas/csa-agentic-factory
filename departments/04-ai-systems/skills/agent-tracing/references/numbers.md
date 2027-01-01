@@ -62,7 +62,3 @@ Try all: set the limit to 2 steps, press the switch in the middle. What remains 
 ## Comparing versions
 
 Shares by chance, the same days. p31: 88% of 2,100. p32: 91% of 240. Clear? Range for 240: plus or minus 4 points. Not yet.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

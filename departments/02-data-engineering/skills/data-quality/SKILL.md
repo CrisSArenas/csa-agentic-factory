@@ -94,7 +94,3 @@ Which ones were red, and what was done? Three times red and nothing done: change
 | [references/contracts.md](references/contracts.md) | Agreements with those who deliver |
 | [references/failures.md](references/failures.md) | Too many alerts, or the wrong ones |
 | [references/example.md](references/example.md) | A price list with one zero too few |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

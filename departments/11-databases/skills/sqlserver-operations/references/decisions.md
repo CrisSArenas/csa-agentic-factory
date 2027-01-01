@@ -85,7 +85,3 @@ SQL Server 2016 reached the end of its support in July 2026. In version 2025, th
 ## Checked
 
 Checked on 2026-12-31: [cost threshold](https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/configure-the-cost-threshold-for-parallelism-server-configuration-option), [degree of parallelism](https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/configure-the-max-degree-of-parallelism-server-configuration-option), [Query Store](https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store), [parameter sensitivity](https://learn.microsoft.com/en-us/sql/relational-databases/performance/parameter-sensitive-plan-optimization), [optimized locking](https://learn.microsoft.com/en-us/sql/relational-databases/performance/optimized-locking), [index maintenance](https://learn.microsoft.com/en-us/sql/relational-databases/indexes/reorganize-and-rebuild-indexes), [recovery models](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/recovery-models-sql-server), [transaction log](https://learn.microsoft.com/en-us/sql/relational-databases/logs/the-transaction-log-sql-server), [tempdb](https://learn.microsoft.com/en-us/sql/relational-databases/databases/tempdb-database), [what is new in 2025](https://learn.microsoft.com/en-us/sql/sql-server/what-s-new-in-sql-server-2025).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

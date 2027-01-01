@@ -98,7 +98,3 @@ Write with one, read with **each** other: rows, sums, the largest and smallest d
 | [references/example.md](references/example.md) | You want to see a slow table repaired |
 
 Not connected to or approved by the Delta Lake or Apache Iceberg projects.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

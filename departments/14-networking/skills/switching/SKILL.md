@@ -102,7 +102,3 @@ Traffic from a real device in the VLAN to its gateway and back. Counters stand s
 | [references/failures.md](references/failures.md) | Loop, flapping, VLAN missing, errors, PoE |
 | [references/decisions.md](references/decisions.md) | Spanning tree, aggregation, access control, stacks |
 | [references/example.md](references/example.md) | A building that stood still each Tuesday |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

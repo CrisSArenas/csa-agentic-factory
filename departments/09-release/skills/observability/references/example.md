@@ -72,7 +72,3 @@ The third one: the alert "older than 25 hours" calculated from a number that the
 - A job that does nothing looks like a job that has nothing to do.
 - Compare what should be with what is, from two sources.
 - Without the trial, the most important alert would have been quiet in the most important case.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

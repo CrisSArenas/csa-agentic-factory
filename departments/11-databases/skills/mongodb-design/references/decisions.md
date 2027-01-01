@@ -76,7 +76,3 @@ Resharding is possible since 5.0, but it is a project. Writes stop for up to two
 | `"constraint"`, from 9.0 | You want a promise that **every** document is valid. Setting it scans the collection, and fails if one document breaks the rule |
 
 Validate types, required fields and allowed values. Leave business rules in the application, where the error message can help the user.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

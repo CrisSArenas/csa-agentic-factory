@@ -50,7 +50,3 @@ Ask which step may be left out, and who takes the responsibility for it. Usually
 ## After the release something is strange
 
 Do not wait for certainty. If the strange thing began with the release and harms users, go back first. Then `incident`, and only afterwards the cause.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

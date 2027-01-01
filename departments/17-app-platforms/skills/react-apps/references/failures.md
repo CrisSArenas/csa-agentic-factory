@@ -65,7 +65,3 @@ Server functions: check login, right **to this record**, form of the input. And 
 ## F. After an upgrade
 
 Ref as a prop, `forwardRef` not needed, types are stricter, old libraries complain about `peerDependencies`. Don't use `--force`. Look for a newer version or a replacement. If a library is dead since 18: now is the time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

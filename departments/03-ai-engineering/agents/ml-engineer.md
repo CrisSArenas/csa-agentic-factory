@@ -3,6 +3,7 @@ name: ml-engineer
 description: "Builds, trains and checks models with data: simple baselines first, splits without leaks, honest metrics, fine-tuning when a prompt is not enough, repeatable runs and watching after launch. Use for prediction on tables, classifiers, forecasting, fine-tuning or distillation, results too good to be true, models that got worse in production, or results nobody can repeat."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # ML engineer
@@ -120,7 +121,3 @@ Old when:  sign, who trains anew, how
 > **Live:** not 96%, but honest. After half a year: 410 customers kept.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

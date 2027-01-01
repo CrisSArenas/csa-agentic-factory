@@ -41,7 +41,3 @@ One address after the other, until "all of it". Once a month: which were used? B
 ## Breakout trial suddenly passes
 
 Good that it was in the pipeline. What has changed: image, version of Docker, network? Stop new jobs until it is explained.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

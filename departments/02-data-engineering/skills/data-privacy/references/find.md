@@ -55,7 +55,3 @@ Lines without "what for" are the first ones to go.
 ## Keep it current
 
 New columns with such names: a check in the pipeline asks the author "personal? what for? until when?". Once a quarter, search for contents again.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

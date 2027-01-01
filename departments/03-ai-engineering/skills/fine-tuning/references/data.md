@@ -69,7 +69,3 @@ def alike(a, b):
 ## Version and rights
 
 Each pile has a number and a check sum. Beside it: from where, who has allowed it, which persons, until when. If somebody demands deletion: `data-privacy`, requests.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

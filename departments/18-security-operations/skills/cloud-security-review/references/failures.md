@@ -43,7 +43,3 @@ It says exactly how to get in. Encrypted, by name, with an end date. Not as an a
 ## I. Everybody is offended
 
 "Your cloud is insecure." Better: tell before whom you will speak with. Show each find to its owner **before** the report. Mostly they repair half of it on the same day, and it stands there as "repaired".
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

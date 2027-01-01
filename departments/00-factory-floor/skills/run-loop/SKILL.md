@@ -100,7 +100,3 @@ Also what did not help. The next one begins there.
 | [references/loops.md](references/loops.md) | Setting up one of the five loops |
 | [references/failures.md](references/failures.md) | Circles, cheating, noise |
 | [references/example.md](references/example.md) | From 412 KB to 187, in a night |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

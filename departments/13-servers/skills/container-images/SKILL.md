@@ -134,7 +134,3 @@ docker history --no-trunc IMAGE            # any secret?
 | [references/decisions.md](references/decisions.md) | Base, size, tags, scanner, Compose or more |
 | [references/failures.md](references/failures.md) | Build, start, network, disk, rights |
 | [references/example.md](references/example.md) | From 1.9 GB and 11 minutes to 142 MB and 38 seconds |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

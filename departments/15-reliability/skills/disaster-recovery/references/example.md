@@ -89,7 +89,3 @@ No kitchen without food. Nobody wrote about it, and that was the point.
 - The most important process was not a server.
 - 995 instead of 11,000, because somebody had asked how long it may take.
 - On the real day, the best decision was: not to switch.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

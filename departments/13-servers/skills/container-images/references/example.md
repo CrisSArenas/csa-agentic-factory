@@ -99,7 +99,3 @@ Each day about 30 builds: 30 x (670 - 38) s = 18,960 s, so more than **5 hours**
 - The size was not the worst thing. The token was.
 - 412 holes, and almost all were in programs that the shop never calls.
 - The quick build came from the **order** of the lines, and not from a faster machine.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

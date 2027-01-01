@@ -98,7 +98,3 @@ A calendar for the year: which measure is looked at, when, by whom. And new thin
 | [references/controls.md](references/controls.md) | 25 measures, with evidence, for several frameworks |
 | [references/failures.md](references/failures.md) | Paper, questionnaires, deviations |
 | [references/example.md](references/example.md) | SOC 2, ISO and NIS2 with 31 measures |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

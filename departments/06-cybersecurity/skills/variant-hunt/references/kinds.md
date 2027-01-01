@@ -40,7 +40,3 @@ Whoever finds the belief searches by it, and finds places that look completely d
 ## Same family, other house
 
 Other repositories, templates from which new services are made (**the template first**), examples in the wiki, generated code, rule files for agents: if the template has the mistake, it will be there again tomorrow.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

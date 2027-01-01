@@ -67,7 +67,3 @@ Ask the engine why: `GET products/_explain/ID` with the query. It shows which fi
 ## Typing errors
 
 `fuzziness: "AUTO"` allows more errors for longer words. Use it only when the exact search found nothing or little. If it always runs, "red" also finds "bed". Never use it on codes and names of persons.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

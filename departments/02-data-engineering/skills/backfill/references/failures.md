@@ -38,7 +38,3 @@ Therefore the copy. Exchange back in one step, tell them, search in peace. Witho
 ## Done for the third time
 
 The same hole each quarter. Then it is no backfill, it is a fault in the daily run. Look at late arrivals in `build-pipeline`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

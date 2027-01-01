@@ -82,7 +82,3 @@ And for all: who can **delete** the backups? If it is the same account as the da
 Checked on 2026-12-31: [PostgreSQL recovery](https://www.postgresql.org/docs/current/continuous-archiving.html), [recovery target](https://www.postgresql.org/docs/current/runtime-config-wal.html#RUNTIME-CONFIG-WAL-RECOVERY-TARGET), [MySQL point in time](https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery-binlog.html), [positions](https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery-positions.html), [SQL Server point in time](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-a-sql-server-database-to-a-point-in-time-full-recovery-model), [tail-log backup](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/tail-log-backups-sql-server), [mongorestore](https://www.mongodb.com/docs/database-tools/mongorestore/), [Elasticsearch restore](https://www.elastic.co/docs/deploy-manage/tools/snapshot-and-restore/restore-snapshot), [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIT.html), [Azure SQL backups](https://learn.microsoft.com/en-us/azure/azure-sql/database/automated-backups-overview).
 
 The part about Google Cloud SQL was not checked for this version. Read its page first.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

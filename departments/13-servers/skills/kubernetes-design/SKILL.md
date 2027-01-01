@@ -114,7 +114,3 @@ On a normal day: delete a node. Close a zone. Release a broken version. Restore 
 | [references/decisions.md](references/decisions.md) | Clusters, tenants, network, scaling, storage, releases, cost |
 | [references/failures.md](references/failures.md) | Designs that fall over, and how to see it before |
 | [references/example.md](references/example.md) | A platform for nine teams, with calculation |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -76,7 +76,3 @@ Keep the old one switched off for some weeks, and not deleted. With a date.
 Signs: new users or keys, unknown services, strange timers, connections to unknown places, changed programs (`rpm -Va`, `debsums`).
 
 Do not clean it. You will not find everything. Take it off the network, keep it as evidence, call `security-incident`, and build a **new** one from code. That is where step 3 pays for itself.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

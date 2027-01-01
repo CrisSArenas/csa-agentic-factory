@@ -69,7 +69,3 @@ Switch and old provider were taken out 30 days later, on the day which had been 
 - The total was "nearly good". The group was broken.
 - The most useful part was the comparison of both lists, and it stays.
 - Nobody argued at 16:40. The stop value had been decided two weeks before.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

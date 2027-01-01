@@ -82,7 +82,3 @@ Ask first how many rows it returns. Then:
 ## I. The plan is good, and nothing helps
 
 Then the work is really that large. Honest choices: a summary table, a materialized view with its own refresh, a smaller question, or another system for analysis. Say it, instead of turning settings for a week.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

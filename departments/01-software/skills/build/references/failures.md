@@ -49,7 +49,3 @@ While building, you notice: this does not help the user. Say it **now**, with an
 ## K. Packages
 
 It was "only a small one". It brings 40 others, its maker has not answered since 2022, its license does not fit. `dependency-risk`, before it comes in. Getting it out again takes days.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

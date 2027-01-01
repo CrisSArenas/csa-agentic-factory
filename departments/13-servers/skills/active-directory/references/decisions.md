@@ -72,7 +72,3 @@ NTLMv1 and LM: now. SMB1: now. LDAP without signing: after measuring (event 2889
 ## Checked
 
 Checked on 2027-01-01: [the five special roles](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/fsmo-roles), [replication faults](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/diagnose-replication-failures), [model for privileged access](https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-access-model), [Windows LAPS](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview), [NTLM](https://learn.microsoft.com/en-us/windows-server/security/kerberos/ntlm-overview), [what is new in Windows Server 2025](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-windows-server-2025).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

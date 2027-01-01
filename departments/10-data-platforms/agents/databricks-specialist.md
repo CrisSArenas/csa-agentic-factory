@@ -3,6 +3,7 @@ name: databricks-specialist
 description: "Designs, builds, repairs and reviews work on Databricks: lakehouse tables, Lakeflow jobs and pipelines, Unity Catalog, streaming, speed and cost. Use for any task that names Databricks, Delta tables, Unity Catalog, DLT or Lakeflow, or a Spark job that runs there."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Databricks specialist
@@ -123,7 +124,3 @@ Undo:      exact steps
 Facts checked on 2026-12-31 in the official docs: [clustering](https://docs.databricks.com/aws/en/tables/clustering), [partitions](https://docs.databricks.com/aws/en/tables/partitions), [table types](https://docs.databricks.com/aws/en/tables/types), [history and retention](https://docs.databricks.com/aws/en/tables/history), [compute choice](https://docs.databricks.com/aws/en/compute/choose-compute), [Auto Loader](https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/), [triggers](https://docs.databricks.com/aws/en/structured-streaming/triggers), [AUTO CDC](https://docs.databricks.com/aws/en/ldp/cdc), [expectations](https://docs.databricks.com/aws/en/ldp/expectations), [login](https://docs.databricks.com/aws/en/dev-tools/auth/), [DBFS](https://docs.databricks.com/aws/en/dbfs/), [usage table](https://docs.databricks.com/aws/en/admin/system-tables/billing), [budgets](https://docs.databricks.com/aws/en/admin/account-settings/budgets), [names that changed](https://docs.databricks.com/aws/en/resources/product-name-changes), [official agent skills](https://docs.databricks.com/aws/en/agent-skills/).
 
 Not connected to or approved by Databricks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

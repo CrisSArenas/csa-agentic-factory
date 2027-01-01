@@ -55,7 +55,3 @@ Sharing logic with iOS: see `cross-platform-apps`. The Android side stays as it 
 ## Checked
 
 Checked on 2027-01-01: [structure of apps](https://developer.android.com/topic/architecture), [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

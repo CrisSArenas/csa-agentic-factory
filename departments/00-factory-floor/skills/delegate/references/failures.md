@@ -47,7 +47,3 @@ Brief 15 minutes, reading 10, correcting 20, for a change of 12 lines. Write thi
 ## L. The same helper again and again wrong
 
 Not the helper, but the kind of task. Write down which kind goes well (clear check, few files) and which does not (taste, much hidden knowledge). Give away the first kind.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

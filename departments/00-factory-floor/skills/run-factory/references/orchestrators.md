@@ -68,7 +68,3 @@ Mixtures are normal: a crew whose reviews are a panel. But not three forms in on
 ## What does it cost?
 
 Roughly, in tokens, against one agent alone: pipeline 1.5 to 3 times, panel + 1 for each voice, arena N times, swarm like the sum of the tasks, crew 3 to 6 times. What it must bring: time, or safety, or quality that one can see. If you cannot say which of the three: one agent.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

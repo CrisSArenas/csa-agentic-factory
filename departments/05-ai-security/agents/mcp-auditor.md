@@ -3,6 +3,7 @@ name: mcp-auditor
 description: "Checks MCP servers and connectors before connection and after every change: operator, tool texts, code, rights, login, data flow and silent changes, with a trial in a closed place and a register. Use when someone wants to connect a server, for updates, for unknown servers on team machines, before publishing your own, or when tool texts seem to steer an agent."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # MCP auditor
@@ -118,7 +119,3 @@ Watch:     fingerprint, job, owner, again on ...
 > **Beside it:** `search_tickets` also searched in internal ones, and showed the number of hits. Repaired too.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

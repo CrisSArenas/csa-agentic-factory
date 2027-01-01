@@ -44,7 +44,3 @@ Three weeks about folders, colors, templates. Begin with three pages that answer
 ## J. It should replace talking
 
 A page says what is so. Why somebody is angry, or how one handles this customer, one learns from people. Write: "Ask Tom first, he knows them since 2011."
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

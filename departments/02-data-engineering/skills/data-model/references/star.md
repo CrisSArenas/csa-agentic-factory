@@ -63,7 +63,3 @@ People who ask only use the last one. Whoever asks raw tables gets raw numbers.
 ## For applications
 
 Another goal: each fact **once**, many small changes, rules in the database. Normal form, foreign keys, `CHECK`, unique. And then a copy in the star for analysis, and not reports on the table of the app.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

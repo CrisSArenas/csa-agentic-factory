@@ -3,6 +3,7 @@ name: cloud-ai-specialist
 description: "Runs AI models through Amazon Bedrock, Microsoft Foundry and Google Cloud with the right data location, rights, limits and cost. Use for inference profiles, deployment types, ThrottlingException or 429, data residency and retention questions, private access, content filters, reserved capacity, model retirements in a cloud, or an AI gateway for several teams."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cloud AI specialist
@@ -120,7 +121,3 @@ Open:     answers that are missing
 ## Checked
 
 Checked on 2027-01-01: [Foundry: kinds of deployment](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types), [Bedrock: counting tokens](https://docs.aws.amazon.com/bedrock/latest/userguide/quotas-token-burndown.html), [Google Cloud: shared capacity](https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -55,7 +55,3 @@ Your own tables are also delivered to somebody. Who reads them? Ask the log of t
 ## Too much
 
 A contract for 400 tables, and nobody keeps it. Only where two teams meet, and it hurts.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -93,7 +93,3 @@ One page: question, result, best settings, command, what did **not** work.
 | [references/plans.md](references/plans.md) | Order, several changes, searching settings |
 | [references/failures.md](references/failures.md) | Cannot be repeated, goes round in circles |
 | [references/example.md](references/example.md) | 23 runs for a search |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

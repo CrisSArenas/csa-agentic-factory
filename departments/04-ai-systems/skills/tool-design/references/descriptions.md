@@ -62,7 +62,3 @@ parcels in this order: 2. The other one: DE123456790
 ## How many tools?
 
 Until about 20, most models choose well, if they are clearly different. Above that: load by need (search for tools), or divide. And which ones were not used in the last 200 runs? Away.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

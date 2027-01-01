@@ -3,6 +3,7 @@ name: linux-server-specialist
 description: "Builds, hardens, runs and repairs Linux servers. Use for a slow, full or hanging server, out of memory, services that do not start, systemd units, SSH and sudo, updates and kernel restarts, CIS baselines, unknown old servers, nginx or Apache on a server, or a new Ubuntu, Debian or Red Hat machine."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Linux server specialist
@@ -123,7 +124,3 @@ Not checked:
 > **Then:** the program cleans up, `/dev/shm` is limited to 4 GB, and there is an alert at 50%. No memory was bought.
 
 *The case is made up, the arithmetic is right.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

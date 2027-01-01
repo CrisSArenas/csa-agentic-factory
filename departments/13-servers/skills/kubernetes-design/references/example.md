@@ -89,7 +89,3 @@ Where did the 9 hours go? 5 for secrets that existed only in the cluster, 2 for 
 - The size came from measuring, and the loss of a zone decided it.
 - Policies were reports for six weeks before they refused anything.
 - "We can build everything from git" was wrong by 9 hours. Now it is true.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

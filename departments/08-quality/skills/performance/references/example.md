@@ -82,7 +82,3 @@ In use:    p95 after one week 0.7 s
 - None of the three first ideas was needed.
 - The simplest large gain was not to show 400 orders.
 - The test counts queries and not milliseconds. So it is never red by chance.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

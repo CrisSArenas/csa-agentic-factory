@@ -52,7 +52,3 @@ Agents write code that looks tidy. Look especially for functions that do not exi
 ## When you find nothing
 
 Say which three places you followed by hand, and with which values. "I found nothing" is only useful together with where you looked.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

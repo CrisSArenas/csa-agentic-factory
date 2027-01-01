@@ -110,7 +110,3 @@ With a checklist, a time, a person who decides, and a way back that was **tried*
 | [references/failures.md](references/failures.md) | Numbers differ, or the project is stuck |
 | [references/example.md](references/example.md) | You want to see one wave from start to end |
 | `scripts/compare_results.py` | Compare two summaries. Reads files, no connection |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

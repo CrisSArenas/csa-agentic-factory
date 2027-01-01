@@ -69,7 +69,3 @@ And once: could something **wrong** pass all checks? "Everybody always sees 'not
 | Large files | Up to 2 GB. Above: message before the upload |
 | Many users | 3,000 a day, 120 in the busiest minute |
 | Soon | Within 5 minutes, and the page says so |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

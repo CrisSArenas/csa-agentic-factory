@@ -90,7 +90,3 @@ One picture, the three to five decisions with reason and price, what was not cho
 | [references/bad-days.md](references/bad-days.md) | Going through failures |
 | [references/failures.md](references/failures.md) | Designs that hurt, and the way out |
 | [references/example.md](references/example.md) | Booking for 30 sports halls |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

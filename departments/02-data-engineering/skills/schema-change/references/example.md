@@ -78,7 +78,3 @@ Only now: customers can store a second address. Before that, old readers would h
 - The log of the database found the reader that search did not find. Twice.
 - Comparing each hour found a **writer** that nobody knew.
 - New ability only after all readers had moved.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

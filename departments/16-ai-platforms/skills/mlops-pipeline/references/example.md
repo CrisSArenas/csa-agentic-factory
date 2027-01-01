@@ -82,7 +82,3 @@ Alarm 16:05: shop 41 sells 0 litres of everything since yesterday. The model wou
 - The simplest rule is the mark. It was not beaten at first.
 - Costs made the decision, and not the middle.
 - The check in front of the model has saved more days than the model itself.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

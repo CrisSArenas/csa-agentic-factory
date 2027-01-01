@@ -120,7 +120,3 @@ Pause, wait until the queue is empty, save the definition, replace, resume, then
 | `scripts/*.sql` | Daily check. Read-only. They need a Snowflake account |
 
 Not connected to or approved by Snowflake.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

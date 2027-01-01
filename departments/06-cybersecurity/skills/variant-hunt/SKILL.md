@@ -96,7 +96,3 @@ Two sentences to all: what, how one recognizes it, what one takes instead. No bl
 | [references/kinds.md](references/kinds.md) | Typical families of mistakes |
 | [references/failures.md](references/failures.md) | Too many, none, too much work |
 | [references/example.md](references/example.md) | One missing `await` |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

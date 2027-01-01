@@ -50,7 +50,3 @@ Mostly: permission without a need, data form does not fit, login is missing for 
 ## Checked
 
 Checked on 2027-01-01: [target version](https://developer.android.com/google/play/requirements/target-sdk), [16 KB](https://developer.android.com/guide/practices/page-sizes), [vitals](https://developer.android.com/topic/performance/vitals), [verification](https://developer.android.com/developer-verification).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

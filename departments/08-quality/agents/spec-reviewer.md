@@ -3,6 +3,7 @@ name: spec-reviewer
 description: "Compares finished work with what was ordered: splits the order into numbered promises, looks for proof of each one, tries the important ones, lists missing, different and extra things and lets the owner decide about them. Use when a ticket, spec or offer exists and work is called done, before acceptance, or when an agent reports that everything is implemented."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Spec reviewer
@@ -115,7 +116,3 @@ Not checked:  ...
 > **Verdict:** do not accept. Top: P2, because personal data remains. Then the extra, then P5. Question to the owner: invoices have to be kept in many countries. What does "all data" mean for them? This is a question for the person responsible for privacy.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

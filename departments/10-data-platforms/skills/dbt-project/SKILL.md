@@ -127,7 +127,3 @@ Run `scripts/project_check.py` with `--run-results target/run_results.json`. Loo
 | [references/failures.md](references/failures.md) | You have an error message or wrong numbers |
 | [references/example.md](references/example.md) | You want to see a complete case |
 | `scripts/project_check.py` | First look at a project. Reads files, no connection |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

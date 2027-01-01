@@ -98,7 +98,3 @@ Each quarter: how often, how many real, triggered on purpose again? Programs ren
 | [references/starter-set.md](references/starter-set.md) | The first 20 rules for a company |
 | [references/failures.md](references/failures.md) | Silent, too loud, wrong |
 | [references/example.md](references/example.md) | From the incident to the rule, and back |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

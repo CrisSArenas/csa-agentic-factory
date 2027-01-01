@@ -58,7 +58,3 @@ And 30 September stands in the calendar. This year, they have cancelled the hall
 - 41 documents became 9 pages, because pages grow, and not the heap.
 - The facts without a link were half wrong.
 - The most valuable page, "Bills that are none", was in no plan.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

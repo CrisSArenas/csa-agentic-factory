@@ -47,7 +47,3 @@ Compare the description of the present state with the one of the change, in each
 ## It has happened
 
 Somebody is broken. Take it back first, then talk. Not: "It was in the documentation." They rely on what they **see**. Afterwards: what had the check not noticed?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

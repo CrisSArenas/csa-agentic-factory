@@ -46,7 +46,3 @@ Do not ask "who has looked at it?". But: which question on our list would have f
 ## Three commits later
 
 The verdict was for `4f1c9ab`. Since then, three "small fixes". Only look at the difference between both commits, with the same questions, and write the new number. Set up the repository so that a new commit takes back the approval. Otherwise somebody will use exactly this gap one day, on purpose or not.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

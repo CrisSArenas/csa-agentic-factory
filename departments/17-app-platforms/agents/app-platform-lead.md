@@ -3,6 +3,7 @@ name: app-platform-lead
 description: "Chooses languages and app platforms, plans upgrades and moves between them, and gives the work to the right language or mobile specialist. Use for stack decisions, native or cross-platform, rewrite questions, end-of-support plans for several languages, projects with web, mobile and backend parts, or when it is not clear which language specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # App platform lead
@@ -123,7 +124,3 @@ Open:
 > **Said openly:** two people wanted to learn Go. A good wish. They build the new tool for imports with it, where many things wait at the same time.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

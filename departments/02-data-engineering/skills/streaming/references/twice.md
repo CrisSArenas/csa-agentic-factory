@@ -61,7 +61,3 @@ Reads the log of the database: also deletions, without load by queries. But: it 
 ## Where do doubles come from?
 
 Sender did not get an answer, and sends again. Consumer was too slow, its part was given to another. Replay. Two senders. The source itself: button pressed twice. Against the last one, `event_id` does not help: these are two events. That needs a rule of the business.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -49,7 +49,3 @@ Count only the upper ones. The lower ones come in addition.
 ## Protection must not make it useless
 
 Each one costs comfort. If everything asks, people click "yes". Write beside it: what can the user no longer do? Is there a good other way?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

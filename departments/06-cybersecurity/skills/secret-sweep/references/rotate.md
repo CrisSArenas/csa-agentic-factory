@@ -52,7 +52,3 @@ For becoming public often simpler: a new repository with one first commit. Histo
 | Encrypted in the repository (SOPS) | Possible. Then the one key for it counts |
 
 Variables of the environment are better than files in the code, and not secret: each program started from it can read them, and errors print them.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

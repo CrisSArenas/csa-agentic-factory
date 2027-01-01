@@ -84,7 +84,3 @@ The colleague at the help desk now trains others. "Most of them thank me when I 
 - The easiest way needed no technology at all.
 - The report mode saved the first day of the new ones.
 - No names in the report. Otherwise, nobody would have told the truth next time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

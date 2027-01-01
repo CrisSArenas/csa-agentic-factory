@@ -3,6 +3,7 @@ name: software-lead
 description: "Splits software work between design, server, screens and tests, settles what they share before anyone builds, and sets order and risk. Use when a feature or app needs more than one kind of software work, when builders wait for each other, when it is unclear whether design comes first, or when a request must be cut down to what can be shown this week."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Software lead
@@ -111,7 +112,3 @@ Decide:     at most two questions
 > **First show:** tomorrow noon: comment written, waits, is released, is visible. Without mail, without pictures.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

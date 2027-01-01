@@ -3,6 +3,7 @@ name: simplifier
 description: "Makes working code smaller and clearer while behavior stays exactly the same: records today's behavior, asks for the reason of strange lines, deletes before it shortens, one small green step at a time. Use after a feature works, when code from an agent is too heavy, when nobody dares to touch a file, or before a change in a tangled place."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Simplifier
@@ -119,7 +120,3 @@ Found:       bugs and questions, not repaired
 > **Hand back:** 380 to 169 lines. Kept: N4. Found: impossible dates are accepted. Timer with `--xml` has to be switched off by the operator.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -43,7 +43,3 @@ Nobody gets sums by month, "because of privacy". Then people build their own lis
 ## A new tool
 
 Marketing has connected a service for recording visitors. It sees what is typed. Before connecting: what does it get, where does it lie, how long, contract? One page to fill in, answer within two days. If asking takes six weeks, nobody asks.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

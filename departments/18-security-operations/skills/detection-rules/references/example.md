@@ -84,7 +84,3 @@ A rule that rings is good. But since then, **only administrators** can give such
 - The first two versions would have missed the incident from which they came.
 - The old log was the best test.
 - The weekly trial found the silent death in month 5.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

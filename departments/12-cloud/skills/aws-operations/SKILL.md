@@ -101,7 +101,3 @@ The same number as in step 3. A real request. Then: which alarm would have told 
 | [references/commands.md](references/commands.md) | Reading, service by service |
 | [references/failures.md](references/failures.md) | You see a sign: ECS, Lambda, ALB, RDS, SQS, network |
 | [references/example.md](references/example.md) | A queue that grew each night |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

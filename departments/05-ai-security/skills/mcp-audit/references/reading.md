@@ -61,7 +61,3 @@ No code to see. Therefore: contract, operator, scopes, test account, and regular
 3. How do we switch it off, and who can do that on a Sunday?
 
 If the answer to the first one is uncomfortable, narrow the account, and do not go on reading. Reading finds what is there today. Rights limit what can come.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

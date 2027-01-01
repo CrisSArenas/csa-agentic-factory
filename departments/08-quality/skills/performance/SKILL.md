@@ -90,7 +90,3 @@ A limit in CI or an alarm in operation, with some room for noise. Note the numbe
 | [references/failures.md](references/failures.md) | Noise, no gain, only in production, cache trouble |
 | [references/example.md](references/example.md) | An order page from 4.1 to 0.6 seconds |
 | `scripts/bench.py` | Compare two commands, with the range |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

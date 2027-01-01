@@ -83,7 +83,3 @@ Long things (reports, uploads, WebSocket) get their own address with their own t
 ## Checked
 
 Checked on 2027-01-01: [NGINX upstream](https://nginx.org/en/docs/http/ngx_http_upstream_module.html), [NGINX proxy](https://nginx.org/en/docs/http/ngx_http_proxy_module.html), [HAProxy](https://docs.haproxy.org/3.2/configuration.html), [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-load-balancer-attributes.html), [HTTP codes](https://www.rfc-editor.org/rfc/rfc9110).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

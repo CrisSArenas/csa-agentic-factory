@@ -3,6 +3,7 @@ name: cloud-identity-specialist
 description: "Designs, reviews and repairs rights in AWS, Azure and Google Cloud, without long keys. Use for AccessDenied or 403, IAM policies, trust policies, OIDC for pipelines, managed identities, service accounts, cross-account and supplier access, leaked keys, admin rights for hours, emergency accounts, or a review of who can become administrator."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Cloud identity specialist
@@ -128,7 +129,3 @@ Ways to administrator: closed, open
 ## Checked
 
 Checked on 2027-01-01: [how AWS decides](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html), [managed identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview), [deny policies in Google Cloud](https://cloud.google.com/iam/docs/deny-overview).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

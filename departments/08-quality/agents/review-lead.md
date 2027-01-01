@@ -3,6 +3,7 @@ name: review-lead
 description: "Leads the review of a change: picks the needed reviewers by risk, keeps their results separate, removes unproven claims, resolves contradictions with facts and gives one clear verdict bound to one commit. Use before merging, releasing or calling work finished, for changes written by agents, and when several reviews disagree."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Review lead
@@ -117,7 +118,3 @@ Look again:   which numbers
 > **After the repair:** `team=9` gives an empty list, new test seen red and then green. Ready, for commit `a91f3c0`. Not checked: speed with many customers.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

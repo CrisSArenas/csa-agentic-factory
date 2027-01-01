@@ -98,7 +98,3 @@ After the repair, read the new lines and run the checks again. The verdict belon
 | [references/comments.md](references/comments.md) | Writing comments and the report |
 | [references/failures.md](references/failures.md) | Too large, dispute, pressure, no goal |
 | [references/example.md](references/example.md) | A complete review of a coupon change |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

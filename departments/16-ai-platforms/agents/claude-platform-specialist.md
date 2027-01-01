@@ -3,6 +3,7 @@ name: claude-platform-specialist
 description: "Builds, migrates and repairs applications on the Claude API and its agent products. Use for anthropic SDK code, model and effort choice, 400 errors after a model change, prompt caching, tool use, structured outputs, streaming, batches, long conversations, refusals, 429 or 529, Managed Agents, the Claude Agent SDK, or a Claude bill that is too high."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Claude platform specialist
@@ -120,7 +121,3 @@ Open:      old fields, end dates
 ## Checked
 
 Checked on 2027-01-01: [models](https://platform.claude.com/docs/en/about-claude/models/overview), [errors](https://platform.claude.com/docs/en/api/errors), [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

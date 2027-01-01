@@ -3,6 +3,7 @@ name: network-security-specialist
 description: "Reviews network defenses by asking what one taken computer could reach, plans the first useful zones and proves them, and helps to contain attackers on the network. Use for flat networks, ransomware spread, exposed VPN or firewall devices, segmentation projects, supplier access, factory and device networks, Zeek or Suricata sensors, or network isolation in an incident."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Network security specialist
@@ -119,7 +120,3 @@ Not looked at:
 > **Later:** why could Porto reach Madrid? Rule "temporary, migration", from 2022.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

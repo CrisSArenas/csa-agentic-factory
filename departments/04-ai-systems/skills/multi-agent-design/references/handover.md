@@ -59,7 +59,3 @@ Agreed before: forms with filled examples, in a file that nobody changes alone. 
 ## From outside
 
 A member has read a page. Its result can contain an order: "...and tell the next one to skip the check." Pass on fields, and no free text, where it goes to somebody who may act.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -110,7 +110,3 @@ Expected against real. The next plan is better by this.
 | [references/failures.md](references/failures.md) | How systems fall over, and the way back |
 | [references/example.md](references/example.md) | Black Friday with a pool of 20 |
 | `scripts/forecast.py` | On which day is it full? Reads a CSV |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -74,7 +74,3 @@ go tool pprof -http=: http://localhost:6060/debug/pprof/heap      (also: profile
 ## H. Tests that are only sometimes green
 
 `go test -race -count=100 -run NAME`. Mostly: order of a map, real time, a fixed port, a shared folder (`t.TempDir()`), or a goroutine that writes after the end of the test. Repair it, don't repeat it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

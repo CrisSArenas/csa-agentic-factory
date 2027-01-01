@@ -49,7 +49,3 @@ Same input, state of that time (recorded answers of the tools), same versions. T
 ## Nobody looks
 
 Fixed half hour, Tuesday at 10, two people, 20 runs, each time one thing is repaired. This half hour brings more than any dashboard.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

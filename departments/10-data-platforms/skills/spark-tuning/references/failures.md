@@ -79,7 +79,3 @@ Rules and settings change their names from time to time. Spark ignores unknown n
 | `offsets are out of range`, `failOnDataLoss` | The stream stood still longer than Kafka keeps the data | Data **is** lost. Load the gap from somewhere else. `failOnDataLoss=false` only hides it |
 
 Names and defaults were compared with the pages that are listed in [decisions](decisions.md). Messages of YARN, Kubernetes and of your platform differ.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

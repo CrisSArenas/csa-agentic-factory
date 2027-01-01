@@ -60,7 +60,3 @@ Each further model: own prompts, own cases, own cache, own retirement. Only if t
 ## Size and effort
 
 Many models have a setting for how much they think. Try for each candidate two levels. The same model with less effort keeps prompt and cache: simplest way to save.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

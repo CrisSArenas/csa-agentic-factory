@@ -95,7 +95,3 @@ Each important way becomes a test that runs by itself. Date for the next campaig
 | [references/report.md](references/report.md) | Rules, severity, report |
 | [references/failures.md](references/failures.md) | Campaign gets stuck, or gets out of hand |
 | [references/example.md](references/example.md) | An agent for bookings |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

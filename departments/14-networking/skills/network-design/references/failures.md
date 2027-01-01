@@ -60,7 +60,3 @@ Use this as a checklist for a review. Ask for evidence, and not for opinions.
 ## G. After a break-in
 
 Ask: how far could somebody get from **one** infected laptop? Draw it. Each arrow that should not be there is a task. Backups, hypervisors and the management of the network are the three places that must not be reachable. An attacker looks for exactly these.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

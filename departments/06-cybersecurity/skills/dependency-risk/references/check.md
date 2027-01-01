@@ -58,7 +58,3 @@ MIT, looked at 4 May by Ana. Alternative: 60 own lines, no streaming.
 ```
 
 This line goes into the commit. In two years somebody asks "what do we need that for?", and the answer stands there.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

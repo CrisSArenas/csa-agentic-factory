@@ -53,7 +53,3 @@ A change in the code, and the guard is skipped. Therefore the attack list runs i
 ## Says things that are true and not allowed
 
 "Your competitor is cheaper." Prices, promises, advice. Decide with the business what it may say. Small list of things that only people say. For the promises: a check, as in `evals`, example.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -69,7 +69,3 @@ P2: team 13 as `lead-a` is refused, and the new test has two teams. It was seen 
 - "Like the old report" was half a spec. One file as a sample made it clear.
 - The most important promise was hidden in the word "their".
 - The extra was the second most dangerous part of the whole delivery.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

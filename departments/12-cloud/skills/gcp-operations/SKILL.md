@@ -104,7 +104,3 @@ The same number, a real request, an alarm that would have been earlier.
 | [references/queries.md](references/queries.md) | Questions for logs and states |
 | [references/failures.md](references/failures.md) | Cloud Run, load balancer, SQL, Pub/Sub, GKE, quotas |
 | [references/example.md](references/example.md) | The release that did nothing |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

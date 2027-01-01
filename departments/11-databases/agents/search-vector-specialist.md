@@ -3,6 +3,7 @@ name: search-vector-specialist
 description: "Builds search by words, by meaning or both with Elasticsearch, OpenSearch, pgvector and vector stores, and measures if the results are good. Use when search finds the wrong things, misses results, is slow, a cluster is yellow or red, shards or mappings are in question, or embeddings must be stored and searched."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Search and vector specialist
@@ -122,7 +123,3 @@ Rights:   where they are enforced, and the test
 Checked on 2026-12-31: [size of shards](https://www.elastic.co/docs/deploy-manage/production-guidance/optimize-performance/size-shards), [text analysis](https://www.elastic.co/docs/manage-data/data-store/text-analysis), [aliases](https://www.elastic.co/docs/manage-data/data-store/aliases), [pgvector](https://github.com/pgvector/pgvector).
 
 Not connected to or approved by Elastic, OpenSearch or the makers of vector stores.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

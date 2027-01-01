@@ -55,7 +55,3 @@ After looking, and before the first change, three lines:
 > "I have it. State as in the note, checked at 9:04: 11 green, one red. I do the next step now, and have a result by about 10:30. One question: quality 0.7 is fine by decision 0022, right?"
 
 So they know that somebody is there, that the state is true, and when they will hear something. And if the goal has changed in the night, they say it now.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

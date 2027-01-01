@@ -70,7 +70,3 @@ Nine apps in one App Service plan, because it is cheap. One of them has a leak. 
 ## I. Difficult to change later
 
 Region. Zones of some services. Address ranges. Partition key. Names that are unique in the world (storage, Key Vault, and a deleted vault keeps its name for up to 90 days). The tenant. The kind of database.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

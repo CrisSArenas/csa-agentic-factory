@@ -49,7 +49,3 @@ And then a batch job at night eats the limit of requests, and the chat stands st
 ## Nobody knows why this one
 
 No note. Somebody has left. Then do the choice anew, one afternoon, and **write it down** this time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

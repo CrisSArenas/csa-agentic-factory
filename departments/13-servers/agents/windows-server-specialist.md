@@ -3,6 +3,7 @@ name: windows-server-specialist
 description: "Runs and repairs Windows Server and Active Directory: services, updates, IIS, file shares, clusters, domain controllers, replication, group policies, accounts and privileged access. Use for failing services or updates, slow file servers, account lockouts, broken trust, policies that do not apply, too many domain admins, LAPS, gMSA, or Hyper-V and failover clusters."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Windows Server specialist
@@ -115,7 +116,3 @@ Open:     owner, date
 > **Prevent:** phones that were replaced are removed on the same day. And a report: accounts that were locked more than five times in a day, with the name of the caller. In the first week, it found four more.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

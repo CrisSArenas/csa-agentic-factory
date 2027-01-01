@@ -72,7 +72,3 @@ Too many exceptions for one line mean: the limit is wrong, or the work is missin
 | Never failed in a year | Still needed? Break it once as a trial |
 
 Lowering the bar is allowed. But openly, with a reason and a date, and never in the same change that would otherwise fail.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

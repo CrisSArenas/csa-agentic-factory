@@ -96,7 +96,3 @@ An alarm at 20 and at 7 days before the end, for what is really **delivered**, a
 | [references/failures.md](references/failures.md) | Any error message about certificates |
 | [references/decisions.md](references/decisions.md) | Authority, wildcard, inner CA, mutual TLS, key type |
 | [references/example.md](references/example.md) | From a Sunday outage to a list of 63 certificates |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

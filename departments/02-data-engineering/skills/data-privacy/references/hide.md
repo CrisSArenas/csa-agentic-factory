@@ -46,7 +46,3 @@ Invented with the same **shape**: long names, umlauts, empty, strange ones. Not 
 ## For models and prompts
 
 Take out before sending: names -> `[NAME_1]`, and put them back in the answer, at your place. What does the provider keep, for how long, where? See `output-guardrails`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

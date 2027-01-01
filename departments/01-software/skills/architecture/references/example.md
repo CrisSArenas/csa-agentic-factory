@@ -83,7 +83,3 @@ Why invoices apart? They change for another reason: price list of the council. A
 - 112 a day. This number made six services disappear.
 - The most important rule stands in one line of SQL.
 - `town_id` was the one thing for later that was worth it, because it is dear to add.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

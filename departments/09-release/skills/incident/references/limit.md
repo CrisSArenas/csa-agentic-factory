@@ -59,7 +59,3 @@ Load does not return slowly. All jobs, clients and people come at once. Let them
 ## Temporary things
 
 Write each one into a list, with its owner and an end: switch off, larger machine, special right, alarm muted. The incident is closed only when the list is empty.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -78,7 +78,3 @@ With these prices, physical wins when active data shrinks by more than about **1
 ## Checked
 
 Checked on 2026-12-31: [prices](https://cloud.google.com/bigquery/pricing), [editions](https://docs.cloud.google.com/bigquery/docs/editions-intro), [slots and autoscaling](https://docs.cloud.google.com/bigquery/docs/slots), [reservations](https://docs.cloud.google.com/bigquery/docs/reservations-workload-management), [estimate and control](https://docs.cloud.google.com/bigquery/docs/best-practices-costs), [quotas for users](https://docs.cloud.google.com/bigquery/docs/custom-quotas), [limits](https://docs.cloud.google.com/bigquery/quotas), [storage billing](https://docs.cloud.google.com/bigquery/docs/datasets-intro), [time travel](https://docs.cloud.google.com/bigquery/docs/time-travel), and the views for [jobs](https://docs.cloud.google.com/bigquery/docs/information-schema-jobs), [job timeline](https://docs.cloud.google.com/bigquery/docs/information-schema-jobs-timeline), [reservation timeline](https://docs.cloud.google.com/bigquery/docs/information-schema-reservation-timeline) and [table storage](https://docs.cloud.google.com/bigquery/docs/information-schema-table-storage).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

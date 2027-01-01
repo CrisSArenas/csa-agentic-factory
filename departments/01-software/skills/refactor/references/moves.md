@@ -48,7 +48,3 @@ Change the type first, and let the compiler show all places. That is the most co
 ## Messages
 
 `Rename customerNo to customerId (no change in behavior)`. "No change in behavior" is a promise. The reviewer then reads quickly.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

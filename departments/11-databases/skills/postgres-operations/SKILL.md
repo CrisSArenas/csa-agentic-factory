@@ -127,7 +127,3 @@ Alert on: age of the oldest transaction, idle in transaction longer than 5 minut
 | [references/decisions.md](references/decisions.md) | You must choose a lock-safe way, a pool mode, a slot limit or an upgrade path |
 | [references/example.md](references/example.md) | You want to see a full case: the disk fills at night |
 | `scripts/1_overview.sql` to `4_replication_and_wal.sql` | You need facts. They only read, on versions 15 to 19 |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

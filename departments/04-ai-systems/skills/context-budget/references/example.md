@@ -74,7 +74,3 @@ Portion 9 killed after 4 files. New window, brief + "done: list". Went on with t
 - No error message, no full window. It simply became worse.
 - The important rule stood there. At 349k that was no longer enough.
 - Smaller windows: better, 6 times cheaper, 5 times quicker.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

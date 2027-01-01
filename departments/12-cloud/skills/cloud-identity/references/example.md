@@ -103,7 +103,3 @@ The same search in all 62 repositories: 17 more keys. 5 of them with `PassRole` 
 - "Only S3 and Lambda" was the whole house, because of one line that nobody used.
 - The log said what was needed. Not the handbook, and not the team.
 - Three of the five tests are refusals.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

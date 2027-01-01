@@ -3,6 +3,7 @@ name: capacity-planner
 description: "Finds what gets full first, when, and what to do before a launch, sale or season: load models, limits, load tests, forecasts, headroom, overload behavior and cost. Use for 'will it hold', k6 or other load tests, sizing, pools and queues, autoscaling limits, growth forecasts, or after a system fell over under load."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Capacity planner
@@ -120,7 +121,3 @@ Not tested:
 > **Tested in production:** no. In a copy, up to 90 a second.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

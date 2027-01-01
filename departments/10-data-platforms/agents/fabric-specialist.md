@@ -3,6 +3,7 @@ name: fabric-specialist
 description: "Designs, builds, secures and repairs Microsoft Fabric: OneLake, lakehouses, warehouses, eventhouses, Direct Lake, capacities and deployment. Use for any task that names Microsoft Fabric, OneLake, Direct Lake, F SKU, capacity throttling, shortcuts, mirroring or a move from Synapse or Power BI Premium."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Microsoft Fabric specialist
@@ -117,7 +118,3 @@ Undo:     exact steps
 Checked on 2026-12-31: [throttling](https://learn.microsoft.com/en-us/fabric/enterprise/throttling), [Direct Lake](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview), [OneLake security](https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security), [shortcuts](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts).
 
 Not connected to or approved by Microsoft.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

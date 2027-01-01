@@ -3,6 +3,7 @@ name: architect
 description: "Designs the shape of systems from numbers, writes down the few decisions that are hard to undo with their price, and reviews designs of others. Use before a new system or service, for choices of database, splitting, events or main framework, for design reviews, when a system can hardly be changed anymore, or when somebody proposes microservices or a full rewrite."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Architect
@@ -118,7 +119,3 @@ First:     thin path
 > **After half a year:** releases 14 minutes, conflicts 3. Nobody has asked for services again.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

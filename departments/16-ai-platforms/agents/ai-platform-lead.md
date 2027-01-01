@@ -3,6 +3,7 @@ name: ai-platform-lead
 description: "Decides which AI platform, model class and way of running fits a product, and splits the work between the platform specialists. Use for choosing between Claude, OpenAI, Gemini, a cloud service or an open model, build or buy, AI strategy for several teams, cost or data rules across providers, or when it is not clear which AI specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # AI platform lead
@@ -123,7 +124,3 @@ Dates:     next look, retirements, contracts
 > **Left over:** 200,000 minus six weeks of work.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

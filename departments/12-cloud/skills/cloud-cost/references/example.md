@@ -87,7 +87,3 @@ Orders in June: 9% more than in March. Cost for 1,000 orders: 392 before, 293 no
 - The numbers were calculated again from use and price. Only then it is an explanation.
 - The commitment came last.
 - One of the two causes was a privacy problem that only the bill had noticed.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

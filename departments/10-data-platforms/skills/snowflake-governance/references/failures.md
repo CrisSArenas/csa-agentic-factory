@@ -101,7 +101,3 @@ Results can be read again for 24 hours by the same **user**, also after changing
 | Old grants counted as current | `deleted_on is null` |
 | "Role is not used, so remove it" | The query history has one year. Ask about yearly jobs. First take it from the users, and delete it later |
 | Testing as the owner | Test with a user who has one role only |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

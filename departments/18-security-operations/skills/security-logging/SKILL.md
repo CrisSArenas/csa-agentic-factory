@@ -110,7 +110,3 @@ Once a quarter: a harmless story is played (login, new right, export). Somebody 
 | [references/own-apps.md](references/own-apps.md) | Audit log in your own program |
 | [references/failures.md](references/failures.md) | Holes, costs, personal data |
 | [references/example.md](references/example.md) | Ten questions, four answers |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

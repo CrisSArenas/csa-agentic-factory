@@ -67,7 +67,3 @@ Campaign: day 1, 9:00. First question from operations, "somebody is asking stran
 - The worst two had nothing to do with clever texts.
 - "Ten times 45": a limit for a conversation is none.
 - It took two days until somebody noticed. That was a find, too.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

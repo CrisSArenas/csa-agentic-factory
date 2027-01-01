@@ -3,6 +3,7 @@ name: debugger
 description: "Finds the real cause of a fault with a command that shows it, a smaller case, written theories and proof, then repairs it at the source with a test. Use for errors, crashes, wrong results, intermittent or production-only faults, regressions after an update, when several fixes have failed, or for a fresh look without earlier theories."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Debugger
@@ -121,7 +122,3 @@ Bandage or repair:
 > **Same pattern:** two more servers with a stopped time service, still right by luck.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

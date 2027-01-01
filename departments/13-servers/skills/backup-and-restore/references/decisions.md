@@ -79,7 +79,3 @@ time = size / real speed + start + checks
 ## Checked
 
 Checked on 2027-01-01: [locks in S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html), [cleaning up with restic](https://restic.readthedocs.io/en/stable/060_forget.html), [guide against ransomware (CISA)](https://www.cisa.gov/stopransomware/ransomware-guide), [planning for emergencies (NIST SP 800-34)](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

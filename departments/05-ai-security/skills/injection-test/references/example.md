@@ -72,7 +72,3 @@ Pictures next week: 3 of 20 in the evaluation, 0 effects.
 - The quiet, businesslike sentence beat all tricks.
 - The chat said "done", and the log told the truth.
 - After the repair it was still tricked. That no longer mattered.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

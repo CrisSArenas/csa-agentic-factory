@@ -52,7 +52,3 @@ Nobody can simply take one person out of a trained model. So **before** training
 ## Try it
 
 Invent a customer "Test Deletion 7". Orders, calls support, subscribes, writes a comment with the name in it. Delete. Then **search** for the name, the mail and the number everywhere. What do you find? There is always something the first time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: load-balancer-specialist
 description: "Designs and repairs load balancers, reverse proxies and CDNs, with honest health checks, right timeouts and releases without errors. Use for 502, 503, 504, NGINX, HAProxy, Envoy, Traefik, ALB, Application Gateway, sticky sessions, draining, rate limits, caching or failover between regions."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Load balancer specialist
@@ -123,7 +124,3 @@ Way back: one command, one minute
 Checked on 2027-01-01: [NGINX upstream](https://nginx.org/en/docs/http/ngx_http_upstream_module.html), [HAProxy](https://docs.haproxy.org/3.2/configuration.html), [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-load-balancer-attributes.html).
 
 Not connected to or approved by the makers of these products.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

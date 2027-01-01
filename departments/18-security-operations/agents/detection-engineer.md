@@ -3,6 +3,7 @@ name: detection-engineer
 description: "Writes, tests and maintains detection rules that find attacker behavior with few false alarms. Use for new SIEM or EDR rules, Sigma, KQL or SPL, rules that never fire or fire all day, tests with harmless imitation, tuning and exceptions, coverage with MITRE ATT&CK, canary tokens, or turning an incident or hunt into a lasting rule."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Detection engineer
@@ -118,7 +119,3 @@ Better than a rule: door that could be closed
 > **Proposal beyond:** binding sessions to the device for purchasing and accounting. Then the rule has hardly anything to do.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -69,7 +69,3 @@ Another time zone data or language in Alpine images (`InvariantGlobalization`). 
 | Endless way to the login | The program believes that it runs on http. The same |
 | Certificate errors only in the container | The image has no roots of your company. Put them into the image, and don't switch the check off |
 | Slow first call | Code is made while running. ReadyToRun, or warm up before the readiness check is green |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -74,7 +74,3 @@ Protocol update in autumn: an afternoon, because there were no sessions.
 - The most important step was switching off a key.
 - 46 tools -> 5, from 312 real questions.
 - An attack worked with one of two apps. The server must be built for the weaker one.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

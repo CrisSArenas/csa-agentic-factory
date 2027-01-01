@@ -88,7 +88,3 @@ Show each team its number each month. Nothing works better.
 ## Checked
 
 Checked on 2027-01-01: [production environment](https://kubernetes.io/docs/setup/production-environment/), [several zones](https://kubernetes.io/docs/setup/best-practices/multiple-zones/), [large clusters](https://kubernetes.io/docs/setup/best-practices/cluster-large/), [pod security levels](https://kubernetes.io/docs/concepts/security/pod-security-standards/), [Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/), [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/), [supported versions](https://kubernetes.io/releases/version-skew-policy/). The shares for cost are rules of thumb.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

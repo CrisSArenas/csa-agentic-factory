@@ -90,7 +90,3 @@ After two weeks, the night run was red: a package needed a system library. Found
 - Reading had not found holes 2 and 5. Only trying did.
 - Less than half of the text, and about three quarters fewer questions: 22 - 5 = 17 of 22.
 - The best place for the help was the error message.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

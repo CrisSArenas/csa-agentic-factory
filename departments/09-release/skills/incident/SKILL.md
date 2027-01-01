@@ -100,7 +100,3 @@ Within five working days: timeline, chain, what helped, three to five improvemen
 | [references/review.md](references/review.md) | Review without blame, template |
 | [references/failures.md](references/failures.md) | Nothing helps, unclear, alone, outside service |
 | [references/example.md](references/example.md) | Checkout is down for 31 minutes |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

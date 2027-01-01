@@ -53,7 +53,3 @@ All that it must remember lies in the store of the program, with a picture (chec
 | One event, one effect | Simple consumer. No framework |
 | Counting in windows, a few | Database with `GROUP BY`, each minute |
 | Large state, joins, many windows | Flink, Kafka Streams, Spark Structured Streaming |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: reliability-lead
 description: "Leads reliability work: finds out how reliable something must be, where the largest risk is, and which specialist repairs it, and keeps the balance between new features and stability. Use for repeated outages, a production readiness review, reliability plans, error budget decisions, or when it is not clear whether monitoring, capacity, testing or on-call is the problem."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Reliability lead
@@ -118,7 +119,3 @@ Accepted risks: by whom, until when
 > **Half a year later:** 2 cases, together 25 minutes.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

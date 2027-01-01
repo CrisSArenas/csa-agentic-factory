@@ -127,7 +127,3 @@ Restart it: does **everything** come back alone? Cut the power of the test machi
 | [references/decisions.md](references/decisions.md) | System, size, disks, updates, timer or cron |
 | [references/failures.md](references/failures.md) | After updates, restarts, moves. Taking over an old one |
 | [references/example.md](references/example.md) | Moving a server that nobody knew anymore |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

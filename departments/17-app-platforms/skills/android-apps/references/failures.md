@@ -63,7 +63,3 @@ Battery saver of the maker, app was "forced to stop" by the user, limits for sel
 | Kotlin, KSP and Compose do not fit | Raise them together |
 | Slow | Configuration cache, build cache, KSP instead of KAPT, fewer modules with everything |
 | `INSTALL_FAILED_UPDATE_INCOMPATIBLE` | Other signature. Uninstalling deletes data: ask |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

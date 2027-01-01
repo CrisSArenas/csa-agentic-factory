@@ -75,7 +75,3 @@ Automatic recovery after 5 minutes is fine for a flap. For BPDU guard it gives y
 
 - It came from another place with its old settings. In some protocols that distribute VLANs (VTP), a newer number wins, and the list of the whole building is overwritten. Before connecting: delete everything, switch off such protocols.
 - Mixed makers: check spanning tree. One maker calculates for each VLAN, and the other for groups (MST). Agree on one kind.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

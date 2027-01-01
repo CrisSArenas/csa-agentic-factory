@@ -105,7 +105,3 @@ The example request from step 1: complete, in one picture, findable by order num
 | [references/decisions.md](references/decisions.md) | Sampling, collector, tools, cost, languages |
 | [references/failures.md](references/failures.md) | Broken, empty, wrong traces |
 | [references/example.md](references/example.md) | Where the 3.4 seconds were |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

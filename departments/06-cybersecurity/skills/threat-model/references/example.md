@@ -69,7 +69,3 @@ New: app for patients. Same picture, one more arrow, 40 minutes. New: R8, old ve
 - "How do you look at it on a Sunday?" drew the most important arrow.
 - "We check that" was true in 41 of 44 cases.
 - One hour, and the two largest risks were gone on Friday.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

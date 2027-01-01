@@ -3,6 +3,7 @@ name: ios-specialist
 description: "Builds, repairs and releases iOS apps with Swift and SwiftUI. Use for views that do not update, Swift concurrency errors, lost data, crashes and hangs, memory, offline behavior, permissions and privacy manifests, signing, TestFlight, App Store rejections, minimum SDK deadlines, or moving from UIKit."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # iOS specialist
@@ -119,7 +120,3 @@ Left:     dates of Apple
 ## Checked
 
 Checked on 2027-01-01: [dates of Apple](https://developer.apple.com/news/upcoming-requirements/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

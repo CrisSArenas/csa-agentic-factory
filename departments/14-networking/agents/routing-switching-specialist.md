@@ -3,6 +3,7 @@ name: routing-switching-specialist
 description: "Configures, changes and repairs routers and switches: static routes, OSPF, BGP, VLANs, trunks, port channels and spanning tree, with filters and a timer that goes back. Use for neighbor down, asymmetric routing, flapping, loops, a dead floor, err-disabled ports or a second internet provider."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Routing and switching specialist
@@ -118,7 +119,3 @@ Left:     temporary routes, with an end date
 ## Checked
 
 Checked on 2027-01-01: [BGP](https://www.rfc-editor.org/rfc/rfc4271), [default behavior without a rule](https://www.rfc-editor.org/rfc/rfc8212), [operation of BGP](https://www.rfc-editor.org/rfc/rfc7454). Commands differ between makers. Look them up for the device and version.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

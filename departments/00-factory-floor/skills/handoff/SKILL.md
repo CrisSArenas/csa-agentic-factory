@@ -92,7 +92,3 @@ Is each name explained? Is each file there? Run the commands that you have writt
 | [references/taking-over.md](references/taking-over.md) | You take over, with or without a note |
 | [references/failures.md](references/failures.md) | The next one was stuck anyway |
 | [references/example.md](references/example.md) | The same evening, two notes |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

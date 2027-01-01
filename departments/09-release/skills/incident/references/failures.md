@@ -50,7 +50,3 @@ Strange sign-ins, unknown processes, files with new names, large amounts of data
 ## The agent wants to do it quickly
 
 An agent sees a solution and asks for write access to production. The lead says for each command: yes or no. Reading, searching, comparing and writing drafts is the strongest help an agent gives here.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -60,7 +60,3 @@ Damage is often weeks old when somebody finds it. Then it is in all newer backup
 | Files and rows do not fit together | The files live in other storage, with their own backup | Compare both lists. Plan the same moment for both |
 | A payment exists at the bank, and not here | It happened after the chosen moment | A list from the other system, and enter it by hand |
 | Replicas do not follow anymore | A new history began | Build them again |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

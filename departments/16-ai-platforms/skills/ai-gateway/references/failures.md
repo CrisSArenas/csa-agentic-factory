@@ -58,7 +58,3 @@ Developers use private keys, because the official way takes a week. Key in five 
 ## I. A key was stolen
 
 Off at the gateway: one second, for this one program. That is the largest advantage of all. Keys of the makers stay. Log: from where, what, how much. `security-incident`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -86,7 +86,3 @@ And one more: in October, 380 prices held at once. A supplier had sent prices wi
 - 126 green checks, and none asked "compared with yesterday?".
 - Who can decide gets the message, with two buttons.
 - Deleting 107 checks was part of getting better.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

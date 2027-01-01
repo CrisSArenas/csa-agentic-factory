@@ -116,7 +116,3 @@ The difference of 148,600.00 is again 10%, which fits the missing rows.
 - The date of a release is a hint, not a proof.
 - Green tests said nothing about rows that were not there.
 - The repair did not stop at the first table.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

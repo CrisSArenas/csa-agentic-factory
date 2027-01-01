@@ -79,7 +79,3 @@ Share of mails sent without a change: 71% -> 82%. The eval had promised +10 poin
 - Three examples were true, and the conclusion was wrong.
 - The gain came from one sentence, the harm from another one.
 - The dispute of two colleagues about five mails was the most valuable half hour.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

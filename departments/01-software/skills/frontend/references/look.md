@@ -50,7 +50,3 @@ Real ones. Size given, so that nothing jumps. Text beside them, if they say some
 ## Take over, do not imitate
 
 Look at good things of the same kind: which order, which words, how many clicks? Take the **idea**. Not look and texts of others.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

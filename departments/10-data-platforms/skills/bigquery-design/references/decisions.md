@@ -78,7 +78,3 @@ If another catalog outside BigQuery owns the Iceberg tables, do not use the mana
 ## Checked
 
 Checked on 2026-12-31: [partitions](https://docs.cloud.google.com/bigquery/docs/partitioned-tables), [pruning](https://docs.cloud.google.com/bigquery/docs/querying-partitioned-tables), [clusters](https://docs.cloud.google.com/bigquery/docs/clustered-tables), [nested data](https://docs.cloud.google.com/bigquery/docs/nested-repeated), [keys](https://docs.cloud.google.com/bigquery/docs/primary-foreign-keys), [materialized views](https://docs.cloud.google.com/bigquery/docs/materialized-views-intro), [their SQL](https://docs.cloud.google.com/bigquery/docs/materialized-views-create), [Storage Write API](https://docs.cloud.google.com/bigquery/docs/write-api), [change data capture](https://docs.cloud.google.com/bigquery/docs/change-data-capture), [external tables](https://docs.cloud.google.com/bigquery/docs/external-tables), [BigLake](https://docs.cloud.google.com/bigquery/docs/biglake-intro), [Iceberg managed tables](https://docs.cloud.google.com/bigquery/docs/biglake-iceberg-tables-in-bigquery), [datasets](https://docs.cloud.google.com/bigquery/docs/datasets-intro), [editions](https://docs.cloud.google.com/bigquery/docs/editions-intro), [limits](https://docs.cloud.google.com/bigquery/quotas).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

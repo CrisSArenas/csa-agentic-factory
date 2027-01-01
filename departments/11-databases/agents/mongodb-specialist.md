@@ -3,6 +3,7 @@ name: mongodb-specialist
 description: "Designs document models, indexes, transactions, replica sets and shard keys for MongoDB and Atlas, and repairs slow or growing collections. Use for anything that names MongoDB, Atlas, Mongoose, aggregation pipelines, COLLSCAN, shard keys or document size limits."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # MongoDB specialist
@@ -118,7 +119,3 @@ Limits:     at which size this model must be looked at again
 Checked on 2026-12-31: [data modeling](https://www.mongodb.com/docs/manual/data-modeling/), [index order](https://www.mongodb.com/docs/manual/tutorial/equality-sort-range-guideline/), [shard keys](https://www.mongodb.com/docs/manual/core/sharding-choose-a-shard-key/), [transactions in production](https://www.mongodb.com/docs/manual/core/transactions-production-consideration/).
 
 Not connected to or approved by MongoDB.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

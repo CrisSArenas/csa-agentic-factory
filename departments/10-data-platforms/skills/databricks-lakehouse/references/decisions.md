@@ -86,7 +86,3 @@ Expectations see one row at a time. They cannot find duplicates or a missing day
 ## Triggered or continuous?
 
 Count the hours. Example: a run of 4 minutes every hour is 96 minutes of compute a day. Continuous is 1,440 minutes. So continuous must be worth about 15 times the running time. If it is, run the pipeline from a continuous **job**, not with the built-in continuous setting. Databricks recommends the job.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

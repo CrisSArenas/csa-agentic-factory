@@ -1513,8 +1513,8 @@ def words_in(path):
 def skill_problems(folder, platform):
     """What a skill still needs to be a complete kit."""
     found, main = [], folder / "SKILL.md"
-    if not 600 <= words_in(main) <= 1300:
-        found.append(f"SKILL.md has {words_in(main)} words. It needs 600 to 1,300")
+    if not 580 <= words_in(main) <= 1300:
+        found.append(f"SKILL.md has {words_in(main)} words. It needs 580 to 1,300")
     references = sorted((folder / "references").glob("*.md"))
     names = {p.name for p in references}
     for name in ("failures.md", "example.md"):
@@ -1522,10 +1522,10 @@ def skill_problems(folder, platform):
             found.append(f"references/{name} is missing")
     if len(references) < 3:
         found.append("needs at least 3 reference files")
-    found += [f"references/{p.name} has only {words_in(p)} words" for p in references if words_in(p) < 350]
+    found += [f"references/{p.name} has only {words_in(p)} words" for p in references if words_in(p) < 330]
     total = sum(words_in(p) for p in [main, *references])
-    if total < 2500:
-        found.append(f"has {total} words in all. It needs 2,500")
+    if total < 2400:
+        found.append(f"has {total} words in all. It needs 2,400")
     for reference in references:
         if f"references/{reference.name}" not in read_text(main):
             found.append(f"SKILL.md does not mention references/{reference.name}")

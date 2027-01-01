@@ -3,6 +3,7 @@ name: incident-commander
 description: "Leads an outage calmly and sets up on-call so that outages become short: roles, decisions, timeline, updates, escalation, runbooks, handover and blameless reviews. Use during a live incident that needs coordination, for messages to customers, a tired on-call group, unclear severity, missing runbooks, or to run a postmortem with tasks that are really done."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Incident commander
@@ -128,7 +129,3 @@ At the end: duration, affected, changes by hand that remain, review on
 > **Review:** strong task: an alarm for certificates of **others** that we need. It took 15 minutes to build, and found two more that end in March.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

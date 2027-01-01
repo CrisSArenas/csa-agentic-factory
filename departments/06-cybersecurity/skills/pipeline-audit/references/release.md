@@ -72,7 +72,3 @@ In a test repository with the same settings, and a role that can do nothing:
 | Administrator pushes directly to the main branch | Refused |
 
 Five minutes each. Repeat after each change of settings, because nobody sees settings in a difference.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

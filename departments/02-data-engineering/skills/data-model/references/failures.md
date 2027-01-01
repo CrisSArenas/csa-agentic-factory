@@ -57,7 +57,3 @@ They call it `cust_type` now, and "B" means something else since May. A layer be
 ## Nobody decides
 
 "What is an active customer?" has four answers in three departments. Write down all four, with the number that comes out. Then one person decides, with a name. The others may get another **name** for theirs: `active_90_days`.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

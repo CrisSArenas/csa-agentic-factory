@@ -91,7 +91,3 @@ Three or five controllers, separate from the brokers in production. Three surviv
 Checked on 2026-12-31 with Kafka 4.4: [design](https://kafka.apache.org/44/design/design/), [rebalance protocol](https://kafka.apache.org/44/operations/consumer-rebalance-protocol/), [operations](https://kafka.apache.org/44/operations/basic-kafka-operations/), [KRaft](https://kafka.apache.org/44/operations/kraft/), [ELR](https://kafka.apache.org/44/operations/eligible-leader-replicas/), [transactions](https://kafka.apache.org/44/operations/transaction-protocol/), [tiered storage](https://kafka.apache.org/44/operations/tiered-storage/), [upgrade](https://kafka.apache.org/44/getting-started/upgrade/), settings of [topics](https://kafka.apache.org/44/configuration/topic-configs/), [producers](https://kafka.apache.org/44/configuration/producer-configs/), [consumers](https://kafka.apache.org/44/configuration/consumer-configs/) and [brokers](https://kafka.apache.org/44/configuration/broker-configs/), [security model](https://kafka.apache.org/44/security/security-model/), [schema evolution](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html).
 
 Not connected to or approved by the Apache Software Foundation or Confluent.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -77,7 +77,3 @@ New alarms:
 - The arithmetic pointed to the VPN before the first command.
 - The most exact route wins against all preferences. That one sentence was the whole fault.
 - The private line had cost money for two months, for 2 Mbit/s.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: typescript-specialist
 description: "Builds and repairs TypeScript and Node.js code with types that tell the truth. Use for tsconfig, strict mode in old projects, 'any' and casts, type errors, ESM and CommonJS problems, validation at the border, unhandled rejections, memory leaks or a blocked event loop in Node, monorepos, package safety, and upgrades of TypeScript or Node."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # TypeScript specialist
@@ -112,7 +113,3 @@ Left:     casts with a reason, same pattern elsewhere
 > **Left:** 4 places go to other teams, as tasks.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

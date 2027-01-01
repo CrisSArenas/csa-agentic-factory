@@ -105,7 +105,3 @@ One picture, the table of choices with what was **not** chosen, the table of fai
 | [references/decisions.md](references/decisions.md) | Compute, data, messages, network, regions |
 | [references/failures.md](references/failures.md) | Patterns that look good and fall over |
 | [references/example.md](references/example.md) | A ticket shop for 90 seconds each year |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -64,7 +64,3 @@ Half the price, ready within 24 hours, own limits. `custom_id`, because the orde
 ## Checked
 
 Checked on 2027-01-01: [models](https://developers.openai.com/api/docs/models), [from Chat Completions to Responses](https://developers.openai.com/api/docs/guides/migrate-to-responses), [retirements](https://developers.openai.com/api/docs/deprecations), [cache](https://developers.openai.com/api/docs/guides/prompt-caching), [structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs), [batch](https://developers.openai.com/api/docs/guides/batch), [your data](https://developers.openai.com/api/docs/guides/your-data), [Agents SDK](https://openai.github.io/openai-agents-python/).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

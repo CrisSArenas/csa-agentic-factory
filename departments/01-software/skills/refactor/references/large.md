@@ -48,7 +48,3 @@ If after a third it has not become easier, where you have already done it. Say i
 ## Selling it
 
 Not "technical debt". But: "Each new tariff costs nine days today. After two weeks of work, one." And then show it with the next tariff.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

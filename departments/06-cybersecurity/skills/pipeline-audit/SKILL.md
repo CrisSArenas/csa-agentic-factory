@@ -98,7 +98,3 @@ Changes to workflows need a second person. Who may change them has all their rig
 | [references/release.md](references/release.md) | Login, environments, proof of origin |
 | [references/failures.md](references/failures.md) | Something breaks, or something has happened |
 | [references/example.md](references/example.md) | 23 workflows of a project |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

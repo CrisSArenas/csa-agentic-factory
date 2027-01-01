@@ -80,7 +80,3 @@ New normal day: 310 + 140 + 35 + 10 for table care = 495 CU hours, or **64%** of
 - The larger size was a bandage with an end date, and not the cure.
 - The limits for Direct Lake were read before the promise, and not after it.
 - All numbers were right, and the release was still wrong. Only the test user showed it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

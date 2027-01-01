@@ -76,7 +76,3 @@ It took 40 milliseconds. Had somebody held the table, it would have failed after
 - High `Threads_running` with a quiet processor means waiting.
 - The blocker was asleep, and had changed nothing. It is invisible if you look only at running queries.
 - Ending the right session was step one. The short timeout is what prevents the next time.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

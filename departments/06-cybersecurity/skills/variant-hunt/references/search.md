@@ -65,7 +65,3 @@ def test_stranger_gets_nothing(route, stranger, record_of_ana): ...
 ## Let an agent help
 
 It gets the sentence of the cause, the original as an example, a list of files. One portion each, answer as a table with `file:line`, reason. Counter-check: put in the old version of the original. Does it find it? If not, its "nothing found" is worth nothing.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

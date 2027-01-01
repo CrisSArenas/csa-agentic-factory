@@ -93,7 +93,3 @@ Reports got **longer**: on average 2.1 photos before, 4.3 now. People had learne
 - "Always the long ones" was the hint to the memory.
 - 3 to 5 complaints were 95 losses. People are patient, and say nothing.
 - The staged release caught the table of 2023 at 4 people, and not at 212.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: prompt-engineer
 description: "Writes, repairs and shortens prompts with real cases, one measured change at a time, and moves them safely between models. Use for system prompts, extraction, classification, judging and writing prompts, unstable or wrongly formatted output, prompts full of contradicting rules, or after a model change."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Prompt engineer
@@ -112,7 +113,3 @@ Remaining: kinds, 3 examples, whose job (search, code, decision)
 > **Remaining 3:** promise was only hinted at ("I'll see what I can do"). Two sellers disagree whether this is a promise. Decision given to the head.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -3,6 +3,7 @@ name: ai-security-lead
 description: "Plans the protection of AI features and agents: finds what strangers could make them do, removes the dangerous combination, orders tests, and gives an honest yes, yes with limits or no before launch. Use before an AI feature goes live, when an agent gets new tools or freedom, for a security review of an AI product, or after an incident with an assistant."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # AI security lead
@@ -115,7 +116,3 @@ Again:     at ..., at the latest on ...
 > **Verdict:** yes, with: texts only, no pictures from outside, 30 questions an hour for each visitor. Supplier files out, until somebody has read them.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

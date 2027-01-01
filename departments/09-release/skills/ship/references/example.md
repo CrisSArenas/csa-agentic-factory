@@ -66,7 +66,3 @@ Changelog and help page updated, ticket closed. For the `learn` skill: "New sett
 - Two minutes of trying found what 600 tests and all alarms did not see.
 - The usual way back would have caused harm. This became clear only because somebody had written it down.
 - Each "small" step, bringing in main, reading, looking, found something.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

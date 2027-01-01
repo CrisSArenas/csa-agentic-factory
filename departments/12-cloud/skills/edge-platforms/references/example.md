@@ -79,7 +79,3 @@ The support was asked, with the log and the repair: 1,500 back, once. A friendly
 - A budget is not a limit. Read what it does when it is reached.
 - One greeting at the top had made 14,000 pages expensive.
 - Blocking helped in an hour. Making it static repaired it.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

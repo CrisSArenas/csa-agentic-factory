@@ -103,7 +103,3 @@ Say it openly: "I could not look at it." And give the owner exact steps, in two 
 | [references/automate.md](references/automate.md) | Playwright: selectors, waiting, data, pictures |
 | [references/failures.md](references/failures.md) | You see something strange, what is it? |
 | [references/example.md](references/example.md) | "All 214 tests pass" |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

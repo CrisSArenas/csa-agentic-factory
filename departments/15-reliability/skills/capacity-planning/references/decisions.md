@@ -71,7 +71,3 @@ An hour down on the large day: ... An additional month of double size: ... Put b
 ## Checked
 
 Checked on 2027-01-01: [handling overload](https://sre.google/sre-book/handling-overload/), [refusing load](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/). Goals are common starting values.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

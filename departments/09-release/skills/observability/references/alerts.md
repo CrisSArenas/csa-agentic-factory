@@ -71,7 +71,3 @@ These values come from experience, and are no standard.
 ## Who watches the watcher?
 
 If the alarm system is down, it is quiet. An outside place gets a sign of life each minute, and rings if it stays away. And try the whole way once a month: from the made failure to the ringing phone.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

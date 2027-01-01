@@ -105,7 +105,3 @@ The other 175: two hours later.
 - Looking first showed that "one line" was five different cases.
 - The wave stopped at 23 and not at 179.
 - A tool that reports nothing is not a tool that did the work.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

@@ -69,7 +69,3 @@ Once, the access service was down for 40 minutes. Nobody could open the inner ap
 - The log said that 340 people needed 9 services.
 - Each move ends with closing the old door.
 - One old program was not a reason to stop, and not a reason to lie about it. It has a date.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

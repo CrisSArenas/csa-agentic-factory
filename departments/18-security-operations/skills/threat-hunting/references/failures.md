@@ -46,7 +46,3 @@ Third time the same gap in the page. So: each hunt has at most three tasks, with
 ## I. Privacy
 
 Query shows that a colleague visits a page for job offers. That is not your business. Don't export it, don't tell it. Write queries so that they show as little as possible about people: numbers first, names only for the rest.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

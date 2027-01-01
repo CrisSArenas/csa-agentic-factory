@@ -3,6 +3,7 @@ name: infrastructure-lead
 description: "Leads work on servers, containers, clusters, directories and backups: finds where a problem belongs, splits projects between the specialists, and decides waves, windows and the way back. Use when a server topic has several parts, for data center or platform projects, patch campaigns, migrations, a recovery plan, or when it is not clear which server specialist fits."
 tools: Read, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Infrastructure lead
@@ -122,7 +123,3 @@ Switched off: what, when
 > **Result after the plan:** not 46 moves, but 20. And 9 servers were switched off in the first month, without one question.
 
 *The case is made up.*
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

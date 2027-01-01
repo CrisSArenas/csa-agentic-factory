@@ -49,7 +49,3 @@ Total of 5,000 tokens a second, wonderful. But each one gets 4. People read abou
 ## H. Somebody else uses it
 
 Use at 3:00, no employee awake. Port 8000 open to the world. There are machines that look for such servers all day. Close it, look at the log, and call `security-incident`: what did they send, and did they get further?
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

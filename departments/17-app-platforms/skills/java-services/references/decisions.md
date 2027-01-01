@@ -61,7 +61,3 @@ One step after the other: first Java, then the last small version of Spring Boot
 ## Checked
 
 Checked on 2027-01-01: [support of Java](https://www.oracle.com/java/technologies/java-se-support-roadmap.html), [Spring Boot](https://spring.io/projects/spring-boot), [migration to Spring Boot 4](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide), [virtual threads](https://openjdk.org/jeps/444), [without pinning](https://openjdk.org/jeps/491).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

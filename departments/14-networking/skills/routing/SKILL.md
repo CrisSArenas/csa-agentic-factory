@@ -101,7 +101,3 @@ Switch off the main way on purpose. How long? Does the traffic come back to the 
 | [references/decisions.md](references/decisions.md) | Protocol, influence on the way, filters, cloud |
 | [references/failures.md](references/failures.md) | Neighbor down, wrong way, flapping |
 | [references/example.md](references/example.md) | A cloud connection that silently used the slow way |
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

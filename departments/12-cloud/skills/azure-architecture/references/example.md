@@ -85,7 +85,3 @@ The busiest Monday had 41 requests a second. Nothing was changed. One thing was 
 - The SKU was written at each box. Three times it changed the design.
 - The exception without private endpoint has a reason and a name.
 - Only the real test of the region found the 6 hours.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

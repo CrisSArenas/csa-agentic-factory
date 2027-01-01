@@ -72,7 +72,3 @@ None of them forbids anything. Each one costs one question or one look.
 4. How do I see that it is good?
 
 Four answers, one minute. If one is missing, that is the first step.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

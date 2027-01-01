@@ -56,7 +56,3 @@ Begin with the first.
 ## Say no
 
 "We want an own model" is no reason. Ask: what will somebody notice afterwards? If the answer is a number from step 1, go on.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

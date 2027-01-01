@@ -66,7 +66,3 @@ Each one has: what does not work, **for whom**, what you can do meanwhile, when 
 ## Legal clocks
 
 If data of people may be affected: in the EU, 72 hours to the authority, counted from when you know it. Other duties (NIS2, DORA for finance, contracts) have shorter first messages, some within 24 hours. So the responsible person is called on the first day, and not after the review. What counts for you is decided by a lawyer.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

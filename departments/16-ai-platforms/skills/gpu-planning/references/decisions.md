@@ -71,7 +71,3 @@ Almost never. The smallest useful ones cost millions. If somebody says it in a m
 ## Checked
 
 Checked on 2027-01-01: [NVIDIA H100](https://www.nvidia.com/en-us/data-center/h100/), [NVIDIA H200](https://www.nvidia.com/en-us/data-center/h200/), [forms with fewer bits in vLLM](https://docs.vllm.ai/en/latest/features/quantization/index.html), [settings for memory in vLLM](https://docs.vllm.ai/en/latest/configuration/optimization.html).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

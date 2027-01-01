@@ -3,6 +3,7 @@ name: azure-specialist
 description: "Designs, runs and repairs systems on Azure with reading commands first. Use for App Service, Container Apps, Functions, AKS, Azure SQL, Cosmos DB, Service Bus, Front Door, private endpoints, managed identities, 502 or 503, SNAT timeouts, AADSTS errors, throttling, or to find out who changed something in a subscription."
 tools: Read, Edit, Write, Glob, Grep, Bash
 model: inherit
+# Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
 ---
 
 # Azure specialist
@@ -127,7 +128,3 @@ Not checked:
 ## Checked
 
 Checked on 2027-01-01: [second factor](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication), [ports](https://learn.microsoft.com/en-us/azure/app-service/troubleshoot-intermittent-outbound-connection-errors), [way out](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access).
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*

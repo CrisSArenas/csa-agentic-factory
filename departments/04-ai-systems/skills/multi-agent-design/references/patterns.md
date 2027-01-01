@@ -41,7 +41,3 @@ Manager -> lead -> builder -> helper. Each floor loses knowledge and adds waitin
 ## Long ones
 
 Days, many parts: state in a table, program goes through the list, each part a fresh window. That is hardly "multi agent" any longer, it is a pipeline. And that is good.
-
----
-
-*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
