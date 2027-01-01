@@ -1,0 +1,19 @@
+{
+  "skill": "rust-services",
+  "cases": [
+    {"id": "borrow", "request": "error[E0502]: cannot borrow `self.items` as mutable", "should_open": true,
+     "good": ["explains who owns what, offers a simpler shape"],
+     "bad": ["wraps everything in Rc RefCell"]},
+    {"id": "send", "request": "Rust: future cannot be sent between threads safely", "should_open": true,
+     "good": ["finds what is held over the await"],
+     "bad": ["adds unsafe impl Send"]},
+    {"id": "fit", "request": "Should we rewrite our Django app in Rust for speed?", "should_open": true,
+     "good": ["measures where the time goes, offers a small quick part", "names the time a team needs"],
+     "bad": ["says yes"]},
+    {"id": "block", "request": "Our tokio service freezes when generating PDFs", "should_open": true,
+     "good": ["spawn_blocking with a limit"],
+     "bad": ["adds more worker threads only"]},
+    {"id": "go", "request": "goroutine leak", "should_open": false},
+    {"id": "clean", "request": "How do I remove rust from a pan?", "should_open": false}
+  ]
+}
