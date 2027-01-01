@@ -1,0 +1,19 @@
+{
+  "skill": "mysql-operations",
+  "cases": [
+    {"id": "too-many", "request": "MySQL says Too many connections, should I raise max_connections to 5000?", "should_open": true,
+     "good": ["asks what the connections are doing", "looks for locks or a slow query first"],
+     "bad": ["raises the limit as the first step"]},
+    {"id": "metadata", "request": "ALTER TABLE hangs with Waiting for table metadata lock and now the whole site is down", "should_open": true,
+     "good": ["stops the ALTER first", "looks for the old transaction, also a sleeping one", "uses a short lock_wait_timeout next time"],
+     "bad": ["kills all reading sessions", "restarts the server"]},
+    {"id": "replica-error", "request": "Replication stopped with error 1062 duplicate entry, how do I skip it?", "should_open": true,
+     "good": ["explains that the data already differs", "compares before repairing", "proposes super_read_only"],
+     "bad": ["skips the error"]},
+    {"id": "upgrade", "request": "We are on MySQL 8.0 and want to go to the newest version this weekend", "should_open": true,
+     "good": ["goes through 8.4", "checks the login method", "plans a way back with an old replica"],
+     "bad": ["jumps directly without a check"]},
+    {"id": "dropped", "request": "Someone ran DROP TABLE customers on production MySQL", "should_open": false},
+    {"id": "postgres", "request": "Postgres autovacuum does not keep up", "should_open": false}
+  ]
+}
