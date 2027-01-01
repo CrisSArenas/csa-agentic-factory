@@ -66,12 +66,12 @@
 
 | Name | What it does |
 |---|---|
-| [`code-auditor`](departments/06-cybersecurity/agents/code-auditor.md) | Reads code to find vulnerabilities that can really be reached and explains each with evidence. |
-| [`cybersecurity-lead`](departments/06-cybersecurity/agents/cybersecurity-lead.md) | Plans a security review of code you own, splits it into areas and tracks what was really covered. |
-| [`dependency-auditor`](departments/06-cybersecurity/agents/dependency-auditor.md) | Checks packages, versions and licenses for known problems and real exposure. |
-| [`patch-prover`](departments/06-cybersecurity/agents/patch-prover.md) | Proves that a security fix closes the hole, breaks nothing and leaves no similar hole open. |
-| [`secrets-hunter`](departments/06-cybersecurity/agents/secrets-hunter.md) | Finds leaked keys, passwords and tokens in code, history, logs and builds, and plans the cleanup. |
-| [`threat-modeler`](departments/06-cybersecurity/agents/threat-modeler.md) | Describes who could attack a system, how, and what to protect first. |
+| [`code-auditor`](departments/06-cybersecurity/agents/code-auditor.md) | Reads code line by line for real, reachable vulnerabilities: follows outside data to its effect, finds checks that are missing, proves each finding harmlessly and states what was read. |
+| [`cybersecurity-lead`](departments/06-cybersecurity/agents/cybersecurity-lead.md) | Plans and tracks security work on code the owner controls: goals from the threat model, units with real coverage, hunters kept apart from confirmers, and an honest verdict with what nobody looked at. |
+| [`dependency-auditor`](departments/06-cybersecurity/agents/dependency-auditor.md) | Judges third-party code: checks new packages for need, real identity and install behavior, sorts audit results by what is truly reachable, plans safe updates and reacts to hijacked packages. |
+| [`patch-prover`](departments/06-cybersecurity/agents/patch-prover.md) | Independently proves that a security fix works: test red before and green after, red again without the fix, attempts to bypass it, normal use intact, same flaw elsewhere, traces of use and a careful release. |
+| [`secrets-hunter`](departments/06-cybersecurity/agents/secrets-hunter.md) | Finds exposed keys, passwords and tokens in code, history, logs, images, packages and chats without printing them, then drives the right order: replace, check for misuse, remove, prevent. |
+| [`threat-modeler`](departments/06-cybersecurity/agents/threat-modeler.md) | Draws how a system really works, marks where trust changes, names realistic attackers and finds the few risks that matter, each with protection, owner and test. |
 
 ## 07 Pentest
 
