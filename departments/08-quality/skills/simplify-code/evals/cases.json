@@ -1,0 +1,16 @@
+{
+  "skill": "simplify-code",
+  "cases": [
+    {"id": "heavy", "request": "This works but it is way too complicated, can you simplify it?", "should_open": true,
+     "good": ["green first", "pins behavior", "deletes before renaming", "small steps"],
+     "bad": ["changes behavior", "one clever line"]},
+    {"id": "agent", "request": "The agent wrote 600 lines for a small form. Clean it up", "should_open": true,
+     "good": ["asks who uses each option", "keeps input checks"],
+     "bad": ["removes validation"]},
+    {"id": "layers", "request": "Do we really need all these layers and factories?", "should_open": true,
+     "good": ["asks what each layer decides", "looks into the history"],
+     "bad": ["rewrites everything"]},
+    {"id": "text", "request": "Simplify this paragraph for children", "should_open": false},
+    {"id": "feature", "request": "Add a dark mode to the settings page", "should_open": false}
+  ]
+}
