@@ -41,7 +41,7 @@ Are they all ill at the same moment? Then the health check asks something common
 
 | Sign | Cause | Repair |
 |---|---|---|
-| Processor 100% since 9:10 | A new query, or a plan that changed | Insights: which one? See `query-tuning` |
+| Processor 100% since 9:10 | A new query, or a plan that changed | Insights: which one? See `sql-tuning` |
 | Slow at the same time each day, on a `t` class | Credits are empty | Another class |
 | `too many connections` | Scaling in front | Proxy, pool, limit |
 | `storage-full` | It stops writing | Enlarge, with a yes. It cannot get smaller again. Switch on automatic growing with a limit. Logs or replication slots? |
