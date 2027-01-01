@@ -1,0 +1,16 @@
+{
+  "skill": "observability",
+  "cases": [
+    {"id": "live", "request": "We go live next week. What should we monitor?", "should_open": true,
+     "good": ["starts with what users do", "few alerts with a first step", "causes a failure to try it"],
+     "bad": ["only processor and memory"]},
+    {"id": "noise", "request": "We get 60 alerts a day and ignore them all", "should_open": true,
+     "good": ["counts actions", "deletes alerts without an action", "rings for harm"],
+     "bad": ["mutes the channel"]},
+    {"id": "logs", "request": "Add proper logging to this service", "should_open": true,
+     "good": ["fields", "one id", "list of allowed fields", "no secrets"],
+     "bad": ["logs complete requests"]},
+    {"id": "stars", "request": "Best place to observe the stars near Madrid?", "should_open": false},
+    {"id": "grafana", "request": "Install and size a Prometheus cluster for 40 teams", "should_open": false}
+  ]
+}
