@@ -1,0 +1,16 @@
+{
+  "skill": "variant-hunt",
+  "cases": [
+    {"id": "after", "request": "We found and fixed an access bug, could it exist elsewhere?", "should_open": true,
+     "good": ["cause in one sentence, search finds the original, widened stepwise, judged, rule"],
+     "bad": ["searches the same function name only"]},
+    {"id": "again", "request": "We keep getting the same kind of bug every few months", "should_open": true,
+     "good": ["finds the belief, makes the wrong way impossible, check in the pipeline"],
+     "bad": ["asks people to be careful"]},
+    {"id": "lib", "request": "This helper turned out to be unsafe, find every place with the same mistake", "should_open": true,
+     "good": ["structure search, other forms, callers, other repositories"],
+     "bad": ["replaces text blindly"]},
+    {"id": "virus", "request": "Which variants of the flu are there this winter?", "should_open": false},
+    {"id": "why", "request": "The import crashes and we don't know why", "should_open": false}
+  ]
+}
