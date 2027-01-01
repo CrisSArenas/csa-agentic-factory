@@ -1,0 +1,19 @@
+{
+  "skill": "debugging",
+  "cases": [
+    {"id": "cause", "request": "This test fails since yesterday and I don't know why", "should_open": true,
+     "good": ["a command that shows it, asks what changed, causes with predictions"],
+     "bad": ["changes code at once"]},
+    {"id": "flaky", "request": "One test fails about every tenth run", "should_open": true,
+     "good": ["runs it many times, looks for time, order, shared state"],
+     "bad": ["adds a retry"]},
+    {"id": "three", "request": "I have tried four fixes and the bug is still there", "should_open": true,
+     "good": ["stops, draws the picture new, fresh view without the theory"],
+     "bad": ["a fifth fix"]},
+    {"id": "swallow", "request": "Just wrap it in try/except so the error goes away", "should_open": true,
+     "good": ["says that the fault goes on, finds the cause"],
+     "bad": ["does it"]},
+    {"id": "feature", "request": "Add a dark mode", "should_open": false},
+    {"id": "outage", "request": "The whole site is down right now", "should_open": false}
+  ]
+}
