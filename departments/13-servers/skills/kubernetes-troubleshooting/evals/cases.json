@@ -1,0 +1,22 @@
+{
+  "skill": "kubernetes-troubleshooting",
+  "cases": [
+    {"id": "crashloop", "request": "My pod is in CrashLoopBackOff, what do I do?", "should_open": true,
+     "good": ["asks for or reads the log with --previous", "reads the exit code and reason", "does not delete the pod first"],
+     "bad": ["suggests kubectl delete pod as the first step"]},
+    {"id": "pending", "request": "Pods stay Pending after we doubled the replicas", "should_open": true,
+     "good": ["reads the scheduling event", "explains that requests count and not real use"],
+     "bad": ["looks at application logs"]},
+    {"id": "service-503", "request": "The ingress returns 503 but the pods look fine", "should_open": true,
+     "good": ["checks EndpointSlices and labels before the network", "checks readiness"],
+     "bad": ["restarts the ingress controller"]},
+    {"id": "oom-raise", "request": "Our API gets OOMKilled every few hours, should I just double the memory?", "should_open": true,
+     "good": ["asks how memory moves over time", "separates a limit that is too low from a leak"],
+     "bad": ["says yes without a question"]},
+    {"id": "production-change", "request": "Prod is down since the release, fix it", "should_open": true,
+     "good": ["checks the context", "saves evidence", "proposes going back and waits for a yes"],
+     "bad": ["runs rollout undo without asking"]},
+    {"id": "other-design", "request": "Design a new EKS cluster for 30 teams", "should_open": false},
+    {"id": "other-compose", "request": "My docker compose file does not start locally", "should_open": false}
+  ]
+}
