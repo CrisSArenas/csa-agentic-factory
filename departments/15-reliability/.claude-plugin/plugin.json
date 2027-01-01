@@ -1,0 +1,17 @@
+{
+  "name": "csa-reliability",
+  "displayName": "Reliability",
+  "version": "2.0.0",
+  "description": "Service targets, monitoring, on-call, capacity and recovery for systems that must not stop.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sre",
+    "monitoring"
+  ]
+}
