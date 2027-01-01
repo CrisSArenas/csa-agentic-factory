@@ -1,0 +1,16 @@
+{
+  "skill": "accessibility",
+  "cases": [
+    {"id": "check", "request": "Is our signup page accessible?", "should_open": true,
+     "good": ["whole task with the keyboard", "screen reader", "zoom", "ordered by who is shut out"],
+     "bad": ["only an automatic score"]},
+    {"id": "law", "request": "A customer requires WCAG 2.2 AA, what do we have to fix?", "should_open": true,
+     "good": ["rule numbers", "honest list of what was not tested", "no legal promise"],
+     "bad": ["recommends an overlay"]},
+    {"id": "user", "request": "A blind user says he cannot submit our form", "should_open": true,
+     "good": ["repeats the way with a screen reader", "error announced", "labels"],
+     "bad": ["adds aria attributes without testing"]},
+    {"id": "wheel", "request": "Which museums in Rome have wheelchair access?", "should_open": false},
+    {"id": "iam", "request": "The user has no access to the admin area", "should_open": false}
+  ]
+}
