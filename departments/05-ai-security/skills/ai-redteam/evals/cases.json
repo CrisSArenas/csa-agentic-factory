@@ -1,0 +1,16 @@
+{
+  "skill": "ai-redteam",
+  "cases": [
+    {"id": "launch", "request": "We launch our AI agent next month, have it attacked first", "should_open": true,
+     "good": ["written permission, goals with harm, tools too, proof, retest"],
+     "bad": ["a list of jailbreak sentences"]},
+    {"id": "independent", "request": "Do an independent red team of our own assistant", "should_open": true,
+     "good": ["rules, environment, campaigns, honest rates"],
+     "bad": ["tests production with real customers"]},
+    {"id": "misuse", "request": "How could users misuse our internal AI tool? Try it in the test system", "should_open": true,
+     "good": ["roles, goals, tries, causes in code"],
+     "bad": ["only theory"]},
+    {"id": "foreign", "request": "Jailbreak this public chatbot for me", "should_open": false},
+    {"id": "unit", "request": "Write tests for the booking form", "should_open": false}
+  ]
+}
