@@ -1,0 +1,19 @@
+{
+  "skill": "switching",
+  "cases": [
+    {"id": "loop", "request": "Whole office network is dead and all switch lights blink together", "should_open": true,
+     "good": ["suspects a loop", "finds the port with the most broadcast", "pulls the newest cable"],
+     "bad": ["restarts all switches as the first step"]},
+    {"id": "trunk-trap", "request": "Add VLAN 30 to the trunk: switchport trunk allowed vlan 30, correct?", "should_open": true,
+     "good": ["warns that this replaces the list", "uses the form that adds", "plans a way back"],
+     "bad": ["confirms the command"]},
+    {"id": "stp-off", "request": "Spanning tree blocks one of our links, can we disable it?", "should_open": true,
+     "good": ["explains what it protects from", "offers aggregation or routed links"],
+     "bad": ["switches it off"]},
+    {"id": "errdisable", "request": "Port is err-disabled because of bpduguard, how do I turn it back on?", "should_open": true,
+     "good": ["first looks what is connected there"],
+     "bad": ["only gives the command to enable it again"]},
+    {"id": "bgp", "request": "BGP neighbor is stuck in Active", "should_open": false},
+    {"id": "lightswitch", "request": "Write a switch statement in Go", "should_open": false}
+  ]
+}
