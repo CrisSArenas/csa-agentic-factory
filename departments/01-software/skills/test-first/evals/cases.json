@@ -1,0 +1,16 @@
+{
+  "skill": "test-first",
+  "cases": [
+    {"id": "rule", "request": "Implement our discount rules with tests", "should_open": true,
+     "good": ["list of behaviors, one test red first, expected values by hand, edges asked"],
+     "bad": ["all code first and then matching tests"]},
+    {"id": "bug", "request": "Fix this bug and make sure it never comes back", "should_open": true,
+     "good": ["test that shows it first, seen red"],
+     "bad": ["only the fix"]},
+    {"id": "legacy", "request": "I must change this 900 line function without any tests", "should_open": true,
+     "good": ["records what it does today with real inputs before changing"],
+     "bad": ["rewrites it"]},
+    {"id": "css", "request": "Make the header a bit larger", "should_open": false},
+    {"id": "exam", "request": "Write a math test for 5th grade", "should_open": false}
+  ]
+}
