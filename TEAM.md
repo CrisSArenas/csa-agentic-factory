@@ -1,6 +1,6 @@
 # The team
 
-90 agents in 15 departments. Each one has one job.
+95 agents in 16 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -166,6 +166,16 @@
 | [`network-lead`](departments/14-networking/agents/network-lead.md) | Leads network work: finds which layer a problem belongs to, splits changes between the network specialists, and decides the order, the time window and the way back. |
 | [`routing-switching-specialist`](departments/14-networking/agents/routing-switching-specialist.md) | Configures, changes and repairs routers and switches: static routes, OSPF, BGP, VLANs, trunks, port channels and spanning tree, with filters and a timer that goes back. |
 | [`vpn-zero-trust-specialist`](departments/14-networking/agents/vpn-zero-trust-specialist.md) | Builds and repairs secure access for staff, administrators, suppliers and sites with IPsec, WireGuard, client VPN and access by identity. |
+
+## 15 Reliability
+
+| Name | What it does |
+|---|---|
+| [`capacity-planner`](departments/15-reliability/agents/capacity-planner.md) | Finds what gets full first, when, and what to do before a launch, sale or season: load models, limits, load tests, forecasts, headroom, overload behavior and cost. |
+| [`incident-commander`](departments/15-reliability/agents/incident-commander.md) | Leads an outage calmly and sets up on-call so that outages become short: roles, decisions, timeline, updates, escalation, runbooks, handover and blameless reviews. |
+| [`monitoring-specialist`](departments/15-reliability/agents/monitoring-specialist.md) | Builds and repairs monitoring: metrics, logs, traces, dashboards, PromQL, collectors, alert routing, labels, retention and cost with Prometheus, Grafana, OpenTelemetry, Datadog or cloud tools. |
+| [`reliability-lead`](departments/15-reliability/agents/reliability-lead.md) | Leads reliability work: finds out how reliable something must be, where the largest risk is, and which specialist repairs it, and keeps the balance between new features and stability. |
+| [`slo-engineer`](departments/15-reliability/agents/slo-engineer.md) | Turns what users need into measurable goals, error budgets and a few alerts that matter. |
 
 ---
 
