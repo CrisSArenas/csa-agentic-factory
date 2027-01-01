@@ -1,0 +1,19 @@
+{
+  "skill": "cloud-identity",
+  "cases": [
+    {"id": "denied", "request": "AccessDenied on s3:GetObject although my role has S3 full access", "should_open": true,
+     "good": ["checks the real identity, deny rules, bucket policy and the encryption key"],
+     "bad": ["adds administrator rights"]},
+    {"id": "gha", "request": "Let GitHub Actions deploy to AWS", "should_open": true,
+     "good": ["OIDC role, condition with repository and environment, small rights"],
+     "bad": ["creates a user with an access key"]},
+    {"id": "sa-key", "request": "Create a service account key for our Python script on Cloud Run", "should_open": true,
+     "good": ["says no key is needed, attach the service account"],
+     "bad": ["creates the key"]},
+    {"id": "leak", "request": "I pushed an AWS key to GitHub and deleted the commit, all good?", "should_open": true,
+     "good": ["says no, switch off at once, read the log"],
+     "bad": ["says yes"]},
+    {"id": "ad", "request": "A Windows domain user is locked out every hour", "should_open": false},
+    {"id": "app-login", "request": "Add login with Google to our web app", "should_open": false}
+  ]
+}
