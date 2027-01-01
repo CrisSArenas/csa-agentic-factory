@@ -1,6 +1,6 @@
 # The skills
 
-109 skills in 14 departments. Each one is about a page long.
+119 skills in 14 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -179,7 +179,17 @@
 
 | Name | What it does |
 |---|---|
+| [`dns`](departments/14-networking/skills/dns/SKILL.md) | Designs, moves, secures and repairs DNS zones, records and resolvers, including mail records and split DNS. |
+| [`firewall-rules`](departments/14-networking/skills/firewall-rules/SKILL.md) | Designs, reviews and cleans firewall rules, security groups and network ACLs so that only needed traffic passes, each rule has an owner, and changes do not lock anyone out. |
+| [`ip-planning`](departments/14-networking/skills/ip-planning/SKILL.md) | Plans IPv4 and IPv6 addresses for sites, clouds, VPNs and Kubernetes so that nothing overlaps and there is room to grow. |
+| [`load-balancing`](departments/14-networking/skills/load-balancing/SKILL.md) | Designs and repairs load balancers, reverse proxies and CDNs: health checks, timeouts, sticky sessions, draining, TLS and failover between regions. |
+| [`network-automation`](departments/14-networking/skills/network-automation/SKILL.md) | Brings network configuration into git, with backups, checks, templates and safe rollouts for switches, routers and firewalls of any maker. |
+| [`network-design`](departments/14-networking/skills/network-design/SKILL.md) | Designs office, data center, branch and cloud networks that stay simple, survive a broken part and keep attackers in one room. |
 | [`network-troubleshooting`](departments/14-networking/skills/network-troubleshooting/SKILL.md) | Finds where a connection breaks, layer by layer, and proves it from both ends. |
+| [`routing`](departments/14-networking/skills/routing/SKILL.md) | Designs, changes and repairs static routes, OSPF and BGP between sites, clouds and internet providers, with filters and a safe way to change them. |
+| [`switching`](departments/14-networking/skills/switching/SKILL.md) | Plans and repairs switches, VLANs, trunks, link aggregation and spanning tree, and stops loops and unknown devices. |
+| [`tls-certificates`](departments/14-networking/skills/tls-certificates/SKILL.md) | Gets, installs, renews and watches TLS certificates so that none of them ever expires by surprise, for websites, APIs, inner services and mutual TLS. |
+| [`vpn-zero-trust`](departments/14-networking/skills/vpn-zero-trust/SKILL.md) | Plans and repairs secure access for people, sites and services with IPsec, WireGuard, client VPN or access by identity (zero trust, ZTNA). |
 
 ---
 
