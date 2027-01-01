@@ -1,0 +1,16 @@
+{
+  "skill": "learn",
+  "cases": [
+    {"id": "again", "request": "The same mistake happened again, how do we stop it for good?", "should_open": true,
+     "good": ["asks what made it possible, strongest repair first, proves it with the old mistake"],
+     "bad": ["adds a line in capital letters"]},
+    {"id": "rules", "request": "Our AGENTS.md has 300 lines and agents ignore it", "should_open": true,
+     "good": ["tries rules with and without, removes, moves into checks and skills"],
+     "bad": ["makes the rules bold"]},
+    {"id": "end", "request": "We finished the project, what should we improve for next time?", "should_open": true,
+     "good": ["few changes that make something different, also what went well"],
+     "bad": ["a list of fifteen lessons"]},
+    {"id": "course", "request": "Teach me Spanish", "should_open": false},
+    {"id": "ml", "request": "Tune the learning rate of my model", "should_open": false}
+  ]
+}
