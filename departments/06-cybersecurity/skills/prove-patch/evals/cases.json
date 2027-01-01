@@ -1,0 +1,16 @@
+{
+  "skill": "prove-patch",
+  "cases": [
+    {"id": "fixed", "request": "We fixed the vulnerability from the report, can we close it?", "should_open": true,
+     "good": ["test red before, green after, red without the fix, ways around, same flaw elsewhere"],
+     "bad": ["tries the example once and closes it"]},
+    {"id": "filter", "request": "I block ../ in file names now, is the path traversal fixed?", "should_open": true,
+     "good": ["tries other forms, resolves and compares instead"],
+     "bad": ["says yes"]},
+    {"id": "release", "request": "How do we publish a security fix for our open source library?", "should_open": true,
+     "good": ["neutral commit, short time, notice with versions, older versions"],
+     "bad": ["details in the commit before the release"]},
+    {"id": "jeans", "request": "How do I sew a patch on my jeans?", "should_open": false},
+    {"id": "find", "request": "Search our code for vulnerabilities", "should_open": false}
+  ]
+}
