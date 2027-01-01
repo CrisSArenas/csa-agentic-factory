@@ -14,6 +14,13 @@ A playbook is a full recipe. It tells you which skills and agents to use, in whi
 | [Security audit](security-audit.md) | Reviewing a whole codebase |
 | [Pentest your app](pentest-own-app.md) | Testing your running app with permission |
 | [Release](release.md) | Getting work to users calmly |
+| [Ready for production](production-ready.md) | Before the first real users |
+| [Something is down](outage.md) | The first hour, and after it |
+| [Start in the cloud](cloud-start.md) | Accounts, rights, network and cost in order |
+| [Move a data platform](move-data-platform.md) | To Databricks, Snowflake, BigQuery or Fabric |
+| [Build a network](new-network.md) | New, or rebuilt without locking yourself out |
+| [Cut the bill](cut-costs.md) | Cloud, data platforms, AI models |
+| [Ready for an audit](ready-for-audit.md) | Evidence, gaps and exercises |
 
 Steps marked **Ask** need the owner's answer before you continue.
 
