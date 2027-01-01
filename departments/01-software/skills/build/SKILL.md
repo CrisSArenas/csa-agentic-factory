@@ -1,6 +1,6 @@
 ---
 name: build
-description: "Builds a feature in small working steps, each one checked before the next. Use when writing or changing code for an agreed task."
+description: "Builds a clear task in thin working slices: looks at what exists, writes the least code that does it, proves each step, and hands back a change that contains only this task. Use to implement a feature, task or spec, to continue a half-finished change, when a change has grown too large, or when generated code is long, strange or full of things nobody asked for."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,40 +9,97 @@ metadata:
 
 # Build
 
+Writing code is the easy part today. The difficult part is writing **little** of it, in the right place, in the way of this project, and knowing that it works. A good change looks as if it had always been there. And the person who reads it needs minutes, and not an evening.
+
 ## When to use
 
-- The goal is clear and has a check.
-- If you are still guessing what to build, go back to the `spec` skill.
+- The goal is clear and has a check
+- Going on with something half finished
+- A change has become too large, or strange
+
+Still guessing **what**? `spec`. A fault? `debugging`. Only form, no new behavior? `refactor`. For the traps of a language: its skill in [17 App platforms](https://github.com/CrisSArenas/csa-agentic-factory/tree/main/departments/17-app-platforms).
+
+## Safety first
+
+| Free to do | Needs a yes |
+|---|---|
+| Code and tests within the task | New packages |
+| Trying in your copy | Migrations, login, rights, payment: with a second pair of eyes |
+| | Commit, push, merge: as the owner wants it |
 
 ## Steps
 
-1. Run the checks first. Know what was already broken.
-2. Read the code around the change and one similar feature. Follow its style.
-3. Take the thinnest slice that does something real.
-4. Build it with the `test-first` skill when the behavior can be tested.
-5. Run the checks. Green means continue, red means stop and fix.
-6. Save the step with a clear commit if the owner allows commits.
-7. Repeat until the spec is covered.
-8. Read the full diff as if someone else wrote it. Delete what is not needed.
+### 1. The ground
 
-## Before each change, ask
+Run the checks **before** the first change. What is red already? Write it down. Otherwise, later it is yours.
 
-- Does this already exist in the project, the language or a library we have?
-- Is this the least code that solves it?
-- Does every changed line belong to this task?
-- What happens with empty, huge, repeated or hostile input?
+### 2. Look first
+
+Read the place that will change, and who calls it. Find **one similar thing** in the project, and do it like there: names, folders, errors, tests. Look whether it already exists: as a function here, in the language, in a package that is there.
+
+### 3. Thinnest slice
+
+Something that really runs, from one end to the other, also if it can do only one case. Then the next case.
+
+### 4. Write it
+
+With `test-first`, where behavior can be tested. At each change ask:
+
+- Is this the least that does it?
+- Does each line belong to this task?
+- What with empty, huge, twice, hostile, at the same time?
+- What if the other side does not answer?
+
+More in [small](references/small.md).
+
+### 5. Run it
+
+After each slice: quick checks. Green: go on. Red: stop, and repair now. Do not write further on red.
+
+### 6. Save the step
+
+One commit for one thought, if the owner allows commits. Message: what, and why.
+
+### 7. Until the spec is covered
+
+Line by line. Also the ugly ones: not allowed, empty, other side is down.
+
+### 8. Try it like a user
+
+Start it, and do it. Green tests say that the parts fit to the tests. `browser-check`.
+
+### 9. Read the complete change
+
+As if somebody else had written it. Delete: outputs, comments that repeat the code, options that nobody uses, things "for later". Mostly 10 to 30% goes away.
+
+### 10. Hand over
+
+What, why, how tried, what not. Everything else that you have noticed: onto the board.
 
 ## Done when
 
-- Every check in the spec passes, and you saw the output.
-- The diff contains only this task.
-- Someone new could understand it without asking you.
+- Each check of the spec is green, and you saw the output
+- You have done it once by hand
+- The difference contains only this task
+- Somebody new understands it without asking
 
 ## Common mistakes
 
-- Writing everything first and running it at the end.
-- Fixing nearby code nobody asked about. Write it down instead.
-- Building options, settings and layers for a future that may never come.
+- Everything written, and run for the first time at the end.
+- Repairing something beside the way. Write it down instead.
+- An interface with one implementation, a setting with one value, a layer that only passes on.
+- A new package for ten lines.
+- Comments such as `// increase the counter`.
+- "Tests pass", and nobody has opened the page.
+
+## Files
+
+| Open | When |
+|---|---|
+| [references/small.md](references/small.md) | Keeping code and change small |
+| [references/edges.md](references/edges.md) | What one forgets: inputs, others, twice, rights |
+| [references/failures.md](references/failures.md) | The change gets large, strange, or is not finished |
+| [references/example.md](references/example.md) | 612 lines, and then 48 |
 
 ---
 
