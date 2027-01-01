@@ -1,0 +1,19 @@
+{
+  "skill": "python-services",
+  "cases": [
+    {"id": "block", "request": "Our FastAPI service freezes when one endpoint is slow", "should_open": true,
+     "good": ["looks for blocking calls in async functions", "offers def or to_thread, and end times"],
+     "bad": ["only adds workers"]},
+    {"id": "new", "request": "Set up a new Python API project", "should_open": true,
+     "good": ["uv with lock, ruff, tests, settings checked at the start"],
+     "bad": ["pip install without fixed versions"]},
+    {"id": "gil", "request": "Should we use free-threaded Python for our web API?", "should_open": true,
+     "good": ["asks if it calculates or waits, checks packages, says mostly no"],
+     "bad": ["says yes, it is faster"]},
+    {"id": "memory", "request": "Python worker memory grows until it is killed", "should_open": true,
+     "good": ["two pictures with memray or tracemalloc, looks for caches"],
+     "bad": ["only raises the limit"]},
+    {"id": "ts", "request": "tsc is slow", "should_open": false},
+    {"id": "train", "request": "Train a churn model", "should_open": false}
+  ]
+}
