@@ -13,10 +13,17 @@ One Python file, no extra packages. In this repository it is `python tools/facto
 
 Copies departments into a project. It never replaces a file you have changed, unless you use `--force`.
 
+```
+factory install --to PATH --detect
+```
+
+`--detect` looks at your files and packages, and installs the base departments plus only the specialists that fit. Everything that is installed costs attention in each session, so install what you need.
+
 ## board
 
 ```
 factory board                         show everything
+factory board --watch                 keep showing it
 factory board add "Title" --agent NAME --check "COMMAND" --files "src/**" --needs T-01 --risk high
 factory board next --by NAME          claim the next ready task
 factory board claim T-01 --by NAME
@@ -34,6 +41,8 @@ Everything is stored in `.factory/` as plain files that you can read.
 ## run
 
 ```
+factory run goal "Customers can download their invoices"
+factory run goal --yes --agents 3 --minutes 90 --budget 10
 factory run line --agents 3 --minutes 60
 factory run story
 factory run fix --rounds 5
@@ -43,6 +52,22 @@ factory run upkeep
 ```
 
 Agents work in copies under `.factory/worktrees`, on branches that begin with `factory/`. Nothing is merged into your branch.
+
+**One goal.** `run goal` lets the planner read your project and put tasks on the board. Then it stops, so that you can look. With `--yes` it builds, checks and joins them, compares the result with the goal, and plans again for what is missing, three times at most.
+
+**How much proof a task needs:**
+
+| Risk | What happens |
+|---|---|
+| low | Checks |
+| normal | Checks and a review |
+| high | Checks, a review, a security review and a skeptic |
+
+Changes near logins, payments, secrets, data migrations or builds become high risk by themselves.
+
+**Budget.** With `--budget`, no new task starts after 85%. The rest is kept for joining and the last review. Claude Code reports its cost. Codex does not, so use `--minutes` there.
+
+**Afterwards** read `report.md` in `.factory/runs/`: result, tries, time and cost for each task. Lessons from failed tries are in `.factory/lessons.md`, and go to the next agents.
 
 Running agents uses your own plan or API credit. Start with few agents and short limits.
 
@@ -66,7 +91,7 @@ The scanner knows common patterns. No findings does not mean safe.
 
 ## check
 
-For this repository: are all files complete and all links right? `--fix` rebuilds `TEAM.md` and `SKILLS.md`.
+For this repository: are all files complete, deep enough, and all links right? `--fix` rebuilds `TEAM.md` and `SKILLS.md`. `--only NAME` looks at one department. What it demands is in [the quality standard](quality-standard.md).
 
 ## Settings: `.factory/config.json`
 
@@ -81,6 +106,8 @@ For this repository: are all files complete and all links right? `--fix` rebuild
 | `round_minutes` | Time limit for one try or check | 20 |
 | `claim_minutes` | After this time a claim can be taken over | 120 |
 | `max_budget_usd` | Limit for each Claude Code call. 0 means no limit | 0 |
+| `run_budget_usd` | Limit for a whole run, if you do not use `--budget` | 0 |
+| `models` | Names for `strong` (plans and reviews), `standard` (builds) and `light` (docs). Empty means the usual model | empty |
 | `allowed_tools` | What Claude Code may use without asking | read and edit files |
 | `secret_allow` | Files that the secret scan skips | empty |
 
