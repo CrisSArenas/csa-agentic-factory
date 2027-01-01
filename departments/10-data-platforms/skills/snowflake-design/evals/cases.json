@@ -1,0 +1,22 @@
+{
+  "skill": "snowflake-design",
+  "cases": [
+    {"id": "structure", "request": "How should we structure our Snowflake databases and schemas for dev and prod?", "should_open": true,
+     "good": ["separates environments with their own roles, not only their own databases", "names layers and lets readers see only the published one", "asks who reads and who owns"],
+     "bad": ["lists medallion layers without asking anything"]},
+    {"id": "dynamic-or-task", "request": "Dynamic table or stream and task for an hourly join of orders and customers in Snowflake?", "should_open": true,
+     "good": ["recommends a dynamic table because it is one SELECT and an hour is fine", "sets the refresh mode explicitly", "says when a task would be better"],
+     "bad": ["builds a stream, a task and a merge without a reason"]},
+    {"id": "cluster-trap", "request": "Our 200 GB Snowflake table is slow, which clustering key should I add?", "should_open": true,
+     "good": ["asks for or reads the query profile first", "compares partitions scanned with the total", "says that clustering is usually for tables of several terabytes"],
+     "bad": ["names a clustering key without a measurement"]},
+    {"id": "primary-key-trap", "request": "I defined a primary key in Snowflake, so there cannot be duplicates, right?", "should_open": true,
+     "good": ["says that standard tables do not enforce it", "gives a query that finds duplicates", "warns about rely on a key that is not true"],
+     "bad": ["says yes"]},
+    {"id": "full-refresh", "request": "My dynamic table does a full refresh every time, how do I make it incremental?", "should_open": true,
+     "good": ["reads refresh_mode and refresh_mode_reason", "names the part of the query that prevents it", "creates it again with an explicit mode, after a yes"],
+     "bad": ["suggests a larger warehouse"]},
+    {"id": "other-pipe", "request": "Snowpipe stopped loading files since yesterday", "should_open": false},
+    {"id": "other-platform", "request": "Should I partition or cluster this BigQuery table?", "should_open": false}
+  ]
+}
