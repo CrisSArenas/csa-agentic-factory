@@ -103,7 +103,17 @@ Install all of them, or only what you need. They all look the same inside.
 | 17 | [App platforms](departments/17-app-platforms/README.md) | TypeScript, React, Python, Java, .NET, Go, Rust, iOS, Android, cross-platform |
 | 18 | [Security operations](departments/18-security-operations/README.md) | Incidents, evidence, detection, hunting, logging, SIEM, identity, cloud and network reviews, vulnerabilities, compliance |
 
-All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
+Not sure which one? [Find a specialist](docs/find-a-specialist.md). All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
+
+### What is inside
+
+| | What you get |
+|---|---|
+| **A skill** | A method with steps and a clear end, reference pages for decisions and failures, one complete example, and sometimes a small script. It says what needs your yes |
+| **An agent** | A role with questions it asks first, a table of decisions, warning signs, what counts as proof, a fixed form for handing over, and things it never does |
+| **A department** | A lead, specialists, shared words and rules that are never skipped |
+
+Good places to look first: [review-code](departments/08-quality/skills/review-code/SKILL.md), [snowflake-cost](departments/10-data-platforms/skills/snowflake-cost/SKILL.md), [kubernetes-troubleshooting](departments/13-servers/skills/kubernetes-troubleshooting/SKILL.md), [injection-test](departments/05-ai-security/skills/injection-test/SKILL.md), [factory-manager](departments/00-factory-floor/agents/factory-manager.md).
 
 ---
 
@@ -141,7 +151,7 @@ These are guard rails, not a wall. [Safe use](docs/safe-use.md) says what is pro
 
 ## Recipes
 
-[New app](playbooks/new-app.md) | [New feature](playbooks/new-feature.md) | [Fix a bug](playbooks/fix-bug.md) | [Improve old code](playbooks/improve-old-code.md) | [Data pipeline](playbooks/data-pipeline.md) | [Answers from documents](playbooks/rag-app.md) | [Agent system](playbooks/agent-system.md) | [Security audit](playbooks/security-audit.md) | [Pentest your app](playbooks/pentest-own-app.md) | [Release](playbooks/release.md)
+[New app](playbooks/new-app.md) | [New feature](playbooks/new-feature.md) | [Fix a bug](playbooks/fix-bug.md) | [Improve old code](playbooks/improve-old-code.md) | [Data pipeline](playbooks/data-pipeline.md) | [Answers from documents](playbooks/rag-app.md) | [Agent system](playbooks/agent-system.md) | [Security audit](playbooks/security-audit.md) | [Pentest your app](playbooks/pentest-own-app.md) | [Release](playbooks/release.md) | [Ready for production](playbooks/production-ready.md) | [Something is down](playbooks/outage.md) | [Start in the cloud](playbooks/cloud-start.md) | [Move a data platform](playbooks/move-data-platform.md) | [Build a network](playbooks/new-network.md) | [Cut the bill](playbooks/cut-costs.md) | [Ready for an audit](playbooks/ready-for-audit.md)
 
 Also: [templates](templates/README.md), [examples](examples/README.md) and [docs](docs/README.md).
 
