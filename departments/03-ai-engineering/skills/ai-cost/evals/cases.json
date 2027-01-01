@@ -1,0 +1,16 @@
+{
+  "skill": "ai-cost",
+  "cases": [
+    {"id": "bill", "request": "Our LLM bill tripled last month, bring it down", "should_open": true,
+     "good": ["measures by feature and part, cache, loops, smaller results, evals after each change"],
+     "bad": ["switches to a small model at once"]},
+    {"id": "cache", "request": "We turned on prompt caching but costs did not change", "should_open": true,
+     "good": ["compares two requests, time stamp, order, cached tokens in the answer"],
+     "bad": ["says caching is useless"]},
+    {"id": "plan", "request": "How much will our AI chat cost with 10,000 users?", "should_open": true,
+     "good": ["uses times price for a result, the top users, limits, current prices looked up"],
+     "bad": ["a price from memory"]},
+    {"id": "aws", "request": "Our EC2 bill is too high", "should_open": false},
+    {"id": "holiday", "request": "How much does a week in Lisbon cost?", "should_open": false}
+  ]
+}
