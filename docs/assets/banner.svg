@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="CSA Agentic Factory by Cristian Arenas">
+  <rect width="1200" height="320" rx="14" fill="#10212b"/>
+  <g fill="none" stroke="#2f5363" stroke-width="2">
+    <path d="M700 250H1140"/><path d="M760 250v-52M880 250v-52M1000 250v-52M1120 250v-52"/>
+  </g>
+  <path d="M700 198V96l60 40V96l60 40V96l60 40V60h46v76h214v62z" fill="#1c3a48"/>
+  <g fill="#f2b84b"><rect x="730" y="156" width="26" height="22" rx="3"/><rect x="776" y="156" width="26" height="22" rx="3"/><rect x="822" y="156" width="26" height="22" rx="3"/><rect x="950" y="156" width="26" height="22" rx="3"/><rect x="996" y="156" width="26" height="22" rx="3"/><rect x="1042" y="156" width="26" height="22" rx="3"/><rect x="1088" y="156" width="26" height="22" rx="3"/></g>
+  <g fill="#8fd0c8"><rect x="742" y="222" width="36" height="26" rx="4"/><rect x="862" y="222" width="36" height="26" rx="4"/><rect x="982" y="222" width="36" height="26" rx="4"/></g>
+  <path d="M1108 236l9 9 18-20" fill="none" stroke="#8fd0c8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="128" font-size="60" font-weight="700" fill="#ffffff">CSA Agentic</text>
+    <text x="64" y="194" font-size="60" font-weight="700" fill="#ffffff">Factory</text>
+    <text x="64" y="240" font-size="23" fill="#b9d0d9">50 agents. 80 skills. One checked result.</text>
+    <text x="64" y="276" font-size="19" fill="#f2b84b">by Cristian Arenas</text>
+  </g>
+</svg>
