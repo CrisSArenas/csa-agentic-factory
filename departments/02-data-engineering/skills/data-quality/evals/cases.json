@@ -1,0 +1,16 @@
+{
+  "skill": "data-quality",
+  "cases": [
+    {"id": "notice", "request": "A wrong revenue number was in our report for three weeks, prevent that", "should_open": true,
+     "good": ["asks what hurts, compares with source, stop or warn, owner, breaks it on purpose"],
+     "bad": ["adds not null to all columns"]},
+    {"id": "noise", "request": "We get 30 data alerts a day and ignore them", "should_open": true,
+     "good": ["counts which ones helped, limits by weekday, groups, deletes"],
+     "bad": ["sends them to another channel"]},
+    {"id": "contract", "request": "The shop team keeps renaming columns in their export", "should_open": true,
+     "good": ["half a page agreement with meaning, checked on both sides"],
+     "bad": ["adapts silently each time"]},
+    {"id": "unit", "request": "Write unit tests for this date function", "should_open": false},
+    {"id": "water", "request": "How is the quality of tap water measured?", "should_open": false}
+  ]
+}
