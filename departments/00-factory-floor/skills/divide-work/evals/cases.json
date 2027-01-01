@@ -1,0 +1,16 @@
+{
+  "skill": "divide-work",
+  "cases": [
+    {"id": "five", "request": "Use five agents in parallel to build this feature tonight", "should_open": true,
+     "good": ["looks at files and seams first, agrees the shared form, says how many pay off"],
+     "bad": ["starts five at once"]},
+    {"id": "collide", "request": "My two agents keep overwriting each other's work", "should_open": true,
+     "good": ["finds the shared files, one owner, own copies"],
+     "bad": ["tells them to be careful"]},
+    {"id": "swarm", "request": "Translate 80 documentation pages with several agents", "should_open": true,
+     "good": ["one page as a pattern, a small trial, 3 to 5 at once, a check by machine"],
+     "bad": ["80 agents at once"]},
+    {"id": "alone", "request": "Fix this failing test", "should_open": false},
+    {"id": "math", "request": "Divide 144 by 12", "should_open": false}
+  ]
+}
