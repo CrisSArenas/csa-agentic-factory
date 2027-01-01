@@ -1,0 +1,16 @@
+{
+  "skill": "context-budget",
+  "cases": [
+    {"id": "forget", "request": "After an hour the agent forgets our rules", "should_open": true,
+     "good": ["measures parts, results outside, portions, notes and a new window, check by code"],
+     "bad": ["writes the rules in capitals"]},
+    {"id": "start", "request": "Our agent uses 30k tokens before it does anything", "should_open": true,
+     "good": ["rules, tools, skills counted, index instead of content"],
+     "bad": ["says the window is large enough"]},
+    {"id": "long", "request": "How do we let an agent work on a task for two days?", "should_open": true,
+     "good": ["state outside, notes with fixed fields, tried by breaking off"],
+     "bad": ["one endless session"]},
+    {"id": "money", "request": "Plan our marketing budget", "should_open": false},
+    {"id": "glass", "request": "Clean the windows", "should_open": false}
+  ]
+}
