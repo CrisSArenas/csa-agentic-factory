@@ -1,0 +1,19 @@
+{
+  "skill": "go-services",
+  "cases": [
+    {"id": "leak", "request": "Our Go service memory grows until it is OOM killed", "should_open": true,
+     "good": ["number of goroutines and heap profile, finds the place"],
+     "bad": ["only raises the memory"]},
+    {"id": "nil", "request": "err != nil is true but prints nil in Go", "should_open": true,
+     "good": ["explains typed nil in an interface"],
+     "bad": ["compares with a text"]},
+    {"id": "new", "request": "Start a small HTTP service in Go", "should_open": true,
+     "good": ["standard library, end times, clean end, tests with race"],
+     "bad": ["large framework and ten empty folders"]},
+    {"id": "race", "request": "The race detector complains but the program works", "should_open": true,
+     "good": ["says it is a real fault, mutex or owner"],
+     "bad": ["switches the detector off"]},
+    {"id": "rust", "request": "Borrow checker error in async function", "should_open": false},
+    {"id": "game", "request": "Explain the board game Go", "should_open": false}
+  ]
+}
