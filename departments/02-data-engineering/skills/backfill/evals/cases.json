@@ -1,0 +1,16 @@
+{
+  "skill": "backfill",
+  "cases": [
+    {"id": "rule", "request": "We changed how margin is calculated, apply it to the last two years", "should_open": true,
+     "good": ["range, who needs it, old state kept, same code, portions, expectation before, told users"],
+     "bad": ["one large update"]},
+    {"id": "hole", "request": "The load failed for five days last month, fill the gap", "should_open": true,
+     "good": ["only the missing days, replaces pieces, all other days unchanged"],
+     "bad": ["appends everything again"]},
+    {"id": "column", "request": "Fill the new country column for 40 million old rows in production", "should_open": true,
+     "good": ["program writes it for new rows first, by key in small transactions, pauses"],
+     "bad": ["UPDATE without a limit"]},
+    {"id": "pipe", "request": "Build a daily job that loads orders", "should_open": false},
+    {"id": "hole-wall", "request": "How do I fill a hole in the wall?", "should_open": false}
+  ]
+}
