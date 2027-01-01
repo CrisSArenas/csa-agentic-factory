@@ -192,6 +192,17 @@
       },
       "license": "Apache-2.0",
       "category": "development"
+    },
+    {
+      "name": "csa-app-platforms",
+      "source": "./departments/17-app-platforms",
+      "description": "Specialists for TypeScript, React, Python, Java, .NET, Go, Rust, iOS, Android and cross-platform apps.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
     }
   ]
 }
