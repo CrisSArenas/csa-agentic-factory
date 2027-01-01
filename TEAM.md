@@ -1,6 +1,6 @@
 # The team
 
-103 agents in 17 departments. Each one has one job.
+114 agents in 18 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -189,6 +189,22 @@
 | [`model-serving-specialist`](departments/16-ai-platforms/agents/model-serving-specialist.md) | Runs language models on own or rented GPUs for many users: sizing, vLLM or SGLang settings, batching, prefix cache, limits, scaling, updates, monitoring and cost for each million tokens. |
 | [`open-model-specialist`](departments/16-ai-platforms/agents/open-model-specialist.md) | Finds and checks open-weight models for a task: license, origin, file safety, languages, size, quantization, chat template and an own blind test. |
 | [`openai-platform-specialist`](departments/16-ai-platforms/agents/openai-platform-specialist.md) | Builds, migrates and repairs applications on the OpenAI API. |
+
+## 17 App platforms
+
+| Name | What it does |
+|---|---|
+| [`android-specialist`](departments/17-app-platforms/agents/android-specialist.md) | Builds, repairs and releases Android apps with Kotlin and Jetpack Compose. |
+| [`app-platform-lead`](departments/17-app-platforms/agents/app-platform-lead.md) | Chooses languages and app platforms, plans upgrades and moves between them, and gives the work to the right language or mobile specialist. |
+| [`cross-platform-mobile-specialist`](departments/17-app-platforms/agents/cross-platform-mobile-specialist.md) | Chooses, builds and repairs apps that share code between iOS and Android with React Native and Expo, Flutter, Kotlin Multiplatform or .NET MAUI. |
+| [`dotnet-specialist`](departments/17-app-platforms/agents/dotnet-specialist.md) | Builds and repairs .NET and C# services with ASP.NET Core and EF Core. |
+| [`go-specialist`](departments/17-app-platforms/agents/go-specialist.md) | Builds, reviews and repairs Go services and tools. |
+| [`ios-specialist`](departments/17-app-platforms/agents/ios-specialist.md) | Builds, repairs and releases iOS apps with Swift and SwiftUI. |
+| [`java-specialist`](departments/17-app-platforms/agents/java-specialist.md) | Builds and repairs JVM services in Java or Kotlin, mostly Spring Boot. |
+| [`python-specialist`](departments/17-app-platforms/agents/python-specialist.md) | Builds and repairs Python services, jobs and command line tools. |
+| [`react-specialist`](departments/17-app-platforms/agents/react-specialist.md) | Builds and repairs React and Next.js applications. |
+| [`rust-specialist`](departments/17-app-platforms/agents/rust-specialist.md) | Builds and repairs Rust services, libraries and tools. |
+| [`typescript-specialist`](departments/17-app-platforms/agents/typescript-specialist.md) | Builds and repairs TypeScript and Node.js code with types that tell the truth. |
 
 ---
 
