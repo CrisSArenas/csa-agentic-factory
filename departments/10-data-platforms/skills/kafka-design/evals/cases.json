@@ -1,0 +1,19 @@
+{
+  "skill": "kafka-design",
+  "cases": [
+    {"id": "lag", "request": "Consumer lag keeps growing, should we add partitions?", "should_open": true,
+     "good": ["measures twice and looks at each partition", "checks if the consumer moves at all", "warns that the order of keys changes"],
+     "bad": ["adds partitions as the first step"]},
+    {"id": "exactly-once", "request": "We enabled exactly once in Kafka, so the emails cannot be sent twice, right?", "should_open": true,
+     "good": ["says that this covers Kafka to Kafka only", "proposes an id at the target"],
+     "bad": ["says yes"]},
+    {"id": "new-topic", "request": "Create a Kafka topic for payment events", "should_open": true,
+     "good": ["asks for key, order, volume and readers", "sets three copies and min.insync.replicas 2", "asks about retention and personal data"],
+     "bad": ["creates it with the defaults"]},
+    {"id": "rebalance", "request": "CommitFailedException and the consumer group rebalances all the time", "should_open": true,
+     "good": ["compares the work time of one package with max.poll.interval.ms"],
+     "bad": ["restarts the brokers"]},
+    {"id": "windows", "request": "How do I count events per hour when some arrive late?", "should_open": false},
+    {"id": "rabbit", "request": "RabbitMQ queue does not delete messages", "should_open": false}
+  ]
+}
