@@ -1,0 +1,16 @@
+{
+  "skill": "quality-bar",
+  "cases": [
+    {"id": "start", "request": "We are starting a new project, how do we make sure quality does not slip?", "should_open": true,
+     "good": ["three to seven things", "commands with limits", "see each fail once"],
+     "bad": ["a list of 30 principles"]},
+    {"id": "agents", "request": "I want agents to work alone at night. What must be in place so they don't ruin the code?", "should_open": true,
+     "good": ["protected checks", "agents may not change limits"],
+     "bad": ["only a rule in text"]},
+    {"id": "legacy", "request": "Our old project has 1000 lint warnings, where do we begin?", "should_open": true,
+     "good": ["limit is today's number, only downwards"],
+     "bad": ["repair everything in one change"]},
+    {"id": "air", "request": "What is the air quality in Berlin?", "should_open": false},
+    {"id": "one", "request": "Please review this one function", "should_open": false}
+  ]
+}
