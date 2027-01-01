@@ -36,11 +36,11 @@
 
 | Name | What it does |
 |---|---|
-| [`ai-lead`](departments/03-ai-engineering/agents/ai-lead.md) | Decides if a feature needs AI, picks the simplest approach that works and splits the job. |
-| [`eval-engineer`](departments/03-ai-engineering/agents/eval-engineer.md) | Builds tests that show if an AI feature is good enough and if a change made it better. |
-| [`ml-engineer`](departments/03-ai-engineering/agents/ml-engineer.md) | Trains, fine-tunes and serves models with honest tests and results that can be repeated. |
-| [`prompt-engineer`](departments/03-ai-engineering/agents/prompt-engineer.md) | Writes prompts and improves them with test cases instead of opinions. |
-| [`rag-builder`](departments/03-ai-engineering/agents/rag-builder.md) | Builds systems that answer from your documents with sources, and measures search and answers separately. |
+| [`ai-lead`](departments/03-ai-engineering/agents/ai-lead.md) | Decides whether a feature needs AI, chooses the simplest form that meets a written quality limit, and splits the work between prompts, search, evals, training and guardrails. |
+| [`eval-engineer`](departments/03-ai-engineering/agents/eval-engineer.md) | Builds test sets and graders that people can trust, compares versions case by case, separates luck from progress and turns production faults into cases. |
+| [`ml-engineer`](departments/03-ai-engineering/agents/ml-engineer.md) | Builds, trains and checks models with data: simple baselines first, splits without leaks, honest metrics, fine-tuning when a prompt is not enough, repeatable runs and watching after launch. |
+| [`prompt-engineer`](departments/03-ai-engineering/agents/prompt-engineer.md) | Writes, repairs and shortens prompts with real cases, one measured change at a time, and moves them safely between models. |
+| [`rag-builder`](departments/03-ai-engineering/agents/rag-builder.md) | Builds and repairs answers from documents: cleans and cuts sources, measures search and answering apart, adds keyword, meaning and re-ranking only when they pay, enforces access rights in the search, and keeps the index fresh. |
 
 ## 04 AI systems
 
