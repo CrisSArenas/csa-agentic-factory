@@ -1,0 +1,22 @@
+{
+  "skill": "bigquery-design",
+  "cases": [
+    {"id": "partition-or-cluster", "request": "Should I partition or cluster my BigQuery orders table? It has 20 GB and grows 30 MB a day", "should_open": true,
+     "good": ["says that daily partitions would be far too small", "suggests clustering by the real filters, or month or year partitions", "asks for or looks up the queries that run"],
+     "bad": ["recommends daily partitions because there is a date column"]},
+    {"id": "filter-error", "request": "BigQuery says: Cannot query over table without a filter that can be used for partition elimination", "should_open": true,
+     "good": ["explains that the table requires a partition filter", "repairs the query with a constant range on the partition column"],
+     "bad": ["turns require_partition_filter off as the first idea"]},
+    {"id": "subquery-prune", "request": "My BigQuery query filters on the date partition with a subquery for the max date, but it still scans 4 TB", "should_open": true,
+     "good": ["says that a subquery is not a constant filter and does not prune", "reads the value first and then uses it", "proves it with a dry run"],
+     "bad": ["suggests LIMIT to reduce the bytes"]},
+    {"id": "replace-drops-policy", "request": "We have row access policies on a BigQuery table and our nightly job does CREATE OR REPLACE TABLE from the same table. That is fine, right?", "should_open": true,
+     "good": ["says no: the replace deletes all row policies, and then readers of the table see all rows", "suggests MERGE, or TRUNCATE plus INSERT", "adds a check that policies exist after the job"],
+     "bad": ["says yes because the data and the name stay the same"]},
+    {"id": "stream-duplicates", "request": "We stream events into BigQuery and see some rows twice, should I add a primary key?", "should_open": true,
+     "good": ["says that primary keys are not enforced and can make results wrong", "explains at-least-once in the default stream", "offers offsets, a cleanup job or a view"],
+     "bad": ["says that a primary key will remove the duplicates"]},
+    {"id": "other-cost", "request": "Who spent the most in BigQuery last month?", "should_open": false},
+    {"id": "other-snowflake", "request": "Choose a clustering key for our Snowflake fact table", "should_open": false}
+  ]
+}
