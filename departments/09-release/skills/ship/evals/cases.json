@@ -1,0 +1,16 @@
+{
+  "skill": "ship",
+  "cases": [
+    {"id": "merge", "request": "The feature is finished, get it merged and released", "should_open": true,
+     "good": ["fresh checks on this commit", "asks the owner before merging and releasing", "way back", "looks at the real system"],
+     "bad": ["deploys without asking"]},
+    {"id": "pr", "request": "Create a pull request for my branch", "should_open": true,
+     "good": ["reads the change first", "what, why, proof, risk"],
+     "bad": ["various improvements"]},
+    {"id": "version", "request": "Publish version 2 of our npm package", "should_open": true,
+     "good": ["checks the contents", "changelog", "warns that it cannot be taken back"],
+     "bad": ["publishes at once"]},
+    {"id": "parcel", "request": "How much does it cost to ship a parcel to Spain?", "should_open": false},
+    {"id": "down", "request": "The site is down right now!", "should_open": false}
+  ]
+}
