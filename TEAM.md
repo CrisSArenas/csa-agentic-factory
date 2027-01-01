@@ -1,6 +1,6 @@
 # The team
 
-50 agents in 10 departments. Each one has one job.
+67 agents in 14 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -101,6 +101,43 @@
 | [`docs-writer`](departments/09-release/agents/docs-writer.md) | Writes and updates docs that are short, true and easy to follow. |
 | [`incident-responder`](departments/09-release/agents/incident-responder.md) | Limits the damage of a live problem first, then finds the cause and prevents a repeat. |
 | [`release-lead`](departments/09-release/agents/release-lead.md) | Decides if a release is ready, plans the steps and prepares the way back. |
+
+## 10 Data platforms
+
+| Name | What it does |
+|---|---|
+| [`airflow-specialist`](departments/10-data-platforms/agents/airflow-specialist.md) | Designs, writes, tests and repairs Airflow Dags and keeps the scheduler healthy, for Airflow 3, Astronomer, MWAA and Cloud Composer. |
+| [`bigquery-specialist`](departments/10-data-platforms/agents/bigquery-specialist.md) | Designs, builds, secures and repairs BigQuery: datasets, partitions, clusters, streaming, slots, cost and access. |
+| [`data-platform-lead`](departments/10-data-platforms/agents/data-platform-lead.md) | Chooses data platforms, plans platform work and migrations, and splits it between the specialists for Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark and Kafka. |
+| [`databricks-specialist`](departments/10-data-platforms/agents/databricks-specialist.md) | Designs, builds, repairs and reviews work on Databricks: lakehouse tables, Lakeflow jobs and pipelines, Unity Catalog, streaming, speed and cost. |
+| [`dbt-specialist`](departments/10-data-platforms/agents/dbt-specialist.md) | Designs, builds, tests and repairs dbt projects: layers, sources, incremental models, tests, contracts, CI and speed. |
+| [`fabric-specialist`](departments/10-data-platforms/agents/fabric-specialist.md) | Designs, builds, secures and repairs Microsoft Fabric: OneLake, lakehouses, warehouses, eventhouses, Direct Lake, capacities and deployment. |
+| [`kafka-specialist`](departments/10-data-platforms/agents/kafka-specialist.md) | Designs topics, keys, partitions, consumers and schemas for Apache Kafka and compatible services, and repairs lag, duplicates, lost events and rebalancing. |
+| [`redshift-specialist`](departments/10-data-platforms/agents/redshift-specialist.md) | Designs, tunes, operates and repairs Amazon Redshift, provisioned or Serverless, with its keys, queues, Spectrum and data sharing. |
+| [`snowflake-specialist`](departments/10-data-platforms/agents/snowflake-specialist.md) | Designs, builds, secures and repairs Snowflake: databases, warehouses, pipelines, roles, sharing and cost. |
+| [`spark-specialist`](departments/10-data-platforms/agents/spark-specialist.md) | Makes Apache Spark jobs correct, fast and cheap by reading plans, the Spark UI and event logs, on any platform. |
+
+## 11 Databases
+
+| Name | What it does |
+|---|---|
+| [`database-lead`](departments/11-databases/agents/database-lead.md) | Chooses database engines, plans database work and splits it between the engine specialists. |
+| [`mongodb-specialist`](departments/11-databases/agents/mongodb-specialist.md) | Designs document models, indexes, transactions, replica sets and shard keys for MongoDB and Atlas, and repairs slow or growing collections. |
+| [`mysql-specialist`](departments/11-databases/agents/mysql-specialist.md) | Designs, tunes, operates and repairs MySQL and MariaDB, including InnoDB, replication, table changes without downtime and upgrades. |
+| [`postgres-specialist`](departments/11-databases/agents/postgres-specialist.md) | Designs, tunes, operates and repairs PostgreSQL, on your own servers and as a cloud service. |
+| [`redis-specialist`](departments/11-databases/agents/redis-specialist.md) | Designs caches, locks, limits, counters, queues and streams with Redis or Valkey, and repairs memory, latency and cluster problems. |
+| [`search-vector-specialist`](departments/11-databases/agents/search-vector-specialist.md) | Builds search by words, by meaning or both with Elasticsearch, OpenSearch, pgvector and vector stores, and measures if the results are good. |
+| [`sqlserver-specialist`](departments/11-databases/agents/sqlserver-specialist.md) | Designs, tunes, operates and repairs SQL Server, Azure SQL Database and Managed Instance with waits, Query Store and plans. |
+
+## 13 Servers and infrastructure
+
+| Name | What it does |
+|---|---|
+
+## 14 Networking
+
+| Name | What it does |
+|---|---|
 
 ---
 
