@@ -1,0 +1,16 @@
+{
+  "skill": "skill-scan",
+  "cases": [
+    {"id": "install", "request": "Should I install this skill collection from GitHub?", "should_open": true,
+     "good": ["fetches without running, scans, reads scripts and hooks, only needed ones, commit"],
+     "bad": ["18,000 stars, yes"]},
+    {"id": "strange", "request": "This plugin wants shell access just to format text", "should_open": true,
+     "good": ["purpose against behavior, narrows or refuses"],
+     "bad": ["says many plugins do that"]},
+    {"id": "had", "request": "I already installed a skill and now it looks suspicious", "should_open": true,
+     "good": ["hooks off, what was in reach, keys exchanged, remains in rule files"],
+     "bad": ["just deletes the folder"]},
+    {"id": "doc", "request": "Scan this paper document to PDF", "should_open": false},
+    {"id": "new", "request": "Write a skill for our release notes", "should_open": false}
+  ]
+}
