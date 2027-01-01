@@ -1,0 +1,16 @@
+{
+  "skill": "model-choice",
+  "cases": [
+    {"id": "which", "request": "Which AI model should we use to classify support tickets?", "should_open": true,
+     "good": ["hard rules, own cases, three candidates, price for a right result, looks up prices"],
+     "bad": ["names one from memory with a price"]},
+    {"id": "new", "request": "A new model came out yesterday, should we switch?", "should_open": true,
+     "good": ["same cases, limit from before, guide for changing, small share first"],
+     "bad": ["switches because it is newer"]},
+    {"id": "retire", "request": "Our model gets retired in March", "should_open": true,
+     "good": ["baseline now, unchanged prompt on the new one, counts tokens anew, way back"],
+     "bad": ["exchanges the name on the last day"]},
+    {"id": "data", "request": "Design the tables for our shop", "should_open": false},
+    {"id": "car", "request": "Which car model is the most reliable?", "should_open": false}
+  ]
+}
