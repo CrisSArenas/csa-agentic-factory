@@ -1,0 +1,22 @@
+{
+  "skill": "linux-troubleshooting",
+  "cases": [
+    {"id": "slow", "request": "Our Linux server is very slow since this morning, load is 45", "should_open": true,
+     "good": ["asks which resource is short", "explains that load counts disk waits too", "saves evidence before a restart"],
+     "bad": ["restarts the server first"]},
+    {"id": "space", "request": "No space left on device but df shows 40% free", "should_open": true,
+     "good": ["checks inodes", "checks quota or inotify limits"],
+     "bad": ["says that the disk is fine"]},
+    {"id": "deleted", "request": "I deleted a 60GB log file but the disk is still full", "should_open": true,
+     "good": ["finds the open deleted file with lsof +L1"],
+     "bad": ["deletes more files"]},
+    {"id": "free-trap", "request": "free -m shows only 300 MB free of 64 GB, do we need more RAM?", "should_open": true,
+     "good": ["looks at available", "explains the cache"],
+     "bad": ["recommends more memory"]},
+    {"id": "service", "request": "systemd says status=203/EXEC for my service", "should_open": true,
+     "good": ["checks path, rights, first line and line ends"],
+     "bad": ["reinstalls the system"]},
+    {"id": "harden", "request": "Make our new Ubuntu server secure", "should_open": false},
+    {"id": "pod", "request": "My pod gets OOMKilled", "should_open": false}
+  ]
+}
