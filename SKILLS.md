@@ -1,6 +1,6 @@
 # The skills
 
-130 skills in 14 departments. Each one is about a page long.
+141 skills in 15 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -168,6 +168,22 @@
 | [`search-design`](departments/11-databases/skills/search-design/SKILL.md) | Designs and repairs search with Elasticsearch and OpenSearch: mappings, analyzers, synonyms, relevance tests, shards, bulk loading, aliases, reindexing without a stop, and cluster health. |
 | [`sqlserver-operations`](departments/11-databases/skills/sqlserver-operations/SKILL.md) | Finds why SQL Server or Azure SQL is slow, blocked or full, with waits, Query Store and real plans, and keeps backups, tempdb and availability groups healthy. |
 | [`vector-search`](departments/11-databases/skills/vector-search/SKILL.md) | Designs, measures and repairs search by meaning with embeddings: pgvector or a dedicated store, HNSW and IVFFlat, filters and tenants, hybrid search, reranking, recall@k, model changes and memory cost. |
+
+## 12 Cloud
+
+| Name | What it does |
+|---|---|
+| [`aws-architecture`](departments/12-cloud/skills/aws-architecture/SKILL.md) | Designs systems on AWS: choosing compute, database, storage, queues and network, across zones and regions, with cost, limits and a failure plan. |
+| [`aws-operations`](departments/12-cloud/skills/aws-operations/SKILL.md) | Finds and repairs faults in running AWS systems with the CLI, CloudWatch, CloudTrail and Logs Insights, read-only first. |
+| [`azure-architecture`](departments/12-cloud/skills/azure-architecture/SKILL.md) | Designs systems on Azure: choosing between App Service, Container Apps, Functions, AKS and machines, between Azure SQL, PostgreSQL and Cosmos DB, messages, network, zones, regions and identity, with cost and a failure plan. |
+| [`azure-operations`](departments/12-cloud/skills/azure-operations/SKILL.md) | Finds and repairs faults in running Azure systems with the CLI, Azure Monitor, KQL, Resource Graph and the activity log, read-only first. |
+| [`cloud-cost`](departments/12-cloud/skills/cloud-cost/SKILL.md) | Finds why a cloud bill is high and lowers it without breaking anything: reading the bill, waste, sizes, commitments, storage, traffic, logs, labels, budgets, and cost for each customer, on AWS, Azure and Google Cloud. |
+| [`cloud-identity`](departments/12-cloud/skills/cloud-identity/SKILL.md) | Designs and repairs who may do what in AWS, Azure and Google Cloud: roles, policies, login, short credentials, federation, service identities and reviews. |
+| [`cloud-migration`](departments/12-cloud/skills/cloud-migration/SKILL.md) | Plans and runs the move of applications and data into a cloud, between clouds, or back: inventory, dependencies, the right way for each application, waves, data transfer, cutover and switching off the old place. |
+| [`edge-platforms`](departments/12-cloud/skills/edge-platforms/SKILL.md) | Chooses, builds and repairs applications on Vercel, Cloudflare, Netlify and Fly.io: functions, caching, edge storage, regions, environment variables, previews, limits and surprise bills. |
+| [`gcp-architecture`](departments/12-cloud/skills/gcp-architecture/SKILL.md) | Designs systems on Google Cloud: choosing between Cloud Run, GKE and Compute Engine, between Cloud SQL, AlloyDB, Spanner, Firestore and Bigtable, Pub/Sub and Cloud Tasks, network, regions, identity and cost. |
+| [`gcp-operations`](departments/12-cloud/skills/gcp-operations/SKILL.md) | Finds and repairs faults in running Google Cloud systems with gcloud, Cloud Logging, Cloud Monitoring and audit logs, read-only first. |
+| [`landing-zone`](departments/12-cloud/skills/landing-zone/SKILL.md) | Builds the base of a cloud before the first application: accounts or subscriptions, organization, login, guardrails, network, logs, backup, cost limits and naming on AWS, Azure or Google Cloud. |
 
 ## 13 Servers and infrastructure
 
