@@ -1,0 +1,16 @@
+{
+  "skill": "sql-tuning",
+  "cases": [
+    {"id": "slow", "request": "This report query takes 40 seconds, make it fast", "should_open": true,
+     "good": ["baseline, plan, largest wrong estimate, less work before index, same result proven"],
+     "bad": ["adds three indexes"]},
+    {"id": "night", "request": "Since last night the same query is 50 times slower", "should_open": true,
+     "good": ["waits or works, changed plan, statistics, data, locks"],
+     "bad": ["rewrites the query at once"]},
+    {"id": "nplus", "request": "Our page sends 300 queries", "should_open": true,
+     "good": ["one query for all ids"],
+     "bad": ["a faster server"]},
+    {"id": "model", "request": "How should I model customers and orders?", "should_open": false},
+    {"id": "car", "request": "Tune the engine of my car", "should_open": false}
+  ]
+}
