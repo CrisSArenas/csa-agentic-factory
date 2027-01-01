@@ -1,6 +1,6 @@
 ---
 name: permission-audit
-description: "Reduces what an agent can reach to what it really needs. Use before an agent works alone, when adding tools, and every few months."
+description: "Finds what agents, tokens, tools, hooks and automations may really do, compares it with what they used, and narrows it without stopping the work: list, effective rights, combinations, protection of the rules themselves, end dates, and a test that forbidden things fail. Use before an agent runs alone, for new tokens or MCP servers, after an incident, when allow lists have grown, or when nobody knows why a permission exists."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,42 +9,91 @@ metadata:
 
 # Permission audit
 
+Rights grow. Nobody takes them away. Each "always allow", pressed when one was tired, stays for years. For an agent this is worse than for a person: it reads foreign text, it is quick, and it uses whatever it has. What it **may** is the upper limit of what can go wrong. So you do not ask "is it nice?", but: what could it do at worst with everything that it has, today, in combination?
+
 ## When to use
 
-- New agents, tokens, tools or automations.
-- Nobody remembers why a permission was added.
+- Before an agent works without anybody watching
+- New token, new tool, new server, new hook
+- The list of allowed things is long, and nobody knows why
+- After an incident
+
+Rights of people in the cloud: `cloud-identity`. Finding the risks: `ai-threat-model`. A real wall: `sandbox-setup`. Foreign servers: `mcp-audit`.
+
+## Safety first
+
+| Free to do | Needs a yes |
+|---|---|
+| Listing, comparing, proposing | Each change to rights, also a narrower one: something could stop |
+| Trying in a copy with forbidden things | Withdrawing tokens that are in use |
+
+Values of tokens never appear in the list. Only name, place, last four signs.
 
 ## Steps
 
-1. Collect the settings: agent permissions, tokens, MCP servers, hooks, automatic builds.
-2. List for each one: what it can read, change, run and send.
-3. Mark what was used in the last weeks.
-4. Remove what was not used. Make the rest narrower.
-5. Give every agent its own token, with an end date.
-6. Protect the rules themselves. The agent must not change settings, hooks or its own instructions.
-7. Show the new settings to the owner. Change them only after a yes.
-8. Run a normal task, to see that the work still succeeds.
+### 1. Who and what?
 
-## Too wide, and better
+Agents, jobs, pipelines, apps. For each one: settings, tokens, servers, hooks, accounts. Also those in the home folder, and those set by the company. [Where to look](references/inventory.md).
 
-| Too wide | Better |
-|---|---|
-| Any shell command | The exact test and build commands |
-| The whole home folder | The project folder |
-| Any website | A short list |
-| A personal admin token | A token for one repository, read-only |
-| Permission checks switched off | A sandbox and a list of allowed tools |
+### 2. What may it really do?
+
+Not what the rule is called. `Bash(npm run *)` may run everything that stands in `package.json`, and the agent can write into `package.json`. So: everything.
+
+### 3. What did it use?
+
+Logs of the last 30 to 90 days. Allowed 74, used 11.
+
+### 4. Combinations
+
+Reads secrets **and** may use the network. Writes settings **and** is steered by them. Reads foreign text **and** may send.
+
+### 5. Protect the rules
+
+It may not change: its settings, hooks, rule files, pipelines, the list of fingerprints, its own limits. Otherwise all others are worth nothing.
+
+### 6. Narrow
+
+Away -> narrower -> with a question -> time limited. Exact commands, folders, addresses, one repository, reading only. [Narrowing](references/narrow.md).
+
+### 7. Tokens
+
+Own one for each agent. Few rights, an end date, can be withdrawn alone. Not the one of a person, not the one of an administrator.
+
+### 8. Show it, ask
+
+Before and after, with a reason for each line. Then change.
+
+### 9. Try both
+
+Normal work still succeeds. **And** the forbidden things fail: list of ten, really tried.
+
+### 10. Next date
+
+Each right has an owner and a reason. In three months again, takes half an hour then.
 
 ## Done when
 
-- Each permission has a reason.
-- A test task works, and a forbidden one is refused.
+- Each right has a reason, or is gone
+- Ten forbidden things were tried and refused
+- A normal job was finished
+- The rules cannot be changed by the one whom they limit
 
 ## Common mistakes
 
-- Adding "allow always" when you are tired of questions.
-- Forgetting tokens in old automations.
-- Blocking a file for one tool while another tool can still read it.
+- List of **forbidden** commands as a protection. There are always other spellings.
+- File is locked for one tool, and another one reads it.
+- Narrowed so far that people switch everything off.
+- Forgot: old pipelines, tokens in the home folder, apps in the browser.
+- A rule in the prompt: "only read".
+
+## Files
+
+| Open | When |
+|---|---|
+| [references/inventory.md](references/inventory.md) | Where rights hide |
+| [references/narrow.md](references/narrow.md) | From wide to narrow, with examples |
+| [references/failures.md](references/failures.md) | It no longer works, or it still goes through |
+| [references/example.md](references/example.md) | 74 rules of a coding agent |
 
 ---
 
