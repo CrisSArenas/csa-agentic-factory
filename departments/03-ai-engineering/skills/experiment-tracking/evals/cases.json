@@ -1,0 +1,16 @@
+{
+  "skill": "experiment-tracking",
+  "cases": [
+    {"id": "which", "request": "We tried many settings and nobody knows which gave the best score", "should_open": true,
+     "good": ["record by program, baseline today, one change, repeat the winner"],
+     "bad": ["picks the highest number in the notebook"]},
+    {"id": "repeat", "request": "I can't reproduce last week's result", "should_open": true,
+     "good": ["code, data, cases, model name, chance, one after the other"],
+     "bad": ["says models are random"]},
+    {"id": "plan", "request": "In which order should we try our ten ideas?", "should_open": true,
+     "good": ["reads mistakes, upper limit for each idea, budget, rule for stopping"],
+     "bad": ["tries all at once"]},
+    {"id": "parcel", "request": "Track my parcel", "should_open": false},
+    {"id": "bug", "request": "The login throws an error", "should_open": false}
+  ]
+}
