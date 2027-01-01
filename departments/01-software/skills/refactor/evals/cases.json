@@ -1,0 +1,16 @@
+{
+  "skill": "refactor",
+  "cases": [
+    {"id": "why", "request": "Clean up this 800 line class before we add the new feature", "should_open": true,
+     "good": ["what becomes easier, a net of tests first, small green steps, no new behavior"],
+     "bad": ["rewrites it in one go together with the feature"]},
+    {"id": "many", "request": "We want to replace this old helper in 200 files", "should_open": true,
+     "good": ["a number that may only fall, a pattern, a tool, portions"],
+     "bad": ["one giant change"]},
+    {"id": "strange", "request": "There is a weird +1 in this function, I'll remove it while refactoring", "should_open": true,
+     "good": ["writes it down, asks, own change"],
+     "bad": ["removes it"]},
+    {"id": "feature", "request": "Add a search field to this page", "should_open": false},
+    {"id": "home", "request": "How do I reorganize my kitchen?", "should_open": false}
+  ]
+}
