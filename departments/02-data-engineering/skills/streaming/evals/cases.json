@@ -1,0 +1,16 @@
+{
+  "skill": "streaming",
+  "cases": [
+    {"id": "live", "request": "Customers should see their courier moving on a map", "should_open": true,
+     "good": ["promise, event time, only if newer, late and double events, simple means"],
+     "bad": ["a cluster without numbers"]},
+    {"id": "double", "request": "Some payments are booked twice by our queue consumer", "should_open": true,
+     "good": ["at least once, unique event id in the same transaction"],
+     "bad": ["turns on exactly once and stops there"]},
+    {"id": "lag", "request": "Our consumer lag keeps growing", "should_open": true,
+     "good": ["in against out, one part or all, bundles, time to catch up"],
+     "bad": ["adds consumers beyond the partitions"]},
+    {"id": "report", "request": "We need a sales report each Monday", "should_open": false},
+    {"id": "movies", "request": "Which streaming service has this movie?", "should_open": false}
+  ]
+}
