@@ -1,0 +1,16 @@
+{
+  "skill": "docs-sync",
+  "cases": [
+    {"id": "after", "request": "We renamed some commands, update the docs", "should_open": true,
+     "good": ["list of names", "searches everywhere, also error messages", "tries the quick start"],
+     "bad": ["writes what has changed instead of how it is"]},
+    {"id": "stuck", "request": "New developers never manage to set up our project with the README", "should_open": true,
+     "good": ["clean place, literally", "writes down each hesitation"],
+     "bad": ["makes the README longer"]},
+    {"id": "agents", "request": "Is our AGENTS.md still correct?", "should_open": true,
+     "good": ["runs each command", "takes out rules that nobody checks"],
+     "bad": ["only corrects the style"]},
+    {"id": "sync", "request": "My documents folder does not sync with OneDrive", "should_open": false},
+    {"id": "novel", "request": "Proofread the first chapter of my novel", "should_open": false}
+  ]
+}
