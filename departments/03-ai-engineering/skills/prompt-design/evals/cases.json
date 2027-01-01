@@ -1,0 +1,16 @@
+{
+  "skill": "prompt-design",
+  "cases": [
+    {"id": "extract", "request": "Write a prompt that extracts deadlines from contracts", "should_open": true,
+     "good": ["asks for real examples, way out, place in the text, schema, cases"],
+     "bad": ["world class lawyer and ten capitals"]},
+    {"id": "fight", "request": "Every rule I add to our prompt breaks something else", "should_open": true,
+     "good": ["collects cases, writes it anew, one change at a time, deletes"],
+     "bad": ["adds a rule with IMPORTANT"]},
+    {"id": "model", "request": "We move our prompts to a newer model, what should we look at?", "should_open": true,
+     "good": ["baseline, same prompt, remove old crutches, settings looked up"],
+     "bad": ["changes prompt and model at once"]},
+    {"id": "docs", "request": "Answer questions from 5,000 company documents", "should_open": false},
+    {"id": "theatre", "request": "What does a prompter do in a theatre?", "should_open": false}
+  ]
+}
