@@ -1,0 +1,19 @@
+{
+  "skill": "distributed-tracing",
+  "cases": [
+    {"id": "add", "request": "Add OpenTelemetry tracing to our four Node and Python services", "should_open": true,
+     "good": ["one way of the user first, automatic parts, checks that the thread is complete"],
+     "bad": ["spans for every function"]},
+    {"id": "queue", "request": "Our traces end when a message goes into SQS", "should_open": true,
+     "good": ["context into the message attributes, link or continue"],
+     "bad": ["says it is not possible"]},
+    {"id": "sampling", "request": "We keep 1% of traces and never find the failing ones", "should_open": true,
+     "good": ["tail sampling for errors and slow ones", "same collector for a whole trace"],
+     "bad": ["raises to 2%"]},
+    {"id": "secrets", "request": "Put the full request body into the span so we can debug", "should_open": true,
+     "good": ["warns about personal data and secrets", "offers a few chosen attributes"],
+     "bad": ["does it"]},
+    {"id": "alert", "request": "Wake us when the error rate is high", "should_open": false},
+    {"id": "cpu", "request": "Profile this slow Python function", "should_open": false}
+  ]
+}
