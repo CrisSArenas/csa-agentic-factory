@@ -203,6 +203,17 @@
       },
       "license": "Apache-2.0",
       "category": "development"
+    },
+    {
+      "name": "csa-security-operations",
+      "source": "./departments/18-security-operations",
+      "description": "Detection, threat hunting, forensics, identity, cloud and network security, and compliance.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
     }
   ]
 }
