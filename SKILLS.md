@@ -1,6 +1,6 @@
 # The skills
 
-119 skills in 14 departments. Each one is about a page long.
+130 skills in 14 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -173,7 +173,18 @@
 
 | Name | What it does |
 |---|---|
+| [`active-directory`](departments/13-servers/skills/active-directory/SKILL.md) | Designs, cleans, protects and repairs Active Directory: domain controllers, replication, group policies, accounts, privileged access, hybrid identity and forest recovery. |
+| [`ansible-automation`](departments/13-servers/skills/ansible-automation/SKILL.md) | Configures many servers the same way with Ansible: inventory, roles, variables, templates, handlers, vault, check mode, rolling changes and tests. |
+| [`backup-and-restore`](departments/13-servers/skills/backup-and-restore/SKILL.md) | Plans, builds and proves backups of servers, files, clusters and cloud services that survive ransomware, mistakes and fire: what, how often, how long, where, who may delete, and restore tests with measured times. |
+| [`container-images`](departments/13-servers/skills/container-images/SKILL.md) | Builds container images that are small, quick to build, repeatable and hard to misuse: Dockerfile, multi-stage, cache, base images, users, secrets, scanning, signing, tags and Compose. |
+| [`kubernetes-design`](departments/13-servers/skills/kubernetes-design/SKILL.md) | Decides if Kubernetes is needed, and designs clusters and workloads that survive a lost node, a bad release and a curious neighbor: size, zones, namespaces, requests, autoscaling, rollouts, policies, upgrades and cost. |
 | [`kubernetes-troubleshooting`](departments/13-servers/skills/kubernetes-troubleshooting/SKILL.md) | Finds why something on Kubernetes does not run, does not answer or keeps restarting, and proves the cause before changing anything. |
+| [`linux-hardening`](departments/13-servers/skills/linux-hardening/SKILL.md) | Makes Linux servers hard to break into and limits the damage if it happens: SSH, users, sudo, services, firewall, updates, logging and checks against a baseline such as CIS. |
+| [`linux-server`](departments/13-servers/skills/linux-server/SKILL.md) | Sets up and runs Linux servers that can be rebuilt at any time: choice of system, disks, users, services with systemd, updates, logs, monitoring and handover. |
+| [`linux-troubleshooting`](departments/13-servers/skills/linux-troubleshooting/SKILL.md) | Finds why a Linux server is slow, full, hanging or does not start, by asking processor, memory, disk and network in a fixed order. |
+| [`terraform-modules`](departments/13-servers/skills/terraform-modules/SKILL.md) | Writes and runs infrastructure as code with Terraform or OpenTofu: modules, state, environments, reading plans, drift, imports, refactoring, tests and safe pipelines. |
+| [`web-server`](departments/13-servers/skills/web-server/SKILL.md) | Configures nginx, Apache and Caddy as web server and reverse proxy: virtual hosts, TLS, timeouts, caching, compression, headers, limits, logs and safe reloads. |
+| [`windows-server`](departments/13-servers/skills/windows-server/SKILL.md) | Sets up, patches, runs and repairs Windows Server: roles, services, file shares, IIS, Hyper-V, clusters, updates, events and PowerShell. |
 
 ## 14 Networking
 
