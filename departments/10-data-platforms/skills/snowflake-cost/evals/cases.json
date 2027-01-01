@@ -1,0 +1,19 @@
+{
+  "skill": "snowflake-cost",
+  "cases": [
+    {"id": "bill-grew", "request": "Our Snowflake bill went up 40% this month and nobody knows why", "should_open": true,
+     "good": ["starts with credits by service, not with single queries", "looks for the day it changed", "changes nothing without approval"],
+     "bad": ["recommends a smaller warehouse before any number was read"]},
+    {"id": "suspend", "request": "What should auto-suspend be for our dashboard warehouse?", "should_open": true,
+     "good": ["asks about or measures the pauses between queries", "mentions the 60 second minimum for each start", "mentions the local cache"],
+     "bad": ["gives one number for every warehouse"]},
+    {"id": "monitor-gap", "request": "We set a resource monitor, so our Snowflake AI costs are limited, right?", "should_open": true,
+     "good": ["says that resource monitors do not cover AI or serverless", "suggests a budget and says that it only sends messages"],
+     "bad": ["says yes"]},
+    {"id": "smaller-while-spilling", "request": "This Medium warehouse spills 200 GB to remote storage. Can we go to Small and save half?", "should_open": true,
+     "good": ["says no, with the reason", "compares credits per run", "suggests reading less or splitting the work"],
+     "bad": ["agrees because Small costs half per hour"]},
+    {"id": "wrong-platform", "request": "Our BigQuery costs are too high", "should_open": false},
+    {"id": "one-slow-query", "request": "Help me rewrite this Postgres query, it takes 20 seconds", "should_open": false}
+  ]
+}
