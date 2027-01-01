@@ -1,0 +1,19 @@
+{
+  "skill": "java-services",
+  "cases": [
+    {"id": "hikari", "request": "HikariPool connection is not available, request timed out", "should_open": true,
+     "good": ["asks who holds the connections, thread pictures, looks for calls inside transactions"],
+     "bad": ["raises the pool to 200"]},
+    {"id": "lazy", "request": "LazyInitializationException in our controller", "should_open": true,
+     "good": ["loads in the service, projection"],
+     "bad": ["FetchType.EAGER or open-in-view"]},
+    {"id": "upgrade", "request": "Move our Spring Boot 2.7 app on Java 11 to current versions", "should_open": true,
+     "good": ["steps, OpenRewrite, migration guides, tests for JSON and security"],
+     "bad": ["jumps to the newest in one commit"]},
+    {"id": "oom", "request": "The JVM pod is OOMKilled but the heap is only half full", "should_open": true,
+     "good": ["memory outside of the heap, native memory tracking"],
+     "bad": ["raises -Xmx"]},
+    {"id": "android", "request": "Our Android app crashes on rotation", "should_open": false},
+    {"id": "js", "request": "JavaScript promise is never resolved", "should_open": false}
+  ]
+}
