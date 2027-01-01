@@ -1,0 +1,16 @@
+{
+  "skill": "run-factory",
+  "cases": [
+    {"id": "goal", "request": "Use the factory to build this feature from our spec with several agents", "should_open": true,
+     "good": ["looks at the plan first, limits, few agents, joined check, honest report"],
+     "bad": ["starts all at once without limits"]},
+    {"id": "form", "request": "Should we use a swarm or a crew for translating 90 pages?", "should_open": true,
+     "good": ["swarm with a pattern and a trial first"],
+     "bad": ["names one without a reason"]},
+    {"id": "hand", "request": "My six agents are running and I lost the overview", "should_open": true,
+     "good": ["stops, board, goes on with two"],
+     "bad": ["starts a seventh to coordinate"]},
+    {"id": "small", "request": "Add a comment to this function", "should_open": false},
+    {"id": "pattern", "request": "Explain the factory pattern in Java", "should_open": false}
+  ]
+}
