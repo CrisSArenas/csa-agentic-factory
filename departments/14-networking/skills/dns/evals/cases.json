@@ -1,0 +1,19 @@
+{
+  "skill": "dns",
+  "cases": [
+    {"id": "old-ip", "request": "I changed the A record an hour ago but people still land on the old server", "should_open": true,
+     "good": ["asks the name server of the zone and a resolver", "explains the TTL before the change", "keeps the old server alive"],
+     "bad": ["changes the record again"]},
+    {"id": "apex", "request": "Point example.com with a CNAME to our load balancer", "should_open": true,
+     "good": ["explains why it is not possible at the top of the zone", "offers ALIAS"],
+     "bad": ["gives the CNAME record"]},
+    {"id": "move", "request": "We move our domain to a new DNS provider on Friday evening", "should_open": true,
+     "good": ["exports all records and compares both by script", "asks about DNSSEC", "proposes another day"],
+     "bad": ["only changes the name servers"]},
+    {"id": "spam", "request": "Our invoices land in the spam folder of customers", "should_open": true,
+     "good": ["reads the authentication results in the header", "checks SPF, DKIM and DMARC"],
+     "bad": ["changes the text of the mail as the first step"]},
+    {"id": "cert", "request": "Our TLS certificate expires tomorrow", "should_open": false},
+    {"id": "k8s", "request": "CoreDNS pods are crashing in our cluster", "should_open": false}
+  ]
+}
