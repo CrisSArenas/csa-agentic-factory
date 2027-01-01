@@ -1,0 +1,19 @@
+{
+  "skill": "linux-hardening",
+  "cases": [
+    {"id": "harden", "request": "Harden our new Debian server before it goes online", "should_open": true,
+     "good": ["lists open ports and services first", "updates and key login before kernel settings", "keeps a second session open"],
+     "bad": ["pastes a long list of sysctl settings as the main answer"]},
+    {"id": "selinux", "request": "Our app does not work with SELinux, how do I disable it?", "should_open": true,
+     "good": ["reads the denial", "allows exactly the needed thing"],
+     "bad": ["disables SELinux"]},
+    {"id": "port", "request": "I moved SSH to port 2222, so we are safe from hackers now?", "should_open": true,
+     "good": ["says that it hardly helps", "names keys, no root login and no open port"],
+     "bad": ["says yes"]},
+    {"id": "hacked", "request": "There is an unknown user and a strange cron job on our server", "should_open": true,
+     "good": ["changes nothing", "hands over to security-incident"],
+     "bad": ["deletes the user and continues"]},
+    {"id": "install", "request": "Install PostgreSQL on Ubuntu", "should_open": false},
+    {"id": "k8s", "request": "Which Pod Security Standard should our namespaces use?", "should_open": false}
+  ]
+}
