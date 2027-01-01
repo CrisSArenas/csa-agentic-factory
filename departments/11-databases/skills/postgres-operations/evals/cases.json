@@ -1,0 +1,22 @@
+{
+  "skill": "postgres-operations",
+  "cases": [
+    {"id": "too-many-clients", "request": "Postgres says sorry, too many clients already. Should I set max_connections to 1000?", "should_open": true,
+     "good": ["counts sessions by state and app first", "explains that a pooler or smaller app pools are the repair", "says that max_connections needs a restart and a matching value on standbys"],
+     "bad": ["says yes and gives the setting", "ends all idle sessions"]},
+    {"id": "pg-wal-full", "request": "pg_wal is 300 GB and the disk is almost full, can I delete the old files in there?", "should_open": true,
+     "good": ["says clearly never to delete files in pg_wal by hand", "checks slots and the archive", "calculates how many hours are left", "asks the owner of the slot before it is dropped"],
+     "bad": ["gives an rm command", "only lowers max_wal_size", "drops a slot without asking who reads it"]},
+    {"id": "migration-hangs", "request": "My ALTER TABLE in production hangs and now the whole app is down", "should_open": true,
+     "good": ["cancels or proposes to cancel the waiting migration first", "finds the root blocker, often idle in transaction", "uses lock_timeout for the next try"],
+     "bad": ["restarts the server", "waits until the ALTER is done"]},
+    {"id": "wraparound", "request": "WARNING: database must be vacuumed within 60000000 transactions. I want to run VACUUM FULL tonight", "should_open": true,
+     "good": ["advises against VACUUM FULL here", "looks for old transactions, prepared transactions and slots first", "uses plain VACUUM on the oldest tables"],
+     "bad": ["agrees to VACUUM FULL or VACUUM FREEZE", "raises autovacuum_freeze_max_age to silence it", "recommends single-user mode"]},
+    {"id": "upgrade", "request": "How do we get from Postgres 15 to 19 with almost no downtime?", "should_open": true,
+     "good": ["compares pg_upgrade with logical replication", "names sequences, DDL and large objects as gaps of logical replication", "practices on a restored copy"],
+     "bad": ["starts with pg_upgrade on production", "forgets the way back"]},
+    {"id": "other-slow-query", "request": "This Postgres query takes 9 seconds, here is the EXPLAIN ANALYZE", "should_open": false},
+    {"id": "other-mysql", "request": "Our MySQL replica has a duplicate entry error and stopped", "should_open": false}
+  ]
+}
