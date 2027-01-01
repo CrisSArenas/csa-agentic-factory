@@ -56,11 +56,11 @@
 
 | Name | What it does |
 |---|---|
-| [`ai-security-lead`](departments/05-ai-security/agents/ai-security-lead.md) | Plans the protection of AI apps and agents and splits it into threats, permissions, tests and fixes. |
-| [`injection-tester`](departments/05-ai-security/agents/injection-tester.md) | Tests if text from outside can make your own AI app or agent break its rules. |
-| [`mcp-auditor`](departments/05-ai-security/agents/mcp-auditor.md) | Reviews MCP servers and their tools for hidden instructions, wide access and weak login. |
-| [`permission-auditor`](departments/05-ai-security/agents/permission-auditor.md) | Finds agents, tokens and tools with more access than they need, and proposes the smallest set that works. |
-| [`skill-scanner`](departments/05-ai-security/agents/skill-scanner.md) | Inspects skills, plugins and agent files for hidden instructions and dangerous code before they are installed. |
+| [`ai-security-lead`](departments/05-ai-security/agents/ai-security-lead.md) | Plans the protection of AI features and agents: finds what strangers could make them do, removes the dangerous combination, orders tests, and gives an honest yes, yes with limits or no before launch. |
+| [`injection-tester`](departments/05-ai-security/agents/injection-tester.md) | Tests the owner's AI system for hidden instructions with harmless goals: canaries, fake tools, all entrances, many wordings, effects in logs, causes outside the prompt and lasting tests. |
+| [`mcp-auditor`](departments/05-ai-security/agents/mcp-auditor.md) | Checks MCP servers and connectors before connection and after every change: operator, tool texts, code, rights, login, data flow and silent changes, with a trial in a closed place and a register. |
+| [`permission-auditor`](departments/05-ai-security/agents/permission-auditor.md) | Lists what agents, tokens, servers, hooks and pipelines can really do, compares it with use, narrows it without stopping work and proves that forbidden actions fail. |
+| [`skill-scanner`](departments/05-ai-security/agents/skill-scanner.md) | Checks skills, plugins, hooks, agents and rule files from outside before they are installed or updated: fetched without running, scanned, read completely, compared with their purpose, and decided with a fixed version. |
 
 ## 06 Cybersecurity
 
