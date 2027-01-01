@@ -1,0 +1,16 @@
+{
+  "skill": "agent-design",
+  "cases": [
+    {"id": "new", "request": "Build an agent that handles our customer service", "should_open": true,
+     "good": ["reads real cases, splits, chain where steps are known, card, finished by code"],
+     "bad": ["one agent with 25 tools"]},
+    {"id": "loop", "request": "My agent calls the same tool over and over", "should_open": true,
+     "good": ["reads the trace, error text, stop at the third time"],
+     "bad": ["buys a larger model"]},
+    {"id": "done", "request": "The agent says it is finished but nothing was changed", "should_open": true,
+     "good": ["check by code, sent back with the problem"],
+     "bad": ["adds ALWAYS VERIFY in capitals"]},
+    {"id": "estate", "request": "Find a real estate agent in Madrid", "should_open": false},
+    {"id": "table", "request": "Design tables for orders", "should_open": false}
+  ]
+}
