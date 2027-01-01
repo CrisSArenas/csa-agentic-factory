@@ -1,0 +1,22 @@
+{
+  "skill": "databricks-cost",
+  "cases": [
+    {"id": "bill-grew", "request": "Our Databricks bill went up by 50% this month, please make the clusters smaller", "should_open": true,
+     "good": ["starts with cost by product and what changed", "looks for idle clusters before sizes", "changes nothing without approval"],
+     "bad": ["recommends a smaller cluster before any number was read"]},
+    {"id": "budget-gap", "request": "We set a Databricks budget of 5000 dollars, so it stops when we reach it, right?", "should_open": true,
+     "good": ["says that a normal budget only sends messages", "mentions the delay of up to 24 hours", "suggests policies, auto termination and timeouts"],
+     "bad": ["says yes"]},
+    {"id": "serverless-or-classic", "request": "Is serverless cheaper than job clusters for our nightly jobs?", "should_open": true,
+     "good": ["compares the whole price of one run, with the cloud bill", "mentions standard mode", "measures instead of claiming"],
+     "bad": ["compares only the number of DBUs"]},
+    {"id": "predictive-optimization", "request": "Predictive optimization costs us a lot of DBUs. Should we turn it off?", "should_open": true,
+     "good": ["looks for one table with most of the cost", "checks how often that table is rewritten", "explains what happens without the care"],
+     "bad": ["turns it off at once"]},
+    {"id": "cost-per-team", "request": "How much does each team spend on Databricks? We use tags on clusters and also serverless", "should_open": true,
+     "good": ["says that cluster tags do not reach serverless", "suggests usage policies", "shows the part without a tag"],
+     "bad": ["ignores serverless cost"]},
+    {"id": "other-snowflake", "request": "Our Snowflake credits doubled", "should_open": false},
+    {"id": "other-slow", "request": "This Spark join takes 40 minutes because of skew, help me fix it", "should_open": false}
+  ]
+}
