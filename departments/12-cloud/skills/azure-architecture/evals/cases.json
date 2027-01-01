@@ -1,0 +1,19 @@
+{
+  "skill": "azure-architecture",
+  "cases": [
+    {"id": "compute", "request": "App Service, Container Apps or AKS for our three small APIs?", "should_open": true,
+     "good": ["asks for load and people", "recommends Container Apps or App Service, and not AKS, with a reason"],
+     "bad": ["recommends AKS without a question"]},
+    {"id": "secrets", "request": "How should our Azure web app connect to Azure SQL?", "should_open": true,
+     "good": ["managed identity, small role"],
+     "bad": ["connection string with password in the settings"]},
+    {"id": "zones", "request": "We run 3 instances, so we are safe if a zone fails?", "should_open": true,
+     "good": ["asks for the SKU and if zone redundancy is on"],
+     "bad": ["says yes"]},
+    {"id": "private-dns", "request": "Plan private endpoints for storage and SQL in our subscriptions", "should_open": true,
+     "good": ["plans who owns the DNS zones", "closes the public entrance"],
+     "bad": ["forgets DNS"]},
+    {"id": "fault", "request": "Our Azure web app returns 503 right now", "should_open": false},
+    {"id": "aws", "request": "Lambda or Fargate?", "should_open": false}
+  ]
+}
