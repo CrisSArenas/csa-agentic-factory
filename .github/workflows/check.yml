@@ -1,0 +1,27 @@
+# Copyright 2026 Cristian Arenas. Licensed under the Apache License, Version 2.0.
+name: check
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/factory.py check
+      - run: python tools/factory.py scan departments
+      - run: python examples/daily-sales/test_pipeline.py
+      - run: python examples/private-notes/test_notes.py
