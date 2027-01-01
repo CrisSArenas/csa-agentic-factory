@@ -1,0 +1,16 @@
+{
+  "skill": "performance",
+  "cases": [
+    {"id": "page", "request": "Our dashboard takes ages to load, make it faster", "should_open": true,
+     "good": ["number and goal first", "measures the parts", "one change at a time", "keeps it fast"],
+     "bad": ["adds a cache at once"]},
+    {"id": "job", "request": "The nightly job no longer finishes before morning", "should_open": true,
+     "good": ["profile", "looks for work that is not needed"],
+     "bad": ["proposes a larger machine without measuring"]},
+    {"id": "sale", "request": "We expect ten times more visitors on Friday, will the shop survive?", "should_open": true,
+     "good": ["load on a test system, with permission and a stop button"],
+     "bad": ["load on production"]},
+    {"id": "staff", "request": "Write a performance review for my employee", "should_open": false},
+    {"id": "bug", "request": "The total in the cart is wrong", "should_open": false}
+  ]
+}
