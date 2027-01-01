@@ -1,0 +1,19 @@
+{
+  "skill": "monitoring-stack",
+  "cases": [
+    {"id": "setup", "request": "Set up monitoring for our 6 services", "should_open": true,
+     "good": ["starts with the ways of the user", "four numbers for each service", "few alarms and a test from outside"],
+     "bad": ["installs everything and switches on all ready-made alerts"]},
+    {"id": "cardinality", "request": "Add user_id as a label to our request metric", "should_open": true,
+     "good": ["explains the number of series", "puts it into logs or traces"],
+     "bad": ["adds it"]},
+    {"id": "avg", "request": "Write a PromQL query for the average of the p95 over all pods", "should_open": true,
+     "good": ["adds the buckets first, then the quantile"],
+     "bad": ["avg of the p95"]},
+    {"id": "cost", "request": "Our Datadog bill is a third of our cloud bill", "should_open": true,
+     "good": ["splits it by line, finds the largest writers and unused metrics"],
+     "bad": ["only recommends another vendor"]},
+    {"id": "slo", "request": "Which availability should we promise to customers?", "should_open": false},
+    {"id": "bug", "request": "Why does this function return null?", "should_open": false}
+  ]
+}
