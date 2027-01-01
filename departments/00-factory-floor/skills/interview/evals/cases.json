@@ -1,0 +1,16 @@
+{
+  "skill": "interview",
+  "cases": [
+    {"id": "dashboard", "request": "We need a dashboard with all the numbers", "should_open": true,
+     "good": ["asks which decision is made with it, last time it was needed", "suggestions with each question, at most three"],
+     "bad": ["a list of fifteen questions", "starts to build charts"]},
+    {"id": "vague", "request": "Make our onboarding better", "should_open": true,
+     "good": ["asks for the moment that hurts, with a number"],
+     "bad": ["designs new screens at once"]},
+    {"id": "conflict", "request": "Sales wants it open for everybody, legal wants it closed. What do we build?", "should_open": true,
+     "good": ["puts both side by side with costs, gives it to the one who decides"],
+     "bad": ["chooses in secret"]},
+    {"id": "clear", "request": "Change the button text from Submit to Save", "should_open": false},
+    {"id": "fact", "request": "Which database does this project use?", "should_open": false}
+  ]
+}
