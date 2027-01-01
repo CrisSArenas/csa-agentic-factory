@@ -37,14 +37,14 @@
 
 | Name | What it does |
 |---|---|
-| [`backfill`](departments/02-data-engineering/skills/backfill/SKILL.md) | Fills or repairs old data in small, safe and repeatable batches. |
-| [`build-pipeline`](departments/02-data-engineering/skills/build-pipeline/SKILL.md) | Builds a batch data pipeline that can run twice without harm and fails loudly. |
-| [`data-model`](departments/02-data-engineering/skills/data-model/SKILL.md) | Designs tables that answer real questions and are hard to misread. |
-| [`data-privacy`](departments/02-data-engineering/skills/data-privacy/SKILL.md) | Protects personal and sensitive data in tables, pipelines, logs and tests. |
-| [`data-quality`](departments/02-data-engineering/skills/data-quality/SKILL.md) | Adds checks that catch missing, late, duplicate or wrong data before people use it. |
-| [`schema-change`](departments/02-data-engineering/skills/schema-change/SKILL.md) | Changes database tables without downtime or lost data, in steps that can be undone. |
-| [`sql-tuning`](departments/02-data-engineering/skills/sql-tuning/SKILL.md) | Makes a slow or expensive query faster and proves that the result did not change. |
-| [`streaming`](departments/02-data-engineering/skills/streaming/SKILL.md) | Builds data flows that react within seconds and stay correct with late, repeated or unordered events. |
+| [`backfill`](departments/02-data-engineering/skills/backfill/SKILL.md) | Calculates or repairs past data in controlled portions: exact range, saved old state, same code as the daily run, a trial, progress that can stop and continue, load limits, comparison of totals and word to the users. |
+| [`build-pipeline`](departments/02-data-engineering/skills/build-pipeline/SKILL.md) | Builds batch data pipelines that can run twice without harm: a promise with freshness and owner, raw data kept, date as an input, whole pieces replaced, checks before publishing, alerts for late and empty loads, recovery. |
+| [`data-model`](departments/02-data-engineering/skills/data-model/SKILL.md) | Designs tables that answer real questions: one sentence for what a row is, things and events, keys that are proven, history, shared numbers and plain names, for analytics, warehouses and applications. |
+| [`data-privacy`](departments/02-data-engineering/skills/data-privacy/SKILL.md) | Handles personal data with care: finds where it is, asks whether it is needed, hides or groups it, limits who sees it, sets end dates, deletes one person everywhere, and keeps it out of tests, logs and prompts. |
+| [`data-quality`](departments/02-data-engineering/skills/data-quality/SKILL.md) | Makes wrong data visible before people decide with it: measures what is normal, writes few checks that matter, stops or warns, gives each alert an owner and a first action, and proves the checks by breaking data on purpose. |
+| [`schema-change`](departments/02-data-engineering/skills/schema-change/SKILL.md) | Changes tables that are in use, without downtime: finds every reader, adds first, writes both, fills old rows, moves readers, removes last, with lock checks, a tried way back and proof that nobody uses the old thing. |
+| [`sql-tuning`](departments/02-data-engineering/skills/sql-tuning/SKILL.md) | Makes slow or costly queries faster with proof: measured baseline, reading the plan, the largest wrong estimate, less work before more indexes, one change at a time, and a check that the result is still the same. |
+| [`streaming`](departments/02-data-engineering/skills/streaming/SKILL.md) | Builds event pipelines that stay right when events come twice, late, in the wrong order or broken: event shape with id and time, keys for order, safe repeats, windows and waiting, side queue, lag alerts and a practised replay. |
 
 ## 03 AI engineering
 
