@@ -1,6 +1,6 @@
 # The team
 
-83 agents in 14 departments. Each one has one job.
+90 agents in 15 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -128,6 +128,18 @@
 | [`redis-specialist`](departments/11-databases/agents/redis-specialist.md) | Designs caches, locks, limits, counters, queues and streams with Redis or Valkey, and repairs memory, latency and cluster problems. |
 | [`search-vector-specialist`](departments/11-databases/agents/search-vector-specialist.md) | Builds search by words, by meaning or both with Elasticsearch, OpenSearch, pgvector and vector stores, and measures if the results are good. |
 | [`sqlserver-specialist`](departments/11-databases/agents/sqlserver-specialist.md) | Designs, tunes, operates and repairs SQL Server, Azure SQL Database and Managed Instance with waits, Query Store and plans. |
+
+## 12 Cloud
+
+| Name | What it does |
+|---|---|
+| [`aws-specialist`](departments/12-cloud/agents/aws-specialist.md) | Designs, runs and repairs systems on AWS with reading commands first. |
+| [`azure-specialist`](departments/12-cloud/agents/azure-specialist.md) | Designs, runs and repairs systems on Azure with reading commands first. |
+| [`cloud-cost-specialist`](departments/12-cloud/agents/cloud-cost-specialist.md) | Explains and lowers cloud bills on AWS, Azure and Google Cloud without breaking anything: differences, waste, sizes, traffic, logs, commitments, labels, budgets and cost for each customer. |
+| [`cloud-identity-specialist`](departments/12-cloud/agents/cloud-identity-specialist.md) | Designs, reviews and repairs rights in AWS, Azure and Google Cloud, without long keys. |
+| [`cloud-lead`](departments/12-cloud/agents/cloud-lead.md) | Leads cloud work: turns a wish into numbers, picks the provider and the service level that is really needed, splits projects between the cloud specialists, and guards cost, rights and the way back. |
+| [`edge-platform-specialist`](departments/12-cloud/agents/edge-platform-specialist.md) | Builds and repairs web applications on Vercel, Cloudflare, Netlify and Fly.io: functions, caching, regions, edge storage, previews, limits and bills. |
+| [`gcp-specialist`](departments/12-cloud/agents/gcp-specialist.md) | Designs, runs and repairs systems on Google Cloud with reading commands first. |
 
 ## 13 Servers and infrastructure
 
