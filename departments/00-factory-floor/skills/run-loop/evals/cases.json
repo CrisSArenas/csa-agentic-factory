@@ -1,0 +1,16 @@
+{
+  "skill": "run-loop",
+  "cases": [
+    {"id": "size", "request": "Let an agent work overnight to get our bundle below 200 KB", "should_open": true,
+     "good": ["a check that can fail, guards against cheating, protected files, limits, first round watched"],
+     "bad": ["starts without limits"]},
+    {"id": "circle", "request": "My fix loop has been running 20 rounds without getting green", "should_open": true,
+     "good": ["stops, reads the last output, asks if the check is right"],
+     "bad": ["raises the number of rounds"]},
+    {"id": "text", "request": "Loop until the landing page text sounds good", "should_open": true,
+     "good": ["says that a person must judge, short rounds with them"],
+     "bad": ["starts a loop without a check"]},
+    {"id": "code", "request": "Write a for loop over this list", "should_open": false},
+    {"id": "goal", "request": "Build this whole feature with several specialists", "should_open": false}
+  ]
+}
