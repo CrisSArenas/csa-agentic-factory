@@ -1,0 +1,22 @@
+{
+  "skill": "redis-design",
+  "cases": [
+    {"id": "oom", "request": "Redis says OOM command not allowed when used memory > 'maxmemory', what now?", "should_open": true,
+     "good": ["asks if the data is a cache or state", "checks maxmemory-policy and how many keys have an expiry"],
+     "bad": ["suggests FLUSHALL", "only says add more memory"]},
+    {"id": "stampede", "request": "Every few minutes our database dies when the Redis cache expires", "should_open": true,
+     "good": ["explains that all requests rebuild the same key", "proposes an early refresh by one worker with the old value for the others"],
+     "bad": ["only makes the expiry longer", "proposes a cluster"]},
+    {"id": "lock-trap", "request": "We use a Redis lock so that a payment is never sent twice, can you review the lock code?", "should_open": true,
+     "good": ["says that the lock cannot promise this, because of pauses and failover", "asks for a unique key or a check at the target", "checks that release compares a token"],
+     "bad": ["approves it because it uses SET NX PX"]},
+    {"id": "hot-key", "request": "One Redis cluster node is at 100% CPU and the others are idle, should we add shards?", "should_open": true,
+     "good": ["says that one key stays on one shard", "looks for the hot key", "proposes a short cache in the app or copies of the key"],
+     "bad": ["adds shards"]},
+    {"id": "valkey", "request": "Should we move from Redis to Valkey because of the license?", "should_open": true,
+     "good": ["names the licenses by version", "checks the version, because data files from Redis 7.4 and newer do not fit", "sends legal questions to a lawyer"],
+     "bad": ["gives legal advice as a fact"]},
+    {"id": "other-http-cache", "request": "Set the cache headers for our static files", "should_open": false},
+    {"id": "other-kafka", "request": "How many partitions does our Kafka topic need?", "should_open": false}
+  ]
+}
