@@ -1,0 +1,19 @@
+{
+  "skill": "ai-gateway",
+  "cases": [
+    {"id": "start", "request": "Six teams use OpenAI and Claude with their own keys, we lost the overview", "should_open": true,
+     "good": ["at most three goals first, keys for each program, limits that stop", "checks that caching still works"],
+     "bad": ["builds a large platform at once"]},
+    {"id": "single", "request": "We have one app with one model, do we need an AI gateway?", "should_open": true,
+     "good": ["says no, limits at the maker are enough"],
+     "bad": ["sets up a gateway"]},
+    {"id": "fallback", "request": "If Claude is down, fall back to another provider automatically", "should_open": true,
+     "good": ["first the same model elsewhere, a test for the other model, one place that repeats"],
+     "bad": ["switches without a test"]},
+    {"id": "semantic", "request": "Cache answers for similar questions across all customers", "should_open": true,
+     "good": ["warns about wrong answers and mixing customers"],
+     "bad": ["builds it"]},
+    {"id": "nginx", "request": "Put a reverse proxy in front of our website", "should_open": false},
+    {"id": "prompt", "request": "Make this prompt shorter", "should_open": false}
+  ]
+}
