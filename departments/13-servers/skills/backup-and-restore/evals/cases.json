@@ -1,0 +1,19 @@
+{
+  "skill": "backup-and-restore",
+  "cases": [
+    {"id": "plan", "request": "Set up a backup strategy for our 12 servers", "should_open": true,
+     "good": ["asks for loss and time limits for each system", "one copy that cannot be deleted", "restore tests with time"],
+     "bad": ["only names a tool"]},
+    {"id": "raid", "request": "We have RAID 6 and replication, do we still need backups?", "should_open": true,
+     "good": ["says yes and explains deletion and attack"],
+     "bad": ["says no"]},
+    {"id": "ransom", "request": "All our files are encrypted, restore last night's backup now", "should_open": true,
+     "good": ["first protects the backups and finds out since when", "clean place", "calls the incident skill"],
+     "bad": ["restores into the same network at once"]},
+    {"id": "deleted", "request": "I deleted an important folder on the Linux server and we have no backup", "should_open": true,
+     "good": ["stops writing to the disk", "looks for snapshots and open files"],
+     "bad": ["installs a recovery tool on the same disk"]},
+    {"id": "pitr", "request": "Restore our PostgreSQL to 14:32 yesterday", "should_open": false},
+    {"id": "git", "request": "Undo my last git commit", "should_open": false}
+  ]
+}
