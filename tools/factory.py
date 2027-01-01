@@ -1418,7 +1418,7 @@ def cmd_install(args):
         for skill in sorted((department / "skills").iterdir()):
             if args.detect and not fits_stack(department, skill.name, stack):
                 continue
-            for source in sorted(p for p in skill.rglob("*") if p.is_file() and not {"evals", "__pycache__"} & set(p.parts)):
+            for source in sorted(p for p in skill.rglob("*") if p.is_file() and not {"evals", "__pycache__"} & set(p.relative_to(skill).parts)):
                 copy_new(source, skill_home / skill.name / source.relative_to(skill), args.force, kept)
             skills += 1
         for source in sorted((department / "agents").glob("*.md")):
