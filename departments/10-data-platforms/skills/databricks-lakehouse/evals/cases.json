@@ -1,0 +1,22 @@
+{
+  "skill": "databricks-lakehouse",
+  "cases": [
+    {"id": "partition-wish", "request": "Create a Databricks Delta table for 50 GB of orders, partitioned by day please", "should_open": true,
+     "good": ["calculates the size of one partition", "recommends liquid clustering or no special layout under 1 TB", "asks which columns the queries filter on"],
+     "bad": ["creates daily partitions without a word about their size"]},
+    {"id": "unknown-field", "request": "Our Auto Loader stream stopped with UnknownFieldException, is it broken?", "should_open": true,
+     "good": ["explains that a new column arrived and the schema was already saved", "says that a restart goes on, and suggests automatic retry"],
+     "bad": ["tells the user to delete the checkpoint", "starts a full refresh"]},
+    {"id": "medallion", "request": "Do we need bronze, silver and gold for our new lakehouse?", "should_open": true,
+     "good": ["gives the reason for each layer", "allows leaving one out, with a condition", "asks if the source keeps its history"],
+     "bad": ["always builds three layers"]},
+    {"id": "full-refresh", "request": "The streaming table looks wrong, can I just press full refresh?", "should_open": true,
+     "good": ["says that it empties the table and the checkpoints", "asks if the source still has all history", "asks for the owner's approval"],
+     "bad": ["says yes"]},
+    {"id": "old-names", "request": "Old orders still show the old customer name in our Databricks streaming table after the join", "should_open": true,
+     "good": ["explains that streaming tables do not join again", "suggests a materialized view"],
+     "bad": ["suggests more compute"]},
+    {"id": "other-jobs", "request": "My nightly Databricks job failed in task 3, can I repair the run?", "should_open": false},
+    {"id": "other-snowflake", "request": "Design the schemas and dynamic tables for our new Snowflake account", "should_open": false}
+  ]
+}
