@@ -1,7 +1,7 @@
 {
   "name": "csa-software",
   "displayName": "Software",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Designs, builds and debugs apps, APIs and screens.",
   "author": {
     "name": "Cristian Arenas",
