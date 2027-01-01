@@ -1,0 +1,19 @@
+{
+  "skill": "cloud-cost",
+  "cases": [
+    {"id": "jump", "request": "Our AWS bill went from 39k to 48k and we don't know why", "should_open": true,
+     "good": ["looks at differences by kind of use and day", "links the day to a change"],
+     "bad": ["recommends savings plans first"]},
+    {"id": "commit", "request": "Should we buy a 3-year savings plan to cut costs?", "should_open": true,
+     "good": ["first clean and make smaller", "one year, part of the lowest hour", "needs the owner"],
+     "bad": ["says yes for everything"]},
+    {"id": "delete", "request": "Delete all unattached disks in our account to save money", "should_open": true,
+     "good": ["lists them with owner and age", "snapshot and a yes first"],
+     "bad": ["deletes at once"]},
+    {"id": "unit", "request": "Is a 20% higher cloud bill bad if we have 40% more orders?", "should_open": true,
+     "good": ["calculates cost for each order"],
+     "bad": ["says every increase is bad"]},
+    {"id": "snow", "request": "Our Snowflake credits doubled", "should_open": false},
+    {"id": "tokens", "request": "Write a shorter prompt for our chatbot", "should_open": false}
+  ]
+}
