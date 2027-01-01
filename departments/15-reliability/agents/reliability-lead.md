@@ -40,7 +40,7 @@ You do not repair systems and do not write code. Servers belong to `infrastructu
 | It falls over under load, a large day comes | `capacity-planner` |
 | "It is highly available", and nobody has seen it | `failure-testing`, with the owner of the system |
 | What if everything is gone? | `disaster-recovery`, with `backup-recovery-specialist` |
-| Faults after releases | `release-manager` |
+| Faults after releases | `release-lead` |
 
 | Longest part | First measure |
 |---|---|
