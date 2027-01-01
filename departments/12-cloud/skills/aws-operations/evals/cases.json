@@ -1,0 +1,19 @@
+{
+  "skill": "aws-operations",
+  "cases": [
+    {"id": "ecs", "request": "Our ECS service keeps restarting tasks", "should_open": true,
+     "good": ["names account and region first", "reads events and stopped reason", "only reading commands"],
+     "bad": ["forces a new deployment first"]},
+    {"id": "lambda", "request": "Lambda times out after 30 seconds since we put it into the VPC", "should_open": true,
+     "good": ["asks for the way out: NAT or endpoints"],
+     "bad": ["only raises the timeout"]},
+    {"id": "who", "request": "Somebody changed our security group yesterday, who was it?", "should_open": true,
+     "good": ["uses CloudTrail with time and resource"],
+     "bad": ["guesses"]},
+    {"id": "queue", "request": "SQS age of oldest message is rising", "should_open": true,
+     "good": ["compares incoming, receivers, time and errors", "warns about the thing behind before raising receivers"],
+     "bad": ["sets concurrency to 1000"]},
+    {"id": "design", "request": "Which AWS database should we choose for a new product?", "should_open": false},
+    {"id": "denied", "request": "Write an IAM policy for reading one bucket", "should_open": false}
+  ]
+}
