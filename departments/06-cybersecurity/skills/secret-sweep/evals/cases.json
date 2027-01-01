@@ -1,0 +1,16 @@
+{
+  "skill": "secret-sweep",
+  "cases": [
+    {"id": "commit", "request": "I accidentally committed an API key, what do I do?", "should_open": true,
+     "good": ["exchange first, old one invalid, look at logs, then remove, prevent"],
+     "bad": ["only rewrites the history"]},
+    {"id": "open", "request": "We want to open source this repository, are there secrets in it?", "should_open": true,
+     "good": ["history, images, packages, logs, values hidden"],
+     "bad": ["searches only the current files"]},
+    {"id": "env", "request": "Our passwords are in .env files in git, clean that up properly", "should_open": true,
+     "good": ["exchange, secret store or identity, check at the push"],
+     "bad": ["adds .env to .gitignore and stops"]},
+    {"id": "santa", "request": "Ideas for secret santa gifts", "should_open": false},
+    {"id": "enc", "request": "Implement encryption for this file format", "should_open": false}
+  ]
+}
