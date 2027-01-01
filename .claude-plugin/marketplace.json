@@ -1,0 +1,120 @@
+{
+  "name": "csa-agentic-factory",
+  "owner": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "description": "A software factory made of AI agents, by Cristian Arenas.",
+  "plugins": [
+    {
+      "name": "csa-factory-floor",
+      "source": "./departments/00-factory-floor",
+      "description": "Understands a goal, plans it, divides it between agents and tracks the work.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-software",
+      "source": "./departments/01-software",
+      "description": "Designs, builds and debugs apps, APIs and screens.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-data-engineering",
+      "source": "./departments/02-data-engineering",
+      "description": "Builds pipelines, tables and checks so that people can trust the numbers.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-ai-engineering",
+      "source": "./departments/03-ai-engineering",
+      "description": "Builds AI features: prompts, answers from documents, tests, training and cost.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-ai-systems",
+      "source": "./departments/04-ai-systems",
+      "description": "Builds agents, tools, memory and teams of agents.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-ai-security",
+      "source": "./departments/05-ai-security",
+      "description": "Protects AI apps and agents against hidden instructions, bad skills and too much access.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-cybersecurity",
+      "source": "./departments/06-cybersecurity",
+      "description": "Finds security bugs in code you own and proves the fixes.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-pentest",
+      "source": "./departments/07-pentest",
+      "description": "Tests your own running apps with permission, a scope file and harmless proofs.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-quality",
+      "source": "./departments/08-quality",
+      "description": "Reviews, tests and simplifies work before it is called finished.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-release",
+      "source": "./departments/09-release",
+      "description": "Ships work calmly, watches it and repairs it when it breaks.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    }
+  ]
+}
