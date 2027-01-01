@@ -1,0 +1,16 @@
+{
+  "skill": "delegate",
+  "cases": [
+    {"id": "brief", "request": "Write a brief so that another agent can find this bug", "should_open": true,
+     "good": ["task, files, what may be changed, ruled out, done when, form of the answer"],
+     "bad": ["puts the own suspicion into it"]},
+    {"id": "believe", "request": "The subagent says all tests pass, can I mark it done?", "should_open": true,
+     "good": ["runs the check, looks at the difference and the tests"],
+     "bad": ["marks it done"]},
+    {"id": "second", "request": "I want an independent second opinion on this design", "should_open": true,
+     "good": ["gives work and goal without the own opinion"],
+     "bad": ["asks for a confirmation"]},
+    {"id": "self", "request": "Show me line 40 of main.py", "should_open": false},
+    {"id": "politics", "request": "Who was the delegate of our district?", "should_open": false}
+  ]
+}
