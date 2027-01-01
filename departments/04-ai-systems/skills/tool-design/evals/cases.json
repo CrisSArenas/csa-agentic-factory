@@ -1,0 +1,16 @@
+{
+  "skill": "tool-design",
+  "cases": [
+    {"id": "wrap", "request": "Expose our REST API as tools for an agent", "should_open": true,
+     "good": ["jobs first, few tools, short results, rights inside"],
+     "bad": ["one tool per endpoint"]},
+    {"id": "wrong", "request": "The agent keeps passing invalid ids to our function", "should_open": true,
+     "good": ["previous result gives ids, comes from, helpful error"],
+     "bad": ["repeats in the prompt that ids must be valid"]},
+    {"id": "danger", "request": "Give the assistant a tool to delete customers", "should_open": true,
+     "good": ["can be undone, person confirms, limits, log"],
+     "bad": ["a delete function with a warning in the description"]},
+    {"id": "hammer", "request": "Which tools do I need to hang a shelf?", "should_open": false},
+    {"id": "lint", "request": "Set up a linter for our repository", "should_open": false}
+  ]
+}
