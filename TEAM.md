@@ -26,11 +26,11 @@
 
 | Name | What it does |
 |---|---|
-| [`data-lead`](departments/02-data-engineering/agents/data-lead.md) | Splits data work into models, pipelines, quality checks and queries, and sets the order. |
-| [`data-modeler`](departments/02-data-engineering/agents/data-modeler.md) | Designs tables, keys, history and names so that questions are easy to answer correctly. |
-| [`data-quality-checker`](departments/02-data-engineering/agents/data-quality-checker.md) | Finds missing, late, duplicate and wrong data, and adds checks that catch it next time. |
-| [`pipeline-builder`](departments/02-data-engineering/agents/pipeline-builder.md) | Builds batch and streaming pipelines that can be run again without damage. |
-| [`sql-tuner`](departments/02-data-engineering/agents/sql-tuner.md) | Makes slow or costly queries faster without changing their results, and proves both. |
+| [`data-lead`](departments/02-data-engineering/agents/data-lead.md) | Plans data work from the question somebody must decide, splits it between modeling, pipelines, checks and tuning, and keeps one definition for each shared number. |
+| [`data-modeler`](departments/02-data-engineering/agents/data-modeler.md) | Designs tables that answer questions without traps: what one row is, proven keys, history only where somebody asks for it, shared numbers and names. |
+| [`data-quality-checker`](departments/02-data-engineering/agents/data-quality-checker.md) | Finds out whether data can be trusted and why a number is wrong: compares with the source, looks at shape and jumps, traces the first wrong layer, and leaves few checks that were proven to fire. |
+| [`pipeline-builder`](departments/02-data-engineering/agents/pipeline-builder.md) | Builds and repairs batch and streaming jobs that can run twice, name what is missing, publish in one step and are easy to restart. |
+| [`sql-tuner`](departments/02-data-engineering/agents/sql-tuner.md) | Makes slow or costly queries fast by reading the plan, removing work and proving the result is unchanged, and prunes useless indexes. |
 
 ## 03 AI engineering
 
