@@ -46,11 +46,11 @@
 
 | Name | What it does |
 |---|---|
-| [`agent-designer`](departments/04-ai-systems/agents/agent-designer.md) | Designs one agent or a team of agents: job, instructions, tools, limits and handoffs. |
-| [`agent-ops-engineer`](departments/04-ai-systems/agents/agent-ops-engineer.md) | Makes agent systems visible and stable with tracing, limits, retries and alerts. |
-| [`agent-systems-lead`](departments/04-ai-systems/agents/agent-systems-lead.md) | Plans the building of an agent or multi-agent system and splits it into design, tools, memory and operations. |
-| [`memory-designer`](departments/04-ai-systems/agents/memory-designer.md) | Designs what an agent remembers, where it is stored and when it is forgotten. |
-| [`tool-builder`](departments/04-ai-systems/agents/tool-builder.md) | Builds tools and MCP servers that agents understand, use correctly and cannot misuse easily. |
+| [`agent-designer`](departments/04-ai-systems/agents/agent-designer.md) | Designs and repairs single agents and small teams: a narrow job, instructions with reasons, when to ask and stop, limits in code, proof of results and trials read step by step. |
+| [`agent-ops-engineer`](departments/04-ai-systems/agents/agent-ops-engineer.md) | Runs agents in production: traces every step, counts success and cost per result, sets brakes and a stop switch, rolls out new versions gradually, and turns failures into cases. |
+| [`agent-systems-lead`](departments/04-ai-systems/agents/agent-systems-lead.md) | Plans systems made of agents, tools, memory and people: picks the simplest form, decides what may run alone, splits the work and sets the steps to production. |
+| [`memory-designer`](departments/04-ai-systems/agents/memory-designer.md) | Designs what agents remember and forget: proves the need with cases, separates state, rules, wishes and experience, writes short dated facts, keeps users apart, cleans up, and manages long work across windows. |
+| [`tool-builder`](departments/04-ai-systems/agents/tool-builder.md) | Builds tools and MCP servers that agents use correctly and safely: shaped by jobs, clear texts, short results, errors that help, rights of the user, limits, repeats and tests without a model. |
 
 ## 05 AI security
 
