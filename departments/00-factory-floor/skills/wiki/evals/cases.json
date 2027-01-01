@@ -1,0 +1,16 @@
+{
+  "skill": "wiki",
+  "cases": [
+    {"id": "start", "request": "We have 60 documents and nobody finds anything. Build a knowledge base.", "should_open": true,
+     "good": ["ten questions first, sources apart from pages, facts with links"],
+     "bad": ["a summary for each document"]},
+    {"id": "add", "request": "Add this contract to our wiki", "should_open": true,
+     "good": ["finds the pages that change, link to the place, says contradictions"],
+     "bad": ["a new page with a copy of the text"]},
+    {"id": "ask", "request": "What does our wiki say about cancelling suppliers?", "should_open": true,
+     "good": ["answers with links, says if nothing is there"],
+     "bad": ["answers from general knowledge"]},
+    {"id": "wikipedia", "request": "Who wrote the first Wikipedia article?", "should_open": false},
+    {"id": "product", "request": "Build a chatbot over two million support tickets", "should_open": false}
+  ]
+}
