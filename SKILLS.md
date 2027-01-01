@@ -50,14 +50,14 @@
 
 | Name | What it does |
 |---|---|
-| [`ai-cost`](departments/03-ai-engineering/skills/ai-cost/SKILL.md) | Lowers the cost and waiting time of AI features without losing quality. |
-| [`evals`](departments/03-ai-engineering/skills/evals/SKILL.md) | Measures if an AI feature is good enough and if a change helped. |
-| [`experiment-tracking`](departments/03-ai-engineering/skills/experiment-tracking/SKILL.md) | Keeps a clean record of experiments so results can be compared and repeated. |
-| [`fine-tuning`](departments/03-ai-engineering/skills/fine-tuning/SKILL.md) | Decides if training a model is worth it, and does it with clean data and honest tests. |
-| [`model-choice`](departments/03-ai-engineering/skills/model-choice/SKILL.md) | Picks a model by testing real tasks for quality, speed, cost and privacy. |
-| [`output-guardrails`](departments/03-ai-engineering/skills/output-guardrails/SKILL.md) | Checks what a model says before it reaches a user, a database or a command. |
-| [`prompt-design`](departments/03-ai-engineering/skills/prompt-design/SKILL.md) | Writes a prompt that works on many inputs and proves it with test cases. |
-| [`rag`](departments/03-ai-engineering/skills/rag/SKILL.md) | Builds answers from your own documents, with sources, and measures each part. |
+| [`ai-cost`](departments/03-ai-engineering/skills/ai-cost/SKILL.md) | Lowers what an AI feature costs without losing quality: measures by feature, finds the largest part, sends less, reuses the unchanged beginning, limits output and loops, uses batch and smaller settings, and sets limits that stop. |
+| [`evals`](departments/03-ai-engineering/skills/evals/SKILL.md) | Measures whether an AI feature is good enough and whether a change really helped: a decision written first, real cases, fitting graders, a baseline, repeated runs, honest error bars and reading the failures. |
+| [`experiment-tracking`](departments/03-ai-engineering/skills/experiment-tracking/SKILL.md) | Runs many trials so that something is learned and can be repeated: a question with a limit before each run, one change at a time, fixed data and cases, a record that also holds the failures, a repeat of the winner and a rule for stopping. |
+| [`fine-tuning`](departments/03-ai-engineering/skills/fine-tuning/SKILL.md) | Decides whether training a model is worth it and does it properly: a prompt baseline to beat, clean examples with rights, separate test data, small first run, reading real outputs, checks for forgotten abilities, full cost and a plan for the next model. |
+| [`model-choice`](departments/03-ai-engineering/skills/model-choice/SKILL.md) | Chooses an AI model by hard rules and your own cases: where data may go, quality limit, waiting time, price for a finished result, and a plan for the day the model is retired. |
+| [`output-guardrails`](departments/03-ai-engineering/skills/output-guardrails/SKILL.md) | Puts checks in code between a model's output and the place where it can do harm: form, meaning, rights, safe rendering, allowed actions, human approval, safe failure and review of what was blocked. |
+| [`prompt-design`](departments/03-ai-engineering/skills/prompt-design/SKILL.md) | Writes prompts that work reliably in products: examples first, a clear job with reasons, separated input, exact output, a way out when unsure, one change at a time measured on cases, and less text over time. |
+| [`rag`](departments/03-ai-engineering/skills/rag/SKILL.md) | Builds systems that find the right text first and then answer from it with sources: real questions, cleaned documents, fitting pieces, keyword and meaning search, re-ranking, honest 'not found', access rights and updates, measured apart for search and answer. |
 
 ## 04 AI systems
 
