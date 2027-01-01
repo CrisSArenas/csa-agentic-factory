@@ -87,20 +87,20 @@
 
 | Name | What it does |
 |---|---|
-| [`performance-checker`](departments/08-quality/agents/performance-checker.md) | Measures speed, size or cost, finds the largest waste and proves each improvement. |
-| [`review-lead`](departments/08-quality/agents/review-lead.md) | Reviews a change from several sides and gives one clear verdict with reasons. |
-| [`simplifier`](departments/08-quality/agents/simplifier.md) | Removes code, layers and options that are not needed while the behavior stays the same. |
-| [`skeptic`](departments/08-quality/agents/skeptic.md) | Argues against a plan, decision or result to find the weak point before reality does. |
-| [`spec-reviewer`](departments/08-quality/agents/spec-reviewer.md) | Compares a finished change with what was asked and finds what is missing, extra or different. |
+| [`performance-checker`](departments/08-quality/agents/performance-checker.md) | Measures speed, size, memory or cost honestly, finds the part that takes the most, makes one change at a time, compares results and ranges, and leaves a limit behind so it stays fast. |
+| [`review-lead`](departments/08-quality/agents/review-lead.md) | Leads the review of a change: picks the needed reviewers by risk, keeps their results separate, removes unproven claims, resolves contradictions with facts and gives one clear verdict bound to one commit. |
+| [`simplifier`](departments/08-quality/agents/simplifier.md) | Makes working code smaller and clearer while behavior stays exactly the same: records today's behavior, asks for the reason of strange lines, deletes before it shortens, one small green step at a time. |
+| [`skeptic`](departments/08-quality/agents/skeptic.md) | Argues against a plan, decision, estimate or result on purpose: names the claim, finds the assumption that carries everything, looks for counterexamples and for the cheapest test that could prove it wrong, and ends with a fair judgment. |
+| [`spec-reviewer`](departments/08-quality/agents/spec-reviewer.md) | Compares finished work with what was ordered: splits the order into numbered promises, looks for proof of each one, tries the important ones, lists missing, different and extra things and lets the owner decide about them. |
 
 ## 09 Release
 
 | Name | What it does |
 |---|---|
-| [`ci-engineer`](departments/09-release/agents/ci-engineer.md) | Builds quick and safe automatic checks, builds and deployments. |
-| [`docs-writer`](departments/09-release/agents/docs-writer.md) | Writes and updates docs that are short, true and easy to follow. |
-| [`incident-responder`](departments/09-release/agents/incident-responder.md) | Limits the damage of a live problem first, then finds the cause and prevents a repeat. |
-| [`release-lead`](departments/09-release/agents/release-lead.md) | Decides if a release is ready, plans the steps and prepares the way back. |
+| [`ci-engineer`](departments/09-release/agents/ci-engineer.md) | Builds and repairs automatic checks, builds and deployments: one command for people and CI, clean copy, read-only rights, fixed versions, quick first answer, required checks, artifacts that are built once, and proof that a bad change is stopped. |
+| [`docs-writer`](departments/09-release/agents/docs-writer.md) | Writes and repairs docs so that a new person or an agent reaches the goal alone: lists changed names, tries every command on a clean copy, removes wrong things first, keeps each fact in one place, and adds checks that keep it true. |
+| [`incident-responder`](departments/09-release/agents/incident-responder.md) | Leads or supports a live failure: sizes it, limits harm before searching, keeps traces, writes the timeline, prepares honest messages, proves it is over, finds damaged data and turns the cause into a few strong improvements. |
+| [`release-lead`](departments/09-release/agents/release-lead.md) | Decides whether a release may go out and leads it: bundles what is inside, checks proof and approvals for the exact commit, plans steps, stop values and the way back, asks the owner once with everything needed, watches the real system and closes cleanly. |
 
 ## 10 Data platforms
 
