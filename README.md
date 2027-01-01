@@ -6,7 +6,7 @@
 
 Created by **[Cristian Arenas](https://github.com/CrisSArenas)**
 
-[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-83-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-130-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-14-1f2937)](#the-departments)
+[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-90-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-141-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-15-1f2937)](#the-departments)
 
 ---
 
@@ -95,6 +95,7 @@ Install all of them, or only what you need. They all look the same inside.
 | 09 | [Release](departments/09-release/README.md) | Gets it to users and watches it |
 | 10 | [Data platforms](departments/10-data-platforms/README.md) | Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark, Kafka |
 | 11 | [Databases](departments/11-databases/README.md) | Postgres, MySQL, SQL Server, MongoDB, Redis, search and vectors, recovery |
+| 12 | [Cloud](departments/12-cloud/README.md) | AWS, Azure, Google Cloud, Vercel, Cloudflare, rights, cost, moving |
 | 13 | [Servers](departments/13-servers/README.md) | Linux, Windows, Active Directory, Kubernetes, containers, Terraform, Ansible, backups |
 | 14 | [Networking](departments/14-networking/README.md) | Design, routing, switches, firewalls, DNS, certificates, VPN, load balancing, automation |
 
