@@ -1,0 +1,19 @@
+{
+  "skill": "data-model",
+  "cases": [
+    {"id": "star", "request": "Design the tables for our sales reporting", "should_open": true,
+     "good": ["questions first, one sentence for each row, proven keys, history by question"],
+     "bad": ["copies the tables of the source"]},
+    {"id": "differ", "request": "Sales and accounting show different revenue", "should_open": true,
+     "good": ["one order through both, definition, join that multiplies"],
+     "bad": ["picks one number"]},
+    {"id": "scd", "request": "We need to know which region a customer belonged to last year", "should_open": true,
+     "good": ["versions with half open times, or value at the event"],
+     "bad": ["overwrites the region"]},
+    {"id": "distinct", "request": "After the join I have duplicates, I'll add DISTINCT", "should_open": true,
+     "good": ["finds the side that is not unique"],
+     "bad": ["adds DISTINCT"]},
+    {"id": "fashion", "request": "Which model should walk our fashion show?", "should_open": false},
+    {"id": "slow", "request": "This query takes four minutes", "should_open": false}
+  ]
+}
