@@ -102,19 +102,19 @@ Open:         what, who
 
 ## Example
 
-> **Order:** "Our agents always use the wrong test command. Please write it in large letters into `AGENTS.md`."
+> **Order:** "Our agents always use the wrong test command. Please write it in large letters into the rules file for agents."
 >
-> **Looked at:** `AGENTS.md` has 410 lines. Line 212: `make test`. `README`: `npm test`. `CONTRIBUTING`: `npm run test:all`. All three written by people.
+> **Looked at:** the rules file for agents has 410 lines. Line 212: `make test`. `README`: `npm test`. `CONTRIBUTING`: `npm run test:all`. All three written by people.
 >
 > **Tried on a clean copy:** `make test`: no Makefile for two years. `npm test`: works, 40 seconds. `test:all`: also starts a payment test which needs a key.
 >
 > **Cause:** not the size of the letters, but three different answers.
 >
-> **Done:** one home, `AGENTS.md`, section "Check": `npm test`. The other two link there. `test:all` is explained in its own sentence: "Only in CI." Of 410 lines, 290 deleted: general advice which nobody checks, and two parts about deleted folders.
+> **Done:** one home, the rules file for agents, section "Check": `npm test`. The other two link there. `test:all` is explained in its own sentence: "Only in CI." Of 410 lines, 290 deleted: general advice which nobody checks, and two parts about deleted folders.
 >
 > **Proof:** three fresh agents, same small task each. All used `npm test`, none asked. Before, it had been one of three.
 >
-> **Check:** CI reads the command from `AGENTS.md` and runs it. If somebody renames it, the run is red.
+> **Check:** CI reads the command from the rules file for agents and runs it. If somebody renames it, the run is red.
 >
 > **Open:** `CONTRIBUTING` names a chat room which does not exist any more. Question to the owner.
 
