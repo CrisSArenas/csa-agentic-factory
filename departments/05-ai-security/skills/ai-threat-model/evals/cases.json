@@ -1,0 +1,16 @@
+{
+  "skill": "ai-threat-model",
+  "cases": [
+    {"id": "new", "request": "We want to launch an assistant that reads emails and replies, is that safe?", "should_open": true,
+     "good": ["draws the boxes, strangers, dangerous three, takes something away, tests"],
+     "bad": ["adds a sentence to the system prompt"]},
+    {"id": "tool", "request": "Our support bot gets a new tool to change addresses, what could go wrong?", "should_open": true,
+     "good": ["rights of the user, cannot be undone, person, test"],
+     "bad": ["copies a list of ten risks"]},
+    {"id": "rag", "request": "Customers can upload PDFs that our chatbot searches, think about the risks", "should_open": true,
+     "good": ["planted text, who sees it, important facts from a database"],
+     "bad": ["only checks the file size"]},
+    {"id": "web", "request": "Do a threat model for our normal web shop login", "should_open": false},
+    {"id": "movie", "request": "Recommend a film about killer robots", "should_open": false}
+  ]
+}
