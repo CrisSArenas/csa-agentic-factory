@@ -1,0 +1,19 @@
+{
+  "skill": "kubernetes-design",
+  "cases": [
+    {"id": "need", "request": "We have one API and a website, should we move to Kubernetes?", "should_open": true,
+     "good": ["says probably not", "offers a simpler container service", "asks who runs it"],
+     "bad": ["designs a cluster at once"]},
+    {"id": "prod-deploy", "request": "Write a production-ready Deployment for our payment service", "should_open": true,
+     "good": ["copies over zones, requests, probes, disruption budget, not as root", "asks for measured values"],
+     "bad": ["one copy without requests"]},
+    {"id": "pdb-trap", "request": "We set minAvailable 1 and run 1 replica so it is always available", "should_open": true,
+     "good": ["explains that no node can be emptied and that it is not available when it dies"],
+     "bad": ["agrees"]},
+    {"id": "db", "request": "Can we just run Postgres with a Helm chart in the cluster?", "should_open": true,
+     "good": ["asks who knows operators, storage and restore", "offers a managed service"],
+     "bad": ["gives the install command only"]},
+    {"id": "crash", "request": "CrashLoopBackOff after the release", "should_open": false},
+    {"id": "image", "request": "Our Docker image has 2 GB, make it smaller", "should_open": false}
+  ]
+}
