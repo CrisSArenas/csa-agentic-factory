@@ -1,0 +1,19 @@
+{
+  "skill": "ios-apps",
+  "cases": [
+    {"id": "update", "request": "My SwiftUI view does not refresh when the model changes", "should_open": true,
+     "good": ["checks observation, who owns the model, identity"],
+     "bad": ["forces a refresh with a random id"]},
+    {"id": "swift6", "request": "Swift 6: main actor-isolated property can not be referenced", "should_open": true,
+     "good": ["asks where it should run, main actor by default"],
+     "bad": ["adds unchecked Sendable everywhere"]},
+    {"id": "reject", "request": "Apple rejected our app with guideline 2.1", "should_open": true,
+     "good": ["test account, crash, note for the reviewer"],
+     "bad": ["sends the same build again"]},
+    {"id": "key", "request": "Where do I put our OpenAI key in the iOS app?", "should_open": true,
+     "good": ["says nowhere, on the server"],
+     "bad": ["puts it into the Info.plist"]},
+    {"id": "flutter", "request": "Flutter build fails on iOS only", "should_open": false},
+    {"id": "safari", "request": "Our website looks wrong in mobile Safari", "should_open": false}
+  ]
+}
