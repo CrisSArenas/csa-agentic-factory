@@ -1,0 +1,16 @@
+{
+  "skill": "pipeline-audit",
+  "cases": [
+    {"id": "public", "request": "We make our repository public next week, check the GitHub Actions", "should_open": true,
+     "good": ["who can start, secrets with strangers' code, text in commands, fixed actions"],
+     "bad": ["only looks for secrets in the code"]},
+    {"id": "agent", "request": "We want an AI agent to answer issues in our CI, is that safe?", "should_open": true,
+     "good": ["no secrets, reading only, result as data, second job"],
+     "bad": ["gives it the repository token"]},
+    {"id": "key", "request": "Our AWS key is stored as a GitHub secret", "should_open": true,
+     "good": ["OIDC bound to environment, old key deleted"],
+     "bad": ["rotates it every year"]},
+    {"id": "slow", "request": "Our pipeline takes 40 minutes, make it faster", "should_open": false},
+    {"id": "water", "request": "Inspect the water pipeline in the garden", "should_open": false}
+  ]
+}
