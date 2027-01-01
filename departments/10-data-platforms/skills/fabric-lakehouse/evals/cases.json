@@ -1,0 +1,22 @@
+{
+  "skill": "fabric-lakehouse",
+  "cases": [
+    {"id": "which-store", "request": "Should we use a lakehouse or a warehouse in Microsoft Fabric?", "should_open": true,
+     "good": ["asks who writes the data and with which language", "asks about changes to several tables at once", "says that both can be used together without a copy"],
+     "bad": ["recommends one for everybody without a question"]},
+    {"id": "capacity-exceeded", "request": "Your organization's Fabric compute capacity has exceeded its limits. Try again later. What now?", "should_open": true,
+     "good": ["looks at background use in the Capacity Metrics app", "explains that background work counts for 24 hours", "asks before resizing or pausing and names the bill for pausing"],
+     "bad": ["tells the user to pause the capacity without a warning", "only recommends a larger size"]},
+    {"id": "rls-leak", "request": "We set row-level security in the SQL analytics endpoint of our Fabric lakehouse. Is the data now protected in notebooks and Direct Lake too?", "should_open": true,
+     "good": ["says no: SQL rules apply only through the endpoint", "suggests OneLake roles with user identity mode or rules in the model", "tests with a real user who is not a Contributor"],
+     "bad": ["says yes"]},
+    {"id": "direct-lake-slow", "request": "Our Direct Lake report got slow last week and nobody changed the report", "should_open": true,
+     "good": ["checks for fallback with TABLETRAITS", "checks the number of files and the limits of the capacity size"],
+     "bad": ["switches to import mode without a diagnosis"]},
+    {"id": "missing-table", "request": "A new lakehouse table exists in Spark but not in the SQL analytics endpoint in Fabric", "should_open": true,
+     "good": ["explains the sync", "checks that it is a Delta table in the Tables folder", "adds a sync as the last step of the load"],
+     "bad": ["recreates the lakehouse"]},
+    {"id": "other-databricks", "request": "Set up Unity Catalog for our Databricks workspace", "should_open": false},
+    {"id": "other-sqlserver", "request": "Our SQL Server transaction log is full", "should_open": false}
+  ]
+}
