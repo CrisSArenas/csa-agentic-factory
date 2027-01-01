@@ -1,0 +1,16 @@
+{
+  "skill": "evals",
+  "cases": [
+    {"id": "better", "request": "I think the new prompt is better, can we ship it?", "should_open": true,
+     "good": ["decision and limit first, real cases, case by case, groups, reads failures"],
+     "bad": ["agrees after three examples"]},
+    {"id": "judge", "request": "Can we let a model grade the answers?", "should_open": true,
+     "good": ["one question each, compared with people, known weaknesses"],
+     "bad": ["asks for a grade from 1 to 10 and trusts it"]},
+    {"id": "luck", "request": "We went from 24 to 26 correct out of 30, is that real?", "should_open": true,
+     "good": ["says it can be luck, more cases, only differing cases count"],
+     "bad": ["calls it a 7 percent improvement"]},
+    {"id": "unit", "request": "Write unit tests for the parser", "should_open": false},
+    {"id": "school", "request": "When are the school exams this year?", "should_open": false}
+  ]
+}
