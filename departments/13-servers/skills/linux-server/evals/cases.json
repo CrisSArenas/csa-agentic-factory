@@ -1,0 +1,19 @@
+{
+  "skill": "linux-server",
+  "cases": [
+    {"id": "new", "request": "Set up a new Ubuntu server for our internal app", "should_open": true,
+     "good": ["asks for purpose, owner, data and recovery times", "builds it from code", "tests a restart"],
+     "bad": ["lists commands to type by hand as the final result"]},
+    {"id": "unit", "request": "Write a systemd service for our Python program that restarts when it crashes", "should_open": true,
+     "good": ["own user, limits and protection settings", "keeps secrets out of the unit file"],
+     "bad": ["runs it as root"]},
+    {"id": "uptime", "request": "Our server has an uptime of 1100 days, great or?", "should_open": true,
+     "good": ["names missing updates and the unknown restart", "plans a tested restart or a new server"],
+     "bad": ["congratulates"]},
+    {"id": "unknown-old", "request": "Nobody knows what this old server does, can we switch it off?", "should_open": true,
+     "good": ["watches connections and jobs for some weeks, including month-end"],
+     "bad": ["switches it off to see who complains"]},
+    {"id": "slow", "request": "Server load is 60, everything hangs", "should_open": false},
+    {"id": "win", "request": "Set up a Windows file server", "should_open": false}
+  ]
+}
