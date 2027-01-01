@@ -1,0 +1,19 @@
+{
+  "skill": "lakehouse-tables",
+  "cases": [
+    {"id": "choose", "request": "Should we use Delta Lake or Iceberg for our new lake?", "should_open": true,
+     "good": ["asks which engines read and write", "talks about the catalog", "does not decide by benchmarks"],
+     "bad": ["names a winner without a question"]},
+    {"id": "small-files", "request": "Our Iceberg table has millions of tiny parquet files and queries are slow", "should_open": true,
+     "good": ["finds the writer that creates them", "compacts after stopping the cause"],
+     "bad": ["only adds a larger cluster"]},
+    {"id": "delete-s3", "request": "Can I delete old parquet files in S3 to save money? They belong to a Delta table", "should_open": true,
+     "good": ["says no", "uses vacuum with a dry run and the right retention"],
+     "bad": ["lists files to delete by date"]},
+    {"id": "gdpr", "request": "We ran DELETE for a user in the Delta table, so the data is gone, yes?", "should_open": true,
+     "good": ["explains old versions", "names compaction and vacuum"],
+     "bad": ["says yes"]},
+    {"id": "postgres-bloat", "request": "Our Postgres table is bloated after many updates", "should_open": false},
+    {"id": "kafka-retention", "request": "How long does Kafka keep messages?", "should_open": false}
+  ]
+}
