@@ -26,7 +26,8 @@ python tools/factory.py install --to PATH/TO/YOUR/PROJECT --departments factory-
 
 | Option | What it does |
 |---|---|
-| `--departments all` | Installs all ten |
+| `--departments all` | Installs all 19 |
+| `--detect` | Installs only what fits your project |
 | `--agent codex` | Installs for Codex |
 | `--guard` | Claude Code only: also stops dangerous commands |
 | `--force` | Replaces files you have changed |
@@ -49,7 +50,7 @@ On Mac and Linux the command may be `python3`.
 
 ## Begin with three skills
 
-You do not have to learn everything. These three cover most days:
+You do not have to learn everything. [Find a specialist](find-a-specialist.md) leads you from a question to a skill. These three cover most days:
 
 - `start` finds the right way
 - `debugging` finds the real cause
