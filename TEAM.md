@@ -1,6 +1,6 @@
 # The team
 
-67 agents in 14 departments. Each one has one job.
+75 agents in 14 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -138,6 +138,14 @@
 
 | Name | What it does |
 |---|---|
+| [`dns-specialist`](departments/14-networking/agents/dns-specialist.md) | Manages DNS zones, resolvers, mail records and TLS certificates, and moves domains without an outage. |
+| [`firewall-specialist`](departments/14-networking/agents/firewall-specialist.md) | Writes, reviews, cleans and repairs firewall rules, security groups, network ACLs and host firewalls, by log and not by guess. |
+| [`load-balancer-specialist`](departments/14-networking/agents/load-balancer-specialist.md) | Designs and repairs load balancers, reverse proxies and CDNs, with honest health checks, right timeouts and releases without errors. |
+| [`network-architect`](departments/14-networking/agents/network-architect.md) | Designs networks for offices, data centers, branches and clouds: zones, addresses, redundancy, connections and the plan for the move. |
+| [`network-automation-specialist`](departments/14-networking/agents/network-automation-specialist.md) | Puts network configuration into git, checks it against rules, and rolls out changes in waves with Ansible, Nornir, NAPALM, NETCONF or a source of truth such as NetBox. |
+| [`network-lead`](departments/14-networking/agents/network-lead.md) | Leads network work: finds which layer a problem belongs to, splits changes between the network specialists, and decides the order, the time window and the way back. |
+| [`routing-switching-specialist`](departments/14-networking/agents/routing-switching-specialist.md) | Configures, changes and repairs routers and switches: static routes, OSPF, BGP, VLANs, trunks, port channels and spanning tree, with filters and a timer that goes back. |
+| [`vpn-zero-trust-specialist`](departments/14-networking/agents/vpn-zero-trust-specialist.md) | Builds and repairs secure access for staff, administrators, suppliers and sites with IPsec, WireGuard, client VPN and access by identity. |
 
 ---
 
