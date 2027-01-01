@@ -6,6 +6,7 @@
 | [The tool](tool.md) | All six commands |
 | [Working with many agents](many-agents.md) | Divide, track and limit work |
 | [Safe use](safe-use.md) | What is protected, and what is not |
+| [The quality standard](quality-standard.md) | What an agent or skill needs to enter |
 | [Make your own](make-your-own.md) | Your own agents, skills and departments |
 | [Questions](faq.md) | Short answers |
 
