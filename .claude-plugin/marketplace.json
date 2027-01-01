@@ -115,6 +115,28 @@
       },
       "license": "Apache-2.0",
       "category": "development"
+    },
+    {
+      "name": "csa-data-platforms",
+      "source": "./departments/10-data-platforms",
+      "description": "Specialists for Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark and Kafka.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "csa-databases",
+      "source": "./departments/11-databases",
+      "description": "Specialists for Postgres, MySQL, SQL Server, MongoDB, Redis, search and vector databases.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
     }
   ]
 }
