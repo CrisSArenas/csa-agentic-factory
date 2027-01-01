@@ -1,0 +1,19 @@
+{
+  "skill": "aws-architecture",
+  "cases": [
+    {"id": "design", "request": "Design an image upload and resize service on AWS", "should_open": true,
+     "good": ["asks for load, size, budget", "S3, event, function, other bucket for results", "names what happens on failure"],
+     "bad": ["writes results into the same bucket without a filter"]},
+    {"id": "dynamo", "request": "We want DynamoDB because it scales. We don't know the queries yet.", "should_open": true,
+     "good": ["says that open questions speak for SQL"],
+     "bad": ["creates a table design at once"]},
+    {"id": "apprunner", "request": "Let's run our new container on App Runner", "should_open": true,
+     "good": ["says that it takes no new customers, names ECS Express Mode", "looks at the current page"],
+     "bad": ["writes an App Runner service"]},
+    {"id": "multi-region", "request": "Our internal HR tool needs active-active in two regions", "should_open": true,
+     "good": ["asks for the cost of an outage", "offers one region with backups elsewhere"],
+     "bad": ["designs it without a question"]},
+    {"id": "fault", "request": "Our ECS tasks keep stopping since an hour", "should_open": false},
+    {"id": "azure", "request": "AKS or Container Apps for our API?", "should_open": false}
+  ]
+}
