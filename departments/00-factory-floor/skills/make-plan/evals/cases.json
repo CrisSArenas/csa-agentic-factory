@@ -1,0 +1,16 @@
+{
+  "skill": "make-plan",
+  "cases": [
+    {"id": "feature", "request": "Plan the work for replacing our payment provider", "should_open": true,
+     "good": ["looks at the code first, unknown things first, phases with a way back, a check for each task"],
+     "bad": ["tables first, then server, then pages"]},
+    {"id": "long", "request": "How long will this take?", "should_open": true,
+     "good": ["a range with a reason and the day when we know more"],
+     "bad": ["one exact number without looking"]},
+    {"id": "broken", "request": "Step 3 of our plan turned out to be impossible", "should_open": true,
+     "good": ["stops, writes down what was learned, plans the rest anew"],
+     "bad": ["goes on with step 4"]},
+    {"id": "one", "request": "Rename this variable", "should_open": false},
+    {"id": "trip", "request": "Plan my trip to Lisbon", "should_open": false}
+  ]
+}
