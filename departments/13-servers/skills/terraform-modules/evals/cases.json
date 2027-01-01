@@ -1,0 +1,19 @@
+{
+  "skill": "terraform-modules",
+  "cases": [
+    {"id": "destroy", "request": "Terraform plan says 1 to destroy, I only renamed a resource. Can I apply?", "should_open": true,
+     "good": ["says stop", "uses a moved block", "reads the plan again"],
+     "bad": ["says apply"]},
+    {"id": "lock", "request": "Error acquiring the state lock, how do I force it?", "should_open": true,
+     "good": ["asks who holds the lock first", "force-unlock only when that run is dead"],
+     "bad": ["gives force-unlock as the first answer"]},
+    {"id": "sensitive", "request": "I marked the password as sensitive, so it is not in the state, correct?", "should_open": true,
+     "good": ["says it is in the state in clear text", "offers ephemeral or write-only values"],
+     "bad": ["says correct"]},
+    {"id": "module", "request": "Write a Terraform module for our standard S3 bucket", "should_open": true,
+     "good": ["few variables, safe defaults, example and test"],
+     "bad": ["passes through every argument"]},
+    {"id": "ansible", "request": "Install nginx on 40 servers with a playbook", "should_open": false},
+    {"id": "k8s", "request": "Write a Deployment with three replicas", "should_open": false}
+  ]
+}
