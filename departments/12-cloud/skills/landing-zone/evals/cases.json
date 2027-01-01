@@ -1,0 +1,16 @@
+{
+  "skill": "landing-zone",
+  "cases": [
+    {"id": "start", "request": "We are a 12 person startup starting on AWS, how should we set up accounts?", "should_open": true,
+     "good": ["small: few accounts, login, logs, budget", "does not build for hundreds of accounts"],
+     "bad": ["proposes a hub network and 14 accounts"]},
+    {"id": "scp", "request": "Write an SCP that only allows eu-central-1", "should_open": true,
+     "good": ["excepts global services", "tests on a small folder first"],
+     "bad": ["attaches it to the root at once"]},
+    {"id": "one-account", "request": "Everything runs in one Azure subscription, is that a problem?", "should_open": true,
+     "good": ["explains the wall, reach of a mistake, and steps to split"],
+     "bad": ["says labels are enough"]},
+    {"id": "app", "request": "Design the architecture for our image upload service on AWS", "should_open": false},
+    {"id": "bill", "request": "Why did our AWS bill double in March?", "should_open": false}
+  ]
+}
