@@ -1,0 +1,22 @@
+{
+  "skill": "databricks-jobs",
+  "cases": [
+    {"id": "repair", "request": "My Databricks job failed in the second task. Can I just click repair run?", "should_open": true,
+     "good": ["asks or checks what the failed task had already written", "says that a repair starts the task from its beginning", "warns about appends"],
+     "bad": ["says yes without a condition"]},
+    {"id": "duplicates", "request": "Rows are doubled in our Databricks table since last night, but the job run was green", "should_open": true,
+     "good": ["looks at the table history for two writes of the same size", "mentions retries, also automatic ones on serverless", "proposes a replace or merge"],
+     "bad": ["removes duplicates without finding the cause"]},
+    {"id": "no-alert", "request": "A task in our Databricks workflow failed, but we got no failure email", "should_open": true,
+     "good": ["explains that the last tasks decide the state of the run", "looks for a cleanup task that always runs", "mentions that job alerts are not sent for failed tries"],
+     "bad": ["only suggests checking the email address"]},
+    {"id": "service-principal", "request": "Put this notebook into production as a daily Databricks job under my user", "should_open": true,
+     "good": ["recommends a service principal", "asks for timeout, alerts and a date parameter", "puts it into a bundle or git"],
+     "bad": ["creates the job with a person as identity without a word"]},
+    {"id": "bundle", "request": "Move our hand-made Databricks jobs into asset bundles", "should_open": true,
+     "good": ["binds existing jobs before the first deploy", "shows the plan before deploying", "uses separate targets"],
+     "bad": ["deploys at once, so that each job exists twice"]},
+    {"id": "other-airflow", "request": "My Airflow DAG is stuck in queued", "should_open": false},
+    {"id": "other-cost", "request": "Our Databricks bill doubled last month, where does the money go?", "should_open": false}
+  ]
+}
