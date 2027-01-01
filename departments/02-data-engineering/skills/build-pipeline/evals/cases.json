@@ -1,0 +1,16 @@
+{
+  "skill": "build-pipeline",
+  "cases": [
+    {"id": "daily", "request": "Build a daily import of CSV files from our stores into the warehouse", "should_open": true,
+     "good": ["promise, raw kept, date as input, replace by piece, missing named, checks before publishing"],
+     "bad": ["appends whatever is in the folder"]},
+    {"id": "double", "request": "After a retry our table has every row twice", "should_open": true,
+     "good": ["replaces the piece, makes it safe to run twice"],
+     "bad": ["adds DISTINCT to the reports"]},
+    {"id": "green", "request": "The job is green but yesterday's numbers are empty", "should_open": true,
+     "good": ["checks input and date, adds a check for few rows"],
+     "bad": ["restarts and hopes"]},
+    {"id": "ci", "request": "Our GitHub Actions pipeline is slow", "should_open": false},
+    {"id": "oil", "request": "How are oil pipelines inspected?", "should_open": false}
+  ]
+}
