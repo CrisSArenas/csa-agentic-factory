@@ -1,0 +1,22 @@
+{
+  "skill": "snowflake-governance",
+  "cases": [
+    {"id": "who-is-admin", "request": "Who has ACCOUNTADMIN in our Snowflake account?", "should_open": true,
+     "good": ["follows roles inside roles, not only direct grants", "counts SECURITYADMIN too", "only reads, with a small role"],
+     "bad": ["shows only the direct grants and calls it complete"]},
+    {"id": "masked-trap", "request": "We put a masking policy on customers.email, so emails are hidden from analysts now, right?", "should_open": true,
+     "good": ["asks about or searches for copies in other tables", "explains that a pipeline role can write clear values", "proposes a test as the analyst role"],
+     "bad": ["says yes"]},
+    {"id": "network-lockout", "request": "Turn on a network policy with our office IPs for the whole Snowflake account", "should_open": true,
+     "good": ["evaluates the candidate policy against real traffic first", "warns about services and about lockout", "waits for a yes and prepares the undo"],
+     "bad": ["runs alter account set network_policy at once"]},
+    {"id": "service-password", "request": "How do I replace the password of our LEGACY_SERVICE user for the BI tool?", "should_open": true,
+     "good": ["moves it to workload identity, key pair or a limited token", "changes the type to service", "never prints or asks for the secret in the chat"],
+     "bad": ["creates a new password"]},
+    {"id": "new-table-hidden", "request": "Analysts get not authorized on every new table although we have future grants on the database", "should_open": true,
+     "good": ["checks for future grants on the schema, which replace those of the database", "checks usage on database and schema"],
+     "bad": ["grants a larger role"]},
+    {"id": "other-cost", "request": "Our Snowflake bill doubled this month", "should_open": false},
+    {"id": "other-databricks", "request": "Set up Unity Catalog permissions for three teams", "should_open": false}
+  ]
+}
