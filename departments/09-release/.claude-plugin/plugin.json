@@ -1,7 +1,7 @@
 {
   "name": "csa-release",
   "displayName": "Release",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Ships work calmly, watches it and repairs it when it breaks.",
   "author": {
     "name": "Cristian Arenas",
