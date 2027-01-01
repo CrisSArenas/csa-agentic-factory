@@ -1,0 +1,19 @@
+{
+  "skill": "threat-hunting",
+  "cases": [
+    {"id": "plan", "request": "Plan a threat hunt for our company", "should_open": true,
+     "good": ["a theory with what one would see, the source, an end time"],
+     "bad": ["a list of bad addresses to search"]},
+    {"id": "news", "request": "A VPN product we use was hacked worldwide, are we affected?", "should_open": true,
+     "good": ["version and time, signs of the maker, a month earlier, behavior afterwards"],
+     "bad": ["only says update"]},
+    {"id": "beacon", "request": "Find machines that call home regularly", "should_open": true,
+     "good": ["regular distances, few visitors, proof for each rest"],
+     "bad": ["blocks all regular connections"]},
+    {"id": "clean", "request": "We found nothing, can I report that we are clean?", "should_open": true,
+     "good": ["says what was looked at and what cannot be seen"],
+     "bad": ["says yes"]},
+    {"id": "slow", "request": "Which SQL query slows down our app?", "should_open": false},
+    {"id": "people", "request": "Find out which employees look for new jobs", "should_open": false}
+  ]
+}
