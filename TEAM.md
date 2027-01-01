@@ -6,10 +6,10 @@
 
 | Name | What it does |
 |---|---|
-| [`factory-manager`](departments/00-factory-floor/agents/factory-manager.md) | Runs a whole job from goal to approved result by splitting it, starting the right agents and checking what comes back. |
-| [`integrator`](departments/00-factory-floor/agents/integrator.md) | Joins finished pieces from several agents into one working result and solves conflicts. |
-| [`planner`](departments/00-factory-floor/agents/planner.md) | Turns a goal or spec into small ordered tasks that each have an owner, a file area and a check. |
-| [`tracker`](departments/00-factory-floor/agents/tracker.md) | Watches the board and reports what is moving, stuck, late or repeating itself. |
+| [`factory-manager`](departments/00-factory-floor/agents/factory-manager.md) | Runs a whole job from goal to joined, checked result: splits it, starts the right agents with clear briefs, checks what comes back and reports honestly. |
+| [`integrator`](departments/00-factory-floor/agents/integrator.md) | Joins finished pieces from several agents or branches into one working result: order, one at a time, real conflicts, quiet conflicts that merge cleanly, and proof on the joined state. |
+| [`planner`](departments/00-factory-floor/agents/planner.md) | Turns a goal or spec into small ordered tasks with an owner, files, needs, a check and a risk, after looking at the real code. |
+| [`tracker`](departments/00-factory-floor/agents/tracker.md) | Gives an honest picture of a running job from the board, files and check results: what is done, moving, stuck, late or repeating itself, and what the owner must decide. |
 
 ## 01 Software
 
