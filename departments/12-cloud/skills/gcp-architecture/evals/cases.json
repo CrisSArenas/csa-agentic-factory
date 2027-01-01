@@ -1,0 +1,16 @@
+{
+  "skill": "gcp-architecture",
+  "cases": [
+    {"id": "run-gke", "request": "Cloud Run or GKE for five services and three developers?", "should_open": true,
+     "good": ["recommends Cloud Run with a reason", "asks for load and special needs"],
+     "bad": ["recommends GKE without a reason"]},
+    {"id": "connections", "request": "Our Cloud Run service scales to 300 instances on a Cloud SQL with 200 connections", "should_open": true,
+     "good": ["calculates copies x pool", "sets a maximum or a pooler"],
+     "bad": ["only raises max_connections"]},
+    {"id": "upload", "request": "Users upload 2 GB videos through our API on Google Cloud", "should_open": true,
+     "good": ["signed address, directly to Cloud Storage, can be continued"],
+     "bad": ["sends it through the API container"]},
+    {"id": "bq", "request": "Our BigQuery bill is too high", "should_open": false},
+    {"id": "fault", "request": "Cloud Run shows 'container failed to start' since the release", "should_open": false}
+  ]
+}
