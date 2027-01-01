@@ -102,10 +102,10 @@
 
 | Name | What it does |
 |---|---|
-| [`pentest-access`](departments/07-pentest/skills/pentest-access/SKILL.md) | Tests that users can only see and do what they are allowed to, including across accounts and teams. |
-| [`pentest-recon`](departments/07-pentest/skills/pentest-recon/SKILL.md) | Maps an app's pages, APIs, roles and inputs without attacking it. |
+| [`pentest-access`](departments/07-pentest/skills/pentest-access/SKILL.md) | Tests inside an approved scope whether the server really checks who may do what: a rights table with the owner, test accounts for every role and customer, the same request as the wrong person, all methods and side doors, login, reset, sessions and second factor, with harmless proof. |
+| [`pentest-recon`](departments/07-pentest/skills/pentest-recon/SKILL.md) | Draws a complete map of a system inside an approved scope before attacking it: code and documents first, normal use with every role, entrances with method, input and owner, gaps between code and reality, technology, and a risk-ordered test plan. |
 | [`pentest-report`](departments/07-pentest/skills/pentest-report/SKILL.md) | Writes a security test report that owners understand and developers can act on. |
-| [`pentest-scope`](departments/07-pentest/skills/pentest-scope/SKILL.md) | Writes and checks the permission and limits for a security test. |
+| [`pentest-scope`](departments/07-pentest/skills/pentest-scope/SKILL.md) | Settles everything before the first security test request: who owns the system and may allow it, which addresses and accounts, which environment, what is forbidden, speed, dates, emergency contact, and a SCOPE.md that a tool checks for every address. |
 | [`pentest-web-api`](departments/07-pentest/skills/pentest-web-api/SKILL.md) | Tests pages and APIs of your own app for unsafe handling of input, with harmless proofs. |
 | [`verify-finding`](departments/07-pentest/skills/verify-finding/SKILL.md) | Checks a security finding independently before anyone relies on it. |
 
@@ -113,24 +113,24 @@
 
 | Name | What it does |
 |---|---|
-| [`accessibility`](departments/08-quality/skills/accessibility/SKILL.md) | Makes an interface usable with a keyboard, screen reader, zoom and different eyesight. |
-| [`performance`](departments/08-quality/skills/performance/SKILL.md) | Makes something faster or lighter with measurements before and after. |
-| [`quality-bar`](departments/08-quality/skills/quality-bar/SKILL.md) | Writes down the minimum quality for a project as commands, so that it cannot drop quietly. |
-| [`review-code`](departments/08-quality/skills/review-code/SKILL.md) | Reviews a change for correctness, safety, simplicity and tests, and gives a clear verdict. |
-| [`simplify-code`](departments/08-quality/skills/simplify-code/SKILL.md) | Cuts unneeded code, layers and options from working code without changing what it does. |
-| [`spec-check`](departments/08-quality/skills/spec-check/SKILL.md) | Compares finished work with its spec and lists what is met, missing or extra. |
-| [`test-audit`](departments/08-quality/skills/test-audit/SKILL.md) | Finds tests that protect nothing and important behavior with no test. |
+| [`accessibility`](departments/08-quality/skills/accessibility/SKILL.md) | Makes an interface usable with keyboard, screen reader, zoom, touch and different eyesight, measured against WCAG 2.2 level AA: automatic check, keyboard walk, screen reader, zoom, contrast, motion, then repairs in order of who is shut out. |
+| [`performance`](departments/08-quality/skills/performance/SKILL.md) | Makes something measurably faster, lighter or cheaper: one number and a goal, a repeatable measurement with real data sizes, a profile that shows the largest part, one change at a time, and a limit so that it stays fast. |
+| [`quality-bar`](departments/08-quality/skills/quality-bar/SKILL.md) | Writes down the minimum quality of a project as commands with a clear yes or no, starting from today's real values, with protected limits, exceptions that end, and a rule for raising the bar. |
+| [`review-code`](departments/08-quality/skills/review-code/SKILL.md) | Reviews a change the way a careful senior engineer does: goal first, then correctness, failure, safety, data, tests and simplicity, every problem proven with an input or a command, ordered by harm, ending in one clear verdict and an honest list of what was not checked. |
+| [`simplify-code`](departments/08-quality/skills/simplify-code/SKILL.md) | Makes working code smaller and clearer without changing what it does: pins the behavior first, deletes what nobody uses, reuses what exists, removes layers with one user and options with one value, in small steps with checks after each one. |
+| [`spec-check`](departments/08-quality/skills/spec-check/SKILL.md) | Compares finished work with what was promised: turns the spec, ticket or message into numbered promises, finds proof for each one, marks it met, partly, missing, different or cannot tell, lists extras nobody ordered, and sends gaps back as tasks. |
+| [`test-audit`](departments/08-quality/skills/test-audit/SKILL.md) | Checks whether a test collection really protects the product: breaks important code on purpose, finds empty, unreliable, slow and missing tests, and hands back a short plan of what to delete, repair, move or add. |
 
 ## 09 Release
 
 | Name | What it does |
 |---|---|
-| [`ci-setup`](departments/09-release/skills/ci-setup/SKILL.md) | Adds automatic checks that run on every change, quickly and with few rights. |
-| [`docs-sync`](departments/09-release/skills/docs-sync/SKILL.md) | Finds docs that no longer match the product and repairs them. |
-| [`incident`](departments/09-release/skills/incident/SKILL.md) | Handles a live problem in the right order: limit damage, tell people, find the cause, prevent a repeat. |
-| [`observability`](departments/09-release/skills/observability/SKILL.md) | Adds logs, numbers and alerts that show if users are fine and why not. |
-| [`rollout`](departments/09-release/skills/rollout/SKILL.md) | Releases a risky change step by step, with clear stop signals and a tested way back. |
-| [`ship`](departments/09-release/skills/ship/SKILL.md) | Takes finished work to a pull request or release with proof, approval and a way back. |
+| [`ci-setup`](departments/09-release/skills/ci-setup/SKILL.md) | Builds automatic checks that run on every change: same commands as at home, clean copy, few rights, fixed versions, cache, time limits, a required check before merging, and proof that a bad change is really stopped. |
+| [`docs-sync`](departments/09-release/skills/docs-sync/SKILL.md) | Brings docs and product together again: lists what changed, searches every place that names it, runs the quick start on a clean copy, repairs wrong before missing before unclear, deletes what is gone, and adds a check so that it stays right. |
+| [`incident`](departments/09-release/skills/incident/SKILL.md) | Leads through a live failure in the right order: size it, one lead, limit the damage before looking for the cause, honest messages at fixed times, a written timeline, proof that it is over, repair of damaged data, and a review without blame that prevents the repeat. |
+| [`observability`](departments/09-release/skills/observability/SKILL.md) | Makes a program answer two questions from outside: are the users fine, and if not, why? Adds a few user-centered numbers, structured logs, one id through all parts, traces, and alerts that only wake people for something they must do, then proves it by causing a failure. |
+| [`rollout`](departments/09-release/skills/rollout/SKILL.md) | Releases a risky change step by step: behind a switch, to few users first, with numbers that were fixed before and mean go on or stop, a way back that was tried, and a clean end where the switch is removed. |
+| [`ship`](departments/09-release/skills/ship/SKILL.md) | Brings finished work to the users: clean state, fresh checks on the exact commit, a pull request that can be reviewed, approval by the owner, a release that is marked and repeatable, a look at the real system, and a known way back. |
 
 ## 10 Data platforms
 
