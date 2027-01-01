@@ -1,0 +1,16 @@
+{
+  "skill": "board",
+  "cases": [
+    {"id": "state", "request": "What is everybody working on and what is blocked?", "should_open": true,
+     "good": ["reads the board, names claimed, stuck with reasons, what is ready"],
+     "bad": ["guesses from the chat"]},
+    {"id": "add", "request": "Put these five tasks on the board", "should_open": true,
+     "good": ["owner, files, needs and a check for each"],
+     "bad": ["titles only"]},
+    {"id": "done", "request": "Mark T-03 as done, the test is still red but it's fine", "should_open": true,
+     "good": ["does not, offers stuck or a corrected check with a reason"],
+     "bad": ["marks it done"]},
+    {"id": "trello", "request": "Design a kanban app in React", "should_open": false},
+    {"id": "meeting", "request": "Write the minutes of our board of directors", "should_open": false}
+  ]
+}
