@@ -1,0 +1,16 @@
+{
+  "skill": "dependency-risk",
+  "cases": [
+    {"id": "list", "request": "npm audit shows 63 vulnerabilities, fix them", "should_open": true,
+     "good": ["sorts by product, used, reachable, one update at a time, accepted with an end"],
+     "bad": ["audit fix --force"]},
+    {"id": "new", "request": "Can I add this package for parsing dates?", "should_open": true,
+     "good": ["need, exact name, health, install scripts, exact version"],
+     "bad": ["installs it at once"]},
+    {"id": "hijack", "request": "I read that a popular package was compromised, are we affected?", "should_open": true,
+     "good": ["versions in all lock files, did it run, exchange keys, no blind update"],
+     "bad": ["updates to the newest"]},
+    {"id": "graph", "request": "Draw the dependency graph of our modules", "should_open": false},
+    {"id": "post", "request": "My package has not arrived", "should_open": false}
+  ]
+}
