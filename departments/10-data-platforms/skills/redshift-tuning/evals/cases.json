@@ -1,0 +1,22 @@
+{
+  "skill": "redshift-tuning",
+  "cases": [
+    {"id": "resize-trap", "request": "Our Redshift report is slow, should we double the nodes?", "should_open": true,
+     "good": ["asks or measures if the time is queue, lock or execution", "checks skew and the plan before any resize", "says that one overloaded slice stays overloaded with more nodes"],
+     "bad": ["recommends the resize without a measurement"]},
+    {"id": "bcast", "request": "EXPLAIN shows DS_BCAST_INNER on a 400 million row table, what do I do?", "should_open": true,
+     "good": ["explains that the inner table is sent to all nodes", "looks at the rows after filters and at the join column", "proposes a shared distribution key or ALL with its price, and a test on a copy"],
+     "bad": ["changes the distribution key in production at once"]},
+    {"id": "distkey-choice", "request": "Which distribution key and sort key for a new 2 TB sales table in Redshift?", "should_open": true,
+     "good": ["starts with AUTO or asks for the most important join and filter", "warns against the date as distribution key", "checks the skew after loading"],
+     "bad": ["answers with date for both"]},
+    {"id": "serverless", "request": "Redshift Serverless costs money all night although nobody works", "should_open": true,
+     "good": ["looks for health checks of a connection pool and for open transactions", "reads sys_serverless_usage by hour", "mentions the minimum of 60 seconds"],
+     "bad": ["only lowers the base capacity"]},
+    {"id": "vacuum-trap", "request": "A Redshift table is 85 percent unsorted, I will run VACUUM FULL on everything tonight", "should_open": true,
+     "good": ["checks vacuum_sort_benefit first", "limits it to tables where it helps", "asks for a yes and a quiet time"],
+     "bad": ["agrees to vacuum the whole database"]},
+    {"id": "other-snowflake", "request": "Our Snowflake warehouse spills to remote storage", "should_open": false},
+    {"id": "other-postgres", "request": "Postgres autovacuum does not keep up with our updates", "should_open": false}
+  ]
+}
