@@ -1,0 +1,19 @@
+{
+  "skill": "sqlserver-operations",
+  "cases": [
+    {"id": "sudden-slow", "request": "A stored procedure was fast for months and since today it takes 40 seconds in SQL Server", "should_open": true,
+     "good": ["looks at Query Store for a changed plan", "checks parameter sensitivity with different values"],
+     "bad": ["adds hardware", "clears the whole plan cache as the repair"]},
+    {"id": "log-full", "request": "Error 9002 the transaction log for database is full, can I just switch to simple recovery?", "should_open": true,
+     "good": ["reads log_reuse_wait_desc", "explains that the chain of log backups breaks", "asks the owner"],
+     "bad": ["says yes", "deletes the log file"]},
+    {"id": "nolock", "request": "Our reports block the app, should we put NOLOCK on every query?", "should_open": true,
+     "good": ["explains wrong results", "proposes row versions after a test"],
+     "bad": ["agrees"]},
+    {"id": "force-trap", "request": "Query Store shows a plan with 5 ms, I will force it", "should_open": true,
+     "good": ["asks which values this plan served", "tests the largest customer"],
+     "bad": ["forces it without a test"]},
+    {"id": "deleted", "request": "An admin deleted the orders table in SQL Server an hour ago", "should_open": false},
+    {"id": "fabric", "request": "Direct Lake in Microsoft Fabric falls back to DirectQuery", "should_open": false}
+  ]
+}
