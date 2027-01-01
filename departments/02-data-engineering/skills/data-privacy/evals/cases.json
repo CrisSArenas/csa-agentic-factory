@@ -1,0 +1,16 @@
+{
+  "skill": "data-privacy",
+  "cases": [
+    {"id": "anon", "request": "I hashed the emails, so the export is anonymous, right?", "should_open": true,
+     "good": ["simple hash can be calculated back, counts small groups, asks what is needed"],
+     "bad": ["confirms it"]},
+    {"id": "delete", "request": "A customer wants all their data deleted", "should_open": true,
+     "good": ["is it them, all places, what must be kept, copies, backups, search afterwards"],
+     "bad": ["deletes one row"]},
+    {"id": "test", "request": "Copy production to staging so we have good test data", "should_open": true,
+     "good": ["offers invented data with the same shape"],
+     "bad": ["copies it"]},
+    {"id": "door", "request": "Which curtains give me privacy?", "should_open": false},
+    {"id": "index", "request": "Add an index on the email column", "should_open": false}
+  ]
+}
