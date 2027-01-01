@@ -1,0 +1,19 @@
+{
+  "name": "csa-data-platforms",
+  "displayName": "Data platforms",
+  "version": "2.0.0",
+  "description": "Specialists for Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark and Kafka.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "databricks",
+    "snowflake",
+    "dbt",
+    "kafka"
+  ]
+}
