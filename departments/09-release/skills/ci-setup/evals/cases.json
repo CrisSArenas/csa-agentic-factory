@@ -1,0 +1,16 @@
+{
+  "skill": "ci-setup",
+  "cases": [
+    {"id": "new", "request": "Set up automatic checks for our repository on GitHub", "should_open": true,
+     "good": ["same command as at home", "read-only rights", "fixed versions", "sees a bad change fail"],
+     "bad": ["tags like @main", "secrets in pull request runs"]},
+    {"id": "slow", "request": "Our pipeline takes 40 minutes, can you speed it up?", "should_open": true,
+     "good": ["measures parts", "quick job first", "cache with the lock file in the key"],
+     "bad": ["deletes tests without a list"]},
+    {"id": "local", "request": "Tests pass on my laptop but fail in CI", "should_open": true,
+     "good": ["versions, capital letters, time zone, forgotten files"],
+     "bad": ["prints the whole environment", "restarts it"]},
+    {"id": "ship", "request": "Write the text for this release", "should_open": false},
+    {"id": "identity", "request": "We need a new corporate identity (CI) with logo and colors", "should_open": false}
+  ]
+}
