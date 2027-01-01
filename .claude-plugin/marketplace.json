@@ -139,6 +139,17 @@
       "category": "development"
     },
     {
+      "name": "csa-servers",
+      "source": "./departments/13-servers",
+      "description": "Specialists for Linux, Windows Server, Kubernetes, containers, Terraform, Ansible and backups.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
       "name": "csa-networking",
       "source": "./departments/14-networking",
       "description": "Specialists for network design, routing, firewalls, DNS, VPN, load balancing and automation.",
