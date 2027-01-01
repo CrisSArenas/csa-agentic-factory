@@ -1,0 +1,16 @@
+{
+  "skill": "rag",
+  "cases": [
+    {"id": "docs", "request": "Build a chatbot that answers from our internal handbook", "should_open": true,
+     "good": ["real questions with places, clean first, simple search, rights, honest no"],
+     "bad": ["starts with a vector database"]},
+    {"id": "invent", "request": "Our document bot makes things up, should we buy a better model?", "should_open": true,
+     "good": ["measures search and answer apart first"],
+     "bad": ["changes the model"]},
+    {"id": "rights", "request": "An employee got an answer from a confidential file", "should_open": true,
+     "good": ["stops it, rights in the search, canary, incident"],
+     "bad": ["adds a sentence to the prompt"]},
+    {"id": "cloth", "request": "How do I wash an old rag?", "should_open": false},
+    {"id": "sum", "request": "Sum our revenue by month from the database", "should_open": false}
+  ]
+}
