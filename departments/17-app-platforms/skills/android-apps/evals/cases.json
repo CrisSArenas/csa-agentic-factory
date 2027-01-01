@@ -1,0 +1,19 @@
+{
+  "skill": "android-apps",
+  "cases": [
+    {"id": "anr", "request": "Play Console says our ANR rate is too high", "should_open": true,
+     "good": ["groups by place and phone, main thread work", "old phone for testing"],
+     "bad": ["guesses without the report"]},
+    {"id": "state", "request": "Our Compose form is empty when the user comes back after an hour", "should_open": true,
+     "good": ["process was ended, SavedStateHandle or database, tries it with a kill"],
+     "bad": ["only ViewModel"]},
+    {"id": "target", "request": "What do we have to do for the new target API level?", "should_open": true,
+     "good": ["looks at the current page, list of behavior changes, tests"],
+     "bad": ["only raises the number"]},
+    {"id": "r8", "request": "The release build crashes, debug works", "should_open": true,
+     "good": ["R8, mapping file, keep rule for this class"],
+     "bad": ["switches R8 off"]},
+    {"id": "spring", "request": "Kotlin Spring Boot service returns 500", "should_open": false},
+    {"id": "swiftui", "request": "SwiftUI list does not update", "should_open": false}
+  ]
+}
