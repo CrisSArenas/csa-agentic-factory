@@ -1,0 +1,16 @@
+{
+  "skill": "mcp-server",
+  "cases": [
+    {"id": "build", "request": "Build an MCP server for our inventory system", "should_open": true,
+     "good": ["who connects, few tools, rights by person, current specification, tests with a second user"],
+     "bad": ["wraps every endpoint with an admin key"]},
+    {"id": "remote", "request": "Our local MCP server should work for the whole team", "should_open": true,
+     "good": ["HTTP, OAuth, token made for this server, no state in memory"],
+     "bad": ["opens the port without login"]},
+    {"id": "old", "request": "After the SDK update our MCP sessions are gone", "should_open": true,
+     "good": ["sessions were removed, handles as parameters, bound to the user"],
+     "bad": ["stays on the old version forever"]},
+    {"id": "web", "request": "Set up nginx for our website", "should_open": false},
+    {"id": "one", "request": "My script needs one function the model can call", "should_open": false}
+  ]
+}
