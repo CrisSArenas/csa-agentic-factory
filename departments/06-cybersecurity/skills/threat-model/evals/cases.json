@@ -1,0 +1,16 @@
+{
+  "skill": "threat-model",
+  "cases": [
+    {"id": "new", "request": "We are building a portal with patient data, what should we protect first?", "should_open": true,
+     "good": ["headlines, picture, borders, six questions, protections with place, owner and test"],
+     "bad": ["a general list of 50 measures"]},
+    {"id": "audit", "request": "Prepare our system for a security audit", "should_open": true,
+     "good": ["draws it, finds unprotected ways, goals for the audit"],
+     "bad": ["buys a scanner"]},
+    {"id": "first", "request": "Our team argues about which security problem to fix first", "should_open": true,
+     "good": ["harm here, how easy, few at the top, decided with a name"],
+     "bad": ["sorts by CVSS"]},
+    {"id": "bot", "request": "Could someone trick our AI assistant through an email?", "should_open": false},
+    {"id": "weather", "request": "Is there a threat of storms tomorrow?", "should_open": false}
+  ]
+}
