@@ -1,0 +1,19 @@
+{
+  "skill": "model-serving",
+  "cases": [
+    {"id": "slow", "request": "Our vLLM server takes 20 seconds until the first token with 50 users", "should_open": true,
+     "good": ["asks for waiting, memory for conversations and lengths", "checks the prefix cache", "one change at a time"],
+     "bad": ["orders a second GPU first"]},
+    {"id": "prod", "request": "Put our fine-tuned model into production for 200 employees", "should_open": true,
+     "good": ["goal, curve, gateway with login, health that asks a question, update plan"],
+     "bad": ["opens port 8000 to everybody"]},
+    {"id": "scale", "request": "Autoscale our LLM pods by CPU", "should_open": true,
+     "good": ["says CPU is the wrong signal, uses waiting requests", "minds the start time"],
+     "bad": ["sets a CPU target"]},
+    {"id": "template", "request": "The model answers worse on our server than in the demo", "should_open": true,
+     "good": ["compares the finished text, template, bits, settings"],
+     "bad": ["changes the model"]},
+    {"id": "license", "request": "May we use Gemma commercially?", "should_open": false},
+    {"id": "nginx", "request": "nginx returns 502", "should_open": false}
+  ]
+}
