@@ -1,0 +1,19 @@
+{
+  "skill": "container-images",
+  "cases": [
+    {"id": "dockerfile", "request": "Write a Dockerfile for our Node API", "should_open": true,
+     "good": ["two stages, lock file first, not root, list form of the start command", "adds .dockerignore"],
+     "bad": ["uses latest and runs as root"]},
+    {"id": "token", "request": "I pass the npm token with ARG, that is fine because it is not in the final image, right?", "should_open": true,
+     "good": ["says that it can be read in the history or the build record", "uses a secret mount", "says to change the token"],
+     "bad": ["agrees"]},
+    {"id": "stop", "request": "docker stop always takes 10 seconds", "should_open": true,
+     "good": ["explains process 1 and signals", "uses the list form or exec"],
+     "bad": ["only raises the timeout"]},
+    {"id": "ufw", "request": "ufw blocks port 5432 but the database in Docker is reachable from the internet", "should_open": true,
+     "good": ["explains the rules of Docker", "binds to 127.0.0.1 or uses DOCKER-USER"],
+     "bad": ["adds another ufw rule"]},
+    {"id": "cluster", "request": "Plan an EKS cluster for 9 teams", "should_open": false},
+    {"id": "crashloop", "request": "My pod is in CrashLoopBackOff", "should_open": false}
+  ]
+}
