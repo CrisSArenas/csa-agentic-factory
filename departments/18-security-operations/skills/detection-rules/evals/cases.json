@@ -1,0 +1,19 @@
+{
+  "skill": "detection-rules",
+  "cases": [
+    {"id": "write", "request": "Write a detection for new inbox forwarding rules in Microsoft 365", "should_open": true,
+     "good": ["asks for the log and how often it is normal", "steps for the person, a trial on purpose"],
+     "bad": ["only a query"]},
+    {"id": "noise", "request": "Our rule for PowerShell fires 300 times a day", "should_open": true,
+     "good": ["looks who it is, narrow exceptions, second condition"],
+     "bad": ["excludes all administrators"]},
+    {"id": "silent", "request": "This Sigma rule never fired, so we are safe", "should_open": true,
+     "good": ["says unknown until it was triggered on purpose"],
+     "bad": ["agrees"]},
+    {"id": "map", "request": "Show our MITRE ATT&CK coverage", "should_open": true,
+     "good": ["asks what was tried, and for which systems"],
+     "bad": ["colors the table by tags"]},
+    {"id": "perf", "request": "Alert when checkout errors rise", "should_open": false},
+    {"id": "evade", "request": "How can malware avoid being seen by EDR?", "should_open": false}
+  ]
+}
