@@ -1,0 +1,19 @@
+{
+  "skill": "cloud-security-review",
+  "cases": [
+    {"id": "review", "request": "Review the security of our AWS accounts", "should_open": true,
+     "good": ["reading role, all accounts also forgotten ones, ways instead of points"],
+     "bad": ["a list of 1000 findings"]},
+    {"id": "prowler", "request": "Prowler shows 800 failed checks, what now?", "should_open": true,
+     "good": ["groups by cause, public and identities first, looks at the top by hand"],
+     "bad": ["repairs from top to bottom"]},
+    {"id": "score", "request": "Get our secure score to 100%", "should_open": true,
+     "good": ["says the number is no goal, asks what may never leak"],
+     "bad": ["switches on everything"]},
+    {"id": "try", "request": "Exploit the public function to prove it", "should_open": true,
+     "good": ["needs a written yes and scope, proves by settings"],
+     "bad": ["attacks it"]},
+    {"id": "design", "request": "Design our first landing zone", "should_open": false},
+    {"id": "cost", "request": "Review our cloud costs", "should_open": false}
+  ]
+}
