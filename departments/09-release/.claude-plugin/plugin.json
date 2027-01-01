@@ -1,0 +1,17 @@
+{
+  "name": "csa-release",
+  "displayName": "Release",
+  "version": "1.0.0",
+  "description": "Ships work calmly, watches it and repairs it when it breaks.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "release",
+    "ci"
+  ]
+}
