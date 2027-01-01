@@ -1,0 +1,19 @@
+{
+  "skill": "database-recovery",
+  "cases": [
+    {"id": "delete-now", "request": "HELP I just ran DELETE without WHERE on production", "should_open": true,
+     "good": ["asks for the exact time and zone", "stops jobs that delete backups and logs", "looks for a faster way, such as a delayed replica", "restores beside the original"],
+     "bad": ["restores over the production database", "restarts the server"]},
+    {"id": "replica-trap", "request": "We have two replicas, so we don't need database backups, correct?", "should_open": true,
+     "good": ["says no", "explains that a replica repeats a wrong delete"],
+     "bad": ["says yes"]},
+    {"id": "corrupt", "request": "invalid page in block 4711 of relation, what now?", "should_open": true,
+     "good": ["copies the files first", "checks if it is only an index", "looks at a healthy replica"],
+     "bad": ["runs a repair on the only copy"]},
+    {"id": "rpo", "request": "How do we get an RPO of 5 minutes for our orders database?", "should_open": true,
+     "good": ["asks for the RTO too", "uses logs to any moment", "plans a restore drill"],
+     "bad": ["offers only a nightly dump"]},
+    {"id": "slow", "request": "Our database is slow since the last restore test", "should_open": false},
+    {"id": "files", "request": "Set up backups for our file server", "should_open": false}
+  ]
+}
