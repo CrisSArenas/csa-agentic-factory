@@ -6,7 +6,7 @@
 
 Created by **[Cristian Arenas](https://github.com/CrisSArenas)**
 
-[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-90-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-141-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-15-1f2937)](#the-departments)
+[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-95-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-148-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-16-1f2937)](#the-departments)
 
 ---
 
@@ -98,6 +98,7 @@ Install all of them, or only what you need. They all look the same inside.
 | 12 | [Cloud](departments/12-cloud/README.md) | AWS, Azure, Google Cloud, Vercel, Cloudflare, rights, cost, moving |
 | 13 | [Servers](departments/13-servers/README.md) | Linux, Windows, Active Directory, Kubernetes, containers, Terraform, Ansible, backups |
 | 14 | [Networking](departments/14-networking/README.md) | Design, routing, switches, firewalls, DNS, certificates, VPN, load balancing, automation |
+| 15 | [Reliability](departments/15-reliability/README.md) | Goals, monitoring, tracing, on-call, capacity, failure tests, disaster recovery |
 
 All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
 
