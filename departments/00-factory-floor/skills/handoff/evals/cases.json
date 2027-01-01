@@ -1,0 +1,16 @@
+{
+  "skill": "handoff",
+  "cases": [
+    {"id": "stop", "request": "I have to stop now, write down where we are so I can continue tomorrow", "should_open": true,
+     "good": ["state with commands, exact next step, what failed, things outside of git"],
+     "bad": ["a diary of the day"]},
+    {"id": "long", "request": "This chat is getting long, prepare a fresh session", "should_open": true,
+     "good": ["one page, guesses marked, open questions with a person"],
+     "bad": ["a copy of the conversation"]},
+    {"id": "take", "request": "My colleague left and nobody knows the state of this branch", "should_open": true,
+     "good": ["collects board, branches, tests, running things, writes the missing note"],
+     "bad": ["starts to change code at once"]},
+    {"id": "summary", "request": "Summarize this article", "should_open": false},
+    {"id": "figma", "request": "Turn this design into code", "should_open": false}
+  ]
+}
