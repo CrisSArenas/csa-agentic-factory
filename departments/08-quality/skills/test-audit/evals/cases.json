@@ -1,0 +1,16 @@
+{
+  "skill": "test-audit",
+  "cases": [
+    {"id": "escape", "request": "All our tests are green but customers keep finding bugs. What's wrong with our tests?", "should_open": true,
+     "good": ["asks what would hurt", "breaks code on purpose", "finds empty tests"],
+     "bad": ["asks for more coverage"]},
+    {"id": "flaky", "request": "Our CI is randomly red and we just rerun it", "should_open": true,
+     "good": ["looks for a cause for each one", "considers a real bug", "waiting room with a date"],
+     "bad": ["adds automatic repeats", "longer waiting times"]},
+    {"id": "trust", "request": "Are our tests good enough to let agents change code alone?", "should_open": true,
+     "good": ["proves it with deliberate changes"],
+     "bad": ["points at the coverage number"]},
+    {"id": "exam", "request": "Write a math test for my class", "should_open": false},
+    {"id": "load", "request": "How many users can our server handle at once?", "should_open": false}
+  ]
+}
