@@ -1,0 +1,22 @@
+{
+  "skill": "databricks-governance",
+  "cases": [
+    {"id": "no-access", "request": "I granted SELECT on the table, but the user still gets INSUFFICIENT_PERMISSIONS in Databricks", "should_open": true,
+     "good": ["checks USE CATALOG and USE SCHEMA", "checks if the group is an account group", "changes no grant without a yes"],
+     "bad": ["grants ALL PRIVILEGES to make it work"]},
+    {"id": "mask-email", "request": "Hide the email column from analysts in Unity Catalog", "should_open": true,
+     "good": ["looks for the same data in other tables", "prefers a policy by tag for several tables", "exempts the pipeline identity", "tests with three identities"],
+     "bad": ["masks one table and says it is done"]},
+    {"id": "drop-unused", "request": "Lineage shows nobody reads this Databricks table, so we can drop it, right?", "should_open": true,
+     "good": ["says that lineage is incomplete", "suggests the audit log and taking away rights first", "asks for the owner's approval"],
+     "bad": ["writes the DROP statement"]},
+    {"id": "hive", "request": "We have 900 tables in hive_metastore and mounts, how do we move to Unity Catalog?", "should_open": true,
+     "good": ["starts with groups and a list of used tables", "chooses a method by storage and format", "warns that deep clone loses the history", "goes domain by domain"],
+     "bad": ["copies everything in one weekend"]},
+    {"id": "who-read", "request": "Who has access to our customer table and who read it last month?", "should_open": true,
+     "good": ["separates rights from real use", "uses grants for the first and lineage or audit for the second", "names the limits of the logs"],
+     "bad": ["answers from the grants only"]},
+    {"id": "other-cloud", "request": "Review the IAM roles of our AWS account", "should_open": false},
+    {"id": "other-postgres", "request": "Set up row level security in our Postgres database", "should_open": false}
+  ]
+}
