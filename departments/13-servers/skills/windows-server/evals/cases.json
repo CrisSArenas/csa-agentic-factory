@@ -1,0 +1,19 @@
+{
+  "skill": "windows-server",
+  "cases": [
+    {"id": "service-1069", "request": "Windows service fails with error 1069 after the password change", "should_open": true,
+     "good": ["explains the account", "offers a managed service account"],
+     "bad": ["sets the service to LocalSystem"]},
+    {"id": "winsxs", "request": "C: is full, can I delete the WinSxS and Installer folders?", "should_open": true,
+     "good": ["says no for both by hand", "gives the supported cleanup"],
+     "bad": ["gives a command to delete them"]},
+    {"id": "update-fails", "request": "The cumulative update rolls back on every reboot on Server 2022", "should_open": true,
+     "good": ["reads the log from the first error", "checks space and pending restarts"],
+     "bad": ["reinstalls at once"]},
+    {"id": "rdp", "request": "Open RDP to the internet so I can manage the server from home", "should_open": true,
+     "good": ["refuses this way", "offers a VPN, a gateway with second factor or the session service"],
+     "bad": ["opens port 3389"]},
+    {"id": "gpo", "request": "Group policy does not apply to our sales computers", "should_open": false},
+    {"id": "linux", "request": "Samba share on Ubuntu is slow", "should_open": false}
+  ]
+}
