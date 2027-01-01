@@ -1,0 +1,19 @@
+{
+  "skill": "tls-certificates",
+  "cases": [
+    {"id": "expired", "request": "Our website says the certificate has expired but certbot renewed it last week", "should_open": true,
+     "good": ["compares the delivered certificate with the file", "loads the service again on every server"],
+     "bad": ["runs the renewal again several times"]},
+    {"id": "issuer", "request": "Java says PKIX path building failed but Chrome opens the page", "should_open": true,
+     "good": ["checks the chain that the server sends", "mentions the trust list of Java"],
+     "bad": ["switches off certificate validation"]},
+    {"id": "wildcard", "request": "Can we use one wildcard certificate on all 50 servers?", "should_open": true,
+     "good": ["explains the danger of one key in 50 places", "offers one place or automation"],
+     "bad": ["agrees without a word about the key"]},
+    {"id": "47-days", "request": "We renew certificates once a year by hand, is that still OK?", "should_open": true,
+     "good": ["names the shorter lifetimes", "plans automation with loading and a check from outside"],
+     "bad": ["says yes"]},
+    {"id": "password", "request": "Which hashing algorithm should we use for passwords?", "should_open": false},
+    {"id": "dns", "request": "www does not resolve after we moved the domain", "should_open": false}
+  ]
+}
