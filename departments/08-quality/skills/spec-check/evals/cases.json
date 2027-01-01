@@ -1,0 +1,16 @@
+{
+  "skill": "spec-check",
+  "cases": [
+    {"id": "done", "request": "The feature is done, check if everything from the ticket is really there", "should_open": true,
+     "good": ["numbered promises", "proof for each", "extras", "sends gaps back as tasks"],
+     "bad": ["reviews the style of the code", "starts from the code"]},
+    {"id": "agent", "request": "The agent says all requirements are implemented. Is that true?", "should_open": true,
+     "good": ["tries the important ones", "breaks the line to see if the test fails"],
+     "bad": ["repeats the report of the agent"]},
+    {"id": "accept", "request": "Our supplier delivered, can we accept it according to the offer?", "should_open": true,
+     "good": ["separates written, expected and new wishes"],
+     "bad": ["gives a legal opinion"]},
+    {"id": "write", "request": "Help me write a spec for a booking page", "should_open": false},
+    {"id": "car", "request": "Compare the specs of these two laptops", "should_open": false}
+  ]
+}
