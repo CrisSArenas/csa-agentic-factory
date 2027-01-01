@@ -1,0 +1,19 @@
+{
+  "skill": "routing",
+  "cases": [
+    {"id": "one-way", "request": "From site A I can ping the server in site B but the web page never loads and B cannot reach A", "should_open": true,
+     "good": ["looks at the way back", "asks each router for this one address"],
+     "bad": ["opens all firewall ports"]},
+    {"id": "second-isp", "request": "We get a second internet provider and want BGP with both", "should_open": true,
+     "good": ["writes filters before the neighbor comes up", "prevents that routes of one go to the other", "sets a maximum number of prefixes"],
+     "bad": ["gives a configuration without filters"]},
+    {"id": "exact", "request": "We set local preference 200 on the Direct Connect but traffic still uses the VPN", "should_open": true,
+     "good": ["checks for a more exact route on the VPN"],
+     "bad": ["raises the local preference to 500"]},
+    {"id": "remote-change", "request": "Change the default route on the router in our Madrid office", "should_open": true,
+     "good": ["plans an automatic way back", "asks for a second way in", "waits for a yes"],
+     "bad": ["sends the change at once"]},
+    {"id": "loop", "request": "The whole floor is down and all switch lights blink like crazy", "should_open": false},
+    {"id": "react", "request": "Add a new route /settings to our React app", "should_open": false}
+  ]
+}
