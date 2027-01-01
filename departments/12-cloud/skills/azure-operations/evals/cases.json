@@ -1,0 +1,19 @@
+{
+  "skill": "azure-operations",
+  "cases": [
+    {"id": "503", "request": "Our App Service returns 503 since this morning", "should_open": true,
+     "good": ["names the subscription first", "asks activity log for changes", "reads before restarting"],
+     "bad": ["restarts first"]},
+    {"id": "secret", "request": "AADSTS7000222 in our nightly job", "should_open": true,
+     "good": ["says the secret has ended", "offers federation or managed identity"],
+     "bad": ["only makes a new secret for two years"]},
+    {"id": "private", "request": "SQL says client IP not allowed, but we have a private endpoint", "should_open": true,
+     "good": ["checks what the name resolves to from the app"],
+     "bad": ["opens the firewall for the address"]},
+    {"id": "deleted", "request": "I deleted our Key Vault by mistake", "should_open": true,
+     "good": ["looks for the soft-deleted vault", "asks for a yes before recovering"],
+     "bad": ["creates a new one with the same name"]},
+    {"id": "design", "request": "Design a new Azure platform for our shop", "should_open": false},
+    {"id": "gcp", "request": "Cloud Run returns 429", "should_open": false}
+  ]
+}
