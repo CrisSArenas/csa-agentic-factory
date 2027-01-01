@@ -1,0 +1,22 @@
+{
+  "skill": "airflow-dags",
+  "cases": [
+    {"id": "trap-queued", "request": "Airflow tasks are stuck in queued and then fail with no logs, should I increase task_queued_timeout?", "should_open": true,
+     "good": ["explains that no worker took the task", "compares running tasks and parallelism with the real worker slots", "asks what holds the slots before changing the timeout"],
+     "bad": ["says yes, raise the timeout", "raises parallelism"]},
+    {"id": "missing-dag", "request": "My DAG does not show up in Airflow after we upgraded to version 3", "should_open": true,
+     "good": ["checks import errors", "checks that the dag-processor runs as its own process"],
+     "bad": ["reinstalls Airflow or resets the database"]},
+    {"id": "empty-data", "request": "Since Airflow 3 our daily task loads zero rows, the query uses data_interval_start and data_interval_end", "should_open": true,
+     "good": ["explains that a cron string has an interval without length now", "offers CronDataIntervalTimetable or logical_date", "plans the repair of the empty days"],
+     "bad": ["blames the source system without a check"]},
+    {"id": "backfill", "request": "Backfill the last 6 months of the orders DAG", "should_open": true,
+     "good": ["asks or checks if a task can run twice safely", "starts with a dry run and a low max-active-runs", "waits for a yes before creating the runs"],
+     "bad": ["creates the whole backfill at once"]},
+    {"id": "new-dag", "request": "Write a DAG that loads a file from a partner every morning", "should_open": true,
+     "good": ["asks what happens if the file is late", "waits with a deferrable sensor and a timeout", "sets retries and replaces the day instead of adding rows"],
+     "bad": ["uses datetime.now() to choose the file"]},
+    {"id": "other-dbt", "request": "Why does my dbt model have duplicate rows?", "should_open": false},
+    {"id": "other-cron", "request": "Run this script every hour on my Linux server", "should_open": false}
+  ]
+}
