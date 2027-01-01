@@ -1,6 +1,6 @@
 # The team
 
-114 agents in 18 departments. Each one has one job.
+123 agents in 19 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -205,6 +205,20 @@
 | [`react-specialist`](departments/17-app-platforms/agents/react-specialist.md) | Builds and repairs React and Next.js applications. |
 | [`rust-specialist`](departments/17-app-platforms/agents/rust-specialist.md) | Builds and repairs Rust services, libraries and tools. |
 | [`typescript-specialist`](departments/17-app-platforms/agents/typescript-specialist.md) | Builds and repairs TypeScript and Node.js code with types that tell the truth. |
+
+## 18 Security operations
+
+| Name | What it does |
+|---|---|
+| [`cloud-security-specialist`](departments/18-security-operations/agents/cloud-security-specialist.md) | Reviews AWS, Azure and Google Cloud for ways an attacker could really take, and helps to contain incidents there. |
+| [`compliance-specialist`](departments/18-security-operations/agents/compliance-specialist.md) | Maps security requirements to one short list of real measures with owners and evidence, and prepares audits and customer answers honestly. |
+| [`detection-engineer`](departments/18-security-operations/agents/detection-engineer.md) | Writes, tests and maintains detection rules that find attacker behavior with few false alarms. |
+| [`forensics-specialist`](departments/18-security-operations/agents/forensics-specialist.md) | Secures and reads digital traces so that they can be trusted: memory, disks, cloud and login logs, mailboxes, containers, checksums, chain of custody and one timeline in UTC. |
+| [`identity-security-specialist`](departments/18-security-operations/agents/identity-security-specialist.md) | Protects company logins: phishing-resistant sign-in, side doors, sessions, access rules, admins, help desk resets, consented apps, service and AI agent identities, joiners and leavers. |
+| [`network-security-specialist`](departments/18-security-operations/agents/network-security-specialist.md) | Reviews network defenses by asking what one taken computer could reach, plans the first useful zones and proves them, and helps to contain attackers on the network. |
+| [`soc-lead`](departments/18-security-operations/agents/soc-lead.md) | Leads security operations: takes in every sign of an attack, decides how serious it is, leads the response, and splits work between detection, hunting, forensics, identity, cloud, network, vulnerabilities and compliance. |
+| [`threat-hunter`](departments/18-security-operations/agents/threat-hunter.md) | Searches logs for attackers that no rule has found, with a clear theory, an end time and proof for every leftover. |
+| [`vulnerability-manager`](departments/18-security-operations/agents/vulnerability-manager.md) | Turns scanner output into a short ranked list, gets it repaired on time and proves it. |
 
 ---
 
