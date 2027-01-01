@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use or adapt this work, please cite it as below."
 title: "CSA Agentic Factory"
-abstract: "A software factory made of AI agents: 50 agents, 80 skills, orchestrators and loops for software, data, AI and security work."
+abstract: "A software factory made of AI agents: 123 agents, 179 skills, orchestrators and loops for software, data, AI, cloud, servers, networks and security work."
 type: software
 authors:
   - family-names: "Arenas"
@@ -10,6 +10,6 @@ authors:
 repository-code: "https://github.com/CrisSArenas/csa-agentic-factory"
 url: "https://github.com/CrisSArenas/csa-agentic-factory"
 license: Apache-2.0
-version: "1.0.0"
-date-released: "2026-12-31"
+version: "2.0.0"
+date-released: "2027-01-01"
 keywords: [ai-agents, agent-skills, agentic-coding, software-factory, orchestration, ai-security, data-engineering]
