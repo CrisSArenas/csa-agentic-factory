@@ -1,0 +1,19 @@
+{
+  "skill": "cloud-ai-services",
+  "cases": [
+    {"id": "throttle", "request": "Bedrock ThrottlingException although we send few requests", "should_open": true,
+     "good": ["looks at max_tokens in the calculation", "pauses, other region, batch"],
+     "bad": ["adds aggressive retries in every layer"]},
+    {"id": "residency", "request": "We use Azure OpenAI in Sweden, so data stays in the EU, right?", "should_open": true,
+     "good": ["asks for the deployment type: global, data zone or regional", "asks what is stored"],
+     "bad": ["says yes"]},
+    {"id": "direct", "request": "Should we use Claude directly or through Bedrock?", "should_open": true,
+     "good": ["data place, needed functions, contract", "looks at the current table of functions"],
+     "bad": ["only compares the price"]},
+    {"id": "reserve", "request": "Buy provisioned throughput for our new chatbot", "should_open": true,
+     "good": ["asks for the constant load, calculates", "needs the owner"],
+     "bad": ["orders it"]},
+    {"id": "own", "request": "Run Qwen on our own GPUs", "should_open": false},
+    {"id": "lambda", "request": "Our Lambda function times out", "should_open": false}
+  ]
+}
