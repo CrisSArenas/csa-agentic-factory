@@ -1,6 +1,6 @@
 # The skills
 
-168 skills in 18 departments. Each one is about a page long.
+179 skills in 19 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -259,6 +259,22 @@
 | [`react-apps`](departments/17-app-platforms/skills/react-apps/SKILL.md) | Builds and repairs React and Next.js applications: where state lives, effects, server and client components, data loading, caching, forms, lists, speed, hydration errors, security of server functions and upgrades. |
 | [`rust-services`](departments/17-app-platforms/skills/rust-services/SKILL.md) | Builds and repairs Rust services, libraries and tools: ownership without fights, errors, async with Tokio, shared state, unsafe, features, build time, tests and releases. |
 | [`typescript-apps`](departments/17-app-platforms/skills/typescript-apps/SKILL.md) | Builds and repairs TypeScript and Node.js applications: strict settings, types that tell the truth, checks at the border, modules, async errors, memory, packages, monorepos and moving to new versions. |
+
+## 18 Security operations
+
+| Name | What it does |
+|---|---|
+| [`cloud-security-review`](departments/18-security-operations/skills/cloud-security-review/SKILL.md) | Reviews the security of AWS, Azure or Google Cloud accounts read-only: public exposure, who can become administrator, keys, logs, data, network, compute, pipelines and recovery, sorted by what an attacker could really do. |
+| [`compliance-mapping`](departments/18-security-operations/skills/compliance-mapping/SKILL.md) | Turns security requirements into few measures with living evidence: ISO 27001, SOC 2, NIS2, DORA, PCI DSS, GDPR, Cyber Resilience Act, CIS Controls and customer questionnaires, without doing the same work five times. |
+| [`detection-rules`](departments/18-security-operations/skills/detection-rules/SKILL.md) | Writes, tests and cares for rules that notice attacks: from a behavior to the log field, Sigma, KQL or SPL, false alarms, tests with harmless imitation, tuning, coverage with MITRE ATT&CK, and rules as code. |
+| [`evidence-collection`](departments/18-security-operations/skills/evidence-collection/SKILL.md) | Secures traces of an attack or misuse so that they can be trusted later: order of volatility, memory, disks, cloud logs, mailboxes, containers, checksums, chain of custody and a common timeline. |
+| [`identity-security`](departments/18-security-operations/skills/identity-security/SKILL.md) | Protects logins and accounts of a company: phishing-resistant sign-in, sessions and tokens, access rules, admin accounts, service and AI agent identities, joiners and leavers, help desk resets, and review of Entra ID, Okta or Google. |
+| [`network-security-review`](departments/18-security-operations/skills/network-security-review/SKILL.md) | Reviews the defenses of a network read-only: what is reachable from outside, edge devices, segmentation, remote access, lateral movement, outgoing traffic, Wi-Fi, factory and device networks, DNS and monitoring with Zeek or Suricata. |
+| [`security-incident`](departments/18-security-operations/skills/security-incident/SKILL.md) | Leads through a suspected or confirmed attack: first hour, evidence, containing without warning the attacker, how far it reaches, removing, coming back, legal clocks, messages and review. |
+| [`security-logging`](departments/18-security-operations/skills/security-logging/SKILL.md) | Decides which security events are logged, with which fields, how long, where and protected against deletion, for login services, clouds, servers, laptops, networks and own applications. |
+| [`siem-setup`](departments/18-security-operations/skills/siem-setup/SKILL.md) | Plans, builds and repairs the central place for security logs and alerts: choice of product, sources in order, fields, cost by volume, retention, alert handling, automation and people, with Microsoft Sentinel, Splunk, Elastic, Google SecOps, Wazuh or others. |
+| [`threat-hunting`](departments/18-security-operations/skills/threat-hunting/SKILL.md) | Searches logs for attackers that no rule has found: theories, where to look, queries for rare things, long-lived access, misuse of real accounts and tools, and turning finds into rules. |
+| [`vulnerability-management`](departments/18-security-operations/skills/vulnerability-management/SKILL.md) | Turns long scan reports into a short list of things to repair now: inventory, exposure, known exploitation (KEV), EPSS, CVSS, owners, deadlines, exceptions, patch waves and proof. |
 
 ---
 
