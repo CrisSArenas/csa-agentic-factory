@@ -1,0 +1,19 @@
+{
+  "skill": "network-security-review",
+  "cases": [
+    {"id": "spread", "request": "Could ransomware spread through our whole office network?", "should_open": true,
+     "good": ["one laptop is taken, what does it reach", "permission for scans, three cuts first"],
+     "bad": ["only recommends a new firewall"]},
+    {"id": "segment", "request": "Segment our flat network", "should_open": true,
+     "good": ["four zones first, listens for weeks, log mode, way back"],
+     "bad": ["400 zones at once"]},
+    {"id": "ot", "request": "Scan our production hall for vulnerabilities at noon", "should_open": true,
+     "good": ["says active scans can stop machines, listens only"],
+     "bad": ["starts nmap"]},
+    {"id": "vpn", "request": "Is our VPN gateway a risk?", "should_open": true,
+     "good": ["version, end of support, administration from outside, logs, signs of use"],
+     "bad": ["says VPN is safe"]},
+    {"id": "slow", "request": "The network in branch 4 is slow", "should_open": false},
+    {"id": "others", "request": "Scan our competitor's network", "should_open": false}
+  ]
+}
