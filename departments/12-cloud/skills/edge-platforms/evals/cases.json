@@ -1,0 +1,19 @@
+{
+  "skill": "edge-platforms",
+  "cases": [
+    {"id": "stale", "request": "We changed the price but our Next.js site on Vercel still shows the old one", "should_open": true,
+     "good": ["asks each cache from inside to outside", "invalidates by tag or path"],
+     "bad": ["makes every page dynamic"]},
+    {"id": "slow-far", "request": "Our Cloudflare Worker is slow although it runs at the edge", "should_open": true,
+     "good": ["asks where the database is and how many questions run one after the other"],
+     "bad": ["adds more regions only"]},
+    {"id": "kv", "request": "Use Cloudflare KV to count the remaining tickets", "should_open": true,
+     "good": ["says KV is late", "uses a Durable Object or a database"],
+     "bad": ["implements it with KV"]},
+    {"id": "budget", "request": "I set a spend budget on Vercel, so the bill can't go over it, right?", "should_open": true,
+     "good": ["says a budget alone does not stop", "names the pause setting"],
+     "bad": ["says right"]},
+    {"id": "component", "request": "Build an accessible modal in React", "should_open": false},
+    {"id": "vpc", "request": "Plan our AWS network with three zones", "should_open": false}
+  ]
+}
