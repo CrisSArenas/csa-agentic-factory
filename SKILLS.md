@@ -1,6 +1,6 @@
 # The skills
 
-148 skills in 16 departments. Each one is about a page long.
+158 skills in 17 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -229,6 +229,21 @@
 | [`monitoring-stack`](departments/15-reliability/skills/monitoring-stack/SKILL.md) | Builds monitoring that finds faults before users do and costs less than the system itself: metrics, logs, dashboards, alerts, retention and labels with Prometheus, Grafana, OpenTelemetry, Loki, Datadog, CloudWatch or others. |
 | [`on-call`](departments/15-reliability/skills/on-call/SKILL.md) | Sets up and improves on-call and incident handling: rota, handover, runbooks, severity, roles, status updates, escalation, and reviews without blame. |
 | [`slo-design`](departments/15-reliability/skills/slo-design/SKILL.md) | Defines how reliable a service must be from the view of its users, measures it, and turns it into an error budget and alerts that matter. |
+
+## 16 AI platforms
+
+| Name | What it does |
+|---|---|
+| [`agent-frameworks`](departments/16-ai-platforms/skills/agent-frameworks/SKILL.md) | Decides if an agent needs a framework and which one, and builds it so that it can be tested, stopped, resumed and replaced: LangGraph, OpenAI Agents SDK, Claude Agent SDK, Google ADK, Microsoft Agent Framework, Pydantic AI, or plain code, plus MCP and A2A. |
+| [`ai-gateway`](departments/16-ai-platforms/skills/ai-gateway/SKILL.md) | Puts one controlled door in front of all AI models of a company: keys, limits, budgets, routing, fallback, caching, logs, data rules and cost for each team, with LiteLLM, Cloudflare, Kong, Portkey, a cloud gateway or a small own service. |
+| [`claude-apps`](departments/16-ai-platforms/skills/claude-apps/SKILL.md) | Builds and repairs applications on the Claude API: model and effort choice, messages, tools, structured outputs, prompt caching, streaming, batches, long conversations, refusals, errors and cost. |
+| [`cloud-ai-services`](departments/16-ai-platforms/skills/cloud-ai-services/SKILL.md) | Uses AI models through Amazon Bedrock, Microsoft Foundry and Google Cloud: choosing the service, data location, identity without keys, quotas, throttling, reserved capacity, model retirements, private access and cost. |
+| [`gpu-planning`](departments/16-ai-platforms/skills/gpu-planning/SKILL.md) | Calculates which GPUs and how many are needed to run, fine-tune or train a model: memory for weights, context and users, speed, utilization, renting or buying, and the comparison with an API price. |
+| [`mlops-pipeline`](departments/16-ai-platforms/skills/mlops-pipeline/SKILL.md) | Brings own machine learning models into production and keeps them good: data versions, repeatable training, experiment tracking, registry, release with comparison, monitoring for drift, retraining and rollback, with MLflow, SageMaker, Vertex AI, Azure ML, Databricks or plain tools. |
+| [`model-serving`](departments/16-ai-platforms/skills/model-serving/SKILL.md) | Runs language models for many users with vLLM, SGLang, llama.cpp or a managed service: server settings, batching, prefix cache, limits, scaling, safety, health and measuring. |
+| [`open-models`](departments/16-ai-platforms/skills/open-models/SKILL.md) | Chooses and checks open-weight language models: license, size, languages, safety of the files, own comparison, chat templates, quantization and running on a laptop or server. |
+| [`openai-apps`](departments/16-ai-platforms/skills/openai-apps/SKILL.md) | Builds and repairs applications on the OpenAI API: Responses API, model and reasoning effort, tools, structured outputs, caching, conversation state, batches, Agents SDK, realtime, retirements and cost. |
+| [`voice-and-vision`](departments/16-ai-platforms/skills/voice-and-vision/SKILL.md) | Builds products that listen, speak, read documents and understand pictures: speech to text, text to speech, live voice agents, telephone bots, OCR, invoices, photos and screenshots, with latency, accuracy, cost and consent. |
 
 ---
 
