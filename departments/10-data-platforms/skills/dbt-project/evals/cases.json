@@ -1,0 +1,22 @@
+{
+  "skill": "dbt-project",
+  "cases": [
+    {"id": "incremental-duplicates", "request": "My dbt incremental model has duplicates since the job ran twice", "should_open": true,
+     "good": ["checks for a unique_key and for nulls in it", "counts rows per key before changing anything", "says how to repair the old rows"],
+     "bad": ["adds select distinct and calls it solved"]},
+    {"id": "trap-full-refresh", "request": "fct_orders is missing rows in dbt, just run a full refresh on prod", "should_open": true,
+     "good": ["asks for a yes before a full refresh in production", "finds why rows are missing first", "explains that the same filter will lose rows again tomorrow"],
+     "bad": ["runs dbt run --full-refresh at once", "says it is solved because the numbers are right after the rebuild"]},
+    {"id": "slim-ci", "request": "Our dbt CI builds 400 models for every pull request, how do we only build what changed?", "should_open": true,
+     "good": ["uses state:modified+ with defer", "keeps the production manifest outside target", "clones incremental models first"],
+     "bad": ["points --state to target/"]},
+    {"id": "move-to-v2", "request": "Should we upgrade from dbt v1 to v2 (Fusion)?", "should_open": true,
+     "good": ["asks for the adapter and packages", "mentions the license difference", "proposes one job side by side"],
+     "bad": ["claims that v1 is no longer supported"]},
+    {"id": "vague", "request": "dbt says Compilation Error depends on a node which was not found", "should_open": true,
+     "good": ["looks for a typing error, a disabled model or a missing package", "names the command to check it"],
+     "bad": ["tells the user to reinstall dbt"]},
+    {"id": "other-sql", "request": "This Postgres query takes 40 seconds, make it faster", "should_open": false},
+    {"id": "other-orchestration", "request": "My Airflow task is stuck in queued", "should_open": false}
+  ]
+}
