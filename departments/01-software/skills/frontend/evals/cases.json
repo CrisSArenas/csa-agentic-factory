@@ -1,0 +1,16 @@
+{
+  "skill": "frontend",
+  "cases": [
+    {"id": "form", "request": "Redesign our signup form, too many people give up", "should_open": true,
+     "good": ["asks where they leave, fewer fields, real words, all states"],
+     "bad": ["only new colors"]},
+    {"id": "generic", "request": "This page looks like every AI generated landing page, fix it", "should_open": true,
+     "good": ["one decision special to the product, fewer effects, real words"],
+     "bad": ["adds a gradient"]},
+    {"id": "empty", "request": "What should we show when the list is empty?", "should_open": true,
+     "good": ["says why, what comes, and the next step"],
+     "bad": ["No data"]},
+    {"id": "api", "request": "Add an index to this table", "should_open": false},
+    {"id": "logo", "request": "Who designed the Eiffel tower?", "should_open": false}
+  ]
+}
