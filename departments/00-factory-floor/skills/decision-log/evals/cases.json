@@ -1,0 +1,16 @@
+{
+  "skill": "decision-log",
+  "cases": [
+    {"id": "write", "request": "We decided to use Postgres instead of Mongo, write that down", "should_open": true,
+     "good": ["asks for the reason and facts, what lost, price, when to look again"],
+     "bad": ["one line without a reason"]},
+    {"id": "why", "request": "Why is the upload limit 2000 pixels? Can I remove it?", "should_open": true,
+     "good": ["looks for the entry first, asks which fact is different today"],
+     "bad": ["removes it"]},
+    {"id": "again", "request": "We discuss this architecture question for the third time", "should_open": true,
+     "good": ["facts, options, date, who decides, written"],
+     "bad": ["another meeting"]},
+    {"id": "commit", "request": "Write a commit message", "should_open": false},
+    {"id": "log", "request": "Our server log is full", "should_open": false}
+  ]
+}
