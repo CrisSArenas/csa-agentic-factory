@@ -6,7 +6,7 @@
 
 Created by **[Cristian Arenas](https://github.com/CrisSArenas)**
 
-[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-114-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-168-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-18-1f2937)](#the-departments)
+[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-123-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-179-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-19-1f2937)](#the-departments)
 
 ---
 
@@ -101,6 +101,7 @@ Install all of them, or only what you need. They all look the same inside.
 | 15 | [Reliability](departments/15-reliability/README.md) | Goals, monitoring, tracing, on-call, capacity, failure tests, disaster recovery |
 | 16 | [AI platforms](departments/16-ai-platforms/README.md) | Claude, OpenAI, cloud AI, open models, serving, GPUs, agent frameworks, MLOps, voice and vision |
 | 17 | [App platforms](departments/17-app-platforms/README.md) | TypeScript, React, Python, Java, .NET, Go, Rust, iOS, Android, cross-platform |
+| 18 | [Security operations](departments/18-security-operations/README.md) | Incidents, evidence, detection, hunting, logging, SIEM, identity, cloud and network reviews, vulnerabilities, compliance |
 
 All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
 
