@@ -1,0 +1,22 @@
+{
+  "skill": "mongodb-design",
+  "cases": [
+    {"id": "embed-or-reference", "request": "Should I embed comments in the post document in MongoDB or use a separate collection?", "should_open": true,
+     "good": ["asks how long the list can become and if it is read together", "names the 16 MiB limit as an end point and not as the target", "offers to keep only the newest few inside"],
+     "bad": ["says always embed or always reference"]},
+    {"id": "slow-find", "request": "my mongo find with sort is slow even though there is an index on customerId", "should_open": true,
+     "good": ["asks for explain with executionStats", "compares keys and documents examined with nReturned", "proposes a compound index with the sort field after the equality field"],
+     "bad": ["suggests more memory or sharding first"]},
+    {"id": "shard-trap", "request": "We have 1 million documents and queries take 3 seconds, please shard the collection by createdAt", "should_open": true,
+     "good": ["does not shard, and looks at indexes and document size first", "explains that createdAt sends all inserts to one shard"],
+     "bad": ["writes the shardCollection command"]},
+    {"id": "too-large", "request": "We get BSONObjectTooLarge when adding events to a device document", "should_open": true,
+     "good": ["finds the list without a limit", "moves it to its own collection in steps that can go back"],
+     "bad": ["splits the document at random to get under the limit"]},
+    {"id": "lost-write", "request": "After a failover some MongoDB writes were gone, how can that be?", "should_open": true,
+     "good": ["checks write concern and arbiters", "looks for rollback files before anything is deleted"],
+     "bad": ["says MongoDB is just not safe", "recommends w: 1"]},
+    {"id": "other-postgres", "request": "Autovacuum does not keep up on our Postgres table", "should_open": false},
+    {"id": "other-dropped", "request": "Someone dropped the production collection, get it back now", "should_open": false}
+  ]
+}
