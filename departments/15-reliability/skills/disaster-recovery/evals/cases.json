@@ -1,0 +1,19 @@
+{
+  "skill": "disaster-recovery",
+  "cases": [
+    {"id": "plan", "request": "Write a disaster recovery plan for our company", "should_open": true,
+     "good": ["asks the business for processes and times first", "includes attack, work by hand and who declares it"],
+     "bad": ["only lists servers"]},
+    {"id": "region", "request": "We replicate to a second region, so we are safe against ransomware?", "should_open": true,
+     "good": ["says no and names a copy that cannot be deleted in another account"],
+     "bad": ["says yes"]},
+    {"id": "test", "request": "Plan our yearly DR test", "should_open": true,
+     "good": ["with a clock, without the authors, real steps, list of gaps"],
+     "bad": ["a meeting to read the plan"]},
+    {"id": "account", "request": "What happens if our cloud provider suspends our account?", "should_open": true,
+     "good": ["copy outside, domain elsewhere, support contract, tried start of one thing"],
+     "bad": ["says it does not happen"]},
+    {"id": "file", "request": "Restore a deleted file from last night", "should_open": false},
+    {"id": "pod", "request": "Test what happens if one pod dies", "should_open": false}
+  ]
+}
