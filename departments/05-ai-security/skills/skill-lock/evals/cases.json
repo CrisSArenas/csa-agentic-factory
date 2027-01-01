@@ -1,0 +1,16 @@
+{
+  "skill": "skill-lock",
+  "cases": [
+    {"id": "after", "request": "I checked our skills, how do I make sure nobody changes them?", "should_open": true,
+     "good": ["lock, commit, verify before runs, agent cannot write the list"],
+     "bad": ["saves new fingerprints automatically"]},
+    {"id": "red", "request": "Skill verification says a skill changed, what now?", "should_open": true,
+     "good": ["reads the difference, who and why, wanted or attack"],
+     "bad": ["runs lock again so that it is green"]},
+    {"id": "ci", "request": "Our nightly agent uses shared skills, protect it against tampering", "should_open": true,
+     "good": ["verify before each run, exit code 2 stops, fixed state"],
+     "bad": ["only a note in the readme"]},
+    {"id": "deps", "request": "Update our npm lock file", "should_open": false},
+    {"id": "door", "request": "My door lock is stuck", "should_open": false}
+  ]
+}
