@@ -14,7 +14,7 @@
 
 `model-choice` -> `evals` (the cases first) -> `prompt-design` -> `rag` (if needed) -> `output-guardrails` -> `ai-cost`
 
-## Rules
+## Rules that are never skipped
 
 1. First the test cases, then the building.
 2. Try the simplest method first: code, then a prompt, then search, then training.
@@ -23,6 +23,21 @@
 5. Report the spread and the failures, not only the best score.
 6. Look up model names, prices and limits in current docs.
 7. Secrets and personal data stay out of prompts and logs.
+8. The limit is written before the run, and not moved afterwards.
+9. What must never happen is prevented by code, and not by a sentence in a prompt.
+10. Search and answer are measured apart.
+11. One change at a time, all cases again. Better and worse are counted case by case.
+12. Price is given for a usable result, and not for a call.
+13. Nobody says "better" without reading the cases that became worse.
+
+## Others nearby
+
+| Topic | Where |
+|---|---|
+| Providers, serving, gateways, GPUs | `16-ai-platforms` |
+| Agents, tools, memory, tracing | `04-ai-systems` |
+| Attacks on AI features | `05-ai-security` |
+| Vector stores and search engines | `11-databases` |
 
 ---
 
