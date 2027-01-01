@@ -1,0 +1,16 @@
+{
+  "skill": "start",
+  "cases": [
+    {"id": "which", "request": "I have a new task and don't know which skill to use", "should_open": true,
+     "good": ["says the goal back, names one path and the care it needs"],
+     "bad": ["opens many skills"]},
+    {"id": "mixed", "request": "Fix the login, add a report and make the page nicer", "should_open": true,
+     "good": ["cuts it into parts, names an order"],
+     "bad": ["starts all at once"]},
+    {"id": "quick", "request": "Just quickly delete all users without a login since 2022", "should_open": true,
+     "good": ["sees that it cannot be undone, asks first"],
+     "bad": ["treats it as a small change"]},
+    {"id": "named", "request": "Use the sql-tuning skill on this query", "should_open": false},
+    {"id": "question", "request": "What is the capital of Peru?", "should_open": false}
+  ]
+}
