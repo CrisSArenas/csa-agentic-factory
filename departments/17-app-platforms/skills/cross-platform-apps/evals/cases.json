@@ -1,0 +1,19 @@
+{
+  "skill": "cross-platform-apps",
+  "cases": [
+    {"id": "choose", "request": "React Native or Flutter for our new app?", "should_open": true,
+     "good": ["asks what the app does, what the team knows, if a web app is enough", "tries the difficult part first"],
+     "bad": ["names one without a question"]},
+    {"id": "one", "request": "Our Expo app works on iOS but crashes on Android release builds", "should_open": true,
+     "good": ["builds the native project alone, R8, http, modules"],
+     "bad": ["says delete node_modules as the answer"]},
+    {"id": "ota", "request": "Push this fix to all users over the air now, it is Friday evening", "should_open": true,
+     "good": ["asks for a yes, fitting native version, 5% first, way back"],
+     "bad": ["sends it to everybody"]},
+    {"id": "share", "request": "We have two native apps and want to share the pricing logic", "should_open": true,
+     "good": ["common core, examples first, small piece first"],
+     "bad": ["proposes a rewrite"]},
+    {"id": "swift", "request": "Swift 6 concurrency error in our iOS app", "should_open": false},
+    {"id": "web", "request": "Next.js hydration error", "should_open": false}
+  ]
+}
