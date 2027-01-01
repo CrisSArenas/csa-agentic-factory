@@ -6,7 +6,7 @@
 
 Created by **[Cristian Arenas](https://github.com/CrisSArenas)**
 
-[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-67-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-109-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-12-1f2937)](#the-departments)
+[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-75-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-119-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-13-1f2937)](#the-departments)
 
 ---
 
@@ -95,6 +95,7 @@ Install all of them, or only what you need. They all look the same inside.
 | 09 | [Release](departments/09-release/README.md) | Gets it to users and watches it |
 | 10 | [Data platforms](departments/10-data-platforms/README.md) | Databricks, Snowflake, BigQuery, Fabric, Redshift, dbt, Airflow, Spark, Kafka |
 | 11 | [Databases](departments/11-databases/README.md) | Postgres, MySQL, SQL Server, MongoDB, Redis, search and vectors, recovery |
+| 14 | [Networking](departments/14-networking/README.md) | Design, routing, switches, firewalls, DNS, certificates, VPN, load balancing, automation |
 
 All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
 
