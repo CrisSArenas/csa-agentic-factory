@@ -1,0 +1,16 @@
+{
+  "skill": "fine-tuning",
+  "cases": [
+    {"id": "should", "request": "Should we fine-tune a model on our support tickets?", "should_open": true,
+     "good": ["best prompt as baseline, kinds of mistakes, facts need search, price for a year"],
+     "bad": ["starts collecting tickets at once"]},
+    {"id": "distill", "request": "We classify a million texts a month with an expensive model", "should_open": true,
+     "good": ["cache and batch first, then a small trained one, split by customer"],
+     "bad": ["random split with twins"]},
+    {"id": "worse", "request": "Our LoRA model never stops generating", "should_open": true,
+     "good": ["end sign, template, loss only on the answer, looks at the raw example"],
+     "bad": ["more training"]},
+    {"id": "piano", "request": "How do I fine tune my piano?", "should_open": false},
+    {"id": "facts", "request": "The assistant must know today's prices", "should_open": false}
+  ]
+}
