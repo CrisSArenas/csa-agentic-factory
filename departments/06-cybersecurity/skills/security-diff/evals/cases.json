@@ -1,0 +1,16 @@
+{
+  "skill": "security-diff",
+  "cases": [
+    {"id": "pr", "request": "Security check this pull request before we merge", "should_open": true,
+     "good": ["what becomes possible, what is gone, callers, special files, honest verdict"],
+     "bad": ["style remarks"]},
+    {"id": "agent", "request": "An agent changed our login code, is it still secure?", "should_open": true,
+     "good": ["removed checks, tests changed, more than ordered, second look"],
+     "bad": ["tests are green, fine"]},
+    {"id": "lock", "request": "Only the lock file changed, can I merge?", "should_open": true,
+     "good": ["new names, sources, changed check sums with the same version"],
+     "bad": ["generated, skip"]},
+    {"id": "all", "request": "Audit our complete codebase", "should_open": false},
+    {"id": "texts", "request": "Show the difference between these two essays", "should_open": false}
+  ]
+}
