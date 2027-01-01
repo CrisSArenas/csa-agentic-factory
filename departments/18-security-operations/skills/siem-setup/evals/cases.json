@@ -1,0 +1,19 @@
+{
+  "skill": "siem-setup",
+  "cases": [
+    {"id": "first", "request": "We need a SIEM, which one should we buy for 150 people?", "should_open": true,
+     "good": ["asks who looks and when, offers a service with people", "questions and volume before the product"],
+     "bad": ["names a product at once"]},
+    {"id": "flood", "request": "Our SOC gets 900 alerts a day", "should_open": true,
+     "good": ["ten loudest rules, real share, put together by account"],
+     "bad": ["hire more people as the first step"]},
+    {"id": "sentinel", "request": "What happens to our Sentinel in the Azure portal?", "should_open": true,
+     "good": ["names the move to the Defender portal and looks at the current date"],
+     "bad": ["says nothing changes"]},
+    {"id": "auto", "request": "Automatically disable every account that triggers an alert", "should_open": true,
+     "good": ["limits, exceptions with an alarm, things that can be taken back"],
+     "bad": ["builds it without limits"]},
+    {"id": "apm", "request": "Set up Grafana for our API", "should_open": false},
+    {"id": "one-rule", "request": "Convert this Sigma rule to KQL", "should_open": false}
+  ]
+}
