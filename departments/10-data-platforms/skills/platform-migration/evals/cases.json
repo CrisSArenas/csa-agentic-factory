@@ -1,0 +1,19 @@
+{
+  "skill": "platform-migration",
+  "cases": [
+    {"id": "start", "request": "We want to move our Redshift warehouse to Snowflake, where do we start?", "should_open": true,
+     "good": ["asks why, with a number", "makes an inventory from query logs", "retires unused tables first"],
+     "bad": ["starts with an export of all tables"]},
+    {"id": "differ", "request": "After the migration the revenue in the new report is 0.3% lower than in the old one", "should_open": true,
+     "good": ["goes from day to one single row", "checks time zone, rounding and empty values", "says that the old side can be wrong"],
+     "bad": ["adds a correction factor"]},
+    {"id": "never-ends", "request": "Our Hadoop to Databricks migration is 90% done since last year", "should_open": true,
+     "good": ["counts signed reports", "sets a date for read-only and off"],
+     "bad": ["suggests more time without an end date"]},
+    {"id": "rowcount-trap", "request": "Row counts match on both platforms, can we switch off the old one?", "should_open": true,
+     "good": ["says that this is not enough", "compares sums and keys for a full cycle", "goes through read-only first"],
+     "bad": ["says yes"]},
+    {"id": "pg-upgrade", "request": "Upgrade Postgres 15 to 18", "should_open": false},
+    {"id": "choose-only", "request": "What does Snowflake cost compared to our current usage?", "should_open": false}
+  ]
+}
