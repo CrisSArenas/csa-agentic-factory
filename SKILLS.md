@@ -1,6 +1,6 @@
 # The skills
 
-158 skills in 17 departments. Each one is about a page long.
+168 skills in 18 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -244,6 +244,21 @@
 | [`open-models`](departments/16-ai-platforms/skills/open-models/SKILL.md) | Chooses and checks open-weight language models: license, size, languages, safety of the files, own comparison, chat templates, quantization and running on a laptop or server. |
 | [`openai-apps`](departments/16-ai-platforms/skills/openai-apps/SKILL.md) | Builds and repairs applications on the OpenAI API: Responses API, model and reasoning effort, tools, structured outputs, caching, conversation state, batches, Agents SDK, realtime, retirements and cost. |
 | [`voice-and-vision`](departments/16-ai-platforms/skills/voice-and-vision/SKILL.md) | Builds products that listen, speak, read documents and understand pictures: speech to text, text to speech, live voice agents, telephone bots, OCR, invoices, photos and screenshots, with latency, accuracy, cost and consent. |
+
+## 17 App platforms
+
+| Name | What it does |
+|---|---|
+| [`android-apps`](departments/17-app-platforms/skills/android-apps/SKILL.md) | Builds, repairs and releases Android apps with Kotlin and Jetpack Compose: state, recomposition, coroutines, lifecycle, storage, background work, permissions, performance, R8, tests and Google Play. |
+| [`cross-platform-apps`](departments/17-app-platforms/skills/cross-platform-apps/SKILL.md) | Chooses, builds and repairs apps with one code for iOS and Android: React Native with Expo, Flutter, Kotlin Multiplatform, .NET MAUI or a web app, including native modules, updates over the air, performance, releases and leaving. |
+| [`dotnet-services`](departments/17-app-platforms/skills/dotnet-services/SKILL.md) | Builds and repairs .NET and C# services with ASP.NET Core: structure, dependency injection lifetimes, async, EF Core, HttpClient, options, background work, memory, containers, tests and upgrades from .NET Framework or older versions. |
+| [`go-services`](departments/17-app-platforms/skills/go-services/SKILL.md) | Builds and repairs Go services and tools: project layout, errors, context, goroutines and their end, channels, interfaces, HTTP servers and clients, database use, tests, profiling and releases. |
+| [`ios-apps`](departments/17-app-platforms/skills/ios-apps/SKILL.md) | Builds, repairs and releases iOS and iPadOS apps with Swift and SwiftUI: state, navigation, concurrency, storage, offline, memory, background work, privacy, tests, signing and App Store review. |
+| [`java-services`](departments/17-app-platforms/skills/java-services/SKILL.md) | Builds and repairs Java and Kotlin services, mostly with Spring Boot: versions, structure, transactions, JPA, virtual threads, pools, memory and garbage collection, containers, tests and upgrades. |
+| [`python-services`](departments/17-app-platforms/skills/python-services/SKILL.md) | Builds and repairs Python services, jobs and tools: project setup with uv, types, FastAPI or Django, async or threads, database sessions, settings, logging, packaging, memory and speed. |
+| [`react-apps`](departments/17-app-platforms/skills/react-apps/SKILL.md) | Builds and repairs React and Next.js applications: where state lives, effects, server and client components, data loading, caching, forms, lists, speed, hydration errors, security of server functions and upgrades. |
+| [`rust-services`](departments/17-app-platforms/skills/rust-services/SKILL.md) | Builds and repairs Rust services, libraries and tools: ownership without fights, errors, async with Tokio, shared state, unsafe, features, build time, tests and releases. |
+| [`typescript-apps`](departments/17-app-platforms/skills/typescript-apps/SKILL.md) | Builds and repairs TypeScript and Node.js applications: strict settings, types that tell the truth, checks at the border, modules, async errors, memory, packages, monorepos and moving to new versions. |
 
 ---
 
