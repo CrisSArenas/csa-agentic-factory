@@ -4,25 +4,55 @@
 
 | Need | Agent |
 |---|---|
-| Go or no-go | `release-lead` |
-| Checks and builds | `ci-engineer` |
-| Docs | `docs-writer` |
-| A live problem | `incident-responder` |
+| Go or no go, plan, way back | `release-lead` |
+| Checks, builds, deployments | `ci-engineer` |
+| Docs and instructions | `docs-writer` |
+| Something is broken for users now | `incident-responder` |
 
 ## Normal order
 
-`ci-setup` (once) -> `ship` -> `rollout` (if risky) -> `observability` -> `docs-sync`
+`ci-setup` (once) -> `ship` -> `rollout` (if risky) -> `docs-sync`
 
-When it breaks: `incident`
+Before the first real user: `observability`. When it breaks: `incident`.
 
-## Rules
+## One step or several?
 
-1. Nobody releases without the owner's approval.
-2. Know the way back before you go forward.
-3. Run the checks on exactly what you will release.
-4. A release is finished when the real system was checked.
-5. In an incident, limit the damage first and find the cause later.
-6. Secrets come from a secret store, never from a file.
+| Change | Way |
+|---|---|
+| Text, small repair, easy to undo | `ship`, at once for all |
+| New function | `ship`, switched off, then switch on |
+| Money, data, sign-in, new provider, large rebuild | `rollout` with stop values |
+| Change to tables | First `schema-change`, then code |
+| No way back | Owner hears it in exactly these words, second person, small steps |
+
+## What needs the yes of the owner
+
+Each time, for this commit: merging, publishing, deploying, enlarging a rollout, messages to users, secrets, rights, branch rules, everything that costs money. In an incident, the lead named by the owner decides.
+
+## Rules that are never skipped
+
+1. Nobody releases without the yes of the owner. An old yes does not count.
+2. Know the way back before you go forward, and try it.
+3. Run the checks on exactly what will be released. Build once.
+4. Stop values are fixed before the start, and not changed on the way.
+5. At a stop value, go back first and discuss later.
+6. A release is finished when somebody has done the main task in the real system.
+7. In an incident, limit the harm first and look for the cause later.
+8. Save logs and the state before you restart or clean up.
+9. Secrets come from a store. In texts, only their names appear.
+10. Red is repaired or taken back, and never started again until it is green.
+11. Each switch and each exception has an owner and an end.
+12. Reviews after failures name causes, and not people.
+
+## Others nearby
+
+| Topic | Where |
+|---|---|
+| Is the change good? | `08-quality` |
+| Security of the pipeline and packages | `06-cybersecurity` |
+| Duty plans, goals, load, disaster | `15-reliability` |
+| Attack or stolen data | `18-security-operations`, skill `security-incident` |
+| Servers, containers, clusters | `13-servers` |
 
 ---
 
