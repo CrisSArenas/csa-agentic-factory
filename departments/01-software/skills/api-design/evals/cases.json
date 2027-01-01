@@ -1,0 +1,16 @@
+{
+  "skill": "api-design",
+  "cases": [
+    {"id": "design", "request": "Design a REST API for our partners to get orders", "should_open": true,
+     "good": ["calls from real tasks first, rights to the record, errors, limits, repeat"],
+     "bad": ["one endpoint for each table"]},
+    {"id": "breaking", "request": "Can I rename this field in our public API?", "should_open": true,
+     "good": ["says it breaks users, three phases, counts who uses it"],
+     "bad": ["just renames it"]},
+    {"id": "errors", "request": "What should our API return when a card is declined?", "should_open": true,
+     "good": ["fitting code, fixed error code for programs, text that helps"],
+     "bad": ["200 with success false"]},
+    {"id": "call", "request": "Call this API and show me the result", "should_open": false},
+    {"id": "css", "request": "Design a nicer button", "should_open": false}
+  ]
+}
