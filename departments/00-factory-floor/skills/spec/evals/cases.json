@@ -1,0 +1,16 @@
+{
+  "skill": "spec",
+  "cases": [
+    {"id": "write", "request": "Write a spec for letting users upload a profile photo", "should_open": true,
+     "good": ["checks for normal, empty, wrong, not allowed, outside failure, limit", "what is not included"],
+     "bad": ["tables and classes", "words such as fast and easy"]},
+    {"id": "criteria", "request": "What are good acceptance criteria for our password reset?", "should_open": true,
+     "good": ["when-then with visible results, also for strangers"],
+     "bad": ["only the happy way"]},
+    {"id": "agents", "request": "I want to give this feature to three agents, what do they need from me?", "should_open": true,
+     "good": ["goal, checks, files they may change, what to do in doubt"],
+     "bad": ["one sentence"]},
+    {"id": "typo", "request": "Fix this typo in the README", "should_open": false},
+    {"id": "design", "request": "Should we use a queue or a cron job here?", "should_open": false}
+  ]
+}
