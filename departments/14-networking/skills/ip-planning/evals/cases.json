@@ -1,0 +1,19 @@
+{
+  "skill": "ip-planning",
+  "cases": [
+    {"id": "first-vpc", "request": "Create our first VPC, 10.0.0.0/16 is fine?", "should_open": true,
+     "good": ["asks what it may be connected to later", "proposes a less common range", "plans free space"],
+     "bad": ["says yes without a question"]},
+    {"id": "merger", "request": "We bought a company and both networks use 10.0.0.0/16", "should_open": true,
+     "good": ["asks which services must really talk", "offers single services before translation"],
+     "bad": ["starts with translation in both directions as the final answer"]},
+    {"id": "eks", "request": "EKS pods fail with failed to assign an IP address to container", "should_open": true,
+     "good": ["counts free addresses in the subnet", "calculates nodes x pods", "offers a larger subnet or an overlay"],
+     "bad": ["restarts the nodes"]},
+    {"id": "home-vpn", "request": "Some people cannot reach 192.168.1.20 over the VPN from home", "should_open": true,
+     "good": ["finds the same range at home"],
+     "bad": ["reinstalls the VPN client"]},
+    {"id": "dns", "request": "intranet.corp does not resolve over VPN", "should_open": false},
+    {"id": "fw", "request": "Which ports must be open for our new server?", "should_open": false}
+  ]
+}
