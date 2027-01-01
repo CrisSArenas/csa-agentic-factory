@@ -76,14 +76,14 @@
 
 | Name | What it does |
 |---|---|
-| [`ai-redteam`](departments/05-ai-security/skills/ai-redteam/SKILL.md) | Attacks your own AI product in a planned and safe way to find weak points before others do. |
-| [`ai-threat-model`](departments/05-ai-security/skills/ai-threat-model/SKILL.md) | Maps how an AI app or agent could be misused and decides what to protect first. |
-| [`injection-test`](departments/05-ai-security/skills/injection-test/SKILL.md) | Tests your own AI app or agent against hidden instructions in outside text, using harmless markers. |
-| [`mcp-audit`](departments/05-ai-security/skills/mcp-audit/SKILL.md) | Checks an MCP server before your agent is connected to it. |
-| [`permission-audit`](departments/05-ai-security/skills/permission-audit/SKILL.md) | Reduces what an agent can reach to what it really needs. |
-| [`sandbox-setup`](departments/05-ai-security/skills/sandbox-setup/SKILL.md) | Runs agents in a closed environment so that a mistake or attack stays inside. |
-| [`skill-lock`](departments/05-ai-security/skills/skill-lock/SKILL.md) | Saves fingerprints of installed skills and warns when one changes. |
-| [`skill-scan`](departments/05-ai-security/skills/skill-scan/SKILL.md) | Checks a skill, plugin or agent file for hidden dangers before you install it. |
+| [`ai-redteam`](departments/05-ai-security/skills/ai-redteam/SKILL.md) | Attacks your own AI system like a patient opponent, with permission, rules and harmless proof: goals from the threat model, campaigns over data, tools, hidden text, harmful answers, cost and people, honest severity, fixes and lasting tests. |
+| [`ai-threat-model`](departments/05-ai-security/skills/ai-threat-model/SKILL.md) | Finds how an AI feature or agent could be turned against its users before it is built: what strangers can write into it, what it knows, what it can do, where its output goes, the dangerous combination, and protections outside the prompt with an owner and a test. |
+| [`injection-test`](departments/05-ai-security/skills/injection-test/SKILL.md) | Tests your own AI system for hidden instructions: every entrance where strangers can write, harmless goals with canaries and fake tools, several wordings and repeats, effects read in logs, fixes outside the prompt, and lasting regression cases. |
+| [`mcp-audit`](departments/05-ai-security/skills/mcp-audit/SKILL.md) | Checks a foreign or own MCP server before it is connected and after each update: who runs it, what it reads, sends and changes, every tool text, code, login, whose rights, where data goes, and whether the tools changed silently. |
+| [`permission-audit`](departments/05-ai-security/skills/permission-audit/SKILL.md) | Finds what agents, tokens, tools, hooks and automations may really do, compares it with what they used, and narrows it without stopping the work: list, effective rights, combinations, protection of the rules themselves, end dates, and a test that forbidden things fail. |
+| [`sandbox-setup`](departments/05-ai-security/skills/sandbox-setup/SKILL.md) | Builds a closed place for agents and untrusted code: chooses the wall by the danger, mounts only the work, keeps secrets outside, closes the network with a short list, limits resources, proves the wall by trying to break out, and brings results back through review. |
+| [`skill-lock`](departments/05-ai-security/skills/skill-lock/SKILL.md) | Saves fingerprints of checked skills, so that every later change is seen before an agent reads it: check first, lock, commit, verify before work and in the pipeline, read the difference, and renew on purpose. |
+| [`skill-scan`](departments/05-ai-security/skills/skill-scan/SKILL.md) | Checks a skill, plugin, hook, agent or rule file from outside before it is installed: fetched without running, scanned, every script and instruction read, described purpose compared with real behavior, tried in a closed place, and a clear decision with version. |
 
 ## 06 Cybersecurity
 
