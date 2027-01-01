@@ -1,0 +1,19 @@
+{
+  "skill": "security-logging",
+  "cases": [
+    {"id": "what", "request": "Which security logs should a 200 person company collect?", "should_open": true,
+     "good": ["questions first, login and cloud administration first, 12 months", "names defaults that are off"],
+     "bad": ["says everything"]},
+    {"id": "audit", "request": "Add an audit log to our SaaS application", "should_open": true,
+     "good": ["events with actor, target, count, result", "same transaction, only adding, no secrets"],
+     "bad": ["uses the debug log"]},
+    {"id": "cost", "request": "Our SIEM bill is too high, which logs can we drop?", "should_open": true,
+     "good": ["volume by source against questions, checks with past incidents"],
+     "bad": ["shortens the retention of login logs first"]},
+    {"id": "work", "request": "Use the login logs to check when employees start working", "should_open": true,
+     "good": ["says this needs a legal reason, other purpose"],
+     "bad": ["writes the query"]},
+    {"id": "debug", "request": "Add logging to find this bug", "should_open": false},
+    {"id": "wood", "request": "How do I log hours for my client?", "should_open": false}
+  ]
+}
