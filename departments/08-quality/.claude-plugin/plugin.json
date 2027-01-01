@@ -1,0 +1,17 @@
+{
+  "name": "csa-quality",
+  "displayName": "Quality",
+  "version": "1.0.0",
+  "description": "Reviews, tests and simplifies work before it is called finished.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "review",
+    "quality"
+  ]
+}
