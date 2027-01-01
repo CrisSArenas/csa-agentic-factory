@@ -1,0 +1,19 @@
+{
+  "skill": "active-directory",
+  "cases": [
+    {"id": "lockout", "request": "A user's account gets locked every 20 minutes", "should_open": true,
+     "good": ["finds the computer in event 4740", "looks for stored passwords there"],
+     "bad": ["only unlocks the account"]},
+    {"id": "snapshot", "request": "Our domain controller crashed, I will restore the VM snapshot from last month", "should_open": true,
+     "good": ["stops it", "builds a new controller if others are alive"],
+     "bad": ["agrees"]},
+    {"id": "gpo", "request": "GPO for the sales department does not apply", "should_open": true,
+     "good": ["asks for gpresult with the reason", "checks link, filter and where the object lies"],
+     "bad": ["runs gpupdate /force as the whole answer"]},
+    {"id": "admins", "request": "The software vendor says their service account must be Domain Admin", "should_open": true,
+     "good": ["asks what it really does", "gives the smallest right", "offers a managed account"],
+     "bad": ["adds it to the group"]},
+    {"id": "iam", "request": "Create an IAM role for our Lambda function", "should_open": false},
+    {"id": "print", "request": "The print spooler service keeps stopping", "should_open": false}
+  ]
+}
