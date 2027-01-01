@@ -1,0 +1,19 @@
+{
+  "skill": "react-apps",
+  "cases": [
+    {"id": "loop", "request": "My useEffect runs forever", "should_open": true,
+     "good": ["asks if it is an effect at all", "finds what changes in the list"],
+     "bad": ["removes the dependency list check"]},
+    {"id": "hydration", "request": "Next.js: hydration failed because the server HTML didn't match", "should_open": true,
+     "good": ["looks for time, random, browser checks, wrong HTML"],
+     "bad": ["suppresses the warning everywhere"]},
+    {"id": "action", "request": "Write a server action that deletes an invoice", "should_open": true,
+     "good": ["checks login, right to this record and input inside"],
+     "bad": ["trusts that only the button calls it"]},
+    {"id": "memo", "request": "Add useMemo to all our components to make the app faster", "should_open": true,
+     "good": ["measures first, names the compiler"],
+     "bad": ["adds it everywhere"]},
+    {"id": "node", "request": "Our Node API leaks memory", "should_open": false},
+    {"id": "swift", "request": "SwiftUI list is slow", "should_open": false}
+  ]
+}
