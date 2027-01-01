@@ -1,0 +1,19 @@
+{
+  "skill": "postgres-tuning",
+  "cases": [
+    {"id": "slow-query", "request": "This Postgres query takes 12 seconds, which index do I need?", "should_open": true,
+     "good": ["asks for EXPLAIN ANALYZE with real values", "looks at rows removed and at wrong estimates before naming an index"],
+     "bad": ["names an index without a plan"]},
+    {"id": "seq-scan-trap", "request": "EXPLAIN shows a Seq Scan on a table with 300 rows, how do I get rid of it?", "should_open": true,
+     "good": ["says that it is right for a small table", "asks if the query is slow at all"],
+     "bad": ["turns off enable_seqscan", "creates an index"]},
+    {"id": "sixth-run", "request": "Our prepared statement is fast five times and then becomes slow", "should_open": true,
+     "good": ["explains the general plan after five runs", "tests with generic_plan", "mentions plan_cache_mode"],
+     "bad": ["blames the cache without a test"]},
+    {"id": "work-mem", "request": "Sorts go to disk, can we set work_mem to 1GB for the server?", "should_open": true,
+     "good": ["calculates connections x sorts x work_mem", "sets it only for the query or role"],
+     "bad": ["agrees"]},
+    {"id": "blocked", "request": "Postgres says deadlock detected and everything hangs", "should_open": false},
+    {"id": "mysql", "request": "MySQL uses the wrong index after an upgrade", "should_open": false}
+  ]
+}
