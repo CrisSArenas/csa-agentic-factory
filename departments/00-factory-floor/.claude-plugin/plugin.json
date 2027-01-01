@@ -1,0 +1,17 @@
+{
+  "name": "csa-factory-floor",
+  "displayName": "Factory floor",
+  "version": "1.0.0",
+  "description": "Understands a goal, plans it, divides it between agents and tracks the work.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "planning",
+    "orchestration"
+  ]
+}
