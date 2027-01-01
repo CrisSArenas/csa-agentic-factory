@@ -1,6 +1,6 @@
 # The team
 
-95 agents in 16 departments. Each one has one job.
+103 agents in 17 departments. Each one has one job.
 
 ## 00 Factory floor
 
@@ -176,6 +176,19 @@
 | [`monitoring-specialist`](departments/15-reliability/agents/monitoring-specialist.md) | Builds and repairs monitoring: metrics, logs, traces, dashboards, PromQL, collectors, alert routing, labels, retention and cost with Prometheus, Grafana, OpenTelemetry, Datadog or cloud tools. |
 | [`reliability-lead`](departments/15-reliability/agents/reliability-lead.md) | Leads reliability work: finds out how reliable something must be, where the largest risk is, and which specialist repairs it, and keeps the balance between new features and stability. |
 | [`slo-engineer`](departments/15-reliability/agents/slo-engineer.md) | Turns what users need into measurable goals, error budgets and a few alerts that matter. |
+
+## 16 AI platforms
+
+| Name | What it does |
+|---|---|
+| [`agent-framework-specialist`](departments/16-ai-platforms/agents/agent-framework-specialist.md) | Builds agents that survive restarts, wait for approvals and can be understood, with or without a framework. |
+| [`ai-platform-lead`](departments/16-ai-platforms/agents/ai-platform-lead.md) | Decides which AI platform, model class and way of running fits a product, and splits the work between the platform specialists. |
+| [`claude-platform-specialist`](departments/16-ai-platforms/agents/claude-platform-specialist.md) | Builds, migrates and repairs applications on the Claude API and its agent products. |
+| [`cloud-ai-specialist`](departments/16-ai-platforms/agents/cloud-ai-specialist.md) | Runs AI models through Amazon Bedrock, Microsoft Foundry and Google Cloud with the right data location, rights, limits and cost. |
+| [`mlops-specialist`](departments/16-ai-platforms/agents/mlops-specialist.md) | Brings own machine learning models into production and keeps them right: leak checks, time-based tests, repeatable training, registry, gated release, drift and truth monitoring, rollback. |
+| [`model-serving-specialist`](departments/16-ai-platforms/agents/model-serving-specialist.md) | Runs language models on own or rented GPUs for many users: sizing, vLLM or SGLang settings, batching, prefix cache, limits, scaling, updates, monitoring and cost for each million tokens. |
+| [`open-model-specialist`](departments/16-ai-platforms/agents/open-model-specialist.md) | Finds and checks open-weight models for a task: license, origin, file safety, languages, size, quantization, chat template and an own blind test. |
+| [`openai-platform-specialist`](departments/16-ai-platforms/agents/openai-platform-specialist.md) | Builds, migrates and repairs applications on the OpenAI API. |
 
 ---
 
