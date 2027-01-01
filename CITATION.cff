@@ -10,6 +10,6 @@ authors:
 repository-code: "https://github.com/CrisSArenas/csa-agentic-factory"
 url: "https://github.com/CrisSArenas/csa-agentic-factory"
 license: Apache-2.0
-version: "2.0.0"
+version: "2.0.1"
 date-released: "2027-01-01"
 keywords: [ai-agents, agent-skills, agentic-coding, software-factory, orchestration, ai-security, data-engineering]

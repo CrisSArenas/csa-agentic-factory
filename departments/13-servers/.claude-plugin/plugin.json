@@ -1,7 +1,7 @@
 {
   "name": "csa-servers",
   "displayName": "Servers and infrastructure",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Specialists for Linux, Windows Server, Kubernetes, containers, Terraform, Ansible and backups.",
   "author": {
     "name": "Cristian Arenas",

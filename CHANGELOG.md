@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.1 (2027-01-01)
 
 - The long credit line at the end of every file is gone. Skills and agents name the author and the license in their header, other pages end with a short copyright line
 - The minimum lengths for skills are lower by the words of that line

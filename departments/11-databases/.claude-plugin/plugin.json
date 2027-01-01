@@ -1,7 +1,7 @@
 {
   "name": "csa-databases",
   "displayName": "Databases",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Specialists for Postgres, MySQL, SQL Server, MongoDB, Redis, search and vector databases.",
   "author": {
     "name": "Cristian Arenas",

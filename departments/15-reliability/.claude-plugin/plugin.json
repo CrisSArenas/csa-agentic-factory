@@ -1,7 +1,7 @@
 {
   "name": "csa-reliability",
   "displayName": "Reliability",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Service targets, monitoring, on-call, capacity and recovery for systems that must not stop.",
   "author": {
     "name": "Cristian Arenas",

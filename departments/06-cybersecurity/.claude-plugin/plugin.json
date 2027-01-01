@@ -1,7 +1,7 @@
 {
   "name": "csa-cybersecurity",
   "displayName": "Cybersecurity",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Finds security bugs in code you own and proves the fixes.",
   "author": {
     "name": "Cristian Arenas",
