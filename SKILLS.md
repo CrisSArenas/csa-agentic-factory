@@ -1,6 +1,6 @@
 # The skills
 
-141 skills in 15 departments. Each one is about a page long.
+148 skills in 16 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -217,6 +217,18 @@
 | [`switching`](departments/14-networking/skills/switching/SKILL.md) | Plans and repairs switches, VLANs, trunks, link aggregation and spanning tree, and stops loops and unknown devices. |
 | [`tls-certificates`](departments/14-networking/skills/tls-certificates/SKILL.md) | Gets, installs, renews and watches TLS certificates so that none of them ever expires by surprise, for websites, APIs, inner services and mutual TLS. |
 | [`vpn-zero-trust`](departments/14-networking/skills/vpn-zero-trust/SKILL.md) | Plans and repairs secure access for people, sites and services with IPsec, WireGuard, client VPN or access by identity (zero trust, ZTNA). |
+
+## 15 Reliability
+
+| Name | What it does |
+|---|---|
+| [`capacity-planning`](departments/15-reliability/skills/capacity-planning/SKILL.md) | Finds out how much a system can carry, when it will be full, and what to do before a big day: load model, bottleneck, load tests, headroom, forecasts, autoscaling limits and cost. |
+| [`disaster-recovery`](departments/15-reliability/skills/disaster-recovery/SKILL.md) | Plans and practises how a company goes on and comes back when something large is gone: a region, a provider, all systems after ransomware, a building or key people. |
+| [`distributed-tracing`](departments/15-reliability/skills/distributed-tracing/SKILL.md) | Adds and uses tracing with OpenTelemetry to see where one request loses its time or fails across services, queues and databases: instrumentation, context, attributes, sampling, collector and reading traces. |
+| [`failure-testing`](departments/15-reliability/skills/failure-testing/SKILL.md) | Breaks things on purpose, in a small and safe way, to find out if a system really survives what it promises: lost machines, slow services, full disks, wrong answers, failovers. |
+| [`monitoring-stack`](departments/15-reliability/skills/monitoring-stack/SKILL.md) | Builds monitoring that finds faults before users do and costs less than the system itself: metrics, logs, dashboards, alerts, retention and labels with Prometheus, Grafana, OpenTelemetry, Loki, Datadog, CloudWatch or others. |
+| [`on-call`](departments/15-reliability/skills/on-call/SKILL.md) | Sets up and improves on-call and incident handling: rota, handover, runbooks, severity, roles, status updates, escalation, and reviews without blame. |
+| [`slo-design`](departments/15-reliability/skills/slo-design/SKILL.md) | Defines how reliable a service must be from the view of its users, measures it, and turns it into an error budget and alerts that matter. |
 
 ---
 
