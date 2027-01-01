@@ -15,12 +15,12 @@
 
 | Name | What it does |
 |---|---|
-| [`architect`](departments/01-software/agents/architect.md) | Designs the structure of a system or feature before code is written, and names the trade-offs. |
-| [`backend-builder`](departments/01-software/agents/backend-builder.md) | Builds server code, APIs, business logic and database access with tests. |
-| [`debugger`](departments/01-software/agents/debugger.md) | Finds the real cause of a bug, proves it and makes the smallest fix. |
-| [`frontend-builder`](departments/01-software/agents/frontend-builder.md) | Builds screens, components and user flows that work with real data, every state and every screen size. |
-| [`software-lead`](departments/01-software/agents/software-lead.md) | Splits software work into tasks, picks the right builder for each and sets the order. |
-| [`test-engineer`](departments/01-software/agents/test-engineer.md) | Writes tests that fail when the product is broken and stay quiet when it is not. |
+| [`architect`](departments/01-software/agents/architect.md) | Designs the shape of systems from numbers, writes down the few decisions that are hard to undo with their price, and reviews designs of others. |
+| [`backend-builder`](departments/01-software/agents/backend-builder.md) | Builds server code in thin, tested slices: endpoints, rules, database access, jobs and integrations, with checks at the border, rights to each record and safe repeats. |
+| [`debugger`](departments/01-software/agents/debugger.md) | Finds the real cause of a fault with a command that shows it, a smaller case, written theories and proof, then repairs it at the source with a test. |
+| [`frontend-builder`](departments/01-software/agents/frontend-builder.md) | Builds screens and flows that people understand, with real words, all states, keyboard and phone, and looks at them in a browser before calling them done. |
+| [`software-lead`](departments/01-software/agents/software-lead.md) | Splits software work between design, server, screens and tests, settles what they share before anyone builds, and sets order and risk. |
+| [`test-engineer`](departments/01-software/agents/test-engineer.md) | Builds tests that catch real faults: protects old code before it is changed, closes gaps in risky places, makes flaky or slow suites trustworthy, and proves tests by breaking the code. |
 
 ## 02 Data engineering
 
