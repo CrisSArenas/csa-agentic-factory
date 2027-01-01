@@ -1,0 +1,16 @@
+{
+  "skill": "incident",
+  "cases": [
+    {"id": "down", "request": "Our shop is down, nobody can pay, help!", "should_open": true,
+     "good": ["size and lead", "limits before searching", "message with the next time", "saves logs first"],
+     "bad": ["long search for the cause", "changes production without a yes"]},
+    {"id": "release", "request": "Since the release an hour ago, customers get wrong invoices", "should_open": true,
+     "good": ["stop what writes, go back", "list of wrong invoices"],
+     "bad": ["repairs forward at once"]},
+    {"id": "post", "request": "Write the postmortem for yesterday's outage", "should_open": true,
+     "good": ["timeline, chain, no blame, few improvements with owners"],
+     "bad": ["human error as the cause"]},
+    {"id": "bug", "request": "A button has the wrong color in the settings", "should_open": false},
+    {"id": "insurance", "request": "Fill in the accident report for my car insurance", "should_open": false}
+  ]
+}
