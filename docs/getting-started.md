@@ -1,0 +1,60 @@
+# Getting started
+
+You need [git](https://git-scm.com), Python 3.9 or newer, and Claude Code or Codex.
+
+## Way 1: as plugins in Claude Code
+
+Write this in Claude Code:
+
+```
+/plugin marketplace add CrisSArenas/csa-agentic-factory
+/plugin install csa-factory-floor@csa-agentic-factory
+/plugin install csa-software@csa-agentic-factory
+```
+
+Add more departments the same way. Plugin skills carry the department's name, for example `/csa-factory-floor:start`.
+
+## Way 2: into your project, with the tool
+
+This also installs the board, the loops and the checks.
+
+```
+git clone https://github.com/CrisSArenas/csa-agentic-factory
+cd csa-agentic-factory
+python tools/factory.py install --to PATH/TO/YOUR/PROJECT --departments factory-floor,software,quality
+```
+
+| Option | What it does |
+|---|---|
+| `--departments all` | Installs all ten |
+| `--agent codex` | Installs for Codex |
+| `--guard` | Claude Code only: also stops dangerous commands |
+| `--force` | Replaces files you have changed |
+
+On Mac and Linux the command may be `python3`.
+
+## First job
+
+1. Open your project and add your test command to `.factory/config.json`:
+
+   ```json
+   { "checks": ["npm test"] }
+   ```
+
+2. Ask your agent:
+
+   > Use the start skill. I want customers to be able to download their invoices.
+
+3. It chooses the smallest process that fits, asks what it must know, and begins.
+
+## Begin with three skills
+
+You do not have to learn everything. These three cover most days:
+
+- `start` finds the right way
+- `debugging` finds the real cause
+- `review-code` gives a second opinion
+
+---
+
+*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. Copyright 2026. Keep this credit when you share or adapt it.*
