@@ -170,6 +170,17 @@
       },
       "license": "Apache-2.0",
       "category": "development"
+    },
+    {
+      "name": "csa-reliability",
+      "source": "./departments/15-reliability",
+      "description": "Service targets, monitoring, on-call, capacity and recovery for systems that must not stop.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
     }
   ]
 }
