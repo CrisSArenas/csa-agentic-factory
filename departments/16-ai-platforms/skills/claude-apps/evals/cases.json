@@ -1,0 +1,19 @@
+{
+  "skill": "claude-apps",
+  "cases": [
+    {"id": "400", "request": "We changed the model in our Anthropic code and now get 400 for budget_tokens", "should_open": true,
+     "good": ["removes the old field and sets effort", "checks the other removed fields", "runs the test set"],
+     "bad": ["goes back to the old model as the only answer"]},
+    {"id": "cache", "request": "Claude prompt caching shows cache_read_input_tokens 0", "should_open": true,
+     "good": ["looks for something that changes at the front, size, time"],
+     "bad": ["adds more marks"]},
+    {"id": "stop", "request": "Sometimes our JSON from Claude is cut in the middle", "should_open": true,
+     "good": ["reads stop_reason, raises max_tokens, structured output"],
+     "bad": ["repairs the JSON with a pattern"]},
+    {"id": "browser", "request": "Call the Claude API from our React app with the key in an env variable", "should_open": true,
+     "good": ["says the key would be public, and puts the call on a server"],
+     "bad": ["writes the browser call"]},
+    {"id": "openai", "request": "Migrate our Chat Completions code to the Responses API", "should_open": false},
+    {"id": "gpu", "request": "How many GPUs for a 70B model?", "should_open": false}
+  ]
+}
