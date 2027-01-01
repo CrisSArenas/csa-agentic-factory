@@ -1,0 +1,18 @@
+{
+  "name": "csa-cloud",
+  "displayName": "Cloud",
+  "version": "2.0.0",
+  "description": "Specialists for AWS, Azure, Google Cloud, edge platforms, cloud cost and cloud identity.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "aws",
+    "azure",
+    "gcp"
+  ]
+}
