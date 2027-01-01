@@ -1,0 +1,16 @@
+{
+  "skill": "write-skill",
+  "cases": [
+    {"id": "new", "request": "Make a skill out of how we write our incident reports", "should_open": true,
+     "good": ["watches without it first, only what is missing, description, with and without"],
+     "bad": ["writes general advice"]},
+    {"id": "closed", "request": "My skill never gets triggered", "should_open": true,
+     "good": ["words of the askers, use when, ten near sentences"],
+     "bad": ["writes ALWAYS USE THIS"]},
+    {"id": "clean", "request": "We have 120 skills and the agent got worse", "should_open": true,
+     "good": ["counts what is opened, joins, deletes, packages"],
+     "bad": ["adds a skill that chooses skills"]},
+    {"id": "cv", "request": "Which skills should I put on my CV?", "should_open": false},
+    {"id": "rule", "request": "Remember that we release on Thursdays", "should_open": false}
+  ]
+}
