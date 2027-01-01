@@ -1,0 +1,19 @@
+{
+  "skill": "openai-apps",
+  "cases": [
+    {"id": "responses", "request": "Move our Chat Completions code to the Responses API", "should_open": true,
+     "good": ["maps the fields, gives back all output items, decides about store", "compares old and new with a test set"],
+     "bad": ["only renames the function"]},
+    {"id": "quota", "request": "OpenAI returns 429 insufficient_quota, let's add more retries", "should_open": true,
+     "good": ["says retries never help here, it is money or a limit"],
+     "bad": ["adds retries"]},
+    {"id": "retire", "request": "Our OpenAI model will be shut down next month", "should_open": true,
+     "good": ["finds all uses, builds a test set, both side by side"],
+     "bad": ["replaces the name everywhere and releases"]},
+    {"id": "data", "request": "Does OpenAI store what we send with the Responses API?", "should_open": true,
+     "good": ["says answers are stored by default, names store=False and the logs", "separates storing from training"],
+     "bad": ["says nothing is stored"]},
+    {"id": "claude", "request": "tool_use ids were found without tool_result", "should_open": false},
+    {"id": "image", "request": "Design a logo for my shop", "should_open": false}
+  ]
+}
