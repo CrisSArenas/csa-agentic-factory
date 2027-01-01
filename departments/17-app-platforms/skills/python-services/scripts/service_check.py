@@ -114,7 +114,8 @@ def check(text):
     finder = Finder()
     finder.visit(ast.parse(text))
     lines = text.splitlines()
-    return sorted({f for f in finder.found if "# ok:" not in lines[f[1] - 1]}, key=lambda f: f[1])
+    found = dict.fromkeys(f for f in finder.found if "# ok:" not in lines[f[1] - 1])  # no doubles, same order every time
+    return sorted(found, key=lambda f: f[1])
 
 
 def files(paths):
