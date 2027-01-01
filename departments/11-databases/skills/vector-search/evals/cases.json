@@ -1,0 +1,19 @@
+{
+  "skill": "vector-search",
+  "cases": [
+    {"id": "filter-few", "request": "pgvector returns only 2 results when I filter by tenant, but LIMIT is 10", "should_open": true,
+     "good": ["explains that the filter works after the candidates were chosen", "compares with exact search", "offers scanning on, a partial index or exact search"],
+     "bad": ["says that there are only 2 matching rows without checking"]},
+    {"id": "which-store", "request": "We have 80,000 document chunks in Postgres. Should we buy Pinecone?", "should_open": true,
+     "good": ["says to start with Postgres", "asks for a measured limit first", "names the price of a second copy"],
+     "bad": ["recommends a dedicated store without numbers"]},
+    {"id": "no-error-trap", "request": "Our vector index has no errors and is fast, so recall is fine, right?", "should_open": true,
+     "good": ["says that missing results give no error", "measures against exact search"],
+     "bad": ["says yes"]},
+    {"id": "new-model", "request": "We switched the embedding model yesterday for new documents and results are strange", "should_open": true,
+     "good": ["finds the mixed vectors", "embeds everything with one model"],
+     "bad": ["changes index settings"]},
+    {"id": "prompt", "request": "The chatbot has the right documents but answers in the wrong tone", "should_open": false},
+    {"id": "fulltext", "request": "Elasticsearch ranks the title match below the body match", "should_open": false}
+  ]
+}
