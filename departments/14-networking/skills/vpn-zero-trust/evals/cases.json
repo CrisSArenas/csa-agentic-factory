@@ -1,0 +1,19 @@
+{
+  "skill": "vpn-zero-trust",
+  "cases": [
+    {"id": "supplier", "request": "Our machine supplier needs VPN access for maintenance", "should_open": true,
+     "good": ["gives one service and not the network", "one account for each person with a second factor", "sets an end"],
+     "bad": ["creates a shared account with access to the network"]},
+    {"id": "phase2", "request": "IPsec tunnel to our partner is up but no traffic goes through", "should_open": true,
+     "good": ["checks the counters in both directions", "compares the lists of networks", "looks at the way back"],
+     "bad": ["deletes and builds the tunnel again as the first step"]},
+    {"id": "replace", "request": "Management wants zero trust by the end of the month, which product do we buy?", "should_open": true,
+     "good": ["says that it is not a product", "starts with the second factor and rights by group"],
+     "bad": ["names a product as the complete answer"]},
+    {"id": "hang", "request": "WireGuard connects but large downloads stall", "should_open": true,
+     "good": ["checks the packet size"],
+     "bad": ["changes the keys"]},
+    {"id": "ranges", "request": "Which IP range should we use for 12 branch offices?", "should_open": false},
+    {"id": "oauth", "request": "Add Google login to our web app", "should_open": false}
+  ]
+}
