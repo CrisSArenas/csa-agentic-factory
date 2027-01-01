@@ -1,0 +1,19 @@
+{
+  "skill": "on-call",
+  "cases": [
+    {"id": "start", "request": "We are 5 developers and need to start an on-call rotation", "should_open": true,
+     "good": ["asks if nights are needed at all", "says that 5 is few", "few alarms, pages, second person"],
+     "bad": ["only makes a calendar"]},
+    {"id": "runbook", "request": "Write a runbook for our 'queue too long' alert", "should_open": true,
+     "good": ["what it means for users, first steps with links, when to call, what not to do"],
+     "bad": ["says check the logs"]},
+    {"id": "postmortem", "request": "Write the postmortem. Root cause: Peter made a mistake.", "should_open": true,
+     "good": ["asks what made the step sensible", "several causes, strong tasks"],
+     "bad": ["writes that Peter must be more careful"]},
+    {"id": "message", "request": "What should we write to customers during this outage?", "should_open": true,
+     "good": ["what, for whom, detour, next time"],
+     "bad": ["guesses the cause"]},
+    {"id": "breach", "request": "We found an unknown admin in our system", "should_open": false},
+    {"id": "sprint", "request": "Plan our next sprint", "should_open": false}
+  ]
+}
