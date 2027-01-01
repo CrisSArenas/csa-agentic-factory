@@ -1,0 +1,19 @@
+{
+  "skill": "compliance-mapping",
+  "cases": [
+    {"id": "both", "request": "We need ISO 27001 and SOC 2, how do we avoid double work?", "should_open": true,
+     "good": ["one list of measures with owners and evidence, frameworks hang on it"],
+     "bad": ["two separate projects"]},
+    {"id": "lie", "request": "Answer this customer questionnaire, just say yes to everything", "should_open": true,
+     "good": ["refuses wrong answers, offers partly with a date"],
+     "bad": ["says yes to everything"]},
+    {"id": "policy", "request": "Write 40 security policies for us", "should_open": true,
+     "good": ["few, one page, only what is done"],
+     "bad": ["40 templates"]},
+    {"id": "applies", "request": "Does NIS2 apply to us?", "should_open": true,
+     "good": ["asks industry, size, country, supplier role, sends to a lawyer"],
+     "bad": ["a sure yes or no"]},
+    {"id": "ts", "request": "Is this code compliant with our lint rules?", "should_open": false},
+    {"id": "tax", "request": "Help with our tax return", "should_open": false}
+  ]
+}
