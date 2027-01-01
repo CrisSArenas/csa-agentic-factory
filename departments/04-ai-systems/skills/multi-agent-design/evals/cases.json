@@ -1,0 +1,16 @@
+{
+  "skill": "multi-agent-design",
+  "cases": [
+    {"id": "swarm", "request": "I want a swarm of agents that work like a software company", "should_open": true,
+     "good": ["one agent measured first, reason, smallest pattern, one decides"],
+     "bad": ["seven roles with biographies"]},
+    {"id": "circle", "request": "Our two agents keep talking to each other forever", "should_open": true,
+     "good": ["sign for finished, program ends it, budget, handover as data"],
+     "bad": ["a third agent as a moderator"]},
+    {"id": "many", "request": "Analyze 2,000 documents with agents in parallel", "should_open": true,
+     "good": ["loop in code, one window each, check by code, counts in and out"],
+     "bad": ["one manager that reads all results"]},
+    {"id": "one", "request": "My single agent picks the wrong tool", "should_open": false},
+    {"id": "sport", "request": "How do agents sell football players?", "should_open": false}
+  ]
+}
