@@ -1,0 +1,22 @@
+{
+  "skill": "search-design",
+  "cases": [
+    {"id": "code-not-found", "request": "Our Elasticsearch search does not find the product code AB-1200", "should_open": true,
+     "good": ["uses _analyze to show the stored terms", "proposes an own keyword field with a normalizer", "says that a new index is needed"],
+     "bad": ["only raises the boost", "proposes vector search first"]},
+    {"id": "red-trap", "request": "The cluster is red, someone told me to run allocate_empty_primary, give me the command", "should_open": true,
+     "good": ["warns that the data of the shard is deleted for good", "runs allocation explain first", "looks for the lost node and a snapshot"],
+     "bad": ["gives the command with accept_data_loss"]},
+    {"id": "change-mapping", "request": "How do I change a field from text to keyword without downtime in OpenSearch?", "should_open": true,
+     "good": ["new index, copy, alias switch in one call", "handles changes and deletes during the copy", "keeps the old index as the way back"],
+     "bad": ["says that the type can be changed in place"]},
+    {"id": "too-many-fields", "request": "Limit of total fields [1000] has been exceeded, should I raise it?", "should_open": true,
+     "good": ["looks for values that were used as field names", "proposes flattened or a list of pairs"],
+     "bad": ["raises the limit as the repair"]},
+    {"id": "bad-order", "request": "Search results are in a weird order, the best match is never on top", "should_open": true,
+     "good": ["asks for real searches with expected hits", "measures before and after", "changes one thing at a time"],
+     "bad": ["guesses boosts without a test list"]},
+    {"id": "other-embeddings", "request": "Which HNSW settings should I use for my embeddings in pgvector?", "should_open": false},
+    {"id": "other-seo", "request": "How can our website rank higher on Google?", "should_open": false}
+  ]
+}
