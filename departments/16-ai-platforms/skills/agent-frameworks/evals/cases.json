@@ -1,0 +1,19 @@
+{
+  "skill": "agent-frameworks",
+  "cases": [
+    {"id": "which", "request": "LangGraph, OpenAI Agents SDK or something else for our support agent?", "should_open": true,
+     "good": ["asks if it is an agent at all and what is missing", "offers plain code first", "questions for choosing"],
+     "bad": ["names one without a question"]},
+    {"id": "five", "request": "Build a team of CEO, designer, coder and critic agents", "should_open": true,
+     "good": ["asks for the reason for several", "offers one agent with tools and measuring"],
+     "bad": ["builds five agents at once"]},
+    {"id": "twice", "request": "Our agent sent the email twice after a restart", "should_open": true,
+     "good": ["key for the job, saved before acting, test with a kill"],
+     "bad": ["tells the model not to do it twice"]},
+    {"id": "leave", "request": "We want to get rid of our agent framework", "should_open": true,
+     "good": ["tools and prompts free first, same test tasks side by side"],
+     "bad": ["rewrites everything at once"]},
+    {"id": "prompt", "request": "Write a better system prompt", "should_open": false},
+    {"id": "react", "request": "Which state library for our React app?", "should_open": false}
+  ]
+}
