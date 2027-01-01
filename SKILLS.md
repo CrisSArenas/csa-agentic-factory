@@ -63,14 +63,14 @@
 
 | Name | What it does |
 |---|---|
-| [`agent-design`](departments/04-ai-systems/skills/agent-design/SKILL.md) | Designs a single agent with a clear job, few tools and hard limits. |
-| [`agent-memory`](departments/04-ai-systems/skills/agent-memory/SKILL.md) | Gives an agent the right facts at the right time, and forgets the rest. |
-| [`agent-tracing`](departments/04-ai-systems/skills/agent-tracing/SKILL.md) | Records what an agent did, why and at what cost, so that failures can be understood. |
-| [`context-budget`](departments/04-ai-systems/skills/context-budget/SKILL.md) | Keeps an agent's context small and relevant so that it stays sharp and cheap. |
-| [`mcp-server`](departments/04-ai-systems/skills/mcp-server/SKILL.md) | Builds a safe and useful MCP server so that agents can use a system or data source. |
-| [`multi-agent-design`](departments/04-ai-systems/skills/multi-agent-design/SKILL.md) | Designs a team of agents that is better than one agent, with clear roles and handoffs. |
-| [`tool-design`](departments/04-ai-systems/skills/tool-design/SKILL.md) | Designs tools that agents call correctly and that stay safe when called wrongly. |
-| [`write-skill`](departments/04-ai-systems/skills/write-skill/SKILL.md) | Writes a skill that agents find at the right moment and that really changes the result. |
+| [`agent-design`](departments/04-ai-systems/skills/agent-design/SKILL.md) | Designs one agent that finishes a real job: whether an agent is needed at all, the job with examples and refusals, the loop, few tools, instructions, limits in code, proof of its own work, stopping and asking, and a trial in which every step is read. |
+| [`agent-memory`](departments/04-ai-systems/skills/agent-memory/SKILL.md) | Decides what an agent remembers between runs, where it lives, who may change it, how it gets old and how it is deleted: short facts with source and date, a small index, checks before writing, correction and protection against planted facts. |
+| [`agent-tracing`](departments/04-ai-systems/skills/agent-tracing/SKILL.md) | Makes visible what an agent does: one id through all steps, each model and tool call with time, price, versions and result, without secrets, a readable view of one run, a few daily numbers, alarms and limits that stop. |
+| [`context-budget`](departments/04-ai-systems/skills/context-budget/SKILL.md) | Keeps what an agent reads small and useful: measures what fills the window, cuts what is always loaded, keeps large results outside, loads knowledge when needed, and continues long work with notes instead of a full window. |
+| [`mcp-server`](departments/04-ai-systems/skills/mcp-server/SKILL.md) | Builds a server for the Model Context Protocol that other agents and apps can use safely: whether it is needed, few good tools, local or HTTP, login and rights for each call, errors a model can act on, tests, limits and versions. |
+| [`multi-agent-design`](departments/04-ai-systems/skills/multi-agent-design/SKILL.md) | Decides whether several agents beat one, and designs the team: a reason, a pattern, roles with own tools and limits, handovers as data, state outside, one place that decides, independent checks, failure of a member and a shared budget. |
+| [`tool-design`](departments/04-ai-systems/skills/tool-design/SKILL.md) | Designs tools that models use correctly: shaped around the job, clear names and descriptions with when-not, strict inputs, short useful results with ids, errors that say what to do next, and checks for rights, limits and repeats inside. |
+| [`write-skill`](departments/04-ai-systems/skills/write-skill/SKILL.md) | Writes, tests and improves skills that change what an agent does: watched without the skill first, only what is missing, a description that opens at the right moment, steps with a checkable end, details in files, and a comparison with and without. |
 
 ## 05 AI security
 
