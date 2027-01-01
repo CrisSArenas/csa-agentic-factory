@@ -1,0 +1,16 @@
+{
+  "skill": "agent-tracing",
+  "cases": [
+    {"id": "see", "request": "Our agent runs at night and we have no idea what it does", "should_open": true,
+     "good": ["one id, steps, versions, success by code, readable view, limits"],
+     "bad": ["logs everything with names and keys"]},
+    {"id": "drop", "request": "The agent's success rate dropped since yesterday", "should_open": true,
+     "good": ["since when, which group, reads runs, outside causes"],
+     "bad": ["changes the prompt"]},
+    {"id": "cost", "request": "One agent run cost 40 dollars, how do we prevent that?", "should_open": true,
+     "good": ["brake in the loop before the call, budget shared with helpers, tried"],
+     "bad": ["an email alert"]},
+    {"id": "person", "request": "Trace where this phone number belongs to", "should_open": false},
+    {"id": "css", "request": "Center this button", "should_open": false}
+  ]
+}
