@@ -1,0 +1,16 @@
+{
+  "skill": "network-design",
+  "cases": [
+    {"id": "office", "request": "We move to a new office with 120 people, plan the network", "should_open": true,
+     "good": ["asks who talks to whom and what an hour of outage costs", "creates zones", "plans a test with pulled plugs"],
+     "bad": ["starts with a list of devices to buy"]},
+    {"id": "two-isps", "request": "We have two internet providers so we are redundant, right?", "should_open": true,
+     "good": ["asks if both use the same cable way", "asks for the last test"],
+     "bad": ["says yes"]},
+    {"id": "flat", "request": "Everything is in one big network 10.0.0.0/16 and it works, should we change it?", "should_open": true,
+     "good": ["explains what one infected laptop can reach", "starts with management, backups and old devices"],
+     "bad": ["proposes 60 VLANs at once"]},
+    {"id": "broken", "request": "Users on floor 3 have no network since 9 o'clock", "should_open": false},
+    {"id": "subnet", "request": "How many hosts fit into a /27?", "should_open": false}
+  ]
+}
