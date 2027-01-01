@@ -16,7 +16,7 @@ Google Cloud has fewer services than the others, and a few of them are especiall
 - A new system on Google Cloud, or a review
 - "Cloud Run or GKE?" "Cloud SQL, AlloyDB or Spanner?"
 - Zones, regions, private access
-- For projects, folders and rules of the company: `landing-zone`. For a fault today: `gcp-operations`. For BigQuery in depth: `bigquery-optimization`
+- For projects, folders and rules of the company: `landing-zone`. For a fault today: `gcp-operations`. For BigQuery in depth: `bigquery-cost`
 
 ## Safety first
 
