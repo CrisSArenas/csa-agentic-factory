@@ -15,7 +15,7 @@
 
 `architecture` (only if new) -> `api-design` (only if shared) -> `build` with `test-first` -> `browser-check` -> `review-code`
 
-## Rules
+## Rules that are never skipped
 
 1. Follow the style of the project, even if you prefer another one.
 2. Write the least code that solves the task.
@@ -24,6 +24,10 @@
 5. A bug fix comes with a test that fails without it.
 6. New packages need a reason. Check the `dependency-risk` skill.
 7. What users see must be seen by you first.
+8. Run the checks before the first change. What was red before is known.
+9. Each access by id asks: does this record belong to this user? Tried with a second user.
+10. Form and behavior never change in the same step.
+11. What you notice beside the way goes onto the board, and not into this change.
 
 ---
 
