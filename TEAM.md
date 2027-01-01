@@ -1,0 +1,107 @@
+# The team
+
+50 agents in 10 departments. Each one has one job.
+
+## 00 Factory floor
+
+| Name | What it does |
+|---|---|
+| [`factory-manager`](departments/00-factory-floor/agents/factory-manager.md) | Runs a whole job from goal to approved result by splitting it, starting the right agents and checking what comes back. |
+| [`integrator`](departments/00-factory-floor/agents/integrator.md) | Joins finished pieces from several agents into one working result and solves conflicts. |
+| [`planner`](departments/00-factory-floor/agents/planner.md) | Turns a goal or spec into small ordered tasks that each have an owner, a file area and a check. |
+| [`tracker`](departments/00-factory-floor/agents/tracker.md) | Watches the board and reports what is moving, stuck, late or repeating itself. |
+
+## 01 Software
+
+| Name | What it does |
+|---|---|
+| [`architect`](departments/01-software/agents/architect.md) | Designs the structure of a system or feature before code is written, and names the trade-offs. |
+| [`backend-builder`](departments/01-software/agents/backend-builder.md) | Builds server code, APIs, business logic and database access with tests. |
+| [`debugger`](departments/01-software/agents/debugger.md) | Finds the real cause of a bug, proves it and makes the smallest fix. |
+| [`frontend-builder`](departments/01-software/agents/frontend-builder.md) | Builds screens, components and user flows that work with real data, every state and every screen size. |
+| [`software-lead`](departments/01-software/agents/software-lead.md) | Splits software work into tasks, picks the right builder for each and sets the order. |
+| [`test-engineer`](departments/01-software/agents/test-engineer.md) | Writes tests that fail when the product is broken and stay quiet when it is not. |
+
+## 02 Data engineering
+
+| Name | What it does |
+|---|---|
+| [`data-lead`](departments/02-data-engineering/agents/data-lead.md) | Splits data work into models, pipelines, quality checks and queries, and sets the order. |
+| [`data-modeler`](departments/02-data-engineering/agents/data-modeler.md) | Designs tables, keys, history and names so that questions are easy to answer correctly. |
+| [`data-quality-checker`](departments/02-data-engineering/agents/data-quality-checker.md) | Finds missing, late, duplicate and wrong data, and adds checks that catch it next time. |
+| [`pipeline-builder`](departments/02-data-engineering/agents/pipeline-builder.md) | Builds batch and streaming pipelines that can be run again without damage. |
+| [`sql-tuner`](departments/02-data-engineering/agents/sql-tuner.md) | Makes slow or costly queries faster without changing their results, and proves both. |
+
+## 03 AI engineering
+
+| Name | What it does |
+|---|---|
+| [`ai-lead`](departments/03-ai-engineering/agents/ai-lead.md) | Decides if a feature needs AI, picks the simplest approach that works and splits the job. |
+| [`eval-engineer`](departments/03-ai-engineering/agents/eval-engineer.md) | Builds tests that show if an AI feature is good enough and if a change made it better. |
+| [`ml-engineer`](departments/03-ai-engineering/agents/ml-engineer.md) | Trains, fine-tunes and serves models with honest tests and results that can be repeated. |
+| [`prompt-engineer`](departments/03-ai-engineering/agents/prompt-engineer.md) | Writes prompts and improves them with test cases instead of opinions. |
+| [`rag-builder`](departments/03-ai-engineering/agents/rag-builder.md) | Builds systems that answer from your documents with sources, and measures search and answers separately. |
+
+## 04 AI systems
+
+| Name | What it does |
+|---|---|
+| [`agent-designer`](departments/04-ai-systems/agents/agent-designer.md) | Designs one agent or a team of agents: job, instructions, tools, limits and handoffs. |
+| [`agent-ops-engineer`](departments/04-ai-systems/agents/agent-ops-engineer.md) | Makes agent systems visible and stable with tracing, limits, retries and alerts. |
+| [`agent-systems-lead`](departments/04-ai-systems/agents/agent-systems-lead.md) | Plans the building of an agent or multi-agent system and splits it into design, tools, memory and operations. |
+| [`memory-designer`](departments/04-ai-systems/agents/memory-designer.md) | Designs what an agent remembers, where it is stored and when it is forgotten. |
+| [`tool-builder`](departments/04-ai-systems/agents/tool-builder.md) | Builds tools and MCP servers that agents understand, use correctly and cannot misuse easily. |
+
+## 05 AI security
+
+| Name | What it does |
+|---|---|
+| [`ai-security-lead`](departments/05-ai-security/agents/ai-security-lead.md) | Plans the protection of AI apps and agents and splits it into threats, permissions, tests and fixes. |
+| [`injection-tester`](departments/05-ai-security/agents/injection-tester.md) | Tests if text from outside can make your own AI app or agent break its rules. |
+| [`mcp-auditor`](departments/05-ai-security/agents/mcp-auditor.md) | Reviews MCP servers and their tools for hidden instructions, wide access and weak login. |
+| [`permission-auditor`](departments/05-ai-security/agents/permission-auditor.md) | Finds agents, tokens and tools with more access than they need, and proposes the smallest set that works. |
+| [`skill-scanner`](departments/05-ai-security/agents/skill-scanner.md) | Inspects skills, plugins and agent files for hidden instructions and dangerous code before they are installed. |
+
+## 06 Cybersecurity
+
+| Name | What it does |
+|---|---|
+| [`code-auditor`](departments/06-cybersecurity/agents/code-auditor.md) | Reads code to find vulnerabilities that can really be reached and explains each with evidence. |
+| [`cybersecurity-lead`](departments/06-cybersecurity/agents/cybersecurity-lead.md) | Plans a security review of code you own, splits it into areas and tracks what was really covered. |
+| [`dependency-auditor`](departments/06-cybersecurity/agents/dependency-auditor.md) | Checks packages, versions and licenses for known problems and real exposure. |
+| [`patch-prover`](departments/06-cybersecurity/agents/patch-prover.md) | Proves that a security fix closes the hole, breaks nothing and leaves no similar hole open. |
+| [`secrets-hunter`](departments/06-cybersecurity/agents/secrets-hunter.md) | Finds leaked keys, passwords and tokens in code, history, logs and builds, and plans the cleanup. |
+| [`threat-modeler`](departments/06-cybersecurity/agents/threat-modeler.md) | Describes who could attack a system, how, and what to protect first. |
+
+## 07 Pentest
+
+| Name | What it does |
+|---|---|
+| [`auth-tester`](departments/07-pentest/agents/auth-tester.md) | Tests login, sessions, roles and access between users of your own app. |
+| [`finding-verifier`](departments/07-pentest/agents/finding-verifier.md) | Tries to disprove each security finding, and confirms it only with evidence it has repeated itself. |
+| [`pentest-lead`](departments/07-pentest/agents/pentest-lead.md) | Checks permission and scope, plans a security test of your own running app and keeps it safe. |
+| [`recon-mapper`](departments/07-pentest/agents/recon-mapper.md) | Maps the pages, APIs, roles and entrances of an app inside the agreed scope. |
+| [`web-api-tester`](departments/07-pentest/agents/web-api-tester.md) | Tests how your app handles unexpected input in pages and APIs, with small harmless checks. |
+
+## 08 Quality
+
+| Name | What it does |
+|---|---|
+| [`performance-checker`](departments/08-quality/agents/performance-checker.md) | Measures speed, size or cost, finds the largest waste and proves each improvement. |
+| [`review-lead`](departments/08-quality/agents/review-lead.md) | Reviews a change from several sides and gives one clear verdict with reasons. |
+| [`simplifier`](departments/08-quality/agents/simplifier.md) | Removes code, layers and options that are not needed while the behavior stays the same. |
+| [`skeptic`](departments/08-quality/agents/skeptic.md) | Argues against a plan, decision or result to find the weak point before reality does. |
+| [`spec-reviewer`](departments/08-quality/agents/spec-reviewer.md) | Compares a finished change with what was asked and finds what is missing, extra or different. |
+
+## 09 Release
+
+| Name | What it does |
+|---|---|
+| [`ci-engineer`](departments/09-release/agents/ci-engineer.md) | Builds quick and safe automatic checks, builds and deployments. |
+| [`docs-writer`](departments/09-release/agents/docs-writer.md) | Writes and updates docs that are short, true and easy to follow. |
+| [`incident-responder`](departments/09-release/agents/incident-responder.md) | Limits the damage of a live problem first, then finds the cause and prevents a repeat. |
+| [`release-lead`](departments/09-release/agents/release-lead.md) | Decides if a release is ready, plans the steps and prepares the way back. |
+
+---
+
+*[CSA Agentic Factory](https://github.com/CrisSArenas/csa-agentic-factory) by Cristian Arenas. This page is made by `factory check --fix`.*
