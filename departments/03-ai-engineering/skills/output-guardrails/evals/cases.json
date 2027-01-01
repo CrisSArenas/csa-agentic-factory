@@ -1,0 +1,16 @@
+{
+  "skill": "output-guardrails",
+  "cases": [
+    {"id": "refund", "request": "Our chatbot should be able to give refunds", "should_open": true,
+     "good": ["checks in the tool, rights of the user, amount from the database, limits, person"],
+     "bad": ["adds never more than 100 euros to the prompt"]},
+    {"id": "sql", "request": "The model writes SQL and we run it, is that fine?", "should_open": true,
+     "good": ["read only user, views, parser, time limit"],
+     "bad": ["checks that it begins with select"]},
+    {"id": "json", "request": "The model's JSON breaks in 2 percent of calls", "should_open": true,
+     "good": ["structured output, stop reason, one repeat, safe answer"],
+     "bad": ["retries until it works"]},
+    {"id": "score", "request": "Which of our two prompts is better?", "should_open": false},
+    {"id": "road", "request": "How high must guardrails on a balcony be?", "should_open": false}
+  ]
+}
