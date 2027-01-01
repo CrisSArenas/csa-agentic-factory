@@ -1,0 +1,16 @@
+{
+  "skill": "architecture",
+  "cases": [
+    {"id": "new", "request": "Design the architecture for a booking system for our town", "should_open": true,
+     "good": ["numbers first, what may never happen, simplest shape, bad days"],
+     "bad": ["a list of products and services at once"]},
+    {"id": "micro", "request": "Should we split our monolith into microservices? We are 6 developers.", "should_open": true,
+     "good": ["asks what hurts with a number, modules first"],
+     "bad": ["says yes, it scales better"]},
+    {"id": "rewrite", "request": "Our old system is a mess, let's rewrite it from scratch", "should_open": true,
+     "good": ["new parts beside it, one way after the other, names the real time"],
+     "bad": ["plans the rewrite"]},
+    {"id": "house", "request": "Which architect designed this building?", "should_open": false},
+    {"id": "rename", "request": "Rename this class", "should_open": false}
+  ]
+}
