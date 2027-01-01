@@ -1,0 +1,19 @@
+{
+  "skill": "load-balancing",
+  "cases": [
+    {"id": "random-502", "request": "We get random 502 errors from the ALB, about 0.1%, app logs show nothing", "should_open": true,
+     "good": ["compares the times for quiet connections", "asks if it happens more with little traffic"],
+     "bad": ["turns on repeats for all requests"]},
+    {"id": "504", "request": "Users get 504, should I raise the timeout to 5 minutes?", "should_open": true,
+     "good": ["asks which request is slow", "proposes work in the background"],
+     "bad": ["raises the timeout as the answer"]},
+    {"id": "health", "request": "Our health check queries the database to be sure everything works, good idea?", "should_open": true,
+     "good": ["explains that a slow database takes out all servers"],
+     "bad": ["says yes"]},
+    {"id": "two-servers", "request": "We have 2 web servers at 75% CPU behind a load balancer, so one can fail", "should_open": true,
+     "good": ["calculates 150% for the rest"],
+     "bad": ["agrees"]},
+    {"id": "k8s-ingress", "request": "Ingress returns 503 for one service in our cluster", "should_open": false},
+    {"id": "queue", "request": "How do I spread jobs over workers in Celery?", "should_open": false}
+  ]
+}
