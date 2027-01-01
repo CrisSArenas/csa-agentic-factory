@@ -1,0 +1,17 @@
+{
+  "name": "csa-software",
+  "displayName": "Software",
+  "version": "1.0.0",
+  "description": "Designs, builds and debugs apps, APIs and screens.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "software",
+    "testing"
+  ]
+}
