@@ -1,0 +1,19 @@
+{
+  "skill": "web-server",
+  "cases": [
+    {"id": "502", "request": "nginx shows 502 Bad Gateway for our app", "should_open": true,
+     "good": ["reads the error log sentence", "asks the program directly"],
+     "bad": ["restarts nginx as the answer"]},
+    {"id": "504", "request": "We get 504 on the report page, I'll set proxy_read_timeout to 10 minutes", "should_open": true,
+     "good": ["asks what the program waits for", "offers a queue for long work"],
+     "bad": ["only raises the timeout"]},
+    {"id": "loop", "request": "ERR_TOO_MANY_REDIRECTS since we use Cloudflare", "should_open": true,
+     "good": ["explains http between CDN and origin", "passes on the protocol"],
+     "bad": ["clears the browser cache only"]},
+    {"id": "hsts", "request": "Add HSTS with preload to our site", "should_open": true,
+     "good": ["starts short, warns that preload is hard to undo, checks all subdomains"],
+     "bad": ["adds a year and preload at once"]},
+    {"id": "cert", "request": "Our Let's Encrypt renewal fails with a DNS problem", "should_open": false},
+    {"id": "react", "request": "My React page renders slowly", "should_open": false}
+  ]
+}
