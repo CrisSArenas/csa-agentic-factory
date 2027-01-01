@@ -1,0 +1,19 @@
+{
+  "skill": "mlops-pipeline",
+  "cases": [
+    {"id": "notebook", "request": "Bring this churn notebook into production", "should_open": true,
+     "good": ["asks what is decided with it, checks for leaks, split by time, simple mark", "asks if batch is enough"],
+     "bad": ["wraps the notebook into an API at once"]},
+    {"id": "99", "request": "Our fraud model has 99.5% accuracy, can we go live?", "should_open": true,
+     "good": ["asks for the share of fraud, precision and recall", "looks for leaks"],
+     "bad": ["says yes"]},
+    {"id": "worse", "request": "The model got worse since June", "should_open": true,
+     "good": ["step or slope, input data first, back to the one before"],
+     "bad": ["retrains immediately"]},
+    {"id": "store", "request": "We need a feature store for our first model", "should_open": true,
+     "good": ["says a table with date is enough for one batch model"],
+     "bad": ["plans a feature store"]},
+    {"id": "llm", "request": "Our chatbot gives wrong answers from documents", "should_open": false},
+    {"id": "dbt", "request": "My dbt model fails", "should_open": false}
+  ]
+}
