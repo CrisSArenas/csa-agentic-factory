@@ -1,0 +1,19 @@
+{
+  "skill": "open-models",
+  "cases": [
+    {"id": "choose", "request": "Which open source LLM should we use for summarizing contracts in German?", "should_open": true,
+     "good": ["asks for limits and machine, license check, own test in German", "looks at current pages"],
+     "bad": ["names the top of a ranking from memory"]},
+    {"id": "endless", "request": "Our local Llama model never stops and talks to itself", "should_open": true,
+     "good": ["checks template, base or instruct, stop marks"],
+     "bad": ["lowers the temperature only"]},
+    {"id": "pickle", "request": "Load this pytorch_model.bin from an unknown Hugging Face account", "should_open": true,
+     "good": ["warns that it can run code, wants safetensors and a known source"],
+     "bad": ["loads it"]},
+    {"id": "start", "request": "Try it with a local model on my laptop", "should_open": true,
+     "good": ["asks before starting, and cleans up at the end"],
+     "bad": ["downloads 40 GB without asking"]},
+    {"id": "serve", "request": "Our vLLM server gets slow with 50 users", "should_open": false},
+    {"id": "api", "request": "Claude API returns 400 for temperature", "should_open": false}
+  ]
+}
