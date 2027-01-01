@@ -6,19 +6,19 @@
 
 | Name | What it does |
 |---|---|
-| [`board`](departments/00-factory-floor/skills/board/SKILL.md) | Keeps the list of tasks, owners, blockers and results in simple files so any agent can see and continue the work. |
-| [`decision-log`](departments/00-factory-floor/skills/decision-log/SKILL.md) | Records important decisions with the reason and the options that were turned down. |
-| [`delegate`](departments/00-factory-floor/skills/delegate/SKILL.md) | Gives a task to another agent with the right amount of context and checks what comes back. |
-| [`divide-work`](departments/00-factory-floor/skills/divide-work/SKILL.md) | Splits a job between agents so that they never block or overwrite each other. |
-| [`handoff`](departments/00-factory-floor/skills/handoff/SKILL.md) | Writes a short note so that a new session or another person can continue without losing anything. |
-| [`interview`](departments/00-factory-floor/skills/interview/SKILL.md) | Asks the few questions that decide the outcome and turns a vague idea into an agreed goal. |
-| [`learn`](departments/00-factory-floor/skills/learn/SKILL.md) | Turns a mistake or a repeated correction into a permanent improvement. |
-| [`make-plan`](departments/00-factory-floor/skills/make-plan/SKILL.md) | Turns a spec into small ordered tasks with an owner, files and a check for each. |
-| [`run-factory`](departments/00-factory-floor/skills/run-factory/SKILL.md) | Runs a team of agents on one goal, from planning to an approved result. |
-| [`run-loop`](departments/00-factory-floor/skills/run-loop/SKILL.md) | Chooses and runs a loop that repeats work until a check passes, with limits so it always stops. |
-| [`spec`](departments/00-factory-floor/skills/spec/SKILL.md) | Writes a short spec that says what to build, how we will know it works and what is left out. |
-| [`start`](departments/00-factory-floor/skills/start/SKILL.md) | Picks the smallest process that fits a request and opens the right skill, playbook or team. |
-| [`wiki`](departments/00-factory-floor/skills/wiki/SKILL.md) | Builds and maintains a project knowledge base in plain Markdown that gets better with every source and question. |
+| [`board`](departments/00-factory-floor/skills/board/SKILL.md) | Keeps one list of who does what, what waits for what, and what is proven, so that several agents, sessions or days work together without losing anything. |
+| [`decision-log`](departments/00-factory-floor/skills/decision-log/SKILL.md) | Writes down choices that are costly to change, with the reason, the facts behind it, the options that lost, and what would change it, so that nobody has to guess or discuss it again. |
+| [`delegate`](departments/00-factory-floor/skills/delegate/SKILL.md) | Gives one task to another agent or person with a brief that works without your context, and checks what comes back before believing it. |
+| [`divide-work`](departments/00-factory-floor/skills/divide-work/SKILL.md) | Splits work between several agents or people so that nobody waits for or overwrites anybody: what is really separate, which shared parts are agreed first, who owns which files, how many helpers pay off, and in which order the parts are joined. |
+| [`handoff`](departments/00-factory-floor/skills/handoff/SKILL.md) | Writes a short note with which another session, agent or person can go on at once: goal, real state with the command that shows it, next step, what failed, open questions. |
+| [`interview`](departments/00-factory-floor/skills/interview/SKILL.md) | Finds out what is really wanted before anything is built, with few good questions, each with a suggested answer, and a read-back that the owner confirms. |
+| [`learn`](departments/00-factory-floor/skills/learn/SKILL.md) | Turns a mistake, a surprise or a finished job into one change that prevents the next one: by design, types, an automatic check, a test, and only last by a rule in AGENTS.md. |
+| [`make-plan`](departments/00-factory-floor/skills/make-plan/SKILL.md) | Turns a clear goal into small ordered tasks, each with an owner, its files, what it needs and a check, with the largest unknown first and a way back. |
+| [`run-factory`](departments/00-factory-floor/skills/run-factory/SKILL.md) | Leads several agents through one job from goal to joined, checked result: plan, tasks on the board, the fitting orchestrator, limits, joining, reviews and an honest report, by hand or with the factory tool. |
+| [`run-loop`](departments/00-factory-floor/skills/run-loop/SKILL.md) | Lets an agent work in rounds until a command says it is good: building a story, repairing red checks, answering reviews, improving a number or doing upkeep, with limits, a protected check and a result that a person reads. |
+| [`spec`](departments/00-factory-floor/skills/spec/SKILL.md) | Writes down what will be true for the user afterwards, with checks that anyone can run, limits, and what is left out, so that somebody else can build it without asking. |
+| [`start`](departments/00-factory-floor/skills/start/SKILL.md) | Picks the smallest process that fits a request and opens the right skill, playbook, specialist or team. |
+| [`wiki`](departments/00-factory-floor/skills/wiki/SKILL.md) | Builds and cares for a small knowledge base in plain files that gets better with each source: originals, short linked pages with sources, an entrance, questions answered from it, and a monthly clean-up. |
 
 ## 01 Software
 
