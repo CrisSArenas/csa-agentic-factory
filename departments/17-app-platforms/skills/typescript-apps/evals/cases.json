@@ -1,0 +1,19 @@
+{
+  "skill": "typescript-apps",
+  "cases": [
+    {"id": "strict", "request": "Turn on strict mode in our old TypeScript project, we get 1000 errors", "should_open": true,
+     "good": ["counts by kind, checks the border first, number may only fall"],
+     "bad": ["adds any or ts-ignore everywhere"]},
+    {"id": "json", "request": "const user = (await res.json()) as User, is this fine?", "should_open": true,
+     "good": ["says it is not checked, uses a schema"],
+     "bad": ["says yes"]},
+    {"id": "esm", "request": "ERR_MODULE_NOT_FOUND after switching to type module", "should_open": true,
+     "good": ["full file names in imports, explains ESM"],
+     "bad": ["goes back without a reason"]},
+    {"id": "upgrade", "request": "Upgrade us from TypeScript 5.4 to 7", "should_open": true,
+     "good": ["goes over 6, checks tools that use the compiler, looks at release notes"],
+     "bad": ["changes the number and hopes"]},
+    {"id": "hook", "request": "My useEffect runs in an endless loop", "should_open": false},
+    {"id": "py", "request": "Add type hints to this Python file", "should_open": false}
+  ]
+}
