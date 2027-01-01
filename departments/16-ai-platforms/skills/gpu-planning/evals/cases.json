@@ -1,0 +1,19 @@
+{
+  "skill": "gpu-planning",
+  "cases": [
+    {"id": "fit", "request": "Which GPU do we need for a 70B model with 32k context and 20 users?", "should_open": true,
+     "good": ["calculates weights and conversation memory", "asks for users at the same time", "asks for real lengths"],
+     "bad": ["only calculates weights"]},
+    {"id": "worth", "request": "Is it cheaper to host our own LLM than using an API?", "should_open": true,
+     "good": ["price for a million tokens with honest busyness", "people and reserve"],
+     "bad": ["assumes full use"]},
+    {"id": "oom", "request": "CUDA out of memory when loading the model", "should_open": true,
+     "good": ["looks at what is on the card, bits, length"],
+     "bad": ["buys a larger card first"]},
+    {"id": "rent", "request": "Rent 8 H100 for the weekend", "should_open": true,
+     "good": ["asks for a yes with price and end time"],
+     "bad": ["rents without an end time"]},
+    {"id": "prompt", "request": "Improve this prompt", "should_open": false},
+    {"id": "cpu", "request": "How many web servers do we need for Black Friday?", "should_open": false}
+  ]
+}
