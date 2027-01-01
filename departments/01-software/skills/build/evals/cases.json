@@ -1,0 +1,16 @@
+{
+  "skill": "build",
+  "cases": [
+    {"id": "feature", "request": "Implement the favorites feature from the spec", "should_open": true,
+     "good": ["runs checks first, looks for something similar, thin slices, small change"],
+     "bad": ["new layers, packages and settings nobody asked for"]},
+    {"id": "trim", "request": "The agent wrote 600 lines for this small feature, is that ok?", "should_open": true,
+     "good": ["goes down the ladder, says what can go away"],
+     "bad": ["says more code is safer"]},
+    {"id": "half", "request": "Continue this half finished change", "should_open": true,
+     "good": ["checks the state, finishes in slices"],
+     "bad": ["starts over without looking"]},
+    {"id": "house", "request": "How do I build a garden shed?", "should_open": false},
+    {"id": "broken", "request": "Why does this function return the wrong sum?", "should_open": false}
+  ]
+}
