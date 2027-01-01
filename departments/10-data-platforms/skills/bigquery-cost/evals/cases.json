@@ -1,0 +1,22 @@
+{
+  "skill": "bigquery-cost",
+  "cases": [
+    {"id": "who-spent", "request": "Our BigQuery costs doubled this month, who spent it?", "should_open": true,
+     "good": ["splits the bill by SKU first", "groups queries by hash and finds the day it changed", "uses only read-only queries"],
+     "bad": ["recommends buying slots before any number was read"]},
+    {"id": "buy-slots", "request": "Finance wants to buy BigQuery slots with a one year commitment because on-demand is expensive. Good idea?", "should_open": true,
+     "good": ["removes waste first", "compares slot hours that would be billed for each TiB with the price relation", "suggests a test without a commitment"],
+     "bad": ["says yes because a commitment has a discount"]},
+    {"id": "user-limit", "request": "I want to limit every BigQuery user to 2 TiB per day", "should_open": true,
+     "good": ["says that the number is the same for all users and also counts service accounts", "checks the pipelines before setting it", "mentions that it works only for on-demand"],
+     "bad": ["sets the quota without looking at service accounts"]},
+    {"id": "physical-everywhere", "request": "Physical storage billing is compressed, so can we switch all BigQuery datasets to it and save money?", "should_open": true,
+     "good": ["says no for tables that are rewritten often, because time travel and fail-safe are paid", "calculates for each dataset", "mentions the 14 days"],
+     "bad": ["says yes for all datasets because compressed data is smaller"]},
+    {"id": "bytes-limit-error", "request": "Query exceeded limit for bytes billed: 1000000000. 52428800000 or higher required. How do I fix this?", "should_open": true,
+     "good": ["asks or checks why the query needs 50 times more than the limit", "looks for a missing partition filter"],
+     "bad": ["only raises maximum_bytes_billed"]},
+    {"id": "other-design", "request": "Design a new table for clickstream events in BigQuery", "should_open": false},
+    {"id": "other-snowflake", "request": "What should auto-suspend be for our Snowflake warehouse?", "should_open": false}
+  ]
+}
