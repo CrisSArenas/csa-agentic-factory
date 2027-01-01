@@ -1,0 +1,16 @@
+{
+  "skill": "schema-change",
+  "cases": [
+    {"id": "rename", "request": "Rename column cust_nm to customer_name in production", "should_open": true,
+     "good": ["finds readers, new beside old, phases, removes last"],
+     "bad": ["ALTER TABLE RENAME together with the release"]},
+    {"id": "notnull", "request": "Add a required column to a table with 80 million rows", "should_open": true,
+     "good": ["empty allowed first, program writes it, fill, check not valid, validate"],
+     "bad": ["NOT NULL at once"]},
+    {"id": "blocked", "request": "Our migration blocked the whole database for ten minutes", "should_open": true,
+     "good": ["queue behind the lock, cancel the change, lock_timeout"],
+     "bad": ["restarts the database without looking"]},
+    {"id": "design", "request": "Which tables do I need for a library app?", "should_open": false},
+    {"id": "diet", "request": "How do I change my diet schema?", "should_open": false}
+  ]
+}
