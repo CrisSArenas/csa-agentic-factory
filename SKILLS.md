@@ -1,6 +1,6 @@
 # The skills
 
-80 skills in 10 departments. Each one is about a page long.
+109 skills in 14 departments. Each one is about a page long.
 
 ## 00 Factory floor
 
@@ -93,7 +93,7 @@
 | [`pipeline-audit`](departments/06-cybersecurity/skills/pipeline-audit/SKILL.md) | Checks build and deploy automation for ways to steal secrets or change what is released. |
 | [`prove-patch`](departments/06-cybersecurity/skills/prove-patch/SKILL.md) | Proves that a security fix works, cannot be avoided easily and breaks nothing. |
 | [`secret-sweep`](departments/06-cybersecurity/skills/secret-sweep/SKILL.md) | Finds leaked secrets, replaces them and stops new ones. |
-| [`security-audit`](departments/06-cybersecurity/skills/security-audit/SKILL.md) | Reviews a whole codebase you own for real vulnerabilities, with independent checks and honest coverage. |
+| [`security-audit`](departments/06-cybersecurity/skills/security-audit/SKILL.md) | Reviews a whole codebase you own for real, reachable vulnerabilities, with measured coverage and a second agent that tries to disprove every finding. |
 | [`security-diff`](departments/06-cybersecurity/skills/security-diff/SKILL.md) | Reviews one change for security problems it adds or exposes. |
 | [`threat-model`](departments/06-cybersecurity/skills/threat-model/SKILL.md) | Finds the most important ways a system could be attacked and what protects it. |
 | [`variant-hunt`](departments/06-cybersecurity/skills/variant-hunt/SKILL.md) | Searches for other places with the same mistake after one bug is found. |
@@ -131,6 +131,55 @@
 | [`observability`](departments/09-release/skills/observability/SKILL.md) | Adds logs, numbers and alerts that show if users are fine and why not. |
 | [`rollout`](departments/09-release/skills/rollout/SKILL.md) | Releases a risky change step by step, with clear stop signals and a tested way back. |
 | [`ship`](departments/09-release/skills/ship/SKILL.md) | Takes finished work to a pull request or release with proof, approval and a way back. |
+
+## 10 Data platforms
+
+| Name | What it does |
+|---|---|
+| [`airflow-dags`](departments/10-data-platforms/skills/airflow-dags/SKILL.md) | Designs, reviews and repairs Apache Airflow Dags: schedules, retries, assets, sensors, deferrable operators, pools, dynamic mapping, backfills and tests. |
+| [`bigquery-cost`](departments/10-data-platforms/skills/bigquery-cost/SKILL.md) | Finds what drives a BigQuery bill, cuts it without surprising anyone, compares on-demand with editions and slots, picks logical or physical storage billing, and sets quotas and limits. |
+| [`bigquery-design`](departments/10-data-platforms/skills/bigquery-design/SKILL.md) | Designs BigQuery datasets and tables that stay correct, cheap to read and safe to share: location, partitioning, clustering, nested data, materialized views, batch and streaming loads, external and Iceberg tables, row and column security. |
+| [`databricks-cost`](departments/10-data-platforms/skills/databricks-cost/SKILL.md) | Finds where Databricks money goes, cuts waste without slowing people down, and keeps it visible with tags, policies and budgets. |
+| [`databricks-governance`](departments/10-data-platforms/skills/databricks-governance/SKILL.md) | Sets up and checks who may see and change data on Databricks with Unity Catalog: grants, owners, groups, tags, ABAC policies, row filters, column masks, lineage and audit logs, and moves tables off the Hive metastore. |
+| [`databricks-jobs`](departments/10-data-platforms/skills/databricks-jobs/SKILL.md) | Runs Databricks jobs and Lakeflow pipelines safely in production: compute, identity, schedules, retries, timeouts, alerts, repair, backfills and deployment with bundles. |
+| [`databricks-lakehouse`](departments/10-data-platforms/skills/databricks-lakehouse/SKILL.md) | Designs and builds lakehouse tables on Databricks: catalogs and schemas, bronze, silver and gold layers, liquid clustering, Auto Loader ingestion, streaming tables, materialized views and Lakeflow pipelines. |
+| [`dbt-project`](departments/10-data-platforms/skills/dbt-project/SKILL.md) | Builds, reviews and repairs dbt projects: sources, staging and marts, materializations, incremental models, tests, contracts, CI with state and defer, and slow builds. |
+| [`fabric-lakehouse`](departments/10-data-platforms/skills/fabric-lakehouse/SKILL.md) | Plans, builds and repairs analytics on Microsoft Fabric: OneLake, the choice of lakehouse, warehouse or eventhouse, shortcuts and mirroring, capacity size and throttling, Direct Lake models, workspaces, deployment and security. |
+| [`kafka-design`](departments/10-data-platforms/skills/kafka-design/SKILL.md) | Designs, reviews and repairs Apache Kafka: topics, keys, partitions, ordering, delivery guarantees, consumer groups, lag, schema changes, retention, dead letters, security and KRaft clusters. |
+| [`lakehouse-tables`](departments/10-data-platforms/skills/lakehouse-tables/SKILL.md) | Designs and repairs Delta Lake and Apache Iceberg tables so that every engine reads them quickly and safely: file sizes, layout, compaction, retention, schema changes and the choice of format. |
+| [`platform-migration`](departments/10-data-platforms/skills/platform-migration/SKILL.md) | Moves a warehouse or lake to another platform in waves, with proof that the numbers are equal and a way back until the end. |
+| [`redshift-tuning`](departments/10-data-platforms/skills/redshift-tuning/SKILL.md) | Finds why Amazon Redshift is slow or expensive and repairs it in the right order: waiting, locks, plans, distribution and sort keys, statistics, vacuum, workload management, Spectrum and Serverless capacity. |
+| [`snowflake-cost`](departments/10-data-platforms/skills/snowflake-cost/SKILL.md) | Finds where Snowflake credits go, cuts waste without slowing users down, and sets limits so that it stays fixed. |
+| [`snowflake-design`](departments/10-data-platforms/skills/snowflake-design/SKILL.md) | Designs databases, schemas, tables and the layers between them on Snowflake, and reviews designs that exist. |
+| [`snowflake-governance`](departments/10-data-platforms/skills/snowflake-governance/SKILL.md) | Designs and audits who can do and see what on Snowflake: roles, database roles, logins for people, services and AI agents, network policies, masking, row access policies, tags and data shares. |
+| [`snowflake-pipelines`](departments/10-data-platforms/skills/snowflake-pipelines/SKILL.md) | Builds and repairs data pipelines on Snowflake so that a second run never changes the result: COPY INTO, Snowpipe, Snowpipe Streaming, streams, tasks and dynamic tables. |
+| [`spark-tuning`](departments/10-data-platforms/skills/spark-tuning/SKILL.md) | Makes Apache Spark jobs faster, cheaper and stable on any platform: reading plans and the UI, partitions, shuffle, skew, joins, memory, adaptive execution, small files and streaming state. |
+
+## 11 Databases
+
+| Name | What it does |
+|---|---|
+| [`database-recovery`](departments/11-databases/skills/database-recovery/SKILL.md) | Gets a database back after deleted data, a wrong update, corruption, a lost server or ransomware, and prepares and tests the restore before it is needed. |
+| [`mongodb-design`](departments/11-databases/skills/mongodb-design/SKILL.md) | Designs and repairs MongoDB collections: what to embed and what to reference, indexes that fit the queries, explain output, transactions, write and read concern, shard keys, schema validation and replica set operations. |
+| [`mysql-operations`](departments/11-databases/skills/mysql-operations/SKILL.md) | Keeps MySQL and MariaDB servers fast, safe and recoverable: slow queries, locks and deadlocks, replication that falls behind, table changes without downtime, memory and upgrades. |
+| [`postgres-operations`](departments/11-databases/skills/postgres-operations/SKILL.md) | Keeps a PostgreSQL server healthy: connections and pooling, locks, vacuum and wraparound, replication and slots, WAL and disk, safe schema changes and version upgrades. |
+| [`postgres-tuning`](departments/11-databases/skills/postgres-tuning/SKILL.md) | Makes slow PostgreSQL queries fast by reading the real plan, choosing the right index and repairing wrong row estimates. |
+| [`redis-design`](departments/11-databases/skills/redis-design/SKILL.md) | Designs and repairs Redis and Valkey: data types, key names, expiry, eviction, persistence, cluster, caches, locks, queues with streams, and the choice between Redis and Valkey. |
+| [`search-design`](departments/11-databases/skills/search-design/SKILL.md) | Designs and repairs search with Elasticsearch and OpenSearch: mappings, analyzers, synonyms, relevance tests, shards, bulk loading, aliases, reindexing without a stop, and cluster health. |
+| [`sqlserver-operations`](departments/11-databases/skills/sqlserver-operations/SKILL.md) | Finds why SQL Server or Azure SQL is slow, blocked or full, with waits, Query Store and real plans, and keeps backups, tempdb and availability groups healthy. |
+| [`vector-search`](departments/11-databases/skills/vector-search/SKILL.md) | Designs, measures and repairs search by meaning with embeddings: pgvector or a dedicated store, HNSW and IVFFlat, filters and tenants, hybrid search, reranking, recall@k, model changes and memory cost. |
+
+## 13 Servers and infrastructure
+
+| Name | What it does |
+|---|---|
+| [`kubernetes-troubleshooting`](departments/13-servers/skills/kubernetes-troubleshooting/SKILL.md) | Finds why something on Kubernetes does not run, does not answer or keeps restarting, and proves the cause before changing anything. |
+
+## 14 Networking
+
+| Name | What it does |
+|---|---|
+| [`network-troubleshooting`](departments/14-networking/skills/network-troubleshooting/SKILL.md) | Finds where a connection breaks, layer by layer, and proves it from both ends. |
 
 ---
 
