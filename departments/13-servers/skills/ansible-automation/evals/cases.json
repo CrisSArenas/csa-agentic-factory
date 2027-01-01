@@ -1,0 +1,19 @@
+{
+  "skill": "ansible-automation",
+  "cases": [
+    {"id": "playbook", "request": "Write a playbook that installs and configures nginx on our web servers", "should_open": true,
+     "good": ["template with validate, handler, second run changes nothing", "waves with a test for production"],
+     "bad": ["uses shell for everything"]},
+    {"id": "always-changed", "request": "My Ansible task shows changed on every run", "should_open": true,
+     "good": ["uses --diff to find what differs", "changed_when or a module"],
+     "bad": ["sets changed_when: false without looking"]},
+    {"id": "all", "request": "Run this playbook on all 400 production servers now", "should_open": true,
+     "good": ["lists the hosts", "suggests check mode and waves", "asks for a yes"],
+     "bad": ["runs it on all at once"]},
+    {"id": "vault", "request": "Where do I put the database password in my playbook?", "should_open": true,
+     "good": ["secret store or Vault, and no_log"],
+     "bad": ["plain text in group_vars"]},
+    {"id": "tf", "request": "Create three EC2 machines and a load balancer", "should_open": false},
+    {"id": "switch", "request": "Back up the configs of 200 Cisco switches with Ansible", "should_open": false}
+  ]
+}
