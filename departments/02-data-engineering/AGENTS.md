@@ -26,7 +26,7 @@
 8. Personal data stays out of logs, tests and prompts.
 9. A key is proven with a query on real data, and not claimed.
 10. Before each join: how many rows on the right for one on the left? Rows are counted before and after.
-11. A number counts as right when it fits to something outside of the own system.
+11. A number counts as right when it fits something outside your own system.
 12. Write down what you expect before you look at the result of a change.
 13. A green job with zero rows is a red job.
 14. Before old data is changed or sent again: who listens?
