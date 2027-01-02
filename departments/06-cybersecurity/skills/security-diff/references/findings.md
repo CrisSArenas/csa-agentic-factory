@@ -31,7 +31,7 @@ Blocks: critical, high. Medium: date. Was it already there, and is now reachable
 | Confirmed | Way followed to the end, or harmless test shows it |
 | Possible | Something is missing: what? Ask the builder. Does not block for long |
 
-"Could possibly be vulnerable" without a way is no find.
+"Could possibly be vulnerable" without a way is no finding.
 
 ## Tone
 
@@ -54,6 +54,6 @@ Pass after: F1 repaired, and the built file comes out of the pipeline.
 
 ## Where it is written
 
-Strangers can read the proposal? Then a serious find does **not** go into the comments, but to the responsible person in private, and the proposal is held with a neutral sentence: "Needs a talk before we merge." Afterwards the repair, then the explanation.
+Strangers can read the proposal? Then a serious finding does **not** go into the comments, but to the responsible person in private, and the proposal is held with a neutral sentence: "Needs a talk before we merge." Afterwards the repair, then the explanation.
 
 In a closed team: directly at the line, so that it is repaired where it is discussed.
