@@ -24,16 +24,16 @@ A normal result for 100 applications: 15 off, 10 bought, 10 kept, 30 as they are
 
 Two exceptions: what has the most difficult **unknown** gets a trial early (only the trial). And the largest data begins copying early.
 
-## How long may it stand still?
+## How long may it be down?
 
 | Allowed | Way |
 |---|---|
 | A weekend | Stop, copy, start. The simplest and safest. **Ask for it first** |
-| Some hours | Copy before, only the changes in the night |
+| Some hours | Copy before, only the changes at night |
 | Minutes | Replication, then switch over |
 | Nothing | Both at the same time. Very expensive. Is it really needed? |
 
-Most "may never stand still" become "Sunday from 4 to 8 is fine", when the price of both is beside it.
+Most "may never stop" become "Sunday from 4 to 8 is fine", when the price of both is beside it.
 
 ## Tools
 
