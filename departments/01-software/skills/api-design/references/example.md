@@ -56,7 +56,7 @@ Ines from accounting (can program a little), three tasks, only the page. 40 minu
 
 ## 6. With the key of another partner
 
-Test for each call, by machine: partner B asks for `ord_81` of A. `GET`: 404, good. `POST .../shipments`: **200**. Forgotten there. Repaired, before anybody had used it.
+Test for each call, by machine: partner B asks for `ord_81` of A. `GET`: 404, good. `POST .../shipments`: **200**. Forgotten there. Repaired, before anyone had used it.
 
 And the old interface? Tried the same: `cust=4412`. Comes. For six years. So that was closed on the same day, log looked at: one partner had asked for foreign numbers 3 times, by a typing error. Reported to the person for data protection.
 
