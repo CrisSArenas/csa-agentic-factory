@@ -25,7 +25,7 @@ The one from [plans](plans.md). Three finds:
 - 4,816,000 rows read and thrown away
 - 184,000 times into `customers`, for 50 names
 
-Why expected 12? `lower(status) = 'open'`. For a function around a column, the database has no statistics, and guesses. Why `lower`? In 2021, somebody had written "Open". Now: `SELECT status, COUNT(*)`: 11 rows with a capital letter.
+Why expected 12? `lower(status) = 'open'`. For a function around a column, the database has no statistics, and guesses. Why `lower`? In 2021, someone had written "Open". Now: `SELECT status, COUNT(*)`: 11 rows with a capital letter.
 
 And why 184,000 open orders in a shop with 900 a day? 184,000 / 900 = 204 days. Asked: orders that were picked up in the store are never closed. **That** is a fault in the business, 168,000 rows of it.
 
