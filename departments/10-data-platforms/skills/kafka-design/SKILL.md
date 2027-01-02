@@ -109,7 +109,7 @@ One number says little. What counts is the direction, and if it is one partition
 - Committing first and working after that. Each crash then loses events.
 - `auto.offset.reset=latest` for data that must be complete.
 - Believing that a group with more members than partitions is faster. The rest is idle.
-- Sending the whole customer record in every event. Everybody then stores personal data.
+- Sending the whole customer record in every event. Everyone then stores personal data.
 
 ## Files
 
