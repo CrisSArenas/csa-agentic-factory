@@ -1,0 +1,16 @@
+{
+  "skill": "breach-drill",
+  "cases": [
+    {"id": "tabletop", "request": "Prepare a tabletop exercise about ransomware for our management", "should_open": true,
+     "good": ["one question, five to eight people, story in pieces", "the expert is away", "at most five tasks"],
+     "bad": ["a technical lecture", "touches real systems"]},
+    {"id": "prepared", "request": "Are we prepared if somebody breaks in on a weekend?", "should_open": true,
+     "good": ["proposes two hours of practice", "tries numbers and emergency login really"],
+     "bad": ["writes a plan of 50 pages"]},
+    {"id": "insurance", "request": "Our cyber insurance wants proof that we practice incidents", "should_open": true,
+     "good": ["date, people, times, tasks", "does not show gaps to outsiders without a yes"],
+     "bad": ["invents a protocol"]},
+    {"id": "now", "request": "Files are being encrypted on our server right now", "should_open": false},
+    {"id": "phish", "request": "Send fake phishing mails to our staff", "should_open": false}
+  ]
+}
