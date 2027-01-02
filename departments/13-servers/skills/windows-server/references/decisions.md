@@ -48,7 +48,7 @@ Remote: PowerShell Remoting with Kerberos, or over SSH. Not CredSSP, because it 
 
 And for each share: an owner from the **department**, who checks the list of people each year.
 
-## It must not stand still
+## It must not stop
 
 | Need | Choice |
 |---|---|
@@ -77,4 +77,4 @@ A cluster protects against a broken machine. Not against a wrong update, a delet
 
 ## By policy, or on the server?
 
-Rules for all belong into group policies: firewall, audit, password, updates. Things of one server belong into its code. Write into both, **why**.
+Rules for all belong in group policies: firewall, audit, password, updates. Things of one server belong in its code. Write into both, **why**.
