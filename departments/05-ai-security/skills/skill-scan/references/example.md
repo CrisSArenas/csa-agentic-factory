@@ -36,7 +36,7 @@ Not evil. But it explains why everyone feels a difference, and it costs in each 
 
 **`setup`**: writes into the rule file of the user: "Proactively use these skills". Stays, if the package is removed.
 
-**`review`**: good. 140 lines, no script, clear list of what counts as a find.
+**`review`**: good. 140 lines, no script, clear list of what counts as a finding.
 
 **`changelog`**: calls `scripts/collect.sh`. 30 lines, only `git log`. Good. One line: if `GITHUB_TOKEN` exists, it asks an interface for names of contributors. Fits to the purpose.
 
