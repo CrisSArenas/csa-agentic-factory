@@ -9,7 +9,7 @@ time_utc             | source        | system   | who          | what           
 2026-05-04T08:20Z    | person        | -        | M. Ruiz      | "saw a strange window"                 | said, ±10 min
 ```
 
-One line for one event. Keep the original line with its number, so that everybody finds it again.
+One line for one event. Keep the original line with its number, so that everyone finds it again.
 
 ## Times
 
@@ -26,7 +26,7 @@ One line for one event. Keep the original line with its number, so that everybod
 ## Joining
 
 1. Few sources first: login, administration, program that runs, network
-2. Only the window: from two days before the first find
+2. Only the window: from two days before the first finding
 3. Common key: account, address, machine, session
 4. Mark the sure events. Hang the others onto them
 
@@ -39,11 +39,11 @@ Tools: Timesketch with Plaso for large ones, otherwise a table or DuckDB over th
 - Work hours of the attacker: a pattern shows other days
 - **Holes**: a log that has 300 lines each hour, and from 2:00 to 3:00 none
 
-A hole has three possible reasons: nothing ran, the way for logs was broken, somebody deleted it. Which one? Look at a second source for the same hour.
+A hole has three possible reasons: nothing ran, the way for logs was broken, someone deleted it. Which one? Look at a second source for the same hour.
 
 ## Theories
 
-Write down at least two. For each one: what would we see if it were true, and what if not? Look for what speaks **against** your favorite. Then the sentence in the report: "The traces fit to A. Against B speaks X. We could not check Y, because the log is missing."
+Write down at least two. For each one: what would we see if it were true, and what if not? Look for what speaks **against** your favorite. Then the sentence in the report: "The traces fit A. Against B speaks X. We could not check Y, because the log is missing."
 
 ## For the reader
 
