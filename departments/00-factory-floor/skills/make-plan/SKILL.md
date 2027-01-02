@@ -9,7 +9,7 @@ metadata:
 
 # Make plan
 
-A plan is not a list of what will happen. It is a list of **guesses, in the order in which it is cheapest to be wrong**. So the unknown comes first, each step can be shown working, and after step two one may throw the rest away without a loss.
+A plan is not a list of what will happen. It is a list of **guesses, in the order in which it is cheapest to be wrong**. So the unknown comes first, each step can be shown working, and after step two you can throw the rest away without a loss.
 
 ## When to use
 
@@ -49,7 +49,7 @@ Each slice goes through all layers and can be **shown**: one field, from the pag
 | Owner | One |
 | Files | Which it may change |
 | Needs | Tasks that must be ready before |
-| Check | A command, or something that somebody else can see |
+| Check | A command, or something that someone else can see |
 
 Size: one agent, one fresh session. About half an hour to two hours of work. If you cannot name the check, it is not a task yet.
 
@@ -59,7 +59,7 @@ Login, rights, payment, secrets, data, builds: high. They get more reviews. The 
 
 ### 6. Large changes in three phases
 
-Add the new -> move the callers, in groups -> remove the old. After each phase, everything works, and one could stop.
+Add the new -> move the callers, in groups -> remove the old. After each phase, everything works, and you could stop.
 
 ### 7. Way back
 
@@ -80,7 +80,7 @@ Or let it be planned from the goal: `factory run goal "..."`. It stops after the
 
 ### 10. Look again after the second task
 
-Were the guesses right? If not: plan the rest anew. That is no failure. It is what the order was made for.
+Were the guesses right? If not: plan the rest again. That is no failure. It is what the order was made for.
 
 ## Done when
 
@@ -91,7 +91,7 @@ Were the guesses right? If not: plan the rest anew. That is no failure. It is wh
 
 ## Common mistakes
 
-- By layers: in week three, one sees something for the first time.
+- By layers: in week three, you see something for the first time.
 - "Write tests" as a task at the end. Tests belong to the task that they prove.
 - Every detail of step nine, before step one is known to work.
 - 40 tasks for a day's work.
@@ -104,3 +104,4 @@ Were the guesses right? If not: plan the rest anew. That is no failure. It is wh
 | [references/cutting.md](references/cutting.md) | Ways to cut, sizes, estimating |
 | [references/failures.md](references/failures.md) | The plan does not hold |
 | [references/example.md](references/example.md) | A new payment provider, while the shop runs |
+| [assets/PLAN.md](assets/PLAN.md) | Writing the plan: the form |
