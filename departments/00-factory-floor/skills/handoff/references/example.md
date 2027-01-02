@@ -4,7 +4,7 @@
 
 ## The situation
 
-Tuesday, 18:20. Photos shall be made smaller in the browser before the upload. Since noon at it. Tomorrow somebody else goes on.
+Tuesday, 18:20. Photos should be made smaller in the browser before the upload. Since noon at it. Tomorrow someone else goes on.
 
 ## Note 1, as it comes by itself
 
@@ -57,10 +57,10 @@ Quality: by the 40 photos of 0022. 0.7: 40 of 40 readable. Omar asked, yes. 10:3
 | Until the next one works | 2 h 30 | 4 min |
 | Work done twice | pica | none |
 
-And "Believe" was good: in the afternoon, somebody looked at the limit in the documentation of Apple. It was right. If it had been wrong, one would have known at once where to begin.
+And "Believe" was good: in the afternoon, someone looked at the limit in the documentation of Apple. It was right. If it had been wrong, you would have known at once where to begin.
 
 ## What to notice
 
 - "Careful" had the file that is not in git. Without it: "the test does not run for me".
-- "Turned twice" saved somebody from repairing what was no longer broken.
-- The flag in the test system: two days later, somebody would have asked why photos are small there.
+- "Turned twice" saved someone from repairing what was no longer broken.
+- The flag in the test system: two days later, someone would have asked why photos are small there.
