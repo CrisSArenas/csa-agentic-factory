@@ -127,7 +127,7 @@ Wish:      rewrite the PHP shop in Go, because it is slow
 Measured:  product page 2.9 s: PHP 0.11, database 2.6, rest 0.2
 Ways:      A two indexes and a cache, 2 days   B new PHP version, 1 week   C Go, 9 months
 Advice:    A and B. Go would save at most 0.1 s
-Result:    page 0.34 s. Support for PHP until 2029 (page read 9 January)
+Result:    page 0.34 s. End of support looked up, in the calendar
 Said openly: two people want to learn Go. They build the new import tool with it
 Changes it: 20 times more requests at the same moment
 Look again: 9 April
