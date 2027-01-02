@@ -8,12 +8,12 @@ First read ten wrong answers. Then ask: would a person with only this prompt hav
 | Says `unknown` too often | Way out too attractive | Example in which it is hidden and still there |
 | Form is sometimes broken | Asked for in the text | Structured output, schema |
 | Introduction: "Sure! Here is ..." | | Schema, or "begin directly with the first sentence" |
-| Too long | "detailed" or "complete" stands in it | Number of sentences, for whom |
+| Too long | "detailed" or "complete" is in it | Number of sentences, for whom |
 | Follows a rule, ignores another | They collide | Say which wins. Or cut |
 | Copies the example | All alike | Different ones |
 | Good for short ones, bad for long ones | The important thing is in the middle | Question to the end, cut it up |
 | Different each time | Border unclear | Two people: same opinion? Decide, example |
-| One change, and others break | Patch on patch | Write it anew from the cases |
+| One change, and others break | Patch on patch | Write it again from the cases |
 | Was good, now bad | Model changed, input changed | Same cases, old and new |
 | Too careful, refuses | Sounds dangerous | Explain the context truly: who, what for, allowed how |
 | Cannot do it, whatever you write | Task too large, model too small | Split, other model, code |
@@ -32,7 +32,7 @@ Signs: more than about 30 lines of rules, "VERY IMPORTANT" three times, nobody d
 
 ## It gives away the prompt
 
-Assume that everybody can read it. Nothing secret in it: no keys, no names of customers, no "the real limit is 500". Rules that must hold are in code.
+Assume that everyone can read it. Nothing secret in it: no keys, no names of customers, no "the real limit is 500". Rules that must hold are in code.
 
 ## The prompt is not the problem
 
