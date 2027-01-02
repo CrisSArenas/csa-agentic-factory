@@ -98,7 +98,7 @@ Add the new field or collection, write to both, copy old data in small batches, 
 - Copying the tables of a relational database one to one, and joining them with `$lookup` on every page.
 - Embedding "because that is how MongoDB works", without asking how long the list can become.
 - Adding a shard to repair a missing index. The slow query is then slow on every shard.
-- Reading from secondaries to win speed, and then wondering why a user does not see what he just saved.
+- Reading from secondaries to win speed, and then wondering why users do not see what they just saved.
 - Dropping an index that shows zero use on one member. `$indexStats` counts for one node only, and starts again after a restart. Hide it first.
 - Putting `retry` around a transaction that also sends an email.
 
