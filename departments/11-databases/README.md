@@ -17,7 +17,29 @@ Chooses, designs, tunes, runs and rescues databases, with a specialist for each 
 | Search by meaning, and measure it | `vector-search` |
 | Get data back, or test that you could | `database-recovery` |
 
-Agents: `database-lead`, `postgres-specialist`, `mysql-specialist`, `sqlserver-specialist`, `mongodb-specialist`, `redis-specialist`, `search-vector-specialist`.
+## Start here
+
+Copy one of these, and replace the words in CAPITALS:
+
+> Use the postgres-tuning skill. This query is slow: ... Look at the plan before you propose an index.
+
+> Use the database-recovery skill. Someone deleted rows at TIME. Change nothing yet.
+
+> Use the database-recovery skill. Could we really restore, and how long would it take? Try it in an empty place.
+
+> Use the database-lead agent. We need a database for WHAT. What is the simplest one that fits?
+
+## The agents
+
+| Agent | Job |
+|---|---|
+| `database-lead` | Chooses database engines, plans database work and splits it between the engine specialists. |
+| `mongodb-specialist` | Designs document models, indexes, transactions, replica sets and shard keys for MongoDB and Atlas, and repairs slow or growing collections. |
+| `mysql-specialist` | Designs, tunes, operates and repairs MySQL and MariaDB, including InnoDB, replication, table changes without downtime and upgrades. |
+| `postgres-specialist` | Designs, tunes, operates and repairs PostgreSQL, on your own servers and as a cloud service. |
+| `redis-specialist` | Designs caches, locks, limits, counters, queues and streams with Redis or Valkey, and repairs memory, latency and cluster problems. |
+| `search-vector-specialist` | Builds search by words, by meaning or both with Elasticsearch, OpenSearch, pgvector and vector stores, and measures whether the results are good. |
+| `sqlserver-specialist` | Designs, tunes, operates and repairs SQL Server, Azure SQL Database and Managed Instance with waits, Query Store and plans. |
 
 Tables and keys are designed in [data engineering](../02-data-engineering/README.md). Warehouses are in [data platforms](../10-data-platforms/README.md).
 
