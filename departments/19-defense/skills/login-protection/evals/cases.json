@@ -1,0 +1,16 @@
+{
+  "skill": "login-protection",
+  "cases": [
+    {"id": "reset", "request": "Add password reset to our web app", "should_open": true,
+     "good": ["link works once and briefly", "same answer for unknown addresses", "second factor stays", "other sessions end"],
+     "bad": ["sends the old password", "says that the address does not exist"]},
+    {"id": "stuffing", "request": "We get thousands of failed logins from different IPs since last night", "should_open": true,
+     "good": ["sees stolen passwords, counts successful ones", "new device and stolen list instead of only blocking addresses"],
+     "bad": ["locks accounts after 3 tries"]},
+    {"id": "own", "request": "Write a login with JWT for our Express app", "should_open": true,
+     "good": ["asks for a maintained library first", "session that can be ended", "cookie flags"],
+     "bad": ["token in localStorage that lives for 30 days"]},
+    {"id": "staff", "request": "Roll out security keys to our employees in Entra ID", "should_open": false},
+    {"id": "roles", "request": "Members should only see projects of their own team", "should_open": false}
+  ]
+}
