@@ -75,7 +75,7 @@ Rules and settings change their names from time to time. Spark ignores unknown n
 | The state grows every day | No watermark, or on another column than the grouping | Repair the watermark. This needs a new checkpoint |
 | No results with a watermark | One of several sources is silent, so the time does not move | Look at the watermark in the progress of the query |
 | `CONCURRENT_STREAM_LOG_UPDATE` | Two runs use one checkpoint | Stop one. One checkpoint for each stream |
-| `STREAMING_STATEFUL_OPERATOR_NOT_MATCH_IN_STATE_METADATA` | Somebody changed the grouping or a stateful step | Go back to the old code, or plan a new checkpoint with a replay |
-| `offsets are out of range`, `failOnDataLoss` | The stream stood still longer than Kafka keeps the data | Data **is** lost. Load the gap from somewhere else. `failOnDataLoss=false` only hides it |
+| `STREAMING_STATEFUL_OPERATOR_NOT_MATCH_IN_STATE_METADATA` | Someone changed the grouping or a stateful step | Go back to the old code, or plan a new checkpoint with a replay |
+| `offsets are out of range`, `failOnDataLoss` | The stream was stopped for longer than Kafka keeps the data | Data **is** lost. Load the gap from somewhere else. `failOnDataLoss=false` only hides it |
 
 Names and defaults were compared with the pages that are listed in [decisions](decisions.md). Messages of YARN, Kubernetes and of your platform differ.
