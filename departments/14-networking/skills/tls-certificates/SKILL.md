@@ -9,7 +9,7 @@ metadata:
 
 # TLS certificates
 
-Certificates fail on a known date, and still surprise everybody. The reason is always the same: nobody knew that this one existed, or renewal worked and the service never loaded the new file. So the work is a complete list, automatic renewal, and a check **from outside**.
+Certificates fail on a known date, and still surprise everyone. The reason is always the same: nobody knew that this one existed, or renewal worked and the service never loaded the new file. So the work is a complete list, automatic renewal, and a check **from outside**.
 
 ## When to use
 
@@ -26,7 +26,7 @@ Certificates fail on a known date, and still surprise everybody. The reason is a
 | Looking at certificates from outside | Replacing a certificate in production, loading the service again |
 | Testing with the test system of the authority (staging) | Revoking one. It works at once, everywhere, and cannot be taken back |
 
-**The private key** never leaves the machine where it was made: not by mail, not in a ticket, not in git. If it was seen by anybody, it is used up: new key, new certificate, revoke the old one.
+**The private key** never leaves the machine where it was made: not by mail, not in a ticket, not in git. If it was seen by anyone, it is used up: new key, new certificate, revoke the old one.
 
 ## It has expired right now
 
@@ -64,7 +64,7 @@ The lifetimes get shorter: public certificates may last 200 days at most, 100 fr
 
 ### 5. Deliver the full chain
 
-The server sends its own certificate **and** those in the middle, without the root. Browsers repair a missing one in secret, and programs do not. So never test only with a browser.
+The server sends its own certificate **and** those in the middle, without the root. Browsers repair a missing one silently, and programs do not. So never test only with a browser.
 
 ### 6. Set TLS
 
@@ -96,3 +96,4 @@ An alarm at 20 and at 7 days before the end, for what is really **delivered**, a
 | [references/failures.md](references/failures.md) | Any error message about certificates |
 | [references/decisions.md](references/decisions.md) | Authority, wildcard, inner CA, mutual TLS, key type |
 | [references/example.md](references/example.md) | From a Sunday outage to a list of 63 certificates |
+| [assets/CERTIFICATES.csv](assets/CERTIFICATES.csv) | The list: the table |
