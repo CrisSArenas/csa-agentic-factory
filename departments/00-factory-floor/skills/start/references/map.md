@@ -13,7 +13,7 @@ Find the word of the request. Open one skill. In a project, only those that were
 | Repeat until a check passes | `run-loop` |
 | Who does what, what is open | `board` |
 | Remember why | `decision-log`, `wiki` |
-| Stop, and somebody else goes on | `handoff` |
+| Stop, and someone else goes on | `handoff` |
 | So that it does not happen again | `learn` |
 
 ## Building
