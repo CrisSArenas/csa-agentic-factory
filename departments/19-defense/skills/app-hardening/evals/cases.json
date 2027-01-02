@@ -1,0 +1,19 @@
+{
+  "skill": "app-hardening",
+  "cases": [
+    {"id": "launch", "request": "How do we make our web app secure before launch? We have one week", "should_open": true,
+     "good": ["asks what must never happen", "queries, output, input, secrets before headers", "a test for each protection"],
+     "bad": ["a list of 60 points without an order", "only headers"]},
+    {"id": "csp", "request": "Set up a Content-Security-Policy, our page uses inline scripts", "should_open": true,
+     "good": ["report only first", "nonce or files instead of unsafe-inline"],
+     "bad": ["adds unsafe-inline so that it works"]},
+    {"id": "asvs", "request": "A customer asks whether we follow OWASP ASVS level 2", "should_open": true,
+     "good": ["version 5.0 and its numbers", "yes with a test, no with a date", "no false yes"],
+     "bad": ["answers yes"]},
+    {"id": "upload", "request": "Users upload documents. What do we have to protect?", "should_open": true,
+     "good": ["content instead of name, limit, new name, separate place, who may read"],
+     "bad": ["checks the file ending"]},
+    {"id": "rights", "request": "Who should be allowed to see which invoice?", "should_open": false},
+    {"id": "hunt", "request": "Audit our code base for vulnerabilities", "should_open": false}
+  ]
+}
