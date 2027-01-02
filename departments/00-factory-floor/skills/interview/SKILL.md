@@ -9,7 +9,7 @@ metadata:
 
 # Interview
 
-People ask for solutions, because they have already thought about it. "I need an export" means: "Each Monday I copy 200 numbers by hand." Who knows the second sentence can build something better than an export. The goal of an interview is not a long list of wishes. It is being able to **guess the next answer**.
+People ask for solutions, because they have already thought about it. "I need an export" means: "Each Monday I copy 200 numbers by hand." Whoever knows the second sentence can build something better than an export. The goal of an interview is not a long list of wishes. It is being able to **guess the next answer**.
 
 ## When to use
 
@@ -19,11 +19,11 @@ People ask for solutions, because they have already thought about it. "I need an
 - A large piece of work, before the first hour
 - "That is not what I meant" was said
 
-Not for facts that stand in code, documents or earlier decisions. Look them up. Each question that you could have answered by yourself costs trust.
+Not for facts that are in code, documents or earlier decisions. Look them up. Each question that you could have answered by yourself costs trust.
 
 ## Safety first
 
-Asking is free. Be careful with what you write down: names, salaries, health, and things that were told in confidence do not belong into a spec.
+Asking is free. Be careful with what you write down: names, salaries, health, and things that were told in confidence do not belong in a spec.
 
 ## Steps
 
@@ -69,7 +69,7 @@ Not "how should it be?", but: "Show me how you did it last Monday." What really 
 Goal:          one sentence
 For whom:      the real user
 Today:         how it is done now, how long it takes
-Done when:     2 to 5 things that one can check
+Done when:     2 to 5 things that can be checked
 Not included:  what we leave out
 Assumptions:   what we take as true
 Decides:       who says at the end: yes, that is it
@@ -93,7 +93,7 @@ When you can guess the next answer rightly. Not when the list is empty. Mostly a
 - Questions without a suggestion: you give your work back to the owner.
 - "Sounds good" taken as a yes, when nothing exact was said.
 - Only talking with the person who pays, and not with the one who uses it.
-- Asking until everything is clear. Some things one only learns with a first version.
+- Asking until everything is clear. Some things you only learn with a first version.
 
 ## Files
 
