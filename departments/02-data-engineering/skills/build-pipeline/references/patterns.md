@@ -57,4 +57,4 @@ Everything that differs between test and production comes from outside. Each run
 
 ## ETL or ELT?
 
-Load first, change afterwards in the warehouse: today the normal case. Changing **before** only for: personal data that may not get in, or volume that one does not want to pay for.
+Load first, change afterwards in the warehouse: today the normal case. Changing **before** only for: personal data that may not get in, or volume that you do not want to pay for.
