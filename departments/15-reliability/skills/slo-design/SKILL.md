@@ -9,13 +9,13 @@ metadata:
 
 # SLO design
 
-Without a goal, each fault is a catastrophe, and each calm week is luck. An SLO is one sentence on which everybody agrees: "Of 1,000 orders, 999 work, and within two seconds." From it follows everything else: how much risk is allowed this month, when somebody is woken up, and when new features wait.
+Without a goal, each fault is a catastrophe, and each calm week is luck. An SLO is one sentence on which everyone agrees: "Of 1,000 orders, 999 work, and within two seconds." From it follows everything else: how much risk is allowed this month, when someone is woken up, and when new features wait.
 
 ## When to use
 
 - "How reliable do we have to be?"
 - Product and operation argue: new things or repair?
-- Alarms ring, and nobody looks anymore
+- Alarms ring, and nobody looks any more
 - A customer wants a promise in the contract
 - For building the measuring: `monitoring-stack`. For the people at night: `on-call`
 
@@ -29,7 +29,7 @@ Without a goal, each fault is a catastrophe, and each calm week is luck. An SLO 
 
 ## Safety first
 
-Reading and calculating is free. New alarms that wake people, and promises to customers, need a yes of the owner.
+Reading and calculating is free. New alarms that wake people, and promises to customers, need a yes from the owner.
 
 ## Steps
 
@@ -90,14 +90,14 @@ Each month, 30 minutes: used how much, by what? Were users unhappy, and the numb
 
 ## Done when
 
-- Three to five sentences, understood by somebody from sales
+- Three to five sentences, understood by someone from sales
 - The number comes by itself, and was compared with real faults of the past
 - The rule for an empty budget is signed
 - The alarm was tried with an artificial fault
 
 ## Common mistakes
 
-- 99.99%, because it sounds good. That are 4 minutes in a month, and one restart is longer.
+- 99.99%, because it sounds good. That is 4 minutes in a month, and one restart is longer.
 - An SLO for the processor.
 - The average of the answer time.
 - 40 SLOs.
@@ -113,3 +113,4 @@ Each month, 30 minutes: used how much, by what? Were users unhappy, and the numb
 | [references/failures.md](references/failures.md) | The number lies, or nobody cares |
 | [references/example.md](references/example.md) | A shop, from 61 alarms to 3 |
 | `scripts/slo_calc.py` | Budget, minutes, speeds |
+| [assets/SLO.md](assets/SLO.md) | Writing the agreement: the form |
