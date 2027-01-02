@@ -14,15 +14,15 @@
 ## Agent behaves strangely since then
 
 1. All foreign servers off. Gone? Then one after the other on
-2. Trace: which text stood in the window before the strange step?
+2. Trace: which text was in the window before the strange step?
 3. Compare the list of tools with the stored one
 4. What did the agent hand over to this server, since when? Log
 5. Accounts and keys that it had: withdraw
 6. If data went out: `security-incident`
 
-## "But everybody uses it"
+## "But everyone uses it"
 
-Many users means: many would notice an open fault. It does not mean that somebody has read the code. And an account of a maker can be stolen.
+Many users means: many would notice an open fault. It does not mean that someone has read the code. And an account of a maker can be stolen.
 
 ## Team connects as it likes
 
