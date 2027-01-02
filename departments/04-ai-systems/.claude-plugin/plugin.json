@@ -1,7 +1,7 @@
 {
   "name": "csa-ai-systems",
   "displayName": "AI systems",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Builds agents, tools, memory and teams of agents.",
   "author": {
     "name": "Cristian Arenas",
