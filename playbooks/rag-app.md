@@ -2,6 +2,16 @@
 
 **Result:** an AI that answers from your documents, shows its source, and says when it does not know.
 
+## Say this to begin
+
+```
+Use the rag-app playbook. WHO should get answers about WHAT, from WHICH documents.
+Here are questions people really asked: THREE EXAMPLES.
+Not everyone may see: WHICH DOCUMENTS. Measure the search before you write a prompt.
+```
+
+## The steps
+
 | Step | Do | Skill or agent | Done when |
 |---|---|---|---|
 | 1 | Is AI needed, or is a good search enough? | `ai-lead` | Decided with a reason |
@@ -17,6 +27,35 @@
 | 11 | **Ask:** open it to the first users? | `rollout` | Numbers are good at each step |
 
 **Bad answers?** Look at the search first. That is where most of the problems are.
+
+## Two numbers, always apart
+
+| Number | Question | If it is bad |
+|---|---|---|
+| Search | Is the right piece among the first ones? | Documents, cutting, search. Not the prompt |
+| Answer | If the piece was there, is the answer right and supported? | Prompt, model, form of the answer |
+
+Teams that look only at the final answer polish the prompt for weeks, while the search never found the page.
+
+## When it goes wrong
+
+| Sign | Usual reason | Do |
+|---|---|---|
+| "It says what was true last year" | Old versions are in the index | Delete or mark them. Each piece carries its date |
+| It invents an answer | It may not say "I do not know" | Five questions without an answer in the test, and the sentence in the prompt |
+| Names and numbers are not found | Search by meaning only | Add a word search beside it |
+| A trainee can read salaries | Rights are checked after the search, or in the prompt | Filter **in** the search, by the person who asks |
+| Good in the demo, bad on Monday | Questions were written by the builders | Collect them from mails and tickets |
+| A document gives the model orders | Text was treated as an instruction | `agent-defense`: no tool, no way out, fixed form |
+| The bill surprises | Twenty pieces for each question | Fewer, better pieces. Order for the cache: `ai-cost` |
+
+## The smallest version
+
+Thirty pages? Put them all into the prompt, and skip the search. Steps 1, 2, 3, 6, 7 and 11.
+
+## What you have at the end
+
+An answer with its source, a clear "I do not know", two numbers that anyone can measure again with one command, and a list of questions that your documents cannot answer. That list is often the most useful result.
 
 ---
 
