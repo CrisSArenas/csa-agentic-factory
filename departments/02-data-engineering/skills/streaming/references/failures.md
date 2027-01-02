@@ -1,4 +1,4 @@
-# When the stream stands still or lies
+# When the stream stops or lies
 
 ## The backlog grows
 
@@ -21,7 +21,7 @@ How long to catch up? In 800 a second, out 1,000: only 200 to spare. An hour of 
 Count at both ends, by hour and by `occurred_at`. Then:
 
 1. Not sent? Program died before sending, error swallowed. Outbox
-2. Was kept too short, and the consumer stood still for longer
+2. Was kept too short, and the consumer was stopped for longer
 3. Mark moved before working
 4. In the side queue, that nobody looks at
 5. New group began at "newest" instead of "oldest"
@@ -35,7 +35,7 @@ Doubles: see [twice](twice.md). Or a second copy of the program runs with its **
 
 Try 3 times, then aside, go on. But: with order by key, all later ones of this key are then wrong without it. Decide: hold this key, or go on.
 
-If **all** go aside, it is no broken event, it is a fault. Stop at more than 5% a minute, otherwise one million lie in the side queue.
+If **all** go aside, it is no broken event, it is a fault. Stop at more than 5% a minute, otherwise one million are in the side queue.
 
 ## Form has changed
 
@@ -53,7 +53,7 @@ Key changed, number of parts changed (the same key is now elsewhere), sent from 
 4. Exchange
 5. Load: it runs as fast as it can. Limit it, so that the database survives
 
-Setting back the mark of the **real** group at noon: then mails go out to everybody again.
+Setting back the mark of the **real** group at noon: then emails go out to everyone again.
 
 ## It was not worth it
 
