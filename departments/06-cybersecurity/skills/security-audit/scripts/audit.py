@@ -25,7 +25,7 @@ from pathlib import Path
 
 CODE = set(""".py .pyw .js .jsx .mjs .cjs .ts .tsx .vue .svelte .java .kt .kts .scala .groovy .go .rs .rb .php .cs .vb .fs
 .c .h .cc .cpp .hpp .m .mm .swift .dart .ex .exs .erl .lua .pl .pm .r .sol .sh .bash .ps1 .psm1 .bat .cmd .sql
-.html .htm .ejs .erb .jinja .j2 .twig .tf .yml .yaml .toml .ini .conf .cfg .xml .gradle .properties""".split())
+.html .htm .jsp .jspx .aspx .ascx .cshtml .razor .vbhtml .astro .mts .cts .ipynb .graphql .gql .proto .groovy .clj .bicep .hcl .rego .ejs .erb .jinja .j2 .twig .tf .yml .yaml .toml .ini .conf .cfg .xml .gradle .properties""".split())
 CODE_NAMES = {"Dockerfile", "Makefile", "Jenkinsfile", "Caddyfile", "nginx.conf", ".htaccess"}
 OTHERS = re.compile(r"(^|/)(node_modules|vendor|third_party|dist|build|out|target|\.venv|venv|__pycache__|\.git|\.audit|\.factory)/|\.min\.(js|css)$|(^|/)(package-lock\.json|pnpm-lock\.yaml|yarn\.lock|poetry\.lock|uv\.lock)$|\.(pb|generated|g)\.\w+$|_pb2\.py$")
 TESTS = re.compile(r"(^|/)(tests?|specs?|__tests__|fixtures|testdata)/|(^|/)test_[^/]+$|[._-](test|spec)\.\w+$", re.I)
@@ -161,6 +161,8 @@ class Audit:
     def read(self, unit_id, who, only):
         data = self.load()
         unit = next((u for u in data["units"] if u["id"].lower() == unit_id.lower()), None)
+        if unit_id.lower() == "large":
+            unit = {"id": "large", "files": data["left_out"]["too large"]}
         if not unit:
             raise Stop(f"no unit called {unit_id}")
         names = [Path(n).as_posix() for n in only] if only else unit["files"]
@@ -240,6 +242,8 @@ def show_status(audit, data):
     print("\nLEFT OUT: " + (", ".join(f"{len(names)} {reason}" for reason, names in left.items()) or "nothing"))
     for name in data["left_out"]["too large"]:
         print(f"  too large, look at it by hand: {name}")
+    if data["left_out"]["too large"]:
+        print("  then: audit.py read large --by NAME --only FILE")
     new = audit.unplanned(data)
     if new:
         print(f"NEW since the plan: {len(new)} files. Run: audit.py plan")
@@ -258,11 +262,13 @@ def report(audit, data):
     for problem in problems:
         print(f"PROBLEM  {problem}")
     unfinished = sum(n for s, n in counts.items() if s != "reviewed")
-    if unfinished or new or problems:
-        print(f"INCOMPLETE: {unfinished} units open, {len(new)} new files, {len(problems)} problems in the findings")
+    large = data["left_out"]["too large"]
+    large = [n for n in large if (audit.root / n).exists() and data["reviews"].get(n, {}).get("hash") != fingerprint(audit.root / n)]
+    if unfinished or new or problems or large:
+        print(f"INCOMPLETE: {unfinished} units open, {len(new)} new files, {len(large)} large files not looked at, {len(problems)} problems in the findings")
     if serious:
         return 1
-    return 3 if unfinished or new or problems else 0
+    return 3 if unfinished or new or problems or large else 0
 
 
 def main():
