@@ -5,7 +5,7 @@
 Go along the way: program -> agent or collector -> storage -> query.
 
 1. Does the program show it? `curl -s localhost:9464/metrics | grep NAME`
-2. Does somebody fetch it? Prometheus: "Targets", with the error beside it
+2. Does someone fetch it? Prometheus: "Targets", with the error beside it
 3. Does the collector throw it away? Its own numbers: `otelcol_exporter_send_failed_*`, `otelcol_processor_dropped_*`, and queue
 4. Is it there under another name? OpenTelemetry changes points into underscores, and adds the unit
 5. Wrong time? The clock of the machine
@@ -37,7 +37,7 @@ At once: throw the label away in the collector or with `metric_relabel_configs`.
 | Sign | Cause |
 |---|---|
 | Lines are missing | The agent has a limit, or the container was faster than the turning of files |
-| One error is 40 lines | Not JSON. Each line of the stack is an own event |
+| One error is 40 lines | Not JSON. Each line of the stack is a separate event |
 | Times jump | Each service has another time zone. UTC everywhere |
 | Nobody finds the lines that belong together | No trace number |
 | Names of customers inside | Filter in the program, and not first in the storage. And look who has already read it |
@@ -50,11 +50,11 @@ At once: throw the label away in the collector or with `metric_relabel_configs`.
 | Did not ring | Result was empty. Or silenced "for the release" in March. Or the way to the phone is broken |
 | 200 at once | One cause, many signs. Group by cluster and service. If the network is gone, silence what is behind (`inhibit_rules`) |
 | Rings, and is good after a minute | Wrong limit, or too short |
-| Goes to somebody who left the company | Owner is a group. Check the list each month |
+| Goes to someone who left the company | Owner is a group. Check the list each month |
 
 ## F. Dashboards
 
-Nobody can tell if something is wrong: no line for "normal", no comparison with last week, axis does not begin at 0, 14 colors. Ask somebody from another team: "What do you see?" If it takes more than 10 seconds, it is not good.
+Nobody can tell if something is wrong: no line for "normal", no comparison with last week, axis does not begin at 0, 14 colors. Ask someone from another team: "What do you see?" If it takes more than 10 seconds, it is not good.
 
 ## G. It was down together with the system
 
