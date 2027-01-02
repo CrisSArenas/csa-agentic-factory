@@ -87,7 +87,7 @@ Tests, type check (`pyright` or `mypy`, or the quick new ones), a real request, 
 ## Done when
 
 - A stranger starts it with two commands
-- The script finds nothing, or each find has a reason
+- The script finds nothing, or each finding has a reason
 - Everything that waits has an end
 - Under load, nothing blocks the others. Measured
 
