@@ -26,7 +26,7 @@ An independent reviewer reads the change against the goal. The builder answers. 
 
 ## Metric
 
-A number shall get better. Each round: an idea, change, measure. Better: keep. Worse: back. What was tried is written down, so that it is not tried again.
+A number should get better. Each round: an idea, change, measure. Better: keep. Worse: back. What was tried is written down, so that it is not tried again.
 
 ```
 factory run metric --metric "node bench/size.js" --better lower --target 200 --protect "bench/*" --rounds 12
@@ -39,7 +39,7 @@ The command prints one number. It must be:
 | Quick | Below a minute, otherwise the night is over after 20 tries |
 | Steady | The same twice. For time: the median of several runs, nothing else on the computer |
 | Honest | It measures what you want, and not something beside it |
-| Protected | |
+| Protected | The files that measure. The loop may not change them |
 
 Plus the normal checks: they must stay green in each round.
 
@@ -47,7 +47,7 @@ For AI quality: the number comes from a test set, and a **second** set that the 
 
 ## Upkeep
 
-Small things from the board with the word `upkeep`: update a package, repair a link, remove a warning. Each one small, with a check, as an own branch. Good for a quiet hour each week. No main versions, no clever rebuilding.
+Small things from the board with the word `upkeep`: update a package, repair a link, remove a warning. Each one small, with a check, as a separate branch. Good for a quiet hour each week. No main versions, no clever rebuilding.
 
 ## Which one?
 
@@ -67,7 +67,7 @@ Story, and for each task of high risk a review: the tool does that by itself. Me
 
 The loop gets one or two sentences from you. Good ones say what may **not** happen:
 
-> "Make the first load smaller. All 11 tests stay green. No function may disappear, no new package. Prefer few larger steps that one can read to many small tricks."
+> "Make the first load smaller. All 11 tests stay green. No function may disappear, no new package. Prefer few larger steps that you can read to many small tricks."
 
 Bad: "Optimize the page." Then you get shortened names and an unreadable file.
 
