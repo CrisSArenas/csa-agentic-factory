@@ -56,7 +56,7 @@ export async function addFavorite(userId: string, articleId: string) {
 | | |
 |---|---|
 | Not logged in | Heart leads to the login, and then back |
-| List of somebody else | There is no user id in the address. Not possible |
+| List of someone else | There is no user id in the address. Not possible |
 | Article is deleted | Foreign key with `ON DELETE CASCADE`. In the list nothing is missing |
 | Two at the same time at 499 | Both could pass: 501. Does it matter? No. Written down, not solved |
 | Empty list | "Nothing marked yet. Click the heart at an article." |
@@ -75,7 +75,7 @@ export async function addFavorite(userId: string, articleId: string) {
 | Time for the review | "I'll look tomorrow" | 6 minutes |
 | Finds of the review | | 1: heart had no name for screen readers |
 
-And the three warnings in the search? An own change, 4 lines, on the same day.
+And the three warnings in the search? A separate change, 4 lines, on the same day.
 
 Is the cache missing? 30,000 users, 12 favorites on average = 360,000 lines. Query with the index: 0.4 ms. It would have been a cache for something that is quicker than the cache.
 
