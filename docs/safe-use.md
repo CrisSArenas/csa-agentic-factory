@@ -11,6 +11,7 @@
 | Limits | Rounds, time and repeated failures |
 | Scope file | Security tests need permission and a list of addresses |
 | `--guard` | In Claude Code: stops or asks before dangerous commands |
+| `doctor` | Tells you what is missing in your setup |
 | `scan` and `--verify` | Finds hidden dangers and changes in skills |
 
 ## What does not protect you
@@ -32,6 +33,8 @@ On Windows, Claude Code's own sandbox needs WSL2.
 3. Look at the changes before you accept a branch.
 4. Keep backups of data that agents can reach.
 5. Test only systems you own or may test.
+6. Let agents read mails and web pages **or** act with strong rights, not both. The `agent-defense` skill shows how to separate that.
+7. Know where the switch is before you let something run alone.
 
 ---
 
