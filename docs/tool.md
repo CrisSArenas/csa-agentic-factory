@@ -1,5 +1,7 @@
 # The tool
 
+Seven commands: `install`, `doctor`, `board`, `run`, `gate`, `scan` and `check`.
+
 One Python file, no extra packages. In this repository it is `python tools/factory.py`. In your project it is `python .factory/factory.py`. Here we write `factory`.
 
 | Exit code | Meaning |
@@ -11,15 +13,30 @@ One Python file, no extra packages. In this repository it is `python tools/facto
 
 ## install
 
-Copies departments into a project. It never replaces a file you have changed, unless you use `--force`.
+Copies departments into a project.
 
 ```
-factory install --to PATH --detect
+factory install --to PATH                              what fits this project
+factory install --to PATH --departments data-platforms,defense
+factory install --to PATH --agent codex
+factory install --to PATH --guard                      also stop dangerous commands (Claude Code)
 ```
 
-`--detect` looks at your files and packages, and installs the base departments plus only the specialists that fit. Everything that is installed costs attention in each session, so install what you need.
+Without `--departments` it looks at your files and packages, and installs the base departments plus only the specialists that fit. Everything that is installed costs attention in each session, so install what you need.
+
+**Updating** is the same command again. The tool remembers in `.factory/installed.json` what it installed. Files that you have not changed become new. Files that you have changed stay, and are listed. `--force` replaces those too.
+
+## doctor
+
+```
+factory doctor
+```
+
+Looks at your project: Python, git, a first commit, the agent program, your checks, the skills and whether they are committed, the size of all descriptions, and the guard. For each missing thing it says what to do. Exit code 0 means ready, 3 means that something is missing.
 
 ## board
+
+The list of tasks. A task is done only when its check has passed.
 
 ```
 factory board                         show everything
@@ -51,7 +68,18 @@ factory run metric --metric "COMMAND" --better lower --target 200 --protect "ben
 factory run upkeep
 ```
 
-Agents work in copies under `.factory/worktrees`, on branches that begin with `factory/`. Nothing is merged into your branch.
+| Option | For |
+|---|---|
+| `--agents 3` | How many work at once (line, goal) |
+| `--minutes 60`, `--budget 10` | Limits for the whole run |
+| `--rounds 5` | Tries (fix, review, metric) |
+| `--patience 3` | Stop after so many tries without progress (metric) |
+| `--protect "bench/*"` | Files that may not change (metric) |
+| `--no-review` | Without the independent review. Not for risky work |
+
+Agents work in copies under `.factory/worktrees`, on branches that begin with `factory/`. Nothing is merged into your branch. Each agent gets its role, the rules of its department, and the task with its check.
+
+**Your own commits** during a run are taken in at the next start. **A new goal** gets its own plan, and the tasks of an earlier goal are not mixed in.
 
 **One goal.** `run goal` lets the planner read your project and put tasks on the board. Then it stops, so that you can look. With `--yes` it builds, checks and joins them, compares the result with the goal, and plans again for what is missing, three times at most.
 
@@ -87,11 +115,11 @@ factory scan .claude/skills --lock    save fingerprints
 factory scan .claude/skills --verify  compare with them
 ```
 
-The scanner knows common patterns. No findings does not mean safe.
+The scanner knows common patterns: hidden characters, loading and running code, reading keys, settings that an agent should not change. No findings does not mean safe.
 
 ## check
 
-For this repository: are all files complete, deep enough, and all links right? `--fix` rebuilds `TEAM.md` and `SKILLS.md`. `--only NAME` looks at one department. What it demands is in [the quality standard](quality-standard.md).
+For this repository: are all files complete and deep enough, do all links work, does every agent name skills that exist, and does every skill have an agent that opens it? `--fix` rebuilds `TEAM.md` and `SKILLS.md`. `--only NAME` looks at one department. What it demands is in [the quality standard](quality-standard.md).
 
 ## Settings: `.factory/config.json`
 
