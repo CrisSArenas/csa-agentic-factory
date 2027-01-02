@@ -1,6 +1,6 @@
 # "Show me everything. Delete everything."
 
-Times and exceptions are set by the law in your country. Ask somebody who knows it. Here: how it technically works.
+Times and exceptions are set by the law in your country. Ask someone who knows it. Here: how it technically works.
 
 ## Is it really them?
 
@@ -8,7 +8,7 @@ Not by mail from an unknown address. Within the account, or by a way that is alr
 
 ## Finding
 
-One number for a person, with which everything can be found: `customer_id`. List of all places from [find](find.md), each with a query. Also: old mails, guest orders with the same address, tools of others.
+One number for a person, with which everything can be found: `customer_id`. List of all places from [find](find.md), each with a query. Also: old emails, guest orders with the same address, tools of others.
 
 ## Giving out
 
@@ -41,7 +41,7 @@ Nobody cuts single persons out of them. Usual: they run out after N days, **and*
 
 ## Raw layer and logs of changes
 
-"Never changed" and "must be deleted" contradict each other. Solutions: short times for raw data with persons; persons apart, connected by a number; or for each person an own key, and the key is thrown away: then all copies are unreadable.
+"Never changed" and "must be deleted" contradict each other. Solutions: short times for raw data with persons; persons apart, connected by a number; or for each person a separate key, and the key is thrown away: then all copies are unreadable.
 
 Table formats with versions (Delta, Iceberg, Snowflake time travel): deleted rows still exist in old versions, until they are tidied up. Look up the times.
 
