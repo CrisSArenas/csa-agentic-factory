@@ -1,0 +1,3 @@
+id,measure_in_our_words,owner,how_it_is_done,evidence,evidence_from,how_often,lived_checked_on,iso27001,soc2,nis2,gdpr,gap,until
+M-01,Everyone logs in with a second factor that cannot be tricked,IT,rule in the login service,export of the rule and of people without it,login service by itself,monthly,2027-01-12,LOOK UP,LOOK UP,LOOK UP,LOOK UP,none,
+M-02,Accounts of people who leave are closed on the last day,HR and IT,personnel list starts it,list of leavers with time of closing,query by itself,monthly,2027-01-12,LOOK UP,LOOK UP,LOOK UP,LOOK UP,contractors are missing,2027-03-31
