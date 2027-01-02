@@ -9,7 +9,7 @@ metadata:
 
 # Refactor
 
-Tidying up code is like tidying up a kitchen: one does it in order to cook. If you cannot say which next change becomes easier, leave it. And while tidying, nothing new is cooked: **either** the form changes, **or** the behavior. Never both in one step, because then nobody can see which of them was the mistake.
+Tidying up code is like tidying up a kitchen: you do it in order to cook. If you cannot say which next change becomes easier, leave it. And while tidying, nothing new is cooked: **either** the form changes, **or** the behavior. Never both in one step, because then nobody can see which of them was the mistake.
 
 ## When to use
 
@@ -25,7 +25,7 @@ Not: code that works and that nobody touches. New behavior: `build`. Only shorte
 | Free to do | Needs a yes |
 |---|---|
 | Steps within a module, with tests | Public names, database, formats that others read |
-| | Large moves: they disturb everybody's open work. Agree on a time |
+| | Large moves: they disturb everyone's open work. Agree on a time |
 
 ## Steps
 
@@ -55,7 +55,7 @@ Red? Back to the last green, and take a smaller step. Do not repair forward for 
 2. Old entrance calls the new inside. Or: one caller after the other moves
 3. Old one away
 
-After each part, one can stop and release. No branch for three weeks.
+After each part, you can stop and release. No branch for three weeks.
 
 ### 7. Strange things
 
