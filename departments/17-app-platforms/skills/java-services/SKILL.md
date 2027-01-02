@@ -98,4 +98,4 @@ Tests, number of SQL questions for each way, a real request, a little load with 
 |---|---|
 | [references/decisions.md](references/decisions.md) | Versions, frameworks, GC, threads, start time |
 | [references/failures.md](references/failures.md) | Messages, memory, pauses, threads |
-| [references/example.md](references/example.md) | 30 connections, and everybody waits |
+| [references/example.md](references/example.md) | 30 connections, and everyone waits |
