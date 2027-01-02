@@ -4,7 +4,7 @@ Each one: a few minutes, green before, green after.
 
 | Sign | Step |
 |---|---|
-| One must read a name twice | **Rename** |
+| You must read a name twice | **Rename** |
 | A comment explains a block | Take the block **out as a function**, with the comment as the name |
 | A function only passes on | Put it **back in** |
 | A long condition | Own name: `const isOverdue = ...` |
