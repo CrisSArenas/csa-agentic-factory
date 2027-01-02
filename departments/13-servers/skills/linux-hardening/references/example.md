@@ -16,11 +16,11 @@ A server of a shop, reachable from the internet, three years old.
 | Logs | Only here |
 | Result of the baseline check | 61% |
 
-The plan of a colleague: "Bring it to 95% in the check." That are 74 settings. We ask something else first: **what would an attacker do?**
+The plan of a colleague: "Bring it to 95% in the check." That is 74 settings. We ask something else first: **what would an attacker do?**
 
 ## 2. The test before
 
-The security team plays the attacker, with the permission of the owner, on a copy. Assumption: a hole in the shop lets somebody run a command. That can happen to every program.
+The security team plays the attacker, with the permission of the owner, on a copy. Assumption: a hole in the shop lets someone run a command. That can happen to every program.
 
 | Step | Result |
 |---|---|
@@ -30,7 +30,7 @@ The security team plays the attacker, with the permission of the owner, on a cop
 | Load a tool from the internet | Yes |
 | Stay, with a new timer | Yes |
 | Delete the traces | Yes |
-| Did somebody notice? | No |
+| Did someone notice? | No |
 
 Time: 9 minutes.
 
@@ -60,7 +60,7 @@ The three tries of number 4: the shop wrote its cache into its **own program fol
 | Load a tool | No. The connection was refused, and logged |
 | Write a new timer | No. Everything is read-only, except the cache |
 | Delete traces | No. The logs are somewhere else |
-| Did somebody notice? | After **40 seconds**: "shop tries an unknown address" |
+| Did someone notice? | After **40 seconds**: "shop tries an unknown address" |
 
 The hole is the same. The effect is another one. That was the goal.
 
