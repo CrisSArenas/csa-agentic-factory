@@ -31,7 +31,7 @@ states and form -> A -> C
                 -> D
 ```
 
-E is 15 lines at the end of B. An own agent for it: brief, reading, check, joining = 30 minutes for 15 lines. So E goes to B.
+E is 15 lines at the end of B. A separate agent for it: brief, reading, check, joining = 30 minutes for 15 lines. So E goes to B.
 
 A and B in one folder: A gets `documents/store.ts` and `routes.ts`, B gets `documents/check.ts` and `worker/`. They meet in one function: `onStored(documentId)`.
 
@@ -47,7 +47,7 @@ reason: only for refused: "virus" | "kind" | "size"
 max 20 MB, pdf jpg png. Kind is taken from the CONTENT, and not from the name
 GET /api/documents        -> own ones. Support: ?customer=ID
 Download only for "accepted". For support too.
-Somebody else's: 404
+Someone else's: 404
 ```
 
 Three filled examples.
