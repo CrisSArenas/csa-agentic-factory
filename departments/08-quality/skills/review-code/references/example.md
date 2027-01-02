@@ -29,9 +29,9 @@ Now the unpleasant values:
 |---|---|---|
 | Unknown code | `coupon` is empty, line 41 crashes with an internal error | Must fix: the customer sees a broken page |
 | Coupon of 100.00 on an order of 80.00 | Total is -20.00 | Must fix: we would owe money |
-| Two calls at the same time | See below | |
+| Two calls at the same time | See below | Fault 1 |
 | Coupon that ended yesterday | Accepted | Must fix: the field `ends_at` exists and is not read |
-| Order of somebody else | Accepted | Must fix: the customer is never compared |
+| Order of someone else | Accepted | Must fix: the customer is never compared |
 
 **Two calls at the same time.** First thought: "the coupon counts twice." Followed by hand: both calls read 80.00, both calculate 60.00, and both save 60.00. The total is still right. The thought was wrong, and it does not go into the review as a problem. With two **different** coupons of 20.00 and 10.00, the last one wins, and the other one is marked as used in a second table. So it is real, but it is a different problem, and smaller.
 
