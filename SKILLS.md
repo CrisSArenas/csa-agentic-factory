@@ -1,6 +1,6 @@
 # The skills
 
-179 skills in 19 departments. Each one is about a page long.
+187 skills in 20 departments. Each one is a kit: a method, reference pages, an example, and sometimes a script or a form.
 
 ## 00 Factory floor
 
@@ -9,14 +9,14 @@
 | [`board`](departments/00-factory-floor/skills/board/SKILL.md) | Keeps one list of who does what, what waits for what, and what is proven, so that several agents, sessions or days work together without losing anything. |
 | [`decision-log`](departments/00-factory-floor/skills/decision-log/SKILL.md) | Writes down choices that are costly to change, with the reason, the facts behind it, the options that lost, and what would change it, so that nobody has to guess or discuss it again. |
 | [`delegate`](departments/00-factory-floor/skills/delegate/SKILL.md) | Gives one task to another agent or person with a brief that works without your context, and checks what comes back before believing it. |
-| [`divide-work`](departments/00-factory-floor/skills/divide-work/SKILL.md) | Splits work between several agents or people so that nobody waits for or overwrites anybody: what is really separate, which shared parts are agreed first, who owns which files, how many helpers pay off, and in which order the parts are joined. |
+| [`divide-work`](departments/00-factory-floor/skills/divide-work/SKILL.md) | Splits work between several agents or people so that nobody waits for or overwrites anyone: what is really separate, which shared parts are agreed first, who owns which files, how many helpers pay off, and in which order the parts are joined. |
 | [`handoff`](departments/00-factory-floor/skills/handoff/SKILL.md) | Writes a short note with which another session, agent or person can go on at once: goal, real state with the command that shows it, next step, what failed, open questions. |
 | [`interview`](departments/00-factory-floor/skills/interview/SKILL.md) | Finds out what is really wanted before anything is built, with few good questions, each with a suggested answer, and a read-back that the owner confirms. |
 | [`learn`](departments/00-factory-floor/skills/learn/SKILL.md) | Turns a mistake, a surprise or a finished job into one change that prevents the next one: by design, types, an automatic check, a test, and only last by a rule in AGENTS.md. |
 | [`make-plan`](departments/00-factory-floor/skills/make-plan/SKILL.md) | Turns a clear goal into small ordered tasks, each with an owner, its files, what it needs and a check, with the largest unknown first and a way back. |
 | [`run-factory`](departments/00-factory-floor/skills/run-factory/SKILL.md) | Leads several agents through one job from goal to joined, checked result: plan, tasks on the board, the fitting orchestrator, limits, joining, reviews and an honest report, by hand or with the factory tool. |
 | [`run-loop`](departments/00-factory-floor/skills/run-loop/SKILL.md) | Lets an agent work in rounds until a command says it is good: building a story, repairing red checks, answering reviews, improving a number or doing upkeep, with limits, a protected check and a result that a person reads. |
-| [`spec`](departments/00-factory-floor/skills/spec/SKILL.md) | Writes down what will be true for the user afterwards, with checks that anyone can run, limits, and what is left out, so that somebody else can build it without asking. |
+| [`spec`](departments/00-factory-floor/skills/spec/SKILL.md) | Writes down what will be true for the user afterwards, with checks that anyone can run, limits, and what is left out, so that someone else can build it without asking. |
 | [`start`](departments/00-factory-floor/skills/start/SKILL.md) | Picks the smallest process that fits a request and opens the right skill, playbook, specialist or team. |
 | [`wiki`](departments/00-factory-floor/skills/wiki/SKILL.md) | Builds and cares for a small knowledge base in plain files that gets better with each source: originals, short linked pages with sources, an entrance, questions answered from it, and a monthly clean-up. |
 
@@ -68,7 +68,7 @@
 | [`agent-tracing`](departments/04-ai-systems/skills/agent-tracing/SKILL.md) | Makes visible what an agent does: one id through all steps, each model and tool call with time, price, versions and result, without secrets, a readable view of one run, a few daily numbers, alarms and limits that stop. |
 | [`context-budget`](departments/04-ai-systems/skills/context-budget/SKILL.md) | Keeps what an agent reads small and useful: measures what fills the window, cuts what is always loaded, keeps large results outside, loads knowledge when needed, and continues long work with notes instead of a full window. |
 | [`mcp-server`](departments/04-ai-systems/skills/mcp-server/SKILL.md) | Builds a server for the Model Context Protocol that other agents and apps can use safely: whether it is needed, few good tools, local or HTTP, login and rights for each call, errors a model can act on, tests, limits and versions. |
-| [`multi-agent-design`](departments/04-ai-systems/skills/multi-agent-design/SKILL.md) | Decides whether several agents beat one, and designs the team: a reason, a pattern, roles with own tools and limits, handovers as data, state outside, one place that decides, independent checks, failure of a member and a shared budget. |
+| [`multi-agent-design`](departments/04-ai-systems/skills/multi-agent-design/SKILL.md) | Decides whether several agents beat one, and designs the team: a reason, a pattern, roles with their own tools and limits, handovers as data, state outside, one place that decides, independent checks, failure of a member and a shared budget. |
 | [`tool-design`](departments/04-ai-systems/skills/tool-design/SKILL.md) | Designs tools that models use correctly: shaped around the job, clear names and descriptions with when-not, strict inputs, short useful results with ids, errors that say what to do next, and checks for rights, limits and repeats inside. |
 | [`write-skill`](departments/04-ai-systems/skills/write-skill/SKILL.md) | Writes, tests and improves skills that change what an agent does: watched without the skill first, only what is missing, a description that opens at the right moment, steps with a checkable end, details in files, and a comparison with and without. |
 
@@ -95,7 +95,7 @@
 | [`secret-sweep`](departments/06-cybersecurity/skills/secret-sweep/SKILL.md) | Finds keys, passwords and tokens that lie where they should not, and handles each in the right order: replace first, look for misuse, then remove, then prevent. Covers code, history, logs, images, notebooks, chats and prompts, without ever printing a value. |
 | [`security-audit`](departments/06-cybersecurity/skills/security-audit/SKILL.md) | Reviews a whole codebase you own for real, reachable vulnerabilities, with measured coverage and a second agent that tries to disprove every finding. |
 | [`security-diff`](departments/06-cybersecurity/skills/security-diff/SKILL.md) | Reviews one change for security before it is merged: what becomes possible, what protection disappeared, where new outside data flows, who else is affected, risky file types, and an honest pass, block or incomplete verdict with a second look. |
-| [`threat-model`](departments/06-cybersecurity/skills/threat-model/SKILL.md) | Finds what can go wrong in a system before somebody else does: what is worth protecting, a picture with trust borders, attackers with their real abilities, six questions at each border, protections shown in code, and a short list of risks with owner and test. |
+| [`threat-model`](departments/06-cybersecurity/skills/threat-model/SKILL.md) | Finds what can go wrong in a system before someone else does: what is worth protecting, a picture with trust borders, attackers with their real abilities, six questions at each border, protections shown in code, and a short list of risks with owner and test. |
 | [`variant-hunt`](departments/06-cybersecurity/skills/variant-hunt/SKILL.md) | Takes one confirmed bug or hole and finds its siblings: the cause in one sentence, a search that first finds the original, widened step by step, every match judged, all repaired at a shared place, and a check that keeps it from coming back. |
 
 ## 07 Pentest
@@ -275,6 +275,19 @@
 | [`siem-setup`](departments/18-security-operations/skills/siem-setup/SKILL.md) | Plans, builds and repairs the central place for security logs and alerts: choice of product, sources in order, fields, cost by volume, retention, alert handling, automation and people, with Microsoft Sentinel, Splunk, Elastic, Google SecOps, Wazuh or others. |
 | [`threat-hunting`](departments/18-security-operations/skills/threat-hunting/SKILL.md) | Searches logs for attackers that no rule has found: theories, where to look, queries for rare things, long-lived access, misuse of real accounts and tools, and turning finds into rules. |
 | [`vulnerability-management`](departments/18-security-operations/skills/vulnerability-management/SKILL.md) | Turns long scan reports into a short list of things to repair now: inventory, exposure, known exploitation (KEV), EPSS, CVSS, owners, deadlines, exceptions, patch waves and proof. |
+
+## 19 Defense
+
+| Name | What it does |
+|---|---|
+| [`access-design`](departments/19-defense/skills/access-design/SKILL.md) | Designs who may see and do what inside an application, decides it in one place on the server, and proves it with a second user. |
+| [`agent-defense`](departments/19-defense/skills/agent-defense/SKILL.md) | Builds protection around AI agents and assistants so that a tricked model can do little harm: separated rights, confirmed actions, closed ways out, clean handling of foreign text, memory and tools, limits, logs and a stop switch. |
+| [`api-protection`](departments/19-defense/skills/api-protection/SKILL.md) | Protects interfaces against abuse: limits for each user and action, size and cost of requests, bots, webhooks, keys for partners, business flows that can be misused, and a clear answer under overload. |
+| [`app-hardening`](departments/19-defense/skills/app-hardening/SKILL.md) | Makes a web application hard to attack by design and by settings: input and output, uploads, secrets, encryption, headers, errors, logs and the build, sorted by effect and proven with tests. |
+| [`breach-drill`](departments/19-defense/skills/breach-drill/SKILL.md) | Prepares and leads a practice session in which a team plays through a break-in at a table, without touching any system, and turns what was missing into a few finished tasks. |
+| [`exposure-review`](departments/19-defense/skills/exposure-review/SKILL.md) | Finds everything of yours that strangers can reach from the internet, decides what may stay, and closes the rest in the right order. |
+| [`login-protection`](departments/19-defense/skills/login-protection/SKILL.md) | Designs safe sign-in for the users of your own product: passkeys, passwords, second factor, sessions, recovery, guessing protection and login by other providers. |
+| [`security-acceptance`](departments/19-defense/skills/security-acceptance/SKILL.md) | Turns security promises into a short list in the repository, each with a test, an owner and a date, and uses it as a gate before a release. |
 
 ---
 
