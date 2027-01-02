@@ -61,7 +61,7 @@ The second command lists options and settings that were added or removed. Search
 | A line is wrong | Repair or delete it at once | It is worse than no line |
 | Things are missing and things are wrong | The wrong ones first | They send people the wrong way |
 | Docs and program disagree | Try it, then ask which one counts | It may be a bug in the program |
-| One fact stands in several places | One home, and links to it | Copies drift apart |
+| One fact is in several places | One home, and links to it | Copies drift apart |
 | A long list of settings | Create it from the code | No one keeps it up by hand |
 | A page mixes learning, doing and looking up | Divide it | These are three different readers |
 | No one reads a page | Delete it, with a redirect | Every page costs care |
