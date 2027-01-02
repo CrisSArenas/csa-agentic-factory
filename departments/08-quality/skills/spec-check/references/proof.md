@@ -9,9 +9,9 @@
 | Something is refused | Tried it, and checked that nothing was saved | The button is hidden |
 | A time | Measured several times with realistic data | "Feels fast" |
 | A right | Tried with a second user who must not | Tried as an admin |
-| A message | Seen on the screen, in each language | The text stands in the file |
+| A message | Seen on the screen, in each language | The text is in the file |
 | A job at night | The log of a real run, and the result | The schedule is set |
-| A mail | Received in a test mailbox | The send function was called |
+| An email | Received in a test mailbox | The send function was called |
 | "As before" | Same input to old and new, results compared | The old tests are green |
 | Never | Searched for ways around it, and named them | Did not see it happen |
 
@@ -27,7 +27,7 @@ The name does not count. `test_upload_limit` can upload a file of 1 KB and be ha
 
 ## Trying it yourself
 
-Write down what you did so that somebody else can repeat it:
+Write down what you did so that someone else can repeat it:
 
 ```
 P3  Files above 20 MB are refused
