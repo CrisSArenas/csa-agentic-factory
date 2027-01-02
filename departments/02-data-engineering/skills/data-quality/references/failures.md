@@ -6,7 +6,7 @@
 
 | For each check | Do |
 |---|---|
-| Red, and somebody did something | Keep |
+| Red, and someone did something | Keep |
 | Red, and it was fine | Limit by weekday, holiday, season |
 | Red always in the same way | Repair the cause, or agree that it is so |
 | Never red | Break it on purpose. Does it work? Then fine |
@@ -25,7 +25,7 @@ Which of the six questions would have seen it? Mostly the sixth: compare with th
 3. Who has already seen it? Put a sign on it, before you repair
 4. Source, load, calculation? Look at each layer, where does it begin?
 5. Stop it or let it through, with a note. Decided by the owner of the number, and not by you
-6. Repair, calculate anew (`backfill`), take away the sign, tell them
+6. Repair, calculate again (`backfill`), take away the sign, tell them
 
 ## "We always stop"
 
