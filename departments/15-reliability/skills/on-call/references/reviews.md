@@ -31,7 +31,7 @@ Tasks:         what, which kind, owner, date
 - What made this step sensible at that moment?
 - What would have had to be different, so that this would have been noticed or harmless?
 
-Who is punished tells nothing next time. Then you lose the best source that you have. This does not count for intent. That is another matter, with other people.
+Whoever is punished tells nothing next time. Then you lose the best source that you have. This does not count for intent. That is another matter, with other people.
 
 ## Several causes
 
@@ -59,7 +59,7 @@ Three good ones are better than fifteen. Each one: owner, date, in the **normal*
 
 ## Share it
 
-Everybody in the company may read it. The best ones are read aloud, once a month. Customers get a short, honest version, if they were hurt.
+Everyone in the company may read it. The best ones are read aloud, once a month. Customers get a short, honest version, if they were hurt.
 
 ## Collect
 
