@@ -8,8 +8,8 @@
 | 202 | Accepted, and works on it |
 | 400, 422 | Input is wrong. Say which field. One of both, for all |
 | 401, 403 | Not logged in. Logged in, and may not |
-| 404 | Not there, **or** belongs to somebody else |
-| 409 | Does not fit to the state: already paid, changed by others |
+| 404 | Not there, **or** belongs to someone else |
+| 409 | Does not fit the state: already paid, changed by others |
 | 429 | Too many. `Retry-After` |
 | 500, 503 | Our fault. Not now |
 
@@ -23,7 +23,7 @@ By mark (cursor), and not by page number: with pages, things are missing or doub
 GET /v1/orders?limit=50&after=c_9f  ->  { "data": [...], "next": "c_a3" }     next: null at the end
 ```
 
-Sorted in a fixed way, with the id as the last criterion. Highest limit 100 or so. Total number only if somebody needs it: it is dear.
+Sorted in a fixed way, with the id as the last criterion. Highest limit 100 or so. Total number only if someone needs it: it is expensive.
 
 ## Changing a part
 
@@ -44,13 +44,13 @@ Plus a webhook for those who do not want to ask.
 
 ## Webhooks
 
-Signed, with a time in it (against playing it again). Sent again with growing pauses, for a day or more. Number of the event, because it may come twice. Little inside, mostly id and kind: the receiver asks for the rest. A page on which one sees what was sent, and can send it again. Addresses of customers: never into your own network.
+Signed, with a time in it (against playing it again). Sent again with growing pauses, for a day or more. Number of the event, because it may come twice. Little inside, mostly id and kind: the receiver asks for the rest. A page on which you see what was sent, and can send it again. Addresses of customers: never into your own network.
 
 ## REST, GraphQL, gRPC, events?
 
 | | For |
 |---|---|
-| REST | The normal case, outside, everybody can do it |
+| REST | The normal case, outside, everyone can do it |
 | GraphQL | One surface that needs much from many things. Limits for depth and price are a must |
 | gRPC | Between own services, much and quick |
 | Events | "This has happened", for others that want to know |
