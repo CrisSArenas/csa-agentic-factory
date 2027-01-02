@@ -149,7 +149,7 @@ Left open:  the map. It is behind a link for now
 
 **A normal job.** "A page for technicians: the jobs of today."
 
-> The design showed a map, filters, statistics and an avatar. I asked one technician: "I stand in the cellar with gloves on. I need the address, the door code and what is broken. And a button 'done'."
+> The design showed a map, filters, statistics and an avatar. I asked one technician: "I stand in the basement with gloves on. I need the address, the door code and what is broken. And a button 'done'."
 >
 > Built: the **next** job fills half the screen. The address opens the route, the code has very large digits, the button is 64 pixels high. Without network it shows the last state with its time, and "done" is sent later.
 >
@@ -159,6 +159,6 @@ Left open:  the map. It is behind a link for now
 
 > I go the whole way with a wrong input. The server refuses the phone number because of a space. The page shows "Invalid data" at the top, outside the visible part, and **empties the password fields**.
 >
-> A green button would change nothing. Repaired: spaces are accepted, the message stands at the field, and everything typed stays. The button keeps its color.
+> A green button would change nothing. Repaired: spaces are accepted, the message is at the field, and everything typed stays. The button keeps its color.
 
 *Both cases are made up.*
