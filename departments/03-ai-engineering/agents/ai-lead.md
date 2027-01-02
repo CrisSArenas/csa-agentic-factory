@@ -82,7 +82,7 @@ Then read 30 real cases by hand. This takes an hour and answers more than any ar
 
 ## Typical cases
 
-**"Can AI answer our support mails?"** Sort 100 mails by kind. Usually 40% ask for a status that a query can answer, 30% for something in the help pages, and 30% need a person. That makes three different solutions, and the first needs no model.
+**"Can AI answer our support emails?"** Sort 100 emails by kind. Usually 40% ask for a status that a query can answer, 30% for something in the help pages, and 30% need a person. That makes three different solutions, and the first needs no model.
 
 **A pilot that never goes live.** Ask for the written limit. If there is none, that is the reason. Set it with the owner, measure 100 cases, and decide: live with a small share, or stop.
 
