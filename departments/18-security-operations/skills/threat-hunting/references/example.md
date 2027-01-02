@@ -6,7 +6,7 @@
 
 Hunt number 5, March. Ana (attacks) and Ruben (network, here for 14 years). One and a half days.
 
-> If somebody were inside, his program would ask at home for orders, regularly. I would see: one machine, one address, equal distances, visited by nobody else.
+> If someone were inside, his program would ask at home for orders, regularly. I would see: one machine, one address, equal distances, visited by nobody else.
 
 ## 2. Visible?
 
@@ -32,7 +32,7 @@ Each one with an explanation **and** proof:
 |---|---|
 | License servers of special programs | 9. Asked the owners |
 | Devices: door system, air conditioning, two printers | 8. Ruben knew them, looked at them anyway |
-| A forgotten test of somebody in development | 3. Switched off |
+| A forgotten test of someone in development | 3. Switched off |
 | Own script with a typing error in the name, each 5 minutes since 2023 | 2 |
 | `srv-build-07` -> `cdn-metrics.example` each 14 minutes | **1** |
 
@@ -40,13 +40,13 @@ Each one with an explanation **and** proof:
 
 Nobody knows the name. Registered 7 weeks ago. Every 14 minutes, spread 20 seconds, 2 KB out, 1 KB in. Since 37 days. On a **build server**.
 
-Ruben: "Perhaps a tool of development?" How would one prove it? Question in the team, without naming the machine: does somebody use a service for metrics with this name? No.
+Ruben: "Perhaps a tool of development?" How would you prove it? Question in the team, without naming the machine: does someone use a service for metrics with this name? No.
 
 14:40, day one: stop. Nobody logs in to the server. Lead informed, by telephone. Lines saved.
 
 ## 6. What it was
 
-(Short, the rest belongs to `security-incident`.) A package for building that somebody had added 37 days ago, with a typing error in its name: one letter. Its install script had brought a small program. It waited for orders. In the logs until then: 3,800 questions, and no order with more than 4 KB.
+(Short, the rest belongs to `security-incident`.) A package for building that someone had added 37 days ago, with a typing error in its name: one letter. Its install script had brought a small program. It waited for orders. In the logs until then: 3,800 questions, and no order with more than 4 KB.
 
 ```
 37 days x 24 x 60 / 14 = 3,805
