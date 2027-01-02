@@ -45,7 +45,7 @@ Would something have stopped it?
 | Protection against deletion at the cloud | **Yes.** The apply would have failed |
 | Final snapshot | `skip_final_snapshot = true`. So no |
 
-One of three, and pure luck: somebody had clicked it on in the console years ago. It is not in the code. Anybody who cleans up that difference switches it off, and the next plan like this one goes through.
+One of three, and pure luck: someone had clicked it on in the console years ago. It is not in the code. Anyone who cleans up that difference switches it off, and the next plan like this one goes through.
 
 ## 4. The second line
 
@@ -55,7 +55,7 @@ One of three, and pure luck: somebody had clicked it on in the console years ago
       + cidr_blocks = ["0.0.0.0/0"]
 ```
 
-Not in the pull request! Where does it come from? The module is used with `version = "~> 3.0"`. Yesterday, 3.4 came out, with a new default. So: a change of somebody else, and nobody would have seen it, because all looked at the 7 lines.
+Not in the pull request! Where does it come from? The module is used with `version = "~> 3.0"`. Yesterday, 3.4 came out, with a new default. So: a change of someone else, and nobody would have seen it, because all looked at the 7 lines.
 
 ## 5. Repaired
 
