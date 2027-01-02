@@ -15,7 +15,7 @@ curl -s https://pypi.org/pypi/NAME/json | python -m json.tool | less
 
 - From the documentation of the maker, copied
 - Turned letters, hyphen or not, `-js`, `python-` in front, singular or plural
-- Own company name in front (`@firm/...`): does it exist on the public source too? Then somebody could plant one there. Reserve the name, and bind the prefix to your own source
+- Own company name in front (`@firm/...`): does it exist on the public source too? Then someone could plant one there. Reserve the name, and bind the prefix to your own source
 - A name that a model proposed: does it exist? Since when? Three weeks old, and "popular"? No
 
 ## Health
@@ -27,7 +27,7 @@ curl -s https://pypi.org/pypi/NAME/json | python -m json.tool | less
 | Use | Many **other** packages use it | Only downloads: can be made |
 | Size | Does one thing | 180 packages come along |
 | Origin | Built visibly in a pipeline, with proof of origin | Package contains more than the source |
-| Security address | There, answers | |
+| Security address | There, answers | No way to report a hole in private |
 | License | Fits | None: you may not use it |
 
 ## Scripts when installing
@@ -57,4 +57,4 @@ table-stream-parse 3.1.0: needed for uploads, maker known since 2016, 2 parts be
 MIT, looked at 4 May by Ana. Alternative: 60 own lines, no streaming.
 ```
 
-This line goes into the commit. In two years somebody asks "what do we need that for?", and the answer stands there.
+This line goes into the commit. In two years someone asks "what do we need that for?", and the answer is written there.
