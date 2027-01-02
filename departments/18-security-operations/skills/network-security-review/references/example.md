@@ -4,13 +4,13 @@
 
 ## 1. The question
 
-A bakery with 14 shops and one large hall, 190 computers, 31 servers. A competitor stood still for three weeks after ransomware. The boss: "Could this happen to us?"
+A bakery with 14 shops and one large hall, 190 computers, 31 servers. A competitor was down for three weeks after ransomware. The boss: "Could this happen to us?"
 
 What may never happen? "The ovens stop." Then: "We cannot deliver at 4 in the morning."
 
 ## 2. The trial
 
-An own laptop, at a desk in accounting, login of a normal person. Two hours, slowly, hall excluded. What answers?
+A separate laptop, at a desk in accounting, login of a normal person. Two hours, slowly, hall excluded. What answers?
 
 | To | Expected | Real |
 |---|---|---|
@@ -23,7 +23,7 @@ An own laptop, at a desk in accounting, login of a normal person. Two hours, slo
 
 And without trying it: the password of the local administrator is the same on all laptops (said by IT, when asked).
 
-The sentence for the boss: **"If one person in accounting opens the wrong file, somebody can switch off the ovens and the backup on the same evening."**
+The sentence for the boss: **"If one person in accounting opens the wrong file, someone can switch off the ovens and the backup on the same evening."**
 
 Silence. Then: "What does that cost?"
 
@@ -38,7 +38,7 @@ laptop -> same password -> all laptops -> one of them belongs to IT -> domain ->
 | Different local passwords (Windows LAPS) | 1 day | Jump over the password |
 | Laptops cannot reach each other | 2 days | Jump over the net |
 | Backup out of the domain, own login, copy with a lock | 4 days | The end of the company |
-| Administration pages only from 3 computers | 3 days | |
+| Administration pages only from 3 computers | 3 days | The way from a normal laptop to the controls |
 | Hall: one way, over a jump computer | 3 weeks | The ovens |
 
 The first three in the first two weeks. 7 days of work.
@@ -62,7 +62,7 @@ Then: rule on, by policy, 10 laptops, 50, all. Complaints: 2.
 
 The people of the hall were asked first. The foreman: "On the 1st of the month, the recipe computer fetches the new prices. And when the oven maker calls, we put in the cable." Which cable? A mobile router, in a cupboard. Always switched on, since 2020. Password on it.
 
-Now: jump computer, maker calls, somebody opens it for two hours, recording. The router lies in the boss's office, as a memory.
+Now: jump computer, maker calls, someone opens it for two hours, recording. The router is in the boss's office, as a memory.
 
 Cut on a Sunday at noon, when the ovens are cold. Log mode before that, over the 1st. Way back: one switch, tried. Nothing stopped.
 
@@ -77,7 +77,7 @@ Cut on a Sunday at noon, when the ovens are cold. Log mode before that, over the
 | Hall | 0 |
 | The bait (an address in each zone) | Rang after 40 seconds |
 
-And then really: in month six, somebody opened the wrong file. In accounting. EDR stopped it, the laptop was replaced. In the flows: 171 tries to reach others. All refused. At 4 in the morning there was bread.
+And then really: in month six, someone opened the wrong file. In accounting. EDR stopped it, the laptop was replaced. In the flows: 171 tries to reach others. All refused. At 4 in the morning there was bread.
 
 ## What to notice
 
