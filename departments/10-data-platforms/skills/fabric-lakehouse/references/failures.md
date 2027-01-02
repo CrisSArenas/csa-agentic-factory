@@ -7,7 +7,7 @@ These checks only read, unless it says **changes**.
 | Sign | Cause | Proof | Repair |
 |---|---|---|---|
 | `CapacityLimitExceeded`, or "Your organization's Fabric compute capacity has exceeded its limits" | Throttling, third or fourth stage | Throttling chart and system events in the metrics app | [Capacity](capacity.md), "Stop it now" |
-| Each click takes 20 seconds longer, for everybody | Throttling, second stage | The same. The delay is always about the same | The same |
+| Each click takes 20 seconds longer, for everyone | Throttling, second stage | The same. The delay is always about the same | The same |
 | One report is slow, all others are fast | Not the capacity. The model or its tables | Other items on the same capacity at the same time | Part B |
 | `HTTP 430 TooManyRequestsForCapacity` in a notebook | All Spark cores are in use | Monitoring hub: what runs now? | Stop idle sessions, smaller pools, or let a schedule start it, because scheduled jobs wait in a queue |
 | "This query was rejected due to current capacity constraints" | One warehouse query is too large for this size | It fails also when nothing else runs | Read less, or a larger size |
@@ -21,7 +21,7 @@ These checks only read, unless it says **changes**.
 - **Prove:** count the files: `DESCRIBE DETAIL` in Spark, column `numFiles`. Compare with the table in [capacity](capacity.md).
 - **Repair (changes):** `OPTIMIZE`, then automatic compaction for the next loads. A larger capacity is the last answer.
 
-### The report is slow since somebody added row rules
+### The report is slow since someone added row rules
 
 - **Cause:** a model on the SQL endpoint found rules for rows or masking, and falls back to queries against the endpoint. By default it says nothing.
 - **Prove:** run `EVALUATE TABLETRAITS()` as a DAX query. The column `[DirectLakeFallbackInfo]` names the reason for each table.
@@ -50,13 +50,13 @@ Types such as binary, GUID or nested ones are not supported. Both sides of a rel
 | The sync gets slower | Many lakehouses in one workspace, or many small files | Separate workspaces, and care for the files |
 | `WHERE name = 'berlin'` finds nothing, but 'Berlin' is there | The default collation is case-sensitive, and cannot be changed later | Choose it before you create the warehouse |
 
-## D. Somebody sees too much, or nothing
+## D. Someone sees too much, or nothing
 
 | Sign | Cause | Proof | Repair |
 |---|---|---|---|
 | Row rules work in SQL, and a notebook shows all rows | SQL rules apply only in the endpoint | Same user, both ways | OneLake roles, and the endpoint in user mode |
 | A OneLake role does not limit a colleague | They are Contributor or more | Workspace access list | Viewer, or access to the single item |
-| Everybody still reads all, although there is a strict role | `DefaultReader` still exists. Roles add up | List of roles in the item | Remove people from it (**changes**) |
+| Everyone still reads all, although there is a strict role | `DefaultReader` still exists. Roles add up | List of roles in the item | Remove people from it (**changes**) |
 | After removing it, nobody can read | They depended on it | The same list | Give them a role of their own first |
 | A user sees data through a shortcut, without rights at the target | The item reads as its owner | Access mode, and the kind of Direct Lake | User mode, Direct Lake on OneLake |
 | Two roles with different columns and a row rule: error or nothing | This combination is not supported | Roles of the user | One role that holds both rules |
