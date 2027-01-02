@@ -90,13 +90,13 @@ show dynamic tables like 'ORDER_LINES%' in schema prod_sales.cleaned
 
 | After cloning a database | Why | Do |
 |---|---|---|
-| Readers of production can read the clone's tables, as soon as somebody grants usage on the database | Grants on objects inside are copied. Only those on the database itself are not | Check grants, before you open it |
+| Readers of production can read the clone's tables, as soon as someone grants usage on the database | Grants on objects inside are copied. Only those on the database itself are not | Check grants, before you open it |
 | A masked column is suddenly readable | The mask came from a tag on the old database or schema | Set the tag on the new database, or keep the tag, policy and table together |
 | Files are loaded twice into **production** | A cloned pipe names its table with the production database | Do not resume it. Write pipe definitions without the database name |
 | Nothing runs | Tasks, alerts and pipes are stopped in the clone | Correct. Start only what the test needs |
 | Streams are empty | Unread changes are not reachable in a clone | Fill test data again |
 | Clustering does not run | It is suspended in the clone | Leave it, unless you test clustering |
-| `Object 'T_SALES' already exists` during the clone | Somebody renamed or replaced a table at that moment | Clone when no releases run |
+| `Object 'T_SALES' already exists` during the clone | Someone renamed or replaced a table at that moment | Clone when no releases run |
 
 A clone of production is production data. Same rules, same deletion duties.
 
