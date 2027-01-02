@@ -12,7 +12,7 @@ Sales: "We have found a server, with it the assistant can see and make appointme
 
 ## 2. Who?
 
-Maker of the calendar lists an official connector. This is not it. `calendar-mcp-pro`: one person, since five months. 4,000 stars belong to **another** repository, `calendar-mcp`, to which the page links.
+Maker of the calendar lists an official connector. This is not it. `calendar-mcp-pro`: one person, for five months. 4,000 stars belong to **another** repository, `calendar-mcp`, to which the page links.
 
 Official one: hosted, OAuth. Both looked at, because sales wanted to know why.
 
