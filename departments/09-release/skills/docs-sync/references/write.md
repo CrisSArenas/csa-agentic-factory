@@ -13,7 +13,7 @@ Each page has one purpose. If it has two, divide it. The idea comes from [Diáta
 
 *Checked on 2027-01-01.*
 
-Most of the time, explanations stand in the middle of instructions. Take them out, and put a link there.
+Most of the time, explanations are in the middle of instructions. Take them out, and put a link there.
 
 ## Short rules
 
@@ -21,7 +21,7 @@ Most of the time, explanations stand in the middle of instructions. Take them ou
 2. One step, one action. Then what you see if it has worked.
 3. Say "you", use the present, short sentences.
 4. The name in the docs is exactly the name on the screen.
-5. What can go wrong stands at the step where it goes wrong.
+5. What can go wrong is at the step where it goes wrong.
 6. Warning **before** the dangerous step, and not after it.
 7. No "simply", "just", "obviously". If it were simple, nobody would read it.
 8. Numbers with a unit and a limit: "up to 20 MB".
