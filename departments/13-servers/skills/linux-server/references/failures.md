@@ -17,7 +17,7 @@
 
 | Sign | Cause | What now |
 |---|---|---|
-| The service reads an old setting no more | The package brought a new configuration. Yours lies beside it: `.dpkg-dist`, `.rpmnew`, `.rpmsave` | Compare, and join |
+| The service reads an old setting no more | The package brought a new configuration. Yours is beside it: `.dpkg-dist`, `.rpmnew`, `.rpmsave` | Compare, and join |
 | "held back", broken dependencies | A foreign package source | Which one, and is it still needed? |
 | Old hole, although the package is new | The program still uses the old library in memory | `needrestart`. Restart the service |
 | Everything is broken | | Back to the snapshot of before, or `dnf history undo N`, or the old version with `apt install NAME=VERSION` |
@@ -65,9 +65,9 @@ And the things that happen once a quarter. So look into logs of one year, if the
 | The address is written into other systems | Log of the **old** one after the move |
 | Firewall at a partner | The transfer fails at night |
 | Time zone, language, character set | Dates and accents are wrong |
-| User numbers differ | Files belong to somebody else. `rsync --numeric-ids` only if both sides fit |
+| User numbers differ | Files belong to someone else. `rsync --numeric-ids` only if both sides fit |
 | A program is bound to the hardware | License error |
-| Mails from the server | Nobody gets them, and nobody notices |
+| Emails from the server | Nobody gets them, and nobody notices |
 
 Keep the old one switched off for some weeks, and not deleted. With a date.
 
