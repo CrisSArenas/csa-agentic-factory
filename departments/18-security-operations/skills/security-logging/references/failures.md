@@ -11,7 +11,7 @@
 | "admin" did it | Common account |
 | Nobody sees what was **read** | Data accesses are off by default |
 | The firewall itself was the way in | It sends no logs about itself |
-| From 2:00 to 3:00 nothing | Somebody deleted it, or the way was broken. Nobody had an alarm for silence |
+| From 2:00 to 3:00 nothing | Someone deleted it, or the way was broken. Nobody had an alarm for silence |
 
 ## B. Too much
 
@@ -24,9 +24,9 @@
 | | |
 |---|---|
 | Names, addresses, places are in it | That is mostly allowed for safety, with purpose, time, and access rules. Write it down |
-| Somebody uses it to check when people begin to work | Not allowed without a legal reason. Access only for a case, with a log of the access |
-| Contents of mails, chats | No |
-| Somebody asks for their data | Logs belong to it. Plan how |
+| Someone uses it to check when people begin to work | Not allowed without a legal reason. Access only for a case, with a log of the access |
+| Contents of emails, chats | No |
+| Someone asks for their data | Logs belong to it. Plan how |
 
 ## D. Secrets in the log
 
@@ -40,7 +40,7 @@ Five forms for time, `src`, `source_ip`, `client.address`. One scheme at the ent
 
 ## F. It was switched off
 
-Somebody searched for speed, or saved money, or was an attacker. So each change of logging rings. And each quarter the harmless story is played again.
+Someone searched for speed, or saved money, or was an attacker. So each change of logging rings. And each quarter the harmless story is played again.
 
 ## G. Trust
 
