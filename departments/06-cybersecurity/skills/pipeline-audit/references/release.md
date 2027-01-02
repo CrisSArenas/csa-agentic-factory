@@ -16,16 +16,18 @@ release:
 At the cloud: who may take this role? **Exactly**:
 
 ```json
-"StringEquals": {
-  "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-  "token.actions.githubusercontent.com:sub": "repo:firm/shop:environment:production"
+{
+  "StringEquals": {
+    "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+    "token.actions.githubusercontent.com:sub": "repo:firm/shop:environment:production"
+  }
 }
 ```
 
 | Written | May |
 |---|---|
 | `repo:firm/*` | Each repository of the company, also the trial of the trainee |
-| `repo:firm/shop:*` | Each branch, also a proposal from an own branch |
+| `repo:firm/shop:*` | Each branch, also a proposal from a separate branch |
 | `repo:firm/shop:environment:production` | Only after approval |
 
 ## Packages
@@ -34,7 +36,7 @@ npm and PyPI: give them repository and name of the workflow, then they need no t
 
 ## Environment
 
-- Approval by somebody who has not written the change
+- Approval by someone who has not written the change
 - Only from the protected branch or tag
 - Secrets of production only here, and not at the repository
 
@@ -48,12 +50,12 @@ What was tested is what is released: one artifact with its check sum, passed on.
 
 ## Proof of origin
 
-Statement signed by the pipeline: this artifact, from this commit, by this workflow. Useful only if somebody **checks** it: before the rollout, `gh attestation verify`, `cosign verify`. Otherwise it is decoration.
+Statement signed by the pipeline: this artifact, from this commit, by this workflow. Useful only if someone **checks** it: before the rollout, `gh attestation verify`, `cosign verify`. Otherwise it is decoration.
 
 ## Who can go around it?
 
-- Can somebody push directly into production, with an own account?
-- Can an administrator switch off the protection, and would anybody notice?
+- Can someone push directly into production, with a separate account?
+- Can an administrator switch off the protection, and would anyone notice?
 - Can a workflow approve a proposal itself?
 - Is there an old deploy key in the settings?
 
@@ -65,9 +67,9 @@ In a test repository with the same settings, and a role that can do nothing:
 
 | Trial | Expected |
 |---|---|
-| Workflow on an own branch asks for the key | Refused |
+| Workflow on a separate branch asks for the key | Refused |
 | The same with `environment: production`, without approval | Waits |
-| Tag `v9.9.9` set by somebody without the right | Refused |
+| Tag `v9.9.9` set by someone without the right | Refused |
 | Proposal changes `.github/workflows/release.yml` | Second person demanded |
 | Administrator pushes directly to the main branch | Refused |
 
