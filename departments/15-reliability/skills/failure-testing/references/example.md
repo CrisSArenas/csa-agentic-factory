@@ -83,5 +83,5 @@ Since then each first Tuesday of the month. After half a year, one was red: a ne
 
 - The database kept its promise. The **program** did not.
 - Four of six were wrong, and were sure.
-- The sentence had numbers. Without them, somebody would have said: "It came back. Good."
-- The first find was the most expensive nine minutes that never happened.
+- The sentence had numbers. Without them, someone would have said: "It came back. Good."
+- The first finding was the most expensive nine minutes that never happened.
