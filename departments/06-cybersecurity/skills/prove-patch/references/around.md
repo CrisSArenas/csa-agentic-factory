@@ -1,6 +1,6 @@
 # Getting around it
 
-You are now somebody who has read the repair. An hour, at least ten attempts, from different lines.
+You are now someone who has read the repair. An hour, at least ten attempts, from different lines.
 
 | Direction | Attempts |
 |---|---|
@@ -11,7 +11,7 @@ You are now somebody who has read the repair. An hour, at least ten attempts, fr
 | **Other user** | Logged out, other company, blocked, just deleted, share link |
 | **Other time** | Two at once, between checking and using, after expiry |
 | **Other order** | Step 3 without step 2 |
-| **Indirectly** | Stored first, used later. Name of the file, text in a mail, number in the search |
+| **Indirectly** | Stored first, used later. Name of the file, text in an email, number in the search |
 | **Inside** | Another service calls without a check, "because it is internal" |
 | **Around it** | Cache has still the old answer. Server directly, past the guard in front |
 
@@ -25,9 +25,9 @@ You are now somebody who has read the repair. An hour, at least ten attempts, fr
 | Checks the address, then asks for it | Name leads somewhere else the second time. Redirect |
 | Right checked in the page | Interface directly |
 | Check in one controller | The other three |
-| Random id instead of a check | Ids appear in lists, mails, logs |
+| Random id instead of a check | Ids appear in lists, emails, logs |
 | Limit for each IP address | Many addresses. Or a whole office is locked |
-| "Internal" header | Can be sent by everybody, if nothing in front removes it |
+| "Internal" header | Can be sent by everyone, if nothing in front removes it |
 
 What holds: resolved and then compared, allowed instead of forbidden, parameters instead of escaping, check at the **data**, guaranteed by the database.
 
