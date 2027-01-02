@@ -1,6 +1,6 @@
 ---
 name: data-privacy
-description: "Handles personal data with care: finds where it is, asks whether it is needed, hides or groups it, limits who sees it, sets end dates, deletes one person everywhere, and keeps it out of tests, logs and prompts. Use when tables contain names, emails, locations, health or payment details, before sharing, exporting or training on data, for deletion requests, or when somebody says the data is anonymous."
+description: "Handles personal data with care: finds where it is, asks whether it is needed, hides or groups it, limits who sees it, sets end dates, deletes one person everywhere, and keeps it out of tests, logs and prompts. Use when tables contain names, emails, locations, health or payment details, before sharing, exporting or training on data, for deletion requests, or when someone says the data is anonymous."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,13 +9,13 @@ metadata:
 
 # Data privacy
 
-Behind each row is somebody who has trusted you. Once data has left, nobody can bring it back. The safest data is the one that you never stored, and the second safest the one that is already deleted. All else (masking, rights, encryption) makes smaller what remains. And "anonymous" is a claim that is mostly wrong: take out the name, and birthday, postcode and gender still point at one person.
+Behind each row is someone who has trusted you. Once data has left, nobody can bring it back. The safest data is the one that you never stored, and the second safest the one that is already deleted. All else (masking, rights, encryption) makes smaller what remains. And "anonymous" is a claim that is mostly wrong: take out the name, and birthday, postcode and gender still point at one person.
 
 ## When to use
 
-- Names, mails, addresses, numbers, places, payments, health, children
-- Data shall be shared, exported, or given to a model
-- Somebody demands to see or delete their data
+- Names, emails, addresses, numbers, places, payments, health, children
+- Data should be shared, exported, or given to a model
+- Someone demands to see or delete their data
 - "It is anonymous, isn't it?"
 - Real data for tests
 
@@ -78,7 +78,7 @@ A table with one line for each kind. That is mostly the basis of what the law as
 
 ## Common mistakes
 
-- Mails hashed, and called anonymous.
+- Emails hashed, and called anonymous.
 - Production copied onto a laptop, "only quickly".
 - Deleted in the database, and not in search, warehouse, newsletter tool.
 - Asking for a birthday, to send a voucher.
@@ -91,5 +91,6 @@ A table with one line for each kind. That is mostly the basis of what the law as
 | [references/find.md](references/find.md) | Finding personal data |
 | [references/hide.md](references/hide.md) | Masks, groups, small groups |
 | [references/requests.md](references/requests.md) | Seeing and deleting, models, backups |
-| [references/failures.md](references/failures.md) | It was in the log, somebody was recognized |
+| [references/failures.md](references/failures.md) | It was in the log, someone was recognized |
 | [references/example.md](references/example.md) | "Anonymous" trips of rental bicycles |
+| [assets/DATA-LIST.csv](assets/DATA-LIST.csv) | The list of personal data: the table |
