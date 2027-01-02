@@ -34,7 +34,7 @@ Two servers with `search`. Or a foreign one calls itself like a trusted one: `gi
 
 Loads from the net at **each** start what is newest then, and runs it with your rights. Better:
 
-- Exact version, with lock file, installed in an own folder, started from there
+- Exact version, with lock file, installed in a separate folder, started from there
 - Or an image by `@sha256`
 - In a container: only the folder that it needs, network list
 
