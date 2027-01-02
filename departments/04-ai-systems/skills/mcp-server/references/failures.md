@@ -8,7 +8,7 @@
 | `401` forever | Token is made for something else, address differs by a slash, clock |
 | `403` | Scope. Does the answer say which one is missing? |
 | `400`, header mismatch | Something in front changes or drops headers. Since 2026-07-28 method and name are also sent as headers |
-| Breaks off after 60 s | Proxy in front. Start and check instead of long calls. A broken stream does not go on, the client asks anew |
+| Breaks off after 60 s | Proxy in front. Start and check instead of long calls. A broken stream does not go on, the client asks again |
 | Worked until the update | Look at versions, below |
 | Agent takes the wrong tool | `tool-design`, failures |
 | With two servers of the same kind, chaos | Same names of tools. Common beginning |
@@ -27,13 +27,13 @@ Fix the version of the library. `latest` has broken many servers in one night.
 
 ## Slow
 
-Measure in the tool: your code or the system behind it? Lists asked anew for each call? Give back how long a list stays valid, the client may keep it.
+Measure in the tool: your code or the system behind it? Lists asked again for each call? Give back how long a list stays valid, the client may keep it.
 
 ## Too much text
 
 The result of one tool fills the window of a stranger's agent. Limit it in the server, say what is missing. The client cannot know it.
 
-## Somebody saw foreign things
+## Someone saw foreign things
 
 Switch off the tool. Log: who, what, since when? Cause is mostly: service account behind it, and the check by person is missing in **one** tool. Test for each tool: second user.
 
