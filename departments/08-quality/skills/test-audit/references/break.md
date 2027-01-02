@@ -47,7 +47,7 @@ How to use them well:
 - Read the survivors, one by one. Some change nothing that can be seen, such as a text in the log. This is fine
 - Do not turn the percentage into a goal for people
 
-New packages need the yes of the owner. Without one, work by hand.
+New packages need the yes from the owner. Without one, work by hand.
 
 *Checked on 2027-01-01: [Stryker](https://stryker-mutator.io/), [PIT](https://pitest.org/), [mutmut](https://mutmut.readthedocs.io/).*
 
@@ -56,7 +56,7 @@ New packages need the yes of the owner. Without one, work by hand.
 Read the message. Three kinds of red:
 
 1. **Right:** "expected 403, got 200". The alarm names the problem.
-2. **By accident:** a picture of the whole page differs. Somebody will simply update it.
+2. **By accident:** a picture of the whole page differs. Someone will simply update it.
 3. **For another reason:** the program did not start any more, because your change had a typing error. This does not count.
 
 ## Breaking around the code
