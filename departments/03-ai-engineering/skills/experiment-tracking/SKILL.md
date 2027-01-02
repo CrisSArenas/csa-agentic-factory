@@ -9,13 +9,13 @@ metadata:
 
 # Experiment tracking
 
-After two weeks of trying, most teams have a good number and no idea where it comes from. Data had changed in between, two things were altered at once, and the file is called `final_v3_really`. Then one begins anew. Writing down takes one minute for each run. It is the difference between searching and wandering about.
+After two weeks of trying, most teams have a good number and no idea where it comes from. Data had changed in between, two things were altered at once, and the file is called `final_v3_really`. Then you begin again. Writing down takes one minute for each run. It is the difference between searching and wandering about.
 
 ## When to use
 
 - More than three versions of anything are tried
 - "Which setting was the 91%?"
-- Somebody else gets another result
+- Someone else gets another result
 - Trials go on and on, and nobody decides
 
 How to judge a result: `evals`. Training: `fine-tuning`. Letting an agent improve in a loop: `run-loop`. In production: `mlops-pipeline`.
@@ -73,7 +73,7 @@ One page: question, result, best settings, command, what did **not** work.
 ## Done when
 
 - Each number in the report leads to one run, with code, data, settings
-- The winner was repeated, by somebody else if possible
+- The winner was repeated, by someone else if possible
 - Failures are in the list
 - There is a decision, and not only a table
 
@@ -81,7 +81,7 @@ One page: question, result, best settings, command, what did **not** work.
 
 - Only the good runs are noted.
 - Changed five things, +4 points, and nobody knows which.
-- The cases were improved in between, and old numbers stand beside new ones.
+- The cases were improved in between, and old numbers are beside new ones.
 - "One more run", for three weeks.
 - 20 versions tried on the test pile, and the best number reported.
 
@@ -93,3 +93,4 @@ One page: question, result, best settings, command, what did **not** work.
 | [references/plans.md](references/plans.md) | Order, several changes, searching settings |
 | [references/failures.md](references/failures.md) | Cannot be repeated, goes round in circles |
 | [references/example.md](references/example.md) | 23 runs for a search |
+| [assets/RUNS.csv](assets/RUNS.csv) | The list of all runs: the table |
