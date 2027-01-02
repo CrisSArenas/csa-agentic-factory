@@ -14,7 +14,7 @@ The question is not which model is the best. It is: which is the **cheapest that
 ## When to use
 
 - New feature with AI
-- A new model is out, shall we change?
+- A new model is out, should we change?
 - The bill, or the waiting, is too much
 - Provider, cloud or own machine?
 - "Model X will be switched off in March"
@@ -38,7 +38,7 @@ Rule, search, table, small classifier? If 20 lines of code are right in 97%, tak
 
 ### 2. Hard rules
 
-Each one is yes or no. Who fails is out:
+Each one is yes or no. A model that fails one is out:
 
 - Where may data go, how long are they kept, are they used for training?
 - Kinds: pictures, sound, languages, length
@@ -101,3 +101,4 @@ Name in **one** setting. Date of retirement in the calendar. Second choice tried
 | [references/change.md](references/change.md) | New version, retirement, second provider |
 | [references/failures.md](references/failures.md) | The choice was wrong |
 | [references/example.md](references/example.md) | Reading 30,000 invoices a month |
+| [assets/COMPARE.md](assets/COMPARE.md) | Comparing candidates: the form |
