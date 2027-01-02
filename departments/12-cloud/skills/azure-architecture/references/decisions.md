@@ -10,7 +10,7 @@
 | Functions, Premium or in Container Apps | Long, always warm | Costs without calls |
 | AKS | Everything of Kubernetes | See `kubernetes-design`. AKS Automatic takes some work away |
 | Virtual machines, scale sets | Old programs, licenses | Updates are yours |
-| Static Web Apps | Website with a small API | |
+| Static Web Apps | Website with a small API | For a larger API, connect your own |
 
 Rule for teams without Kubernetes people: App Service for **one** program, Container Apps for **several** that talk to each other.
 
@@ -39,7 +39,7 @@ Rule for teams without Kubernetes people: App Service for **one** program, Conta
 |---|---|---|
 | Front Door | Worldwide | CDN, WAF, several regions, private way to the origin (Premium) |
 | Application Gateway | One region, in the network | WAF, inner addresses |
-| Load Balancer | TCP and UDP | |
+| Load Balancer | TCP and UDP | Very fast, and knows nothing about HTTP |
 | API Management | For APIs | Keys, limits, versions. The smallest size has no private network. The large ones are expensive |
 
 Close the back door: the program accepts **only** traffic from your Front Door. By private link, or by the service tag **and** the header `X-Azure-FDID`.
