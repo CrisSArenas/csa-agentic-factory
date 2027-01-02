@@ -10,7 +10,7 @@ All examples are for your own test environment. `END` is the way back. Write it 
 | It dies hard, without goodbye | `kubectl delete pod X --grace-period=0 --force`, or `kill -9` | Open requests are repeated elsewhere, nothing twice | The same |
 | A node is gone | Drain it, or switch off the machine | Everything is somewhere else within minutes | Switch on |
 | A zone is gone | Network rules for this zone. AWS: Fault Injection Service | The two others carry it | Take the rules away |
-| All copies start at the same time | Restart of the group | The database survives the rush | |
+| All copies start at the same time | Restart of the group | The database survives the rush | The database refuses connections |
 
 ## Network
 
@@ -43,7 +43,7 @@ More exact is a small proxy between two services (Toxiproxy): slow, cut off, han
 | Reading copy is 10 minutes behind | Stop replication | Who has just ordered sees the order |
 | Connections used up | Open 200 by hand | Refused quickly, alarm |
 | Cache empty | Empty it, in test | Slower, and not dead |
-| Queue stands still for an hour | Receivers off | Catches up, in time. Nothing twice |
+| Queue stops for an hour | Receivers off | Catches up, in time. Nothing twice |
 | A message twice | Send it again | Second one has no effect |
 
 ## Machine from inside
@@ -62,9 +62,9 @@ More exact is a small proxy between two services (Toxiproxy): slow, cut off, han
 |---|---|
 | Alarm: a fault at 14:00, only the lead knows | Right person within 5 minutes, page helps |
 | The expert may not help today | It works without them |
-| The monitoring is off | Somebody notices it |
+| The monitoring is off | Someone notices it |
 | Login of the company is off | Emergency access works |
-| Going back to the version before | In below 5 minutes, by somebody from another team |
+| Going back to the version before | In below 5 minutes, by someone from another team |
 
 ## The cheapest ten for the beginning
 
