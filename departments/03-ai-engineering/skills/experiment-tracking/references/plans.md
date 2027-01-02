@@ -14,7 +14,7 @@ Most begin with 5.
 
 ## Read before each trial
 
-20 mistakes of the present version, in groups. Each trial must name a group: "helps against group 2, 31% of the mistakes". An idea that fits to no group comes later. And it gives the upper limit: if group 2 disappears completely, +6 points.
+20 mistakes of the present version, in groups. Each trial must name a group: "helps against group 2, 31% of the mistakes". An idea that fits no group comes later. And it gives the upper limit: if group 2 disappears completely, +6 points.
 
 ## Take away
 
