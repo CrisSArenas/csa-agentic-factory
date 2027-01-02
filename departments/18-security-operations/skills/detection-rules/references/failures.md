@@ -43,7 +43,7 @@ A colored table with ATT&CK, 80% green. But green means: "there is a rule with t
 
 ## F. Acts by itself
 
-"At this alarm, close the account." Good for: clear, quick, and can be taken back. Bad: somebody can close the accounts of all directors by typing wrong passwords. Limit: at most N in an hour, never the emergency accounts, and a message to a person.
+"At this alarm, close the account." Good for: clear, quick, and can be taken back. Bad: someone can close the accounts of all directors by typing wrong passwords. Limit: at most N in an hour, never the emergency accounts, and a message to a person.
 
 ## G. Rules in the head of one person
 
