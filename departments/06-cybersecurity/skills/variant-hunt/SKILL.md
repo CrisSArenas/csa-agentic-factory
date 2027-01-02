@@ -9,11 +9,11 @@ metadata:
 
 # Variant hunt
 
-A mistake is seldom alone. Someone did not know something, and they wrote more than one place. Or others copied it. Whoever finds a hole, repairs it and closes the ticket leaves the others for the next one who is searching. And this person now knows **what** to look for, because the repair shows it. So after each serious find: how does this kind of mistake look in general, and where else is it?
+A mistake is seldom alone. Someone did not know something, and they wrote more than one place. Or others copied it. Whoever finds a hole, repairs it and closes the ticket leaves the others for the next one who is searching. And this person now knows **what** to look for, because the repair shows it. So after each serious finding: how does this kind of mistake look in general, and where else is it?
 
 ## When to use
 
-- Hole, incident, pentest find is understood
+- Hole, incident, pentest finding is understood
 - A nasty fault in general, that has done harm
 - "We have repaired that three times already"
 - A function, library, setting has turned out to be dangerous
