@@ -9,12 +9,12 @@ metadata:
 
 # DNS
 
-DNS is a very old and very good system with one trap: everybody remembers the answers for a while, and nobody tells you how long. So a mistake lasts longer than its repair. Plan changes two days ahead, and keep the old thing alive until the last memory is gone.
+DNS is a very old and very good system with one trap: everyone remembers the answers for a while, and nobody tells you how long. So a mistake lasts longer than its repair. Plan changes two days ahead, and keep the old thing alive until the last memory is gone.
 
 ## When to use
 
 - A name does not resolve, or resolves differently in different places
-- Moving a website, a mail system, a domain or the DNS provider
+- Moving a website, an email system, a domain or the DNS provider
 - New zones, internal names, names in the cloud
 - Mail of your domain is refused or lands in spam
 - Protection: who may change records, forgotten records, DNSSEC
@@ -28,7 +28,7 @@ DNS is a very old and very good system with one trap: everybody remembers the an
 | | Changing the **name servers** or DNSSEC of a domain. A mistake there takes the complete domain away, with mail, for hours or days |
 | | Deleting a record that "nobody needs" |
 
-Save the complete zone before each change. The login at the registrar is the key to the whole company: second factor, two people, and an address for mail that does **not** lie in this domain.
+Save the complete zone before each change. The login at the registrar is the key to the whole company: second factor, two people, and an address for mail that is **not** in this domain.
 
 ## Steps
 
@@ -69,7 +69,7 @@ See [decisions](references/decisions.md). Two rules that prevent most mistakes:
 | For 48 hours | The old target stays alive |
 | Then | TTL back to normal (3,600), old target off |
 
-Somebody who asked yesterday, with a TTL of 24 hours, comes to the old address until this evening. And "does not exist" is remembered too. So create new records **before** you tell anyone.
+Someone who asked yesterday, with a TTL of 24 hours, comes to the old address until this evening. And "does not exist" is remembered too. So create new records **before** you tell anyone.
 
 ### 5. Mail: three records, and then a policy
 
