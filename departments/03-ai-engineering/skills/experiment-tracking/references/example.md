@@ -28,7 +28,7 @@ Spread over three repeats: 0. Search is always the same. But with 90 cases: one 
 | C Right model series missing | 6 |
 | D Case wrong | 4 |
 
-D: corrected, **v4**. Baseline calculated anew: 59 of 90 = 66%.
+D: corrected, **v4**. Baseline calculated again: 59 of 90 = 66%.
 
 The team had wanted to try a larger embedding model. It would help B at most: 11 of 90.
 
@@ -36,13 +36,13 @@ The team had wanted to try a larger embedding model. It would help B at most: 11
 
 | # | Changed | Of 90 | Better / worse | Kept | Learned |
 |---|---|---|---|---|---|
-| 1 | Baseline v4 | 59 | | | |
+| 1 | Baseline v4 | 59 | - | Yes | The starting point |
 | 2 | Numbers brought into one form | 71 | 13 / 1 | Yes | The one: "M8" became "M 8" |
-| 3 | The one repaired | 72 | 1 / 0 | Yes | |
+| 3 | The one repaired | 72 | 1 / 0 | Yes | The fault was in the data, not in the search |
 | 4 | Larger embedding model | 73 | 4 / 3 | **No** | Twice as slow for nothing |
-| 5 | List of words, 40 pairs from service | 78 | 7 / 1 | Yes | |
+| 5 | List of words, 40 pairs from service | 78 | 7 / 1 | Yes | The words customers use are not in the manual |
 | 6 | Re-ranking | 76 | 3 / 5 | No | Does not know part numbers |
-| 7 | Re-ranking only without a number in the question | 80 | 2 / 0 | Yes | |
+| 7 | Re-ranking only without a number in the question | 80 | 2 / 0 | Yes | Numbers need an exact search |
 | 8 to 14 | Weights of both searches, 7 values by chance | 78 to 81 | | No | Flat. Does not matter |
 | 15 | Ask back if the series is missing | 84 | 4 / 0 | Yes | Group C |
 | 16 to 22 | Each part taken away once, plus two repeats | | | | Word list carries 6, numbers 12, re-ranking **1** |
