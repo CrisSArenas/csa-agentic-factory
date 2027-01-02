@@ -37,6 +37,6 @@ Ten helpers, each knows a piece, nobody knows the whole. The one who decides mus
 
 300 installed "for all cases". Each costs its description, each step. What was opened in the last month? Keep these.
 
-## Never begins anew
+## Never starts again
 
 People hold on to a long session: "It knows so much by now." Mostly it knows the wrong attempts. Notes, new window, and it is better within minutes.
