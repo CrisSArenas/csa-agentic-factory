@@ -42,13 +42,13 @@ And the way of the data. Each arrow gets: how often, how large, what if the othe
 |---|---|---|
 | A web program or API | ECS on Fargate, behind a load balancer | Lambda: seldom used or very uneven. EKS: many teams and services |
 | Something happens, then do a small thing | Lambda | Longer than its limit: Fargate task, Step Functions |
-| Data with relations | Aurora PostgreSQL, or RDS for small things | |
+| Data with relations | Aurora PostgreSQL, or RDS for small things | Load comes in waves: Aurora Serverless |
 | One key, very many requests, known questions | DynamoDB | Questions are still open: stay with SQL |
 | Files | S3 | A program needs a file system: EFS, FSx |
 | Do it later | SQS, with a queue for failures | Several receivers: SNS or EventBridge in front |
-| A flow with steps | Step Functions | |
-| A stream, order, reading again | Kinesis, MSK | |
-| Cache | First none. Then CloudFront. Then ElastiCache | |
+| A flow with steps | Step Functions | Two steps: a queue is enough |
+| A stream, order, reading again | Kinesis, MSK | Nobody reads again: SQS |
+| Cache | First none. Then CloudFront. Then ElastiCache | Sessions or counters: ElastiCache or DynamoDB |
 
 Details and reasons are in [decisions](references/decisions.md).
 
@@ -58,9 +58,9 @@ Three zones. Public: only the load balancer. Private: programs. Isolated: databa
 
 ### 5. What if?
 
-Write the table: thing, how it dies, what the user sees, what happens by itself, how long. One server, one zone, database switches over, a queue fills, a foreign API is slow, a limit of AWS is reached, somebody deletes something.
+Write the table: thing, how it dies, what the user sees, what happens by itself, how long. One server, one zone, database switches over, a queue fills, a foreign API is slow, a limit of AWS is reached, someone deletes something.
 
-**A system must be able to go on without changing anything.** In a zone failure, everybody wants new machines at the same moment. So have enough running in the other two before.
+**A system must be able to go on without changing anything.** In a zone failure, everyone wants new machines at the same moment. So have enough running in the other two before.
 
 ### 6. Limits
 
