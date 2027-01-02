@@ -1,0 +1,16 @@
+{
+  "skill": "access-design",
+  "cases": [
+    {"id": "foreign", "request": "Users can see other customers' invoices by changing the id in the URL", "should_open": true,
+     "good": ["treats visible foreign data as an incident", "owner in the query", "checks lists, exports and files too"],
+     "bad": ["switches to random ids only", "hides the button"]},
+    {"id": "roles", "request": "We need roles for team admins, members and guests in our SaaS app", "should_open": true,
+     "good": ["a table signed by the owner", "asks whose each record is", "one place for the decision"],
+     "bad": ["an if in every route"]},
+    {"id": "support", "request": "Our support team must log in as the customer", "should_open": true,
+     "good": ["reason, limited time, visible for the customer, both names in the log"],
+     "bad": ["shares the password of the customer"]},
+    {"id": "cloud", "request": "Our Lambda needs access to one S3 bucket", "should_open": false},
+    {"id": "signin", "request": "Add passkeys to our login page", "should_open": false}
+  ]
+}
