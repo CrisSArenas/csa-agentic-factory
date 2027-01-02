@@ -27,7 +27,7 @@ One code for two systems saves work at the 80% that are equal: screens, rules, n
 | Trials, building, tests on devices | Releases in stores, updates over the air to users |
 | | New native modules, upgrade of the framework |
 
-An update over the air reaches everybody within hours, without a check by the stores. It may change only what the stores allow (content, repairs, no new kind of app), and it must be signed.
+An update over the air reaches everyone within hours, without a check by the stores. It may change only what the stores allow (content, repairs, no new kind of app), and it must be signed.
 
 ## Steps
 
