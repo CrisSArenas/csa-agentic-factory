@@ -14,7 +14,7 @@ Ask each cache, from inside to outside:
 
 `curl -sI ADDRESS | grep -iE 'cache|age|vary|etag'`
 
-## B. Somebody sees things of somebody else
+## B. Someone sees things of someone else
 
 **An incident, and not a bug.** First switch the cache off for this route. Then empty it. Then `security-incident`: whose data, who saw it, since when?
 
@@ -61,7 +61,7 @@ Cause almost always: an answer with a login was stored for all. `Cache-Control: 
 
 | Line | Usual cause |
 |---|---|
-| Traffic out | A large video or PDF, somebody has linked it. Robots for AI training |
+| Traffic out | A large video or PDF, someone has linked it. Robots for AI training |
 | Function calls | A page asks each second. A robot. A loop: function calls itself |
 | Pictures | Each size is counted. A robot asks for all |
 | Logs | Everything is kept |
