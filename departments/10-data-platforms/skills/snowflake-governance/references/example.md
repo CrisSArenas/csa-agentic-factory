@@ -24,7 +24,7 @@ So "only admins have admin rights" is wrong: 6 of 9 got it with a job role. In M
 
 ## 2. Is it masked?
 
-Script 5 looks perfect: 14 of 14. That is the moment to be careful, since it only knows columns that somebody **tagged**. So we search for the data, and not for the tags:
+Script 5 looks perfect: 14 of 14. That is the moment to be careful, since it only knows columns that someone **tagged**. So we search for the data, and not for the tags:
 
 - Column names with "mail", "phone", "birth" in all databases: 5 more columns, in 3 tables
 - Who builds them? Two dynamic tables and one task, all with the role `TRANSFORMER`, which sees clear values
