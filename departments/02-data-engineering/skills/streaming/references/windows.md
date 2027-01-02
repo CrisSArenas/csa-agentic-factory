@@ -26,7 +26,7 @@ With a wait of 1 minute, you have 99 of 100. For the others, choose:
 |---|---|
 | Correct it | Number is sent again, readers must be able to replace it |
 | Aside | Counted separately, added by night with a batch |
-| Ignore | Only if somebody from the business has said it |
+| Ignore | Only if someone from the business has said it |
 
 Most sensible for many: quick number live, and the **right** one by batch the next morning. Say at each number which one it is.
 
@@ -44,7 +44,7 @@ Stream with a table (event with customer data): value of **now**, or of the time
 
 ## State
 
-All that it must remember lies in the store of the program, with a picture (checkpoint) each minute or so. Ask: how large does it get, when is it tidied up (time limit for **each** key!), how long does it take to be back after a crash?
+All that it must remember is in the store of the program, with a picture (checkpoint) each minute or so. Ask: how large does it get, when is it tidied up (time limit for **each** key!), how long does it take to be back after a crash?
 
 ## Do you need a stream processor?
 
