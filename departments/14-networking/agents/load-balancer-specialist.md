@@ -62,7 +62,7 @@ The second line asks one server directly, past the balancer. The third counts er
 | A database or other protocols | Layer 4 | It does not need to understand the content |
 | Random 502, and the log of the application is empty | The application must keep connections longer than the balancer | Otherwise it closes them in the moment of use |
 | 504 on one page | Repair the page, or work in the background with a receipt | A longer limit only makes the queue longer |
-| The health check | An own page without shared systems, plus counting real errors | One slow database must not take out everything |
+| The health check | A separate page without shared systems, plus counting real errors | One slow database must not take out everything |
 | People lose their session | A shared store or a signed cookie | Sticky sessions are a bandage |
 | A release | No new requests, wait 30 seconds, stop. Come back slowly | No one notices it |
 | WebSocket or gRPC | Limit the life of connections, or balance each call | Otherwise new servers stay empty |
@@ -160,6 +160,6 @@ Chain:     docs/chain.md, all limits
 >
 > At noon 40 exports run at once, for 11 people, and they slow down the whole database. With 300 seconds they would keep 40 connections busy for five minutes each.
 >
-> The page now starts the export, gives back a receipt at once, and sends a mail when it is ready. One export per person. The limit stays at 60, and nothing reaches it.
+> The page now starts the export, gives back a receipt at once, and sends an email when it is ready. One export per person. The limit stays at 60, and nothing reaches it.
 
 *Both cases are made up. The arithmetic is right.*
