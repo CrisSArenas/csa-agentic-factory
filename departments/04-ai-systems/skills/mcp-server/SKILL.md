@@ -9,14 +9,14 @@ metadata:
 
 # MCP server
 
-MCP is an open standard: you build the connection to a system once, and every program that speaks it can use it. That is its use, and also its danger. A server with one strong key in it gives **everybody** who connects the rights of this key. So the real work is not the protocol, which the library does. It is: which few tools, whose rights, what comes back.
+MCP is an open standard: you build the connection to a system once, and every program that speaks it can use it. That is its use, and also its danger. A server with one strong key in it gives **everyone** who connects the rights of this key. So the real work is not the protocol, which the library does. It is: which few tools, whose rights, what comes back.
 
 Checked on 2027-01-01: specification of [2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28), [Python SDK](https://github.com/modelcontextprotocol/python-sdk) version 2. Both had large changes in 2026. Look for a newer state before you begin.
 
 ## When to use
 
 - Several agents or apps need the same system
-- A server exists, and shall be looked at, moved, or updated
+- A server exists, and should be looked at, moved, or updated
 - Local -> for the whole team
 - Tools are not shown, login fails
 
@@ -80,11 +80,11 @@ What it can see and change, in plain words. Version. What changes, announced. Wh
 - A real agent finishes three jobs
 - Without a token, with a foreign, an expired one: refused, tried
 - User B does not get things of A, also not with A's handle
-- Each call stands in the log, with person, tool, time, without contents
+- Each call is in the log, with person, tool, time, without contents
 
 ## Common mistakes
 
-- An admin key in the server, for everybody.
+- An admin key in the server, for everyone.
 - Each address of the interface as a tool.
 - Listens on `0.0.0.0` without login, "only for testing".
 - Error text returned as a normal result.
