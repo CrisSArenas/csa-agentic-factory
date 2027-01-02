@@ -40,7 +40,7 @@ JOIN (SELECT order_date, SUM(amount_cents) AS total FROM orders GROUP BY order_d
 WHERE s.total <> o.total;
 ```
 
-Careful with 2: if the day is **completely** missing, this query gives nothing, and looks good. So question 1 must stand beside it.
+Careful with 2: if the day is **completely** missing, this query gives nothing, and looks good. So question 1 must be beside it.
 
 ## More, where it is worth it
 
@@ -51,7 +51,7 @@ Careful with 2: if the day is **completely** missing, this query gives nothing, 
 | Unit has changed (cents, euros) | The middle value, factor 10 or 100 |
 | Columns exchanged | Form: postcode looks like a postcode |
 | Rules between columns | `sent_at >= ordered_at`, lines = sum of the order |
-| Old values stand still | Number of changes for each day |
+| Old values stop changing | Number of changes for each day |
 
 ## Tools
 
