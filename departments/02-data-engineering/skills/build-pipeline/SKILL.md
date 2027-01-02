@@ -9,7 +9,7 @@ metadata:
 
 # Build pipeline
 
-A pipeline works on the first day. The question is what happens on the day on which the source comes late, the job dies in the middle, and somebody presses "again" twice. Good pipelines are boring on that day: run once or five times, the result is the same. And they say loudly if they have brought **nothing**.
+A pipeline works on the first day. The question is what happens on the day on which the source comes late, the job dies in the middle, and someone presses "again" twice. Good pipelines are boring on that day: run once or five times, the result is the same. And they say loudly if they have brought **nothing**.
 
 ## When to use
 
@@ -17,9 +17,9 @@ A pipeline works on the first day. The question is what happens on the day on wh
 - Files, tables, interfaces -> warehouse or program
 - After a repeat, rows are there twice
 - Green, and the numbers are wrong
-- A script under somebody's desk
+- A script under someone's desk
 
-Within seconds: `streaming`. Calculating the past anew: `backfill`. A platform in depth: `airflow-dags`, `dbt-project`, `databricks-jobs`, `snowflake-pipelines`.
+Within seconds: `streaming`. Calculating the past again: `backfill`. A platform in depth: `airflow-dags`, `dbt-project`, `databricks-jobs`, `snowflake-pipelines`.
 
 ## Safety first
 
@@ -40,7 +40,7 @@ At least a week, and the strange days: weekend, month end, holiday, day of a rel
 
 ### 3. Keep the raw thing
 
-Exactly as it came, with time of arrival and name of the file. Never changed. With it, one can calculate everything anew.
+Exactly as it came, with time of arrival and name of the file. Never changed. With it, you can calculate everything again.
 
 ### 4. The date is an input
 
@@ -86,7 +86,7 @@ Kill it in the middle. Run it twice. Empty file. Yesterday's file again. A new c
 - The same date twice: table is equal, to the last cent
 - Rows in = out + refused, for each run
 - Broken input stops it with a clear sentence
-- Somebody else has brought back a missed day, only with the page
+- Someone else has brought back a missed day, only with the page
 
 ## Common mistakes
 
