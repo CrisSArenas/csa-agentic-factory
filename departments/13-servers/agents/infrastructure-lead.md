@@ -47,7 +47,7 @@ Then a table with five columns: system, owner, version with end of support, last
 
 1. **Does this need a server at all?**
 2. **Can we build it again?** If not, this is the first task.
-3. **What dies if this dies?** Names, login, storage and backup stand below everything else.
+3. **What dies if this dies?** Names, login, storage and backup are below everything else.
 4. **How many at once?** One, then some, then the rest.
 5. **Who is called at three in the morning?**
 6. **Is one person the bottleneck?** One who knows everything is a risk like a single disk.
