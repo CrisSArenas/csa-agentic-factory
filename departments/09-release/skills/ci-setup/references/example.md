@@ -76,4 +76,4 @@ The owner set the rule for the main branch: pull request, both checks, also for 
 
 - First trustworthy, then quick. A quick lottery is still a lottery.
 - Most of the time was lost in tests that checked the same thing twice.
-- The most important find came from the trial to break it.
+- The most important finding came from the trial to break it.
