@@ -64,6 +64,16 @@ class AuditTest(unittest.TestCase):
         self.write("src/new.py", "x = 1\n")
         self.assertEqual(self.report()[0], 3)
 
+    def test_a_large_file_is_not_forgotten(self):
+        self.write("src/big.py", "x = 1\n" * 80000)
+        self.write("src/page.cshtml", "@x")
+        self.data = self.audit.plan(12, 100, False)
+        self.assertIn("src/page.cshtml", [f for u in self.data["units"] for f in u["files"]])
+        self.read_all()
+        self.assertEqual(self.report()[0], 3)
+        self.audit.read("large", "one", ["src/big.py"])
+        self.assertEqual(self.report()[0], 0)
+
     def test_new_plan_keeps_old_reviews(self):
         self.read_all()
         data = self.audit.plan(12, 100, False)
