@@ -36,7 +36,7 @@ One page says 1 percent errors, and another one says 4. Look at the definition: 
 
 ## The trace ends in the middle
 
-Somewhere the id is not passed on: a queue, an old service, an own call without the library. Look for the last part that has it. Until it is repaired, write the identifier of the order in both parts.
+Somewhere the id is not passed on: a queue, an old service, a separate call without the library. Look for the last part that has it. Until it is repaired, write the identifier of the order in both parts.
 
 ## The average looks good
 
@@ -48,7 +48,7 @@ Technical numbers do not see content. Add checks of the meaning: sum of the day 
 
 ## Small program, no money for large systems
 
-Then this is enough: logs as JSON into a file with an end date, one address `/health` that really asks the database, a free check from outside, and a mail when the job does **not** report. Four things, one afternoon.
+Then this is enough: logs as JSON into a file with an end date, one address `/health` that really asks the database, a free check from outside, and an email when the job does **not** report. Four things, one afternoon.
 
 ## Nobody looks at the page
 
