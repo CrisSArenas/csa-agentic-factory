@@ -9,7 +9,7 @@ metadata:
 
 # iOS apps
 
-An app is a guest on somebody else's phone. It can be thrown out at any moment, has no network in the cellar, and a mistake stays with people until they update. So: state is saved early, everything works badly connected, and each release can be **switched off from outside**, because you cannot take it back.
+An app is a guest on someone else's phone. It can be thrown out at any moment, has no network in the basement, and a mistake stays with people until they update. So: state is saved early, everything works badly connected, and each release can be **switched off from outside**, because you cannot take it back.
 
 ## When to use
 
@@ -27,7 +27,7 @@ An app is a guest on somebody else's phone. It can be thrown out at any moment, 
 | Building, tests, simulator | Upload to TestFlight or App Store, changes of certificates and profiles |
 | Reading crash reports | New permissions, new tracking, new foreign SDKs |
 
-No secret in the app: everybody can read it out. Keys for paid services live on your server.
+No secret in the app: everyone can read it out. Keys for paid services live on your server.
 
 ## Steps
 
