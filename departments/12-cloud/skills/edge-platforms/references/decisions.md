@@ -20,8 +20,8 @@ Read on 2027-01-01. They change. Look again.
 |---|---|---|---|
 | Longest run | 300 s, up to 800 s in Pro and Enterprise | No limit for waiting. **Processor time** 30 s, up to 5 min | 60 s. In the background: 15 min |
 | Memory | 2 GB, up to 4 GB | 128 MB | 1 GB |
-| Calls to others for one request | | 10,000 | |
-| Cost of waiting | Small: processor is counted apart | None | |
+| Calls to others for one request | no fixed number named | 10,000 | see their page |
+| Cost of waiting | Small: processor is counted apart | None | see their page |
 
 "Processor time" is not "time". Waiting for a database does not count. Calculating pictures or passwords does.
 
@@ -34,7 +34,7 @@ Read on 2027-01-01. They change. Look again.
 | Small SQL, for each customer one | D1 | At most 10 GB for a database. Many small ones are the idea |
 | Something must be **right**, and one after the other: counter, seat, chat room | Durable Objects | One place in the world for each object |
 | Your existing PostgreSQL or MySQL | Hyperdrive | Keeps connections open, and remembers answers |
-| Do it later | Queues, Workflows | |
+| Do it later | Queues, Workflows | The user does not wait, and a failure is tried again |
 | A program that does not fit | Containers | Beside the worker |
 
 The test question: "If two people press at the same moment, what may happen?" If the answer is "nothing may go wrong": not KV.
