@@ -1,0 +1,11 @@
+name: shop-test
+owner_group: "GROUP, NOT A PERSON"
+purpose: "ONE SENTENCE"
+stage: test            # dev, test, prod
+data: internal         # public, internal, personal, secret
+region: eu-central-1
+budget_per_month: 400
+alarm_goes_to: "MAIL OF THE GROUP"
+network: none          # none, connected to shared services
+ends: 2027-12-31       # or "looked at each year"
+approved_by: "NAME, DATE"
