@@ -2,7 +2,7 @@
 
 ## A. It is wrong in step 2
 
-Good: cheap. Stop, write down what you have learned, plan anew from here. Do not bend the next ten steps so that the old one still fits.
+Good: cheap. Stop, write down what you have learned, plan again from here. Do not bend the next ten steps so that the old one still fits.
 
 ## B. Everything depends on everything
 
@@ -29,15 +29,15 @@ Each part was green alone, and nobody had put them together. So the first slice 
 
 ## F. The plan is a story
 
-Three pages of reasons, and the first task stands on page two. First the table, then the reasons, for those who want them.
+Three pages of reasons, and the first task is on page two. First the table, then the reasons, for those who want them.
 
 ## G. Two agents, the same file
 
-Somebody's work is lost, or joining takes longer than building. One file, one owner, at one time. If both need it: a small task before, which makes the place ready.
+Someone's work is lost, or joining takes longer than building. One file, one owner, at one time. If both need it: a small task before, which makes the place ready.
 
 ## H. No way back
 
-On Friday at 17:00, one sees that the old table is already gone. So: removing comes days after the switch, as an own step, with a look at who still uses it.
+On Friday at 17:00, you see that the old table is already gone. So: removing comes days after the switch, as a separate step, with a look at who still uses it.
 
 ## I. The owner says yes, and meant something else
 
