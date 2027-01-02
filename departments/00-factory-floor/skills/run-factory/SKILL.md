@@ -15,19 +15,19 @@ You do not build here. You see to it that the right thing is built, by the right
 
 - `divide-work` has found at least three separate tasks
 - Goal and checks are clear. If not: `spec`
-- Tickets arrive all the time, and shall be worked off
+- Tickets arrive all the time, and should be worked off
 - A job with several agents has got out of hand
 
 For one task with a few steps: no factory. Do it.
 
 ## Safety first
 
-| Free to do | Needs a yes of the owner |
+| Free to do | Needs a yes from the owner |
 |---|---|
 | Planning, showing the plan, the board | Starting agents: number, time, money |
 | | Merging, releasing, deleting, sending. Never done by the factory itself |
 
-Agents work in copies, on own branches. Nothing gets into your branch by itself. On a computer with real secrets: first `sandbox-setup`.
+Agents work in copies, on their own branches. Nothing gets into your branch by itself. On a computer with real secrets: first `sandbox-setup`.
 
 ## Steps
 
@@ -76,7 +76,7 @@ Check by yourself (`delegate`, step 7), board, start what is free now. High risk
 
 ### 7. After two tasks, look up
 
-Were they what was wanted? If not: stop **all**, and change the plan. Every further hour makes it dearer.
+Were they what was wanted? If not: stop **all**, and change the plan. Every further hour makes it more expensive.
 
 ### 8. Join
 
