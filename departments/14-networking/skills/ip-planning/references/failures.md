@@ -23,7 +23,7 @@
 
 | Sign | Cause |
 |---|---|
-| Two devices in the same VLAN do not see each other, and everybody else does | Different masks. One thinks /24, and the other /23 |
+| Two devices in the same VLAN do not see each other, and everyone else does | Different masks. One thinks /24, and the other /23 |
 | `10.1.5.0/22` is refused | A /22 begins at a multiple of 4: 10.1.4.0/22. The script shows the right one |
 | The device with .0 or .255 in the middle of a /23 is not reached by an old system | The address is valid. The old system does not know it. Do not use these two |
 | A router uses the wrong way for some addresses | A more exact route wins. Look for a forgotten /25 or a default route of a tunnel |
@@ -56,4 +56,4 @@ Places that are always forgotten:
 | Long waits, then it works | There is an IPv6 address in the DNS, and the way is broken. See `network-troubleshooting` |
 | The firewall is closed, and a service is reachable | It was closed for IPv4 only |
 | A computer has five addresses | Normal: link-local, stable, temporary. Logs need the time to find the person |
-| Devices get an address that you did not plan | Somebody sends router advertisements. Switch on the protection for that in the switches |
+| Devices get an address that you did not plan | Someone sends router advertisements. Switch on the protection for that in the switches |
