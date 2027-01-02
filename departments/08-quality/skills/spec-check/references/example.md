@@ -15,8 +15,8 @@ Questions to the owner first: how large is the largest team? (400 people.) What 
 | # | Promise | From |
 |---|---|---|
 | P1 | A team lead downloads a CSV for a chosen month | spec |
-| P2 | Only the own team is in it | "their team" |
-| P3 | Somebody who is not a team lead cannot download it | "team leads can" |
+| P2 | only the own team is in it | "their team" |
+| P3 | Someone who is not a team lead cannot download it | "team leads can" |
 | P4 | Same columns in the same order as the old report | "like the old report" |
 | P5 | 400 people, one month, under 30 seconds | answer |
 | P6 | Names with special letters appear correctly in the program of the payroll office | expected |
