@@ -95,7 +95,7 @@ The example request from step 1: complete, in one picture, findable by order num
 - Spans for each function. 4,000 in one request.
 - Numbers in names. Then nothing can be grouped.
 - Each service decides for itself what to keep. Then each trace is a torso.
-- Tracing as a replacement for metrics. With 5%, one cannot count.
+- Tracing as a replacement for metrics. With 5%, you cannot count.
 - Everything is built in, and nobody was ever shown how to read it.
 
 ## Files
