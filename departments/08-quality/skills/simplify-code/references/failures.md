@@ -45,4 +45,4 @@ Typical signs: checks of inputs are gone, errors are swallowed, tests have been 
 
 ## It comes back
 
-After three months, everything is heavy again. Then the order was the reason: "flexible", "for later". Write into the rules of the project: the second user decides about the general solution, and not the first one. A limit for file length in `quality-bar` reminds everybody.
+After three months, everything is heavy again. Then the order was the reason: "flexible", "for later". Write into the rules of the project: the second user decides about the general solution, and not the first one. A limit for file length in `quality-bar` reminds everyone.
