@@ -1,6 +1,6 @@
 # Getting started
 
-You need [git](https://git-scm.com), Python 3.9 or newer, and Claude Code or Codex.
+You need [git](https://git-scm.com), [Python](https://www.python.org/downloads/) 3.11 or newer, and Claude Code or Codex.
 
 ## Way 1: as plugins in Claude Code
 
