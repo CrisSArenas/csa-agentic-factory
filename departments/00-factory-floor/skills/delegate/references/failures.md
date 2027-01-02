@@ -14,7 +14,7 @@ Two features more, half of the file made "nicer". In the brief was missing: chan
 
 ## D. Invented
 
-Functions, files, numbers that do not exist. Open two samples. If one is wrong: check **all**, or start anew. And in the brief: "For each statement the place. What you have not seen, mark as a guess."
+Functions, files, numbers that do not exist. Open two samples. If one is wrong: check **all**, or start again. And in the brief: "For each statement the place. What you have not seen, mark as a guess."
 
 ## E. Yes-saying
 
@@ -26,11 +26,11 @@ Good sign, if it comes early. Answer it, and put the answer into the brief for t
 
 ## G. Too much text
 
-Four pages. The important thing stands in the third. "Return: at most 20 lines, result first."
+Four pages. The important thing is in the third. "Return: at most 20 lines, result first."
 
 ## H. It did something that it was not allowed to
 
-Changed a file elsewhere, sent something, started a server. Stop. Look at what exactly happened, take it back if possible, tell the owner. Then: rights instead of requests. An agent that shall only read gets **no** tool for writing. See `permission-audit`.
+Changed a file elsewhere, sent something, started a server. Stop. Look at what exactly happened, take it back if possible, tell the owner. Then: rights instead of requests. An agent that should only read gets **no** tool for writing. See `permission-audit`.
 
 ## I. Stuck
 
@@ -42,7 +42,7 @@ It tested in its own copy, with an older state. Join and run **all** checks agai
 
 ## K. Delegating took longer
 
-Brief 15 minutes, reading 10, correcting 20, for a change of 12 lines. Write this down. A rule of thumb: below 30 minutes of own work, do it yourself, except when you need a fresh view.
+Brief 15 minutes, reading 10, correcting 20, for a change of 12 lines. Write this down. A rule of thumb: below 30 minutes of work, do it yourself, except when you need a fresh view.
 
 ## L. The same helper again and again wrong
 
