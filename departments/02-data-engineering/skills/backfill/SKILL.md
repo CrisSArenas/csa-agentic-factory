@@ -13,7 +13,7 @@ To change the past is the most dangerous normal work with data. Numbers that peo
 
 ## When to use
 
-- New rule shall hold for old data too
+- New rule should hold for old data too
 - Holes or wrong values after a fault
 - A new column needs values for old rows
 - Years of history are loaded
@@ -28,7 +28,7 @@ The daily run itself: `build-pipeline`. Changing the form of a table: `schema-ch
 | Counting, a trial in a copy | Changing production |
 | | Changing numbers that were already reported, paid or given to authorities |
 
-Never: messages, mails, bookings, webhooks again for old rows. Find out **before** what hangs on the table and wakes up.
+Never: messages, emails, bookings, webhooks again for old rows. Find out **before** what hangs on the table and wakes up.
 
 ## Steps
 
@@ -42,7 +42,7 @@ Which rows, by which rule? Count them. "2026-02-03 until 2026-05-11, 4 stores, 4
 
 ### 3. What wakes up?
 
-Triggers, queues, change data capture, caches, mails, reports, models, other teams. For each one: switch off, let through, or tell them.
+Triggers, queues, change data capture, caches, emails, reports, models, other teams. For each one: switch off, let through, or tell them.
 
 ### 4. Keep the old state
 
@@ -70,7 +70,7 @@ Rows, sums before and after, and the difference **explained**. Not explained: st
 
 ### 10. Say it
 
-Before: what will change, by how much, from when on. After: done, sums, what is different. Who has a printed number will ask.
+Before: what will change, by how much, from when on. After: done, sums, what is different. Whoever has a printed number will ask.
 
 ## Done when
 
