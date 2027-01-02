@@ -51,11 +51,11 @@ Levels 1 and 2 for everything that talks to the internet.
 
 ## Encryption of the disk
 
-Protects when somebody carries away the disk or the machine. Not against somebody who breaks into the **running** system. In the cloud: switch it on, it costs nothing. In a cellar with laptops and small servers: yes, and think about who types the password after a power cut.
+Protects when someone carries away the disk or the machine. Not against someone who breaks into the **running** system. In the cloud: switch it on, it costs nothing. In a cellar with laptops and small servers: yes, and think about who types the password after a power cut.
 
 ## Does it belong to the internet at all?
 
-Before you harden it: can a CDN, a proxy or a tunnel stand in front of it? Then only these may reach it. What cannot be reached does not have to be defended.
+Before you harden it: can a CDN, a proxy or a tunnel are in front of it? Then only these may reach it. What cannot be reached does not have to be defended.
 
 ## Anti-virus on Linux?
 
