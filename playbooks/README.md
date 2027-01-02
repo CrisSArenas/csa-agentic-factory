@@ -1,6 +1,6 @@
 # Playbooks
 
-A playbook is a full recipe. It tells you which skills and agents to use, in which order, and when to stop and ask.
+A playbook is a full recipe. It tells you what to say at the beginning, which skills and agents to use, in which order, where **you** are needed, and what to do when it goes wrong.
 
 | Playbook | For |
 |---|---|
@@ -11,6 +11,7 @@ A playbook is a full recipe. It tells you which skills and agents to use, in whi
 | [Data pipeline](data-pipeline.md) | From source to trusted table |
 | [Answers from documents](rag-app.md) | An AI that answers with sources |
 | [Agent system](agent-system.md) | Building your own agent safely |
+| [Protect your app](protect-your-app.md) | Rights, login, limits, proof and practice |
 | [Security audit](security-audit.md) | Reviewing a whole codebase |
 | [Pentest your app](pentest-own-app.md) | Testing your running app with permission |
 | [Release](release.md) | Getting work to users calmly |
@@ -22,7 +23,14 @@ A playbook is a full recipe. It tells you which skills and agents to use, in whi
 | [Cut the bill](cut-costs.md) | Cloud, data platforms, AI models |
 | [Ready for an audit](ready-for-audit.md) | Evidence, gaps and exercises |
 
-Steps marked **Ask** need the owner's answer before you continue.
+## How to use one
+
+1. Open it, and copy the text under "Say this to begin" into your agent. Replace the words in CAPITALS.
+2. Steps marked **Ask** need your answer before it goes on.
+3. Leave out steps that do not fit. Most playbooks name their smallest version.
+4. You can stop after each step. Each one leaves something that is useful alone.
+
+With plugins, your agent does not have this folder. Then paste the whole page, or give it the link.
 
 ---
 
