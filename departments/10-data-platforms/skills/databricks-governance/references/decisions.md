@@ -4,7 +4,7 @@
 
 | Level | Good for | Danger |
 |---|---|---|
-| Catalog | `BROWSE` for everybody, all rights of the owning group | `SELECT` here opens every schema, also the ones of next year |
+| Catalog | `BROWSE` for everyone, all rights of the owning group | `SELECT` here opens every schema, also the ones of next year |
 | Schema | The normal place for readers | A sensitive table that lands here later is open at once |
 | Table | One exception, with an end date | Fifty such exceptions, which nobody understands any more |
 
@@ -84,7 +84,7 @@ Should people be able to **join** on a hidden value? Then a fixed mask is wrong,
 
 ## Which catalogs for which workspace?
 
-By default, a catalog can be used from **every** workspace on the same metastore. Bind production to the production workspaces. This works even when somebody gave a wrong grant. You can also bind it read-only, for example so that analysts read production from their own workspace.
+By default, a catalog can be used from **every** workspace on the same metastore. Bind production to the production workspaces. This works even when someone gave a wrong grant. You can also bind it read-only, for example so that analysts read production from their own workspace.
 
 ## External programs
 
