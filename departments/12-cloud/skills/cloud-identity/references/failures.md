@@ -5,7 +5,7 @@
 Read the sentence to the end. It often says it: `because no identity-based policy allows ...`, or `with an explicit deny in a service control policy`.
 
 Is there a **no** anywhere? One is enough, in all kinds.
-Then: does everybody who must say **yes** say it?
+Then: does everyone who must say **yes** say it?
 
 | Kind | Who | Needed |
 |---|---|---|
