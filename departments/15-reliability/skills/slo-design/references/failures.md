@@ -36,7 +36,7 @@ The most frequent failure. Causes:
 | Nobody has signed the rule | Bring product and technology to one table, in a quiet week |
 | The rule is too hard ("nothing is released") | Steps: 50%, 25%, 0 |
 | The release **is** the repair | Allowed. Write it into the rule |
-| One fault of somebody else has eaten it | It still counts. Users don't care. But the task is: depend less on them |
+| One fault of someone else has eaten it | It still counts. Users don't care. But the task is: depend less on them |
 | The boss makes an exception each time | Then the goal is wrong. Ask openly for another one |
 
 ## E. The budget is never used
