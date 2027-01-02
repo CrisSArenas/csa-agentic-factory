@@ -44,7 +44,7 @@ Subinterpreters (`concurrent.futures.InterpreterPoolExecutor`, since 3.14) are a
 | Some thousand small ones, may fail and come again | Queue |
 | Steps with waiting for days | A system for flows (Temporal, Prefect, Airflow for data) |
 
-Celery: known, large, many settings. Set at least: `acks_late`, `task_time_limit`, `worker_prefetch_multiplier=1` for long ones, and a result only if somebody reads it.
+Celery: known, large, many settings. Set at least: `acks_late`, `task_time_limit`, `worker_prefetch_multiplier=1` for long ones, and a result only if someone reads it.
 
 ## How strict with types?
 
