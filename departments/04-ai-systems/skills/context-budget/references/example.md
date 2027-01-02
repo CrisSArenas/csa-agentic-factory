@@ -17,7 +17,7 @@ Order: "Move all 140 components to the new date function." One session. The firs
 
 Before the first word: 24k. Of it: 11k rules, 9k tools (of 3 servers, two never used here), 4k descriptions of 52 skills.
 
-Each file adds 6.5k: complete file read (4k), written anew (2k), test output (0.5k).
+Each file adds 6.5k: complete file read (4k), written again (2k), test output (0.5k).
 
 And the rule for empty dates: one line, in the middle of 11k.
 
@@ -66,11 +66,11 @@ Portion 9 killed after 4 files. New window, brief + "done: list". Went on with t
 
 ## 7. Kept
 
-- Check in the pipeline: fixed part below 24,000 letters. In the next month it was red twice. Both times somebody had pasted in a whole guideline
+- Check in the pipeline: fixed part below 24,000 letters. In the next month it was red twice. Both times someone had pasted in a whole guideline
 - Once a quarter: skills not opened are removed
 
 ## What to notice
 
 - No error message, no full window. It simply became worse.
-- The important rule stood there. At 349k that was no longer enough.
+- The important rule was there. At 349k that was no longer enough.
 - Smaller windows: better, 6 times cheaper, 5 times quicker.
