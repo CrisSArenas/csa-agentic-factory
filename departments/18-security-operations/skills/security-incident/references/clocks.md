@@ -13,7 +13,7 @@ This is a list of questions for your lawyer, and no legal advice. What applies d
 | Cyber Resilience Act | Makers of products with software in the EU | Since 11 September 2026: holes that are being used, and severe incidents, within 24 hours |
 | PCI DSS | Card data | Card companies and bank, at once |
 | Contracts | Customers, partners | Often 24 to 72 hours. Look **now** |
-| Insurance | Cyber insurance | At once, and **before** you hire somebody. Otherwise it may not pay |
+| Insurance | Cyber insurance | At once, and **before** you hire someone. Otherwise it may not pay |
 
 "Know" does not mean "know everything". The first report may be incomplete. Say what is open, and when more comes.
 
@@ -31,7 +31,7 @@ This is a list of questions for your lawyer, and no legal advice. What applies d
 
 Printed. The address book may be encrypted too.
 
-## What belongs into a first report?
+## What belongs in a first report?
 
 1. What happened, as far as known. Kind: seen by others, changed, lost
 2. Since when, when noticed
@@ -44,7 +44,7 @@ Printed. The address book may be encrypted too.
 
 | | |
 |---|---|
-| Employees | First, before the newspapers. What works, what not, what to say when somebody asks |
+| Employees | First, before the newspapers. What works, what not, what to say when someone asks |
 | Customers | What about **their** data, what can they do, where to ask. No "your safety is important to us" |
 | Press | One person, one text |
 | Attacker | Nobody answers, except a person whom lead and lawyer have chosen |
