@@ -7,7 +7,7 @@
 | 0 more | Really alone, or search too narrow | Two other searches, one by structure, one by the belief. Then "none found, searched: ..." |
 | Each hit needs an hour | Flow is complicated | Ask the other way round: what comes from outside at all? |
 | Many "safe, because checked above" | True for each caller? | Look at **all** callers. Better: check down where the data are |
-| Three people judge differently | Cause is unclear | Write the sentence anew |
+| Three people judge differently | Cause is unclear | Write the sentence again |
 
 ## Too many real ones
 
@@ -15,7 +15,7 @@
 
 ## Only those that the tool finds
 
-Rule in the pipeline gives a good feeling. What does it **not** see? Write three forms that it misses into its description. Somebody will read that.
+Rule in the pipeline gives a good feeling. What does it **not** see? Write three forms that it misses into its description. Someone will read that.
 
 ## Rule annoys
 
@@ -27,12 +27,12 @@ In spite of the rule, in another form. Then the building is the problem: the uns
 
 ## It was already used
 
-While hunting, you see in the log that one of the siblings has been used. Stop, `security-incident`. Hunting goes on in parallel, by somebody else.
+While hunting, you see in the log that one of the siblings has been used. Stop, `security-incident`. Hunting goes on in parallel, by someone else.
 
 ## Nobody has time
 
-Hunting costs 2 to 8 hours. The find was there, a tester found it in a day, and the next one will search for siblings **first**: everybody does that. So it is the cheapest hour of all.
+Hunting costs 2 to 8 hours. The find was there, a tester found it in a day, and the next one will search for siblings **first**: everyone does that. So it is the cheapest hour of all.
 
 ## Write down
 
-What was searched with which pattern, in which places, in which commit. In half a year, somebody asks.
+What was searched with which pattern, in which places, in which commit. In half a year, someone asks.
