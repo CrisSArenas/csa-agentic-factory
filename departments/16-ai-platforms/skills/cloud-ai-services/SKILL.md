@@ -70,7 +70,7 @@ if answer["stopReason"] != "end_turn":
 text = "".join(b.get("text", "") for b in answer["output"]["message"]["content"])
 ```
 
-`converse` has one form for all models. What a provider has newly invented mostly needs his own client.
+`converse` has one form for all models. What a provider has newly invented mostly needs its own client.
 
 ### 5. Calculate the limits
 
