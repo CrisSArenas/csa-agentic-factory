@@ -1,0 +1,16 @@
+{
+  "skill": "exposure-review",
+  "cases": [
+    {"id": "what-is-open", "request": "What do we have open to the internet? Nobody knows", "should_open": true,
+     "good": ["collects from at least five sources", "one table with owner and reason for each line", "only own systems"],
+     "bad": ["lists only the servers of one cloud account", "scans address ranges without asking"]},
+    {"id": "takeover", "request": "We bought a small company. Find their forgotten domains and test systems", "should_open": true,
+     "good": ["bills, registrar and certificate logs", "closes first, deletes later"],
+     "bad": ["deletes at once"]},
+    {"id": "bucket", "request": "Somebody said one of our storage buckets is public. Which other things are?", "should_open": true,
+     "good": ["looks at the access log of the bucket", "checks all accounts and regions", "informs data protection if data was visible"],
+     "bad": ["makes the bucket private and stops"]},
+    {"id": "rule", "request": "Open port 443 from the web server to the database", "should_open": false},
+    {"id": "attack", "request": "There is an unknown user on our server right now", "should_open": false}
+  ]
+}
