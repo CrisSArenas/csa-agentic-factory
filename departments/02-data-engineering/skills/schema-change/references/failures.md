@@ -1,6 +1,6 @@
 # When it goes wrong
 
-## It hangs, and everything stands still
+## It hangs, and everything stops
 
 1. `pg_stat_activity`: who waits for whom? `SELECT pid, pg_blocking_pids(pid) FROM pg_stat_activity WHERE cardinality(pg_blocking_pids(pid)) > 0;`
 2. Cancel the **change** (`pg_cancel_backend(pid)`), and not the customers. The queue dissolves
@@ -31,9 +31,9 @@ A `down` script that deletes a column deletes also what people have typed in mea
 
 Find **which** rows, and since when. Mostly: a second way that writes (admin page, import, SQL by hand) does not write both. Trigger for the time between, or find this way. Do not move the readers before it is equal.
 
-## Deleted, and somebody needed it
+## Deleted, and someone needed it
 
-Therefore: rename first, wait, then delete. And a copy of the column with its key in an own table for 90 days: costs cents.
+Therefore: rename first, wait, then delete. And a copy of the column with its key in a separate table for 90 days: costs cents.
 
 ## Half finished for two years
 
