@@ -38,7 +38,7 @@ What for, and is there a simpler way (own small tool, command line)? Each server
 
 ### 2. Who?
 
-Real address of the maker, compared letter by letter. Who runs it, since when, who answers? "Official" stands on the page of the **product**, and not only on that of the server.
+Real address of the maker, compared letter by letter. Who runs it, since when, who answers? "Official" is on the page of the **product**, and not only on that of the server.
 
 ### 3. What can it do?
 
@@ -58,7 +58,7 @@ Which data get there, also by the questions? Kept how long, where, for training?
 
 ### 7. Login
 
-OAuth with small scopes, or a key with everything? Can one withdraw it alone?
+OAuth with small scopes, or a key with everything? Can it be withdrawn alone?
 
 ### 8. Try it
 
@@ -101,3 +101,4 @@ More in [changes](references/changes.md).
 | [references/failures.md](references/failures.md) | Found something, strange behavior, no source |
 | [references/example.md](references/example.md) | A server for calendars |
 | [scripts/compare_tools.py](scripts/compare_tools.py) | Compares two lists of tools |
+| [assets/SERVER-CARD.md](assets/SERVER-CARD.md) | The decision about one server: the form |
