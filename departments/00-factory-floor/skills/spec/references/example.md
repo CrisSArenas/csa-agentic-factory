@@ -20,7 +20,7 @@ Checks
       and number and sum equal those in accounting.
   C2  When the invoice does not exist yet, there is the text "Ready on the next
       working day", and no button.
-  C3  When somebody opens /invoices/418 of ANOTHER customer: "not found" (404, not 403),
+  C3  When someone opens /invoices/418 of ANOTHER customer: "not found" (404, not 403),
       and one line in the audit log.
   C4  When nobody is logged in: login page, then back to this order.
   C5  When the storage does not answer: after 3 s "Please try again in a moment", with a button.
@@ -39,17 +39,17 @@ One page.
 
 ## What it prevented
 
-**C3.** The builder had planned 403 ("not allowed"). That tells a stranger: this invoice exists. With 418, 419, 420 ... one could count how many invoices the company writes. In the review, C3 was tried with `curl`: at first the PDF **came**. The button was hidden, and the door was open. Repaired in 20 minutes. Without this line, somebody else would have found it.
+**C3.** The builder had planned 403 ("not allowed"). That tells a stranger: this invoice exists. With 418, 419, 420 ... you could count how many invoices the company writes. In the review, C3 was tried with `curl`: at first the PDF **came**. The button was hidden, and the door was open. Repaired in 20 minutes. Without this line, someone else would have found it.
 
 **The open question.** Answer of accounting on Monday: "Two orders, one invoice? About 9% of all. The file has the number of the first one." So the assumption was wrong. Without the question: for 9% "not found", and they call support. 140 x 0.09 would have remained, plus angry people.
 
-**Not included.** On day 3, sales asked: "All invoices of a year as a ZIP, that is only a small thing?" It stands there. New task, next month. In the end, nobody ordered it.
+**Not included.** On day 3, sales asked: "All invoices of a year as a ZIP, that is only a small thing?" It is written there. New task, next month. In the end, nobody ordered it.
 
 **C6.** Came from the question to support: "What is strange about invoices?" Cancellations. Two a week.
 
 ## What happened with C8?
 
-On 2 June: 51 requests in the month. Not below 30! Why? 33 of them: "I need the invoice of 2023." That was under "not included", with the guess that hardly anybody asks for it.
+On 2 June: 51 requests in the month. Not below 30! Why? 33 of them: "I need the invoice of 2023." That was under "not included", with the guess that hardly anyone asks for it.
 
 The number made it visible. Invoices of 2023 came two weeks later. In July: 17.
 
