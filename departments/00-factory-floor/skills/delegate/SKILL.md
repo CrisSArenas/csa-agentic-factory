@@ -13,7 +13,7 @@ A helper knows nothing. Not what you have tried, not why it matters, not which f
 
 ## When to use
 
-- The task is separate, clear, and has an own check
+- The task is separate, clear, and has a separate check
 - It needs knowledge that a specialist has
 - You want a view that is not influenced by yours
 - Much must be read, and you need only ten lines of it
@@ -40,7 +40,7 @@ The department's `AGENTS.md` says who does what. A reviewer must not have built 
 
 ```
 Task:      one sentence. What exists afterwards
-Why:       what it is for, so that they can decide small things rightly
+Why:       what it is for, so that they can decide small things well
 Read:      files and pages to begin with
 Change:    only these files. Or: nothing, only report
 Agreed:    forms, names, decisions that are fixed
@@ -58,11 +58,11 @@ More about each line, with good and bad ones: [briefs](references/briefs.md).
 
 ### 4. For a second opinion: no opinion
 
-Give the work and the goal. Not: "I think that it is the cache. Do you see it too?" You would get it back. Better: "Here is the fault, here is how one sees it. What is the cause?"
+Give the work and the goal. Not: "I think that it is the cache. Do you see it too?" You would get it back. Better: "Here is the fault, here is how you see it. What is the cause?"
 
 ### 5. Read it as a stranger
 
-Would somebody from another company understand it? Is there a word that only we use?
+Would someone from another company understand it? Is there a word that only we use?
 
 ### 6. Start, and leave it alone
 
@@ -75,7 +75,7 @@ In this order:
 1. Is it an answer to **my** task?
 2. Run the command from "done when". Yourself
 3. Which files were changed? Only the allowed ones? Any test away or skipped?
-4. Two samples from the report: open the place, does it stand there?
+4. Two samples from the report: open the place, is it there?
 5. What does it say about what was **not** done? Nothing? Ask
 
 ### 8. If it is wrong
@@ -90,14 +90,14 @@ Done with proof, or stuck with the reason.
 
 - You have run the check yourself
 - Only the allowed things were changed
-- What is open is known, and stands on the board
+- What is open is known, and is on the board
 
 ## Common mistakes
 
 - "Look at the code and make it better."
 - Passing on a claim: "The agent has tested it."
 - All conversations pasted into it, "so that it has context".
-- Three helpers for the same question, and then taking the answer that one likes.
+- Three helpers for the same question, and then taking the answer that you like.
 - Being polite to a wrong result.
 
 ## Files
@@ -107,3 +107,4 @@ Done with proof, or stuck with the reason.
 | [references/briefs.md](references/briefs.md) | Writing a brief, by kind of task |
 | [references/failures.md](references/failures.md) | What comes back is wrong, vague, or too much |
 | [references/example.md](references/example.md) | The same task, two briefs |
+| [assets/BRIEF.md](assets/BRIEF.md) | Writing the brief: the form |
