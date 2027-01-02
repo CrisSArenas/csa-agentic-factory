@@ -6,7 +6,7 @@ Choose the parts that fit the unit. Each part has: what to ask, what safe code l
 
 The most important part. Broken access control is first in the [OWASP Top 10 of 2025](https://top10.owasp.org/2025/), and also first in the [API list](https://api-security.owasp.org/editions/2023/en/0x00-header/).
 
-- Who can call this address? Is the login checked here, or does everybody believe that someone else does it?
+- Who can call this address? Is the login checked here, or does everyone believe that someone else does it?
 - Does the **object** belong to this user? Look at each place where an id comes from outside.
 - Is there a difference between reading, changing and deleting?
 - Can a normal user send a field that only an admin should set, such as `role`, `price` or `owner_id`?
