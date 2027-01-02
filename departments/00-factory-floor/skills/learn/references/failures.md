@@ -1,6 +1,6 @@
 # Learned, and it comes back
 
-## A. The rule stands there, and nobody follows it
+## A. The rule is written there, and nobody follows it
 
 Because it is rule 47. Because the quicker way is the wrong one. Because nobody knows it at the moment when it counts. Go **up** in the table: can a machine do it? Can the right way become the easiest one?
 
@@ -16,7 +16,7 @@ Export with deleted ones, mail to deleted ones, statistics with deleted ones. Th
 
 After each mistake a check. The pipeline needs 40 minutes, half of the checks are switched off "for the moment". Price by day against use. Take away what has never found anything in a year, except for things that are very bad and very rare.
 
-## E. Somebody is blamed
+## E. Someone is blamed
 
 Then nobody tells anything anymore, and the next mistakes come as a surprise. Begin yourself: "I have made the same one in March." Ask for what was seen on the screen.
 
@@ -49,10 +49,10 @@ Ten minutes at the end of each job. One question: what was harder than it should
 
 ## K. Five questions for the end of a job
 
-Ten minutes, with everybody who was there:
+Ten minutes, with everyone who was there:
 
 1. What took longer than we thought, and why?
-2. What did we find out late that one could have known early?
+2. What did we find out late that you could have known early?
 3. Where were we only lucky?
 4. What did we explain or look up more than twice?
 5. What went well, and would not have by chance?
