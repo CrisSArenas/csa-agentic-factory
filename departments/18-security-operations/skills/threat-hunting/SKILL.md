@@ -9,14 +9,14 @@ metadata:
 
 # Threat hunting
 
-Rules find what somebody has thought of before. Hunting is thinking: "If I were inside, what would I do, and what would it look like here?" A hunt has a question, an end time, and always a result, also if nobody is found: you then know what is normal, what you cannot see, and mostly have repaired three things.
+Rules find what someone has thought of before. Hunting is thinking: "If I were inside, what would I do, and what would it look like here?" A hunt has a question, an end time, and always a result, also if nobody is found: you then know what is normal, what you cannot see, and mostly have repaired three things.
 
 ## When to use
 
 - Two to four planned days each month
 - A new method or a hacked supplier is in the news
-- Somebody has a bad feeling, and no alarm
-- After an incident: is somebody else there?
+- Someone has a bad feeling, and no alarm
+- After an incident: is someone else there?
 - Writing a rule for something known: `detection-rules`. Something is found: `security-incident`
 
 ## Safety first
@@ -24,7 +24,7 @@ Rules find what somebody has thought of before. Hunting is thinking: "If I were 
 | Free to do | Needs a yes |
 |---|---|
 | Reading central logs of your own organization | Collecting from machines of people, mailboxes |
-| | Touching anything that looks like a find. First the lead |
+| | Touching anything that looks like a finding. First the lead |
 
 Searching needs a purpose: it is about attackers, and not about the work of colleagues. What you see of private things, stays with you.
 
@@ -32,7 +32,7 @@ Searching needs a purpose: it is about attackers, and not about the work of coll
 
 ### 1. A theory
 
-> If somebody has taken over an account of IT, they will look for passwords in our wiki. I would see: one account with many searches for "password", "vpn", "key" within an hour.
+> If someone has taken over an account of IT, they will look for passwords in our wiki. I would see: one account with many searches for "password", "vpn", "key" within an hour.
 
 Good theories come from: own last incidents, attacks in your industry, your crown jewels, changes of the last weeks. Not from a list of 600 techniques.
 
@@ -82,12 +82,12 @@ Theory, sources, time, queries, what was looked at, result, **what we could not 
 
 ## Common mistakes
 
-- "I look a bit around." Without a theory, one finds what one already knows.
+- "I look a bit around." Without a theory, you find what you already know.
 - Only searching for addresses from a list.
 - Seeing nothing, and writing "we are clean".
 - Falling in love with a theory.
 - Three days for an account that was the printer.
-- Keeping finds for yourself until you are sure.
+- Keeping findings for yourself until you are sure.
 
 ## Files
 
@@ -97,3 +97,4 @@ Theory, sources, time, queries, what was looked at, result, **what we could not 
 | [references/queries.md](references/queries.md) | Patterns for finding rare things |
 | [references/failures.md](references/failures.md) | Hunts that bring nothing, wrong conclusions |
 | [references/example.md](references/example.md) | A regular visitor |
+| [assets/HUNT.md](assets/HUNT.md) | Writing the page: the form |
