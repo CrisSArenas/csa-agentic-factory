@@ -1,6 +1,6 @@
 # Find a specialist
 
-You do not need to know 179 names. Say what you want to the `start` skill, and it chooses. This page is for those who would like to look for themselves.
+You do not need to know 187 names. Say what you want to the `start` skill, and it chooses. This page is for those who would like to look for themselves.
 
 ## "I want to build something"
 
@@ -20,7 +20,7 @@ You do not need to know 179 names. Say what you want to the `start` skill, and i
 | Sign | Begin with |
 |---|---|
 | Users are affected now | `incident` |
-| An error nobody understands | `debugging` |
+| An error no one understands | `debugging` |
 | It is slow | `performance`, for databases `sql-tuning` |
 | The numbers are wrong | `data-quality` |
 | The AI answers nonsense | `evals`, then `rag` or `prompt-design` |
@@ -28,6 +28,20 @@ You do not need to know 179 names. Say what you want to the `start` skill, and i
 | Pods restart | `kubernetes-troubleshooting` |
 | Checks are red by chance | `test-audit`, `ci-setup` |
 | Strange sign-ins, unknown files | `security-incident` |
+
+## "How do I protect it?"
+
+| What | Begin with |
+|---|---|
+| I do not know where to begin | The agent `defense-lead`, or the playbook [protect your app](../playbooks/protect-your-app.md) |
+| What can strangers reach? | `exposure-review` |
+| One customer must not see another | `access-design` |
+| Login, second factor, password reset | `login-protection` |
+| Uploads, input, headers, secrets | `app-hardening` |
+| Someone calls our interface a million times | `api-protection` |
+| Our AI agent reads mails and can act | `agent-defense` |
+| Is it safe enough to go live? | `security-acceptance` |
+| Would we know what to do in an attack? | `breach-drill` |
 
 ## "Is it good enough?"
 
@@ -38,7 +52,7 @@ You do not need to know 179 names. Say what you want to the `start` skill, and i
 | Is our code secure? | `threat-model`, `security-audit` |
 | Is our agent secure? | `ai-threat-model`, `injection-test`, `permission-audit` |
 | Can I trust this skill or MCP server? | `skill-scan`, `mcp-audit` |
-| Can everybody use it? | `accessibility` |
+| Can everyone use it? | `accessibility` |
 | Is the plan any good? | The agent `skeptic` |
 | Are we ready for an audit? | `compliance-mapping` |
 
@@ -51,10 +65,10 @@ You do not need to know 179 names. Say what you want to the `start` skill, and i
 | | Skill | Agent |
 |---|---|---|
 | Is | A method with steps, reference pages and examples | An expert with a role and limits |
-| Use it when | You want the work done in this session | The work should run on its own, or somebody else should judge it |
+| Use it when | You want the work done in this session | The work should run on its own, or someone else should judge it |
 | Example | `review-code` | `review-lead` |
 
-Agents use the skills of their department. With one small task you need only a skill.
+Each agent names the skills that it opens, also from other departments. With one small task you need only a skill.
 
 ## Large goals
 
