@@ -5,14 +5,14 @@
 | Thing | How it is noticed |
 |---|---|
 | An address in the firewall of a partner | Nightly transfer fails |
-| Mail from the program: new address, no SPF | Mails land in spam, and nobody says it |
-| Printers, scanners, scales, door systems | Somebody stands in front of it |
+| Mail from the program: new address, no SPF | Emails land in spam, and nobody says it |
+| Printers, scanners, scales, door systems | Someone is in front of it |
 | Yearly and quarterly jobs | In January |
 | Time zone. The cloud lives in UTC | Jobs run two hours earlier, and reports have another day |
 | License bound to hardware | The program does not start |
 | Certificates on the old load balancer | After months, when they end |
 | Users with an address in their bookmarks or in Excel | They still work in the old system! So make the old one read-only |
-| A share with a letter `X:` | |
+| A share with a letter `X:` | The first report on Monday finds no file |
 | Monitoring and backup of the new place | At the first fault |
 
 ## B. It is slower
