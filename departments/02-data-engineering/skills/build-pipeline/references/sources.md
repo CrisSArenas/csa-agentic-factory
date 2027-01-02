@@ -38,7 +38,7 @@ Each source has them: returns, corrections, a cash register without a network. A
 same day 97.1%   1 day 2.4%   2-7 days 0.4%   later 0.1%
 ```
 
-Then: each night the last **seven** days anew, and not only yesterday. And once a month compare the sum with the source.
+Then: each night the last **seven** days again, and not only yesterday. And once a month compare the sum with the source.
 
 ## Deleted things
 
