@@ -14,9 +14,9 @@ A key that was visible once is known. Whoever deletes it from the code and think
 ## When to use
 
 - A repository becomes public
-- Somebody has committed a key, or put it in a chat
+- Someone has committed a key, or put it in a chat
 - Notice of a provider: "Your key was found"
-- Keys lie in files, and that shall end
+- Keys are in files, and that should end
 
 Keys of agents and pipelines: `permission-audit`, `pipeline-audit`. Running misuse: `security-incident`. Personal data: `data-privacy`.
 
@@ -24,8 +24,8 @@ Keys of agents and pipelines: `permission-audit`, `pipeline-audit`. Running misu
 
 | Free to do | Needs a yes |
 |---|---|
-| Searching, with hidden values | Exchanging: something could stand still |
-| | Rewriting history: changes everybody's copy |
+| Searching, with hidden values | Exchanging: something could stop |
+| | Rewriting history: changes everyone's copy |
 
 Trying whether a key works is a **use**: only own ones, only a harmless question ("who am I?"), only after a yes.
 
@@ -43,7 +43,7 @@ Example, placeholder, public key, expired? Or valid? In doubt: real.
 
 ### 3. Exchange
 
-For each real one: new one, put it where it is needed, check that everything runs, **make the old one invalid**. Order if nothing may stand still: [exchange](references/rotate.md).
+For each real one: new one, put it where it is needed, check that everything runs, **make the old one invalid**. Order if nothing may stop: [exchange](references/rotate.md).
 
 ### 4. Was it used?
 
