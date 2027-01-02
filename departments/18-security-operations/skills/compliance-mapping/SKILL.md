@@ -9,7 +9,7 @@ metadata:
 
 # Compliance mapping
 
-Five frameworks ask the same thing in five languages: do you know what you have, who may do what, can you come back, do you notice something, and does somebody care? So do it **once**, well, and show it five times. And keep two things apart: being safe, and being able to prove it. You need both, in this order.
+Five frameworks ask the same thing in five languages: do you know what you have, who may do what, can you come back, do you notice something, and does someone care? So do it **once**, well, and show it five times. And keep two things apart: being safe, and being able to prove it. You need both, in this order.
 
 ## When to use
 
@@ -25,7 +25,7 @@ Five frameworks ask the same thing in five languages: do you know what you have,
 | Free to do | Needs a yes |
 |---|---|
 | Reading, mapping, drafts, lists of gaps | Sending answers to auditors and customers. The responsible person signs |
-| | Changes at processes of other teams |
+| | Changes to processes of other teams |
 
 **Never say yes to something that is not true.** "Partly, until June" is an answer. A wrong yes is a lie in a contract. This skill is no legal advice: what applies, a lawyer says.
 
@@ -41,11 +41,11 @@ One product, one team, one place. But: what belongs to it cannot be left out (lo
 
 ### 3. One list of measures
 
-25 to 40, in your own words: "Everybody logs in with a second factor that cannot be tricked." Each one: owner, how it is done, evidence, how often. **On this** hang the numbers of the frameworks. Example in [controls](references/controls.md).
+25 to 40, in your own words: "Everyone logs in with a second factor that cannot be tricked." Each one: owner, how it is done, evidence, how often. **On this** hang the numbers of the frameworks. Example in [controls](references/controls.md).
 
 ### 4. Gaps
 
-For each measure: does it exist, is it **lived**, can one show it? Three different things. Ask people to show it, and not to tell it.
+For each measure: does it exist, is it **lived**, can you show it? Three different things. Ask people to show it, and not to tell it.
 
 ### 5. Risks
 
@@ -61,11 +61,11 @@ Not screenshots in November. But: a query, a report from git, a log, each month 
 
 ### 8. Policies: short
 
-One page each, in the language of the people who must follow. At most ten. What nobody does, does not stand in it.
+One page each, in the language of the people who must follow. At most ten. What nobody does, is not in it.
 
 ### 9. Trial audit
 
-Somebody who has not built it takes five samples for each measure: "Show me the last three people who left. When were their accounts closed?"
+Someone who has not built it takes five samples for each measure: "Show me the last three people who left. When were their accounts closed?"
 
 ### 10. The audit
 
@@ -98,3 +98,4 @@ A calendar for the year: which measure is looked at, when, by whom. And new thin
 | [references/controls.md](references/controls.md) | 25 measures, with evidence, for several frameworks |
 | [references/failures.md](references/failures.md) | Paper, questionnaires, deviations |
 | [references/example.md](references/example.md) | SOC 2, ISO and NIS2 with 31 measures |
+| [assets/MEASURES.csv](assets/MEASURES.csv) | One list for all frameworks: the table |
