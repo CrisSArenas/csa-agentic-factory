@@ -1,4 +1,4 @@
-# Example: an own model for 300 lawyers
+# Example: a separate model for 300 lawyers
 
 *Made up. Prices are made up. The arithmetic is real.*
 
@@ -75,7 +75,7 @@ The third number made the room quiet. 6,200 in three years.
 
 ## 7. Decision
 
-One machine with one card in the house, for the sensitive ones and for learning. For the rest the provider. The same model at both, the same form of the API. If the card dies, the sensitive ones wait, and everybody knows it.
+One machine with one card in the house, for the sensitive ones and for learning. For the rest the provider. The same model at both, the same form of the API. If the card dies, the sensitive ones wait, and everyone knows it.
 
 After half a year: 84% of questions go to the provider. The own card is busy for 4% of the time. And it gives peace for 16%. This price was known and wanted.
 
