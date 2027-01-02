@@ -7,12 +7,12 @@ Take what fits. Ten minutes are mostly enough.
 - From the page before, and on to the page after
 - Reload in the middle. Back. Forward
 - Open the address directly, without login
-- 360 pixels. Keyboard: Tab, Enter, Escape. Does one see where one is?
+- 360 pixels. Keyboard: Tab, Enter, Escape. Can you see where you are?
 - Console, network
 
 ## Form
 
-| Try | Shall |
+| Try | Should |
 |---|---|
 | Send empty | Says at each field what is missing, and the cursor goes to the first one |
 | Wrong form, letters in numbers | Helps, loses nothing |
@@ -33,9 +33,9 @@ Empty, one, 1,000. Filter without a result. Sort by a column with equal values. 
 ## Login and rights
 
 - Logged out in another tab, and then a click here
-- As somebody who may **not** see it: also the address directly
+- As someone who may **not** see it: also the address directly
 - After login back to where one was
-- Number in the address changed to one of somebody else
+- Number in the address changed to one of someone else
 
 ## Upload
 
