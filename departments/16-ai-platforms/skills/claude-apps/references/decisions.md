@@ -34,7 +34,7 @@ Thinking itself: leave the field away, or `{"type": "adaptive"}`. On the newest 
 
 | | Loop | Machine for the tools | For |
 |---|---|---|---|
-| Tool runner in the SDK | SDK | Yours | The normal case for own tools |
+| Tool runner in the SDK | SDK | Yours | The normal case for your own tools |
 | Own loop | You | Yours | Approval by people, special flows |
 | Managed Agents | Anthropic | Anthropic, or yours | Long work, files, plans by time. Beta, price for the time too, history is kept |
 | Agent SDK | The engine of Claude Code | Yours | Work on files and code |
@@ -58,7 +58,7 @@ Reading costs a tenth or less of the normal price. Smallest size: 512 to 4,096 t
 | Compaction on the server (beta): old part becomes a summary | Long conversations. Give back the **complete** content, not only the text |
 | Notes outside (memory tool, files) | Over days |
 
-Blocks with thinking go back **unchanged**. Who changes the history by themselves gets errors or a worse answer on the newest models.
+Blocks with thinking go back **unchanged**. Code that changes the history gets errors or a worse answer on the newest models.
 
 ## Direct, or through a cloud?
 
