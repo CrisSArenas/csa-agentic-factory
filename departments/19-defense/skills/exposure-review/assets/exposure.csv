@@ -1,0 +1,2 @@
+address,kind,owner,reason,since,login,data,source,next_look
+shop.example.com,web page,shop team,customers order here,2021-03-01,customers,orders and addresses,dns,2027-07-01
