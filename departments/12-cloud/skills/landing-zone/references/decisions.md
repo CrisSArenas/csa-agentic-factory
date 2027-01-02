@@ -62,7 +62,7 @@ Each hard rule has: reason, owner, way for an exception, and a good error text. 
 
 ## One cloud, or several?
 
-One, for almost everybody. A second one doubles: knowledge, rules, login, network, and brings only the services that both have. Good reasons: a bought company, one really better service (and then only this one), a law.
+One, for almost everyone. A second one doubles: knowledge, rules, login, network, and brings only the services that both have. Good reasons: a bought company, one really better service (and then only this one), a law.
 
 "So that we can switch" is no reason. For that: containers, PostgreSQL, standard formats, code. That is enough to switch in months.
 
