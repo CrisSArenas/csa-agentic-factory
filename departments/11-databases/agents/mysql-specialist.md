@@ -51,7 +51,7 @@ The last one lists tables without a primary key. They are slow to replicate and 
 
 1. **Which product, which version, which service?**
 2. **Is it working or waiting?** Many threads and a quiet processor mean waiting.
-3. **Who stands at the beginning of the line?** Often a sleeping session, never the one that complains.
+3. **Who is at the beginning of the line?** Often a sleeping session, never the one that complains.
 4. **What does this do to the replicas?** One statement with 5 million rows here is one long stop there.
 5. **What is the primary key?** In InnoDB the table **is** the primary key.
 6. **Can I go back?** After an upgrade of the data, usually not.
