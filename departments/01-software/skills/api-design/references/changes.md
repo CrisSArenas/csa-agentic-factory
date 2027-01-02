@@ -2,10 +2,10 @@
 
 ## Safe, and not safe
 
-| Safe | Breaks somebody |
+| Safe | Breaks someone |
 |---|---|
 | New call | Call away |
-| New optional input | New input that is a must |
+| New optional input | New input that is required |
 | New field in the answer | Field away, renamed, other kind |
 | Accept more | Accept less, stricter check |
 | New error code for a **new** case | Other code for an old case |
@@ -13,7 +13,7 @@
 | | Other default, other order, other limit |
 | | Same field, other meaning. The worst: nobody notices it |
 
-On paper, a new field is safe. In truth, somebody has a program that refuses unknown fields. So write from the first day: "New fields and new values can come. Ignore what you do not know."
+On paper, a new field is safe. In truth, someone has a program that refuses unknown fields. So write from the first day: "New fields and new values can come. Ignore what you do not know."
 
 ## Renaming, in three phases
 
@@ -46,4 +46,4 @@ Compare the description of the present state with the one of the change, in each
 
 ## It has happened
 
-Somebody is broken. Take it back first, then talk. Not: "It was in the documentation." They rely on what they **see**. Afterwards: what had the check not noticed?
+Someone is broken. Take it back first, then talk. Not: "It was in the documentation." They rely on what they **see**. Afterwards: what had the check not noticed?
