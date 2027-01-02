@@ -59,7 +59,7 @@ Where? With a yes, you may clean:
 |---|---|
 | "Access denied", and the rights look right | Two locks: share **and** folder. The stricter one counts. Or a denial for a group |
 | The right was given, and does not work | The person must log in again. Groups are read at login |
-| Somebody sees folders that he cannot open | Switch on access-based listing |
+| Someone sees folders that they cannot open | Switch on access-based listing |
 | Slow with many small files | Virus scanner, distance, or signing on an old processor. Measure with one large file, and then with a thousand small ones |
 | Old devices cannot connect anymore | SMB1 is off, or signing is demanded. That is right. Update the device, or isolate it. Do not open it for all |
 | Files named `.locked`, or changed in masses | Ransomware. Switch off the **share**, take the computer that writes off the network, `security-incident` |
