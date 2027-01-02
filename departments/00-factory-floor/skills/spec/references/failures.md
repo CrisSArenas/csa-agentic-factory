@@ -12,7 +12,7 @@ Search for these words, and ask behind each one "how do I see that?": quick, eas
 
 ## C. Says how, and not what
 
-"A table `invoice_files` with an index on ..." The builder now builds the table, and nobody notices that the customer cannot find the button. Exception: something that must really be so, because others use it. Then it stands under "what must not change".
+"A table `invoice_files` with an index on ..." The builder now builds the table, and nobody notices that the customer cannot find the button. Exception: something that must really be so, because others use it. Then it is under "what must not change".
 
 ## D. Everything is clear, and the result is wrong
 
@@ -33,7 +33,7 @@ After the first change it is no longer true, and then it is dead. So: short, bes
 
 ## G. Spec as a shield
 
-"It stood like this in the spec." If the result helps nobody, this is no comfort. Whoever notices while building that a line is nonsense says it, at once. The spec is a tool for both.
+"It was like this in the spec." If the result helps nobody, this is no comfort. Whoever notices while building that a line is nonsense says it, at once. The spec is a tool for both.
 
 ## H. For AI agents
 
