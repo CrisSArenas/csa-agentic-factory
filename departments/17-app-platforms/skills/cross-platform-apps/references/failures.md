@@ -22,15 +22,15 @@
 | `Invariant Violation: ... could not be found` | Native part is missing: new build needed, and not only JavaScript | New development build |
 | Crash after an update over the air | New JavaScript, old native part | `runtimeVersion` |
 | Since the upgrade: a module dies | Not made for the new architecture | Newer one, or replace |
-| Metro does not find something | `npx expo-doctor`, then `--clear` | |
-| Two times React | `npm ls react` | |
+| Metro does not find something | `npx expo-doctor`, then `--clear` | Versions that fit your SDK: `npx expo install --fix` |
+| Two times React | `npm ls react` | One version only. In a library, React belongs to `peerDependencies` |
 
 ## C. Flutter
 
 | Sign | Cause | Repair |
 |---|---|---|
 | First animation jerks | Old engine. Impeller is the default now | Current version |
-| Everything is drawn anew | `setState` too high | `const`, smaller widgets, builder only around what changes |
+| Everything is drawn again | `setState` too high | `const`, smaller widgets, builder only around what changes |
 | `RenderFlex overflowed` | Content is larger | `Expanded`, `Flexible`, scrolling. Test with large text |
 | `setState() called after dispose()` | Answer came after leaving | `if (!mounted) return;` |
 | Jerks when reading JSON | Main isolate | `compute`, `Isolate.run` |
