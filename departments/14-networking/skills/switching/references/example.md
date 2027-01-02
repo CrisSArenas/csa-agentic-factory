@@ -36,7 +36,7 @@ Ports 31 and 32 are two sockets on the table in room 2.14.
 
 ## 4. Go there
 
-On the table lies a cable with two plugs. Somebody always wants to tidy it up, and puts the loose end into the free socket. Wall to wall. When the meeting starts, somebody pulls it out to connect his laptop: after about two minutes.
+On the table lies a cable with two plugs. Someone always wants to tidy it up, and puts the loose end into the free socket. Wall to wall. When the meeting starts, someone pulls it out to connect his laptop: after about two minutes.
 
 ## 5. Why did spanning tree not help?
 
@@ -57,7 +57,7 @@ First in the lab, with the same telephone, and then in room 2.14, on Monday even
 | | Before | After |
 |---|---|---|
 | The switch notices | After 1 s, and does nothing | After 2 s, port 32 goes off |
-| The floor | Dead until somebody pulls it | Nobody notices |
+| The floor | Dead until someone pulls it | Nobody notices |
 | Processor | 99% | 7% |
 
 The telephones work. Their problem of years ago had been edge mode, which was missing then.
