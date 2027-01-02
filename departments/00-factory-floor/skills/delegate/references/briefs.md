@@ -19,9 +19,9 @@
 
 **Build.** All lines. The most important ones: change, done when.
 
-**Review.** The change, the goal, the spec. "Find what is wrong, missing, or dangerous. For each: place, how one sees it, how bad. If you find nothing, say what you have looked at. Do not repair."
+**Review.** The change, the goal, the spec. "Find what is wrong, missing, or dangerous. For each: place, how you see it, how bad. If you find nothing, say what you have looked at. Do not repair."
 
-**Repair.** How one sees the fault (command), since when, what was ruled out. "First a test that is red. Then the repair."
+**Repair.** How you see the fault (command), since when, what was ruled out. "First a test that is red. Then the repair."
 
 **Compare.** Criteria and weight **before**. "Table, then one recommendation, and what would change it."
 
@@ -29,13 +29,13 @@
 
 ## Length
 
-A third of a page to one page. Longer? Then it is several tasks, or the explanation belongs into a file that everybody can read.
+A third of a page to one page. Longer? Then it is several tasks, or the explanation belongs in a file that everyone can read.
 
 ## What always belongs in
 
 - Where the truth is, if two things contradict each other
 - What may not be touched
-- What "ready" is, so that one can run it
+- What "ready" is, so that you can run it
 - Form of the answer. Without it: three pages of text
 
 ## What does not belong in
@@ -47,7 +47,7 @@ A third of a page to one page. Longer? Then it is several tasks, or the explanat
 
 ## Several helpers
 
-Each one gets what the others do, in one line: "Somebody else builds the page. You agree on `contracts/invoice.ts`. Do not change it." Otherwise both build the same thing.
+Each one gets what the others do, in one line: "Someone else builds the page. You agree on `contracts/invoice.ts`. Do not change it." Otherwise both build the same thing.
 
 ## A complete one, short
 
@@ -63,7 +63,7 @@ Done when: npm test export is green, and a line for a customer without a languag
 Return:    changed files, output of the test, three example lines with invented names.
 ```
 
-110 words. Everything that one would otherwise ask is in it, and the most valuable line is "at the END".
+110 words. Everything that you would otherwise ask is in it, and the most valuable line is "at the END".
 
 ## Before sending: three questions
 
