@@ -11,7 +11,7 @@ Reading and stopping in your copy is free. In production only with a yes: some o
 | Go | `dlv debug`, `dlv test` | `pprof/goroutine?debug=1` | `pprof` |
 | Rust, C | `rust-gdb`, `lldb`, `rr` (records and plays backwards) | `gdb -p N -batch -ex "thread apply all bt"` | `samply`, `perf` |
 | Browser | Breakpoints, also "on change of this element" and "on this request" | | Performance |
-| SQL | `EXPLAIN ANALYZE` | `pg_stat_activity` and equal | |
+| SQL | `EXPLAIN ANALYZE` | `pg_stat_activity` and equal | `pg_stat_statements` |
 | Shell | `bash -x`, `set -euo pipefail`, `shellcheck` | `ps`, `strace -p N` | `time` |
 
 ## Git
@@ -45,4 +45,4 @@ The kind in brackets has just solved the fault.
 
 ## Before you take a tool
 
-Is it a question about one place and one moment (stop), about the order in time (output), or about the place of the time (profiler)? Taking the wrong one costs an hour. And the message that stands there already is the quickest tool of all.
+Is it a question about one place and one moment (stop), about the order in time (output), or about the place of the time (profiler)? Taking the wrong one costs an hour. And the message that is written there already is the quickest tool of all.
