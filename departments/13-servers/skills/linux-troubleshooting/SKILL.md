@@ -9,7 +9,7 @@ metadata:
 
 # Linux troubleshooting
 
-"The server is slow" has only a few possible meanings: somebody waits for the processor, for memory, for the disk, for the network, or for another program. Linux counts each of these waits. So measure the waits first, and look at programs after that.
+"The server is slow" has only a few possible meanings: someone waits for the processor, for memory, for the disk, for the network, or for another program. Linux counts each of these waits. So measure the waits first, and look at programs after that.
 
 ## When to use
 
