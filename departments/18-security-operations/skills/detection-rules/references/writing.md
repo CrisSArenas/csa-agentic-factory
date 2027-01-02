@@ -68,12 +68,12 @@ Baits (canaries) are the cheapest rules with the fewest false alarms. Begin with
 - Two weak signs, same account, within an hour
 - New **for this account**: country, program, server. Compare with the last 30 days
 - Order: failed 20 times, then success
-- Rights: new member in a powerful group, by somebody who never does this
-- Silence: a machine that sends no logs anymore
+- Rights: new member in a powerful group, by someone who never does this
+- Silence: a machine that no longer sends logs
 
 ## From Sigma to your system
 
-`sigma convert -t BACKEND -p PIPELINE rule.yml`. Then read the result: are the **field names** yours? Foreign rules from SigmaHQ: good ideas, license (DRL) asks for naming the author. Test each one like an own.
+`sigma convert -t BACKEND -p PIPELINE rule.yml`. Then read the result: are the **field names** yours? Foreign rules from SigmaHQ: good ideas, license (DRL) asks for naming the author. Test each one as if it were your own.
 
 ## Checked
 
