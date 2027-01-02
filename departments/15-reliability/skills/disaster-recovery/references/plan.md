@@ -32,20 +32,20 @@ Name, role, **private** number, deputy. Plus: provider with customer number and 
 | Time | | Who |
 |---|---|---|
 | 0:00 | Declared. Time written down. One person leads, one writes | A |
-| 0:15 | What do we know, what do we not know? Attack, yes or no? If perhaps: **switch off nothing, disconnect the network, protect backups** | |
+| 0:15 | What do we know, what do we not know? Attack, yes or no? If perhaps: **switch off nothing, disconnect the network, protect backups** | A, technology |
 | 0:30 | Employees: what works, what not, where do we meet. By SMS | Voice |
 | 1:00 | Work by hand begins | Departments |
 | 1:00 | Insurance, lawyer, if needed authority | B |
 | 2:00 | First message to customers | Voice |
 | 2:00 | Decision: wait, switch, or build new? | A |
-| 4:00 | The ground stands. Somebody can log in | Technology |
-| Each 4 h | Short meeting, 15 min | |
+| 4:00 | The ground stands. Someone can log in | Technology |
+| Each 4 h | Short meeting, 15 min | A |
 | 8:00 | Exchange. People sleep. **Ordered, not offered** | A |
-| 24:00 | State to all, plan for the next 3 days | |
+| 24:00 | State to all, plan for the next 3 days | Voice, A |
 
 ## Page 5: building the ground
 
-Exact steps: where is the code, which account, which key opens which backup, in which order. With times from the **last test**. Somebody who does not know the system must be able to do it.
+Exact steps: where is the code, which account, which key opens which backup, in which order. With times from the **last test**. Someone who does not know the system must be able to do it.
 
 ## Page 6: the end
 
