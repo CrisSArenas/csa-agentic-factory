@@ -15,8 +15,8 @@ Sorted by place, with the number. The usual ones:
 | `chan send` | Nobody listens anymore: the receiver left after an end time | Channel with room for 1, or `select` with `ctx.Done()` |
 | `chan receive` | Nobody closes it | The **sender** closes |
 | `IO wait` in `persistConn.readLoop` | Body not closed | `defer resp.Body.Close()`, read it to the end |
-| `select` in an own loop | No case for the end | `case <-ctx.Done(): return` |
-| `sleep` | Endless loop without context | |
+| `select` in a separate loop | No case for the end | `case <-ctx.Done(): return` |
+| `sleep` | Endless loop without context | `select` with `ctx.Done()` and a ticker instead of `time.Sleep` |
 
 ## B. Races
 
@@ -35,7 +35,7 @@ A race is never harmless. "It is only a counter" is the beginning.
 | `if err != nil` is true, and `err` prints `<nil>` | A typed `nil` pointer in an interface. Return `nil` itself |
 | `range` over a map has another order each time | On purpose. Sort the keys |
 | A change in a loop is lost | `for _, v := range` gives a copy. `s[i].x = ...` |
-| Somebody else's data change | Two slices, one array. `slices.Clone` |
+| Someone else's data change | Two slices, one array. `slices.Clone` |
 | JSON leaves out a field | Small letter at the beginning |
 | `0` and "missing" are the same in JSON | Pointer, or `omitzero` |
 | Text cut in the middle of a letter | Index counts bytes. `[]rune`, or `utf8` |
@@ -69,7 +69,7 @@ go tool pprof -http=: http://localhost:6060/debug/pprof/heap      (also: profile
 
 ## G. Module
 
-`go mod tidy`, `go mod why -m X`. Private: `GOPRIVATE`. `replace` with a path on your computer does not belong into git. Checksum does not fit: do **not** switch it off. Somebody has changed a version afterwards.
+`go mod tidy`, `go mod why -m X`. Private: `GOPRIVATE`. `replace` with a path on your computer does not belong in git. Checksum does not fit: do **not** switch it off. Someone has changed a version afterwards.
 
 ## H. Tests that are only sometimes green
 
