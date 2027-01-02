@@ -153,7 +153,7 @@ Way back:  the old task is only suspended
 
 > One database, three schemas: raw, clean, shared. Two access roles for each schema, two functional roles for people. One small warehouse, suspended after 60 seconds, with a monitor at 50 credits a month.
 >
-> Everything as code, run twice without a difference. Test: a member of the team reads, a member of another team is refused, and the monitor writes a mail at 80%.
+> Everything as code, run twice without a difference. Test: a member of the team reads, a member of another team is refused, and the monitor writes an email at 80%.
 
 **A trap.** "Our credits doubled in December. Please make the warehouses smaller."
 
