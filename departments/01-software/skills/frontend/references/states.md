@@ -1,4 +1,4 @@
-# States, and what stands there
+# States, and what is written there
 
 ## Empty
 
@@ -25,7 +25,7 @@ Three parts: what happened, what about my work, what can I do.
 | "Error 500" | "We cannot reach the payment service. You were **not** charged. Please try in a few minutes. Number for support: r_82h" |
 | "Access denied" | "Only the manager of this group can see it. That is Ana Ruiz. [Ask her]" |
 
-No blame ("You have ..."), no jokes, if somebody has just lost something.
+No blame ("You have ..."), no jokes, if someone has just lost something.
 
 ## Done
 
@@ -39,17 +39,17 @@ A name with 60 letters. 1,000 lines. A number with 9 digits. Text without spaces
 
 - Pressed, and no answer yet: button shows it, cannot be pressed again
 - Changed, and not saved: ask before leaving. Better: save by itself
-- Somebody else has changed it meanwhile: show both, let them choose
-- Offline: one can still read, writing waits
+- Someone else has changed it meanwhile: show both, let them choose
+- Offline: you can still read, writing waits
 - Session has ended: login, and then **back** to the same place, with what was typed
 
 ## No right
 
-Hide what nobody here will ever need. Show in gray, with a reason, what one could get: "Only in the plan Team".
+Hide what nobody here will ever need. Show in gray, with a reason, what you could get: "Only in the plan Team".
 
 ## Dangerous
 
-"Delete 3 invoices? They are gone for everybody, also for Ana." Button: "Delete 3 invoices", and not "OK". For really bad things, type the name. For everything else, "Undo" instead of a question.
+"Delete 3 invoices? They are gone for everyone, also for Ana." Button: "Delete 3 invoices", and not "OK". For really bad things, type the name. For everything else, "Undo" instead of a question.
 
 ## Words
 
