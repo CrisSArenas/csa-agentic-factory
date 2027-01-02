@@ -14,7 +14,7 @@ The newest minus one or two. Look at **your** numbers, and not at those of the w
 |---|---|
 | Up to about 15 screens | One app target, folders by subject. View + model. No library for architecture |
 | Larger, several people | Local Swift packages by subject: `OrderFeature`, `Network`, `DesignSystem`. Builds quicker, previews start |
-| Team knows TCA or similar | Good. But everybody must learn it |
+| Team knows TCA or similar | Good. But everyone must learn it |
 
 A model for a **screen**, and not for each small view. Dependencies come from outside (init), so that tests and previews can give others.
 
@@ -25,8 +25,8 @@ A model for a **screen**, and not for each small view. Dependencies come from ou
 | `UserDefaults` | Settings, flags | Secrets, lists |
 | Keychain | Token, keys | Large things. It **survives** deleting the app |
 | SwiftData | Simple models with SwiftUI, sync with iCloud | Difficult questions, very much data |
-| SQLite with GRDB | Offline, much data, sync with an own server, clear migrations | |
-| Files | Pictures, documents | |
+| SQLite with GRDB | Offline, much data, sync with a separate server, clear migrations | A small app with a few lists |
+| Files | Pictures, documents | Anything you must search or change in parts |
 
 Migrations: test with a database of **each** version that is still out there.
 
