@@ -40,7 +40,7 @@ After a restart it stops there. We look:
 |---|---|
 | Orders | 212,000 |
 | Newest order | 10:41:44 |
-| Five known orders from mails | There, with the right sums |
+| Five known orders from emails | There, with the right sums |
 
 ## The rule for each table
 
@@ -103,5 +103,5 @@ The owner looked at ten orders of customers who had called.
 
 - The most valuable action took ten seconds: pausing the replica.
 - The time zone would have made it two hours wrong.
-- The rehearsal prevented 212,000 wrong mails.
+- The rehearsal prevented 212,000 wrong emails.
 - Going back "completely" would have been easier, and would have cost 340 real orders.
