@@ -73,7 +73,7 @@ Run `scripts/6_without_a_name.sql`. It shows which part of the cost has no tag. 
 
 For each change: what, saving for a month, who will notice, the way back, who decides. Sort by saving against risk. See the [example](references/example.md).
 
-**These need the owner's approval:** each change of a cluster, warehouse, schedule, policy or budget, and stopping anything that runs. Stopping a cluster ends the work of everybody on it.
+**These need the owner's approval:** each change of a cluster, warehouse, schedule, policy or budget, and stopping anything that runs. Stopping a cluster ends the work of everyone on it.
 
 ### 7. Make it stay
 
