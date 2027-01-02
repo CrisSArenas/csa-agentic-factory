@@ -62,7 +62,7 @@ print(json.dumps(parts, indent=1), "sum", sum(parts.values()))
 sys.exit(sum(parts.values()) > limit)
 ```
 
-`python check_size.py AGENTS.md CLAUDE.md`. Red if somebody adds something without taking something away.
+`python check_size.py AGENTS.md CLAUDE.md`. Red if someone adds something without taking something away.
 
 ## Cost
 
