@@ -51,7 +51,7 @@ Replace it at once at the provider, and only then clean up. Hiding in the log do
 
 ## The service is down
 
-CI of the provider stands still, and something urgent has to go out. Decide before what happens then: the same single command at home, two people look at the result, and it is written down. That is why step 2 exists.
+CI of the provider stops, and something urgent has to go out. Decide before what happens then: the same single command at home, two people look at the result, and it is written down. That is why step 2 exists.
 
 ## Nobody understands the file any more
 
