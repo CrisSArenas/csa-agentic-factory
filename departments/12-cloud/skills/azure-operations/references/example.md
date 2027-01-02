@@ -61,7 +61,7 @@ The shop uses the same way out, and the same target. It waits too.
 
 "For three or four minutes" fits exactly.
 
-## 5. But why since two weeks?
+## 5. But why for two weeks?
 
 Activity log: nothing. Releases: nothing. The number of open parcels each day:
 
@@ -95,5 +95,5 @@ The code was wrong for two years. Below 128, nobody saw it. Since the strike at 
 
 - Exactly 30,000 ms is a setting, and not a speed.
 - The others said "nothing arrives", and that was the key.
-- "Nothing was changed" and "since two weeks" were both true.
-- The larger pipe was offered first by everybody. It would have repaired nothing.
+- "Nothing was changed" and "for two weeks" were both true.
+- The larger pipe was offered first by everyone. It would have repaired nothing.
