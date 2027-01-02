@@ -13,7 +13,7 @@ Code can be clean, fast and tested, and still not be what was ordered. This chec
 
 ## When to use
 
-- Somebody says "done", and there is a spec, ticket, offer or message to compare with
+- Someone says "done", and there is a spec, ticket, offer or message to compare with
 - Before acceptance, payment or a promise to customers
 - An agent reports that everything is implemented
 - Nobody knows any more if the spec still describes the product
@@ -28,7 +28,7 @@ Try things in a test system with invented data. Some promises can only be tried 
 
 ### 1. Collect what was agreed
 
-The spec, and also later decisions: comments in the ticket, decision log, mails that the owner names. Newer beats older, if the same person had the right to decide. Write down the version and the date. Two sources disagree? That is the first finding.
+The spec, and also later decisions: comments in the ticket, decision log, emails that the owner names. Newer beats older, if the same person had the right to decide. Write down the version and the date. Two sources disagree? That is the first finding.
 
 ### 2. Break it into promises
 
@@ -53,7 +53,7 @@ For each promise, the strongest proof you can get:
 |---|---|
 | Good | A test that fails when the promise is broken |
 | Weak | The code looks like it |
-| None | Somebody says so |
+| None | Someone says so |
 
 For the most important ones, only strong or good proof counts. More in [proof](references/proof.md).
 
@@ -69,7 +69,7 @@ For the most important ones, only strong or good proof counts. More in [proof](r
 
 ### 6. Walk the other way
 
-Go through the change and ask for each part: which promise does this belong to? What is left over is an **extra**. Extras need an owner, tests and care, so somebody has to want them.
+Go through the change and ask for each part: which promise does this belong to? What is left over is an **extra**. Extras need an owner, tests and care, so someone has to want them.
 
 ### 7. Report and hand back
 
