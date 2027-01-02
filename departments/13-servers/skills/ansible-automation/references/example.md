@@ -80,7 +80,7 @@ Server `web-114`. `nginx -t` is fine, the reload is fine, and the test with TLS 
 
 The log: this server was asked only by **one** partner, a machine for parcels from 2013. It can only speak TLS 1.0. Our test was good, but at the same time the telephone rang.
 
-What had happened with the loop? All 131 changed in four minutes, among them three more servers for the same partner. And the warehouse would have stood still on a Thursday before a holiday.
+What had happened with the loop? All 131 changed in four minutes, among them three more servers for the same partner. And the warehouse would have stopped on a Thursday before a holiday.
 
 Now: one server back (the version before from git, `--limit web-114`, 40 seconds). Why did the **test** fail too? The configuration had a fixed list of ciphers, only for the old machine. TLS 1.2 found none that fits. So it was even two problems.
 
@@ -97,7 +97,7 @@ The other 175: two hours later.
 
 ## 7. What stays
 
-- Each night `--check --diff`. In the first week: 6 servers where somebody had put the old line back, out of habit
+- Each night `--check --diff`. In the first week: 6 servers where someone had put the old line back, out of habit
 - The list of the partners and what they can speak: it did not exist before
 
 ## What to notice
