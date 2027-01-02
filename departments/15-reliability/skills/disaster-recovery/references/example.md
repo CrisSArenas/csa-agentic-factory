@@ -87,5 +87,5 @@ No kitchen without food. Nobody wrote about it, and that was the point.
 
 - 90 minutes at a table found more than 84 pages.
 - The most important process was not a server.
-- 995 instead of 11,000, because somebody had asked how long it may take.
+- 995 instead of 11,000, because someone had asked how long it may take.
 - On the real day, the best decision was: not to switch.
