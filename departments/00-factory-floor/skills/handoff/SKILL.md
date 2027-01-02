@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: "Writes a short note with which another session, agent or person can go on at once: goal, real state with the command that shows it, next step, what failed, open questions. Use before ending unfinished work, when a conversation gets long and early details fade, when somebody else takes over, before holidays, or to pick up work that somebody left behind."
+description: "Writes a short note with which another session, agent or person can go on at once: goal, real state with the command that shows it, next step, what failed, open questions. Use before ending unfinished work, when a conversation gets long and early details fade, when someone else takes over, before holidays, or to pick up work that someone left behind."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -15,7 +15,7 @@ The next one has nothing but this note. Not your head, not the chat, not the fee
 
 - You stop, and it is not ready
 - The conversation is long, and early details get lost
-- Somebody else takes over
+- Someone else takes over
 - Before a pause of more than a day, also for yourself
 - You take over, and there is **no** note: [taking over](references/taking-over.md)
 
@@ -25,13 +25,13 @@ The note is a file that others read. No passwords, no tokens, no data of custome
 
 ## Steps
 
-### 1. Bring it into a state that one can describe
+### 1. Bring it into a state that you can describe
 
 The smallest safe point: tests green, or red with a known reason. Nothing half in a database. Commit onto a branch, also if it is not pretty: "wip: upload, test for 14 MB red".
 
 ### 2. Update the board
 
-Done, stuck, note. What is on the board does not have to stand in the note again.
+Done, stuck, note. What is on the board is not in the note again.
 
 ### 3. Write, at most one page
 
@@ -51,17 +51,17 @@ Careful:       what bites
 
 "Upload works for photos up to 10 MB (`npm test upload`, 11 passed). 14 MB: red, see next step." Not: "Upload is almost ready."
 
-### 5. The next step, so exact that one need not think
+### 5. The next step, so exact that you need not think
 
 "Open `web/upload/shrink.ts:42`. The canvas is too large for old phones. Draw it in two steps. Then `npm test upload -- -t 14MB`."
 
 ### 6. What failed
 
-The most expensive part to learn again. What, why, where the trial lies.
+The most expensive part to learn again. What, why, and where to find the trial.
 
 ### 7. Things outside of git
 
-Most often forgotten: a flag that is on, a server that runs, a test account, a column that was added by hand, a mail that somebody is waiting for.
+Most often forgotten: a flag that is on, a server that runs, a test account, a column that was added by hand, an email that someone is waiting for.
 
 ### 8. Read it as a stranger
 
@@ -73,7 +73,7 @@ Is each name explained? Is each file there? Run the commands that you have writt
 
 ## Done when
 
-- Somebody who never saw the conversation has begun without a question
+- Someone who never saw the conversation has begun without a question
 - Each statement about the state has a command
 - What runs or was changed outside of git is named
 
@@ -92,3 +92,4 @@ Is each name explained? Is each file there? Run the commands that you have writt
 | [references/taking-over.md](references/taking-over.md) | You take over, with or without a note |
 | [references/failures.md](references/failures.md) | The next one was stuck anyway |
 | [references/example.md](references/example.md) | The same evening, two notes |
+| [assets/HANDOFF.md](assets/HANDOFF.md) | Writing one: the form |
