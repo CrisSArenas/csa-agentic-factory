@@ -9,7 +9,7 @@ metadata:
 
 # Tool design
 
-For a model, the tool is the world. It does not see your code, only a name, a few lines and what comes back. If it uses a tool wrongly, mostly a new colleague would do the same with this text. So a good tool is no copy of an interface. It is a small, honest **offer**: does one thing that somebody really wants to have done, says briefly what came out, and explains a mistake in a way that the next try succeeds.
+For a model, the tool is the world. It does not see your code, only a name, a few lines and what comes back. If it uses a tool wrongly, mostly a new colleague would do the same with this text. So a good tool is no copy of an interface. It is a small, honest **offer**: does one thing that someone really wants to have done, says briefly what came out, and explains a mistake in a way that the next try succeeds.
 
 ## When to use
 
@@ -33,9 +33,9 @@ The tool checks. Always, and as if the call came from the internet. A sentence i
 
 ### 1. Three jobs
 
-What shall the agent finish with it? From this, and not from the interface, comes the form.
+What should the agent finish with it? From this, and not from the interface, comes the form.
 
-### 2. One thing that somebody wants
+### 2. One thing that someone wants
 
 `find_late_orders(days)`, and not `GET /orders` plus filter plus 14 pages. Do three calls always come together? One tool. But not a swiss knife with `action="..."`.
 
@@ -75,7 +75,7 @@ Give it to an agent with the three jobs, without help. Read. Change names and te
 
 - Three jobs are finished without additional explanations
 - Wrong calls do no harm, and the next one is right
-- Somebody else's data cannot be reached, tried
+- Someone else's data cannot be reached, tried
 - The largest result is known and limited
 
 ## Common mistakes
