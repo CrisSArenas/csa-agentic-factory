@@ -10,7 +10,7 @@ What may never leak? Marks and notes about pupils. 310,000 children.
 
 ## 2. The tool
 
-Prowler: 1,184 finds, 97 "critical" or "high". By cause:
+Prowler: 1,184 findings, 97 "critical" or "high". By cause:
 
 | | Finds |
 |---|---|
@@ -36,7 +36,7 @@ What may its role do?
 hackathon-bot-role:  sts:AssumeRole on arn:aws:iam::<production>:role/data-reader
 ```
 
-And `data-reader` in production trusts the **complete** fifth account. Somebody had wanted to show real data at the hackathon. For a weekend, in 2023.
+And `data-reader` in production trusts the **complete** fifth account. Someone had wanted to show real data at the hackathon. For a weekend, in 2023.
 
 ```
 Internet -> test page (no login) -> role -> data-reader in production -> table with marks, all schools
@@ -52,20 +52,20 @@ At 11:20 we call the lead. Not in the report of Friday.
 | Time | |
 |---|---|
 | 11:25 | Trust in `data-reader` taken away. Yes from the owner by telephone. One line |
-| 11:40 | Did somebody use it? Logs of production: this role was taken from the fifth account on 3 days in 2023. Since then never |
+| 11:40 | Did someone use it? Logs of production: this role was taken from the fifth account on 3 days in 2023. Since then never |
 | 12:10 | Test page off, account gets an owner, will be closed on Friday |
 | 14:00 | Who else trusts foreign accounts? 11 roles. 2 more without a reason |
 
-Logs go back to 2022: lucky, and a good rule from somebody at that time. So one can say "was not used", and not only "probably".
+Logs go back to 2022: lucky, and a good rule from someone at that time. So you can say "was not used", and not only "probably".
 
 ## 6. Top of the report
 
-| # | Somebody can ... | Cut |
+| # | Someone can ... | Cut |
 |---|---|---|
 | 1 | from the internet, in three steps, reach all marks | **Repaired on the same day** |
 | 2 | with a pull request in the public repository start the pipeline with a role that may do everything | Condition, two roles |
 | 3 | as each of 14 developers, read all secrets of production | Rights by the hour |
-| 4 | delete data **and** backups with one account | Backup in an own account, lock |
+| 4 | delete data **and** backups with one account | Backup in a separate account, lock |
 | 5 | do all that without an alarm | 6 rules |
 
 Five changes at the top, 9 days of work. They cut all ways that we had drawn.
