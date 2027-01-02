@@ -9,7 +9,7 @@ metadata:
 
 # Ship
 
-"Finished" means three different things: the code is written, the code is merged, the user has it. Only the third one counts. Between them lie the places where good work gets lost: an old test result, a forgotten setting, a green build that runs nowhere. This skill closes them, one after another, and **asks the owner before everything that others can see**.
+"Finished" means three different things: the code is written, the code is merged, the user has it. Only the third one counts. Between them are the places where good work gets lost: an old test result, a forgotten setting, a green build that runs nowhere. This skill closes them, one after another, and **asks the owner before everything that others can see**.
 
 ## When to use
 
