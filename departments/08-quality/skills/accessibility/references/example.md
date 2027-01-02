@@ -4,7 +4,7 @@
 
 ## The reason
 
-A mail: "I am blind and wanted to order coffee. I fill in everything, press Send, and nothing happens." The team had a Lighthouse score of 96.
+An email: "I am blind and wanted to order coffee. I fill in everything, press Send, and nothing happens." The team had a Lighthouse score of 96.
 
 ## The way
 
@@ -18,7 +18,7 @@ Task: put one packet of coffee into the cart and order it. Test shop, Chrome, NV
 |---|---|---|
 | Choose the amount | "+" and "-" are `<div>`, not reachable | Hard: typing works |
 | Delivery date | Calendar opens, arrows do nothing, Escape neither | **Shut out** |
-| Send | Works | |
+| Send | Works | no barrier |
 | After sending | Nothing can be seen at 400 percent. The error is further up | Hard |
 
 **Screen reader:**
@@ -65,6 +65,6 @@ Whole way with the keyboard: 1 minute 50. With NVDA and the screen switched off:
 ## What can be learned
 
 - 96 points, and the order was impossible.
-- The worst problem was a component that had been built with much effort. The simple field was better for everybody.
+- The worst problem was a component that had been built with much effort. The simple field was better for everyone.
 - One repair in the shared component helped 32 forms: this one and 31 others.
-- Not tested: VoiceOver on the phone. This stands in the report.
+- Not tested: VoiceOver on the phone. This is in the report.
