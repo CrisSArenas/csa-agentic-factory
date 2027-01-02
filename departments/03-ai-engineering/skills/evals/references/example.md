@@ -1,26 +1,26 @@
-# Example: two prompts for support mails
+# Example: two prompts for support emails
 
 *Made up. The arithmetic is real.*
 
 ## 1. Claim
 
-"The new prompt is much better. Look!" Three examples. All three really better. Shall go live today.
+"The new prompt is much better. Look!" Three examples. All three really better. Should go live today.
 
 ## 2. Decision first
 
 With the head of support, 20 minutes: "When would we switch?"
 
-- At least 3 points more mails that can go out **without a change**
+- At least 3 points more emails that can go out **without a change**
 - Group refund not worse
 - No promise of money that is not true: 0
 
 ## 3. Cases
 
-200 real mails from March, by chance. Without names. 180 usable. Groups: everyday 150, refund 30.
+200 real emails from March, by chance. Without names. 180 usable. Groups: everyday 150, refund 30.
 
 Two people of support wrote for 20 of them, independent of each other, what must be in the answer. They agreed on 15. About the other five they argued: does one say how long the bank takes? Rule now: "Yes, 3 to 5 working days, never a date."
 
-This rule stood in neither prompt.
+This rule was in neither prompt.
 
 ## 4. Grader
 
@@ -53,7 +53,7 @@ Without groups it would have gone live.
 
 The six worse ones: new prompt says "Be solution-oriented and reassure the customer." So it reassures: "Your money is on its way."
 
-The 16 better ones: new prompt says "Answer each question in an own paragraph." That was the whole gain.
+The 16 better ones: new prompt says "Answer each question in a separate paragraph." That was the whole gain.
 
 ## 8. Third version
 
@@ -72,10 +72,10 @@ Work pile good. Then 120 **new** cases, hidden until now:
 
 ## 9. Live
 
-Share of mails sent without a change: 71% -> 82%. The eval had promised +10 points, it became +11.
+Share of emails sent without a change: 71% -> 82%. The eval had promised +10 points, it became +11.
 
 ## What to notice
 
 - Three examples were true, and the conclusion was wrong.
 - The gain came from one sentence, the harm from another one.
-- The dispute of two colleagues about five mails was the most valuable half hour.
+- The dispute of two colleagues about five emails was the most valuable half hour.
