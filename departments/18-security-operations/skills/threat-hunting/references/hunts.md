@@ -2,7 +2,7 @@
 
 Adapt each one to your house. Order: most useful first.
 
-| # | If somebody were inside ... | I would see ... | Source |
+| # | If someone were inside ... | I would see ... | Source |
 |---|---|---|---|
 | 1 | They use a stolen session | One session, two countries or browsers | Sign-ins, also non-interactive |
 | 2 | They make a second door in the login service | New secrets at apps, new second factors by accounts with power, new trust | Audit |
@@ -15,14 +15,14 @@ Adapt each one to your house. Order: most useful first.
 | 9 | They sit in the device at the edge | New accounts, changed settings, connections **from** the firewall into the inside | Logs of the device, flows |
 | 10 | They use the cloud | Key from a new place, regions never used, snapshots shared with strangers | Cloud audit |
 | 11 | They wait in the pipeline | New runner, changed workflow, secrets read at strange times, packages with install scripts | Git, CI |
-| 12 | They use what everybody uses | `certutil`, `mshta`, `rundll32`, a download piped into a shell, with a parent that never does that | EDR |
+| 12 | They use what everyone uses | `certutil`, `mshta`, `rundll32`, a download piped into a shell, with a parent that never does that | EDR |
 
 ## After news about a supplier or product
 
 1. Do we have it? Which version, where, since when? Ask the list, and then the network too
 2. What does the maker say about signs, and since when was it used? Begin **a month earlier**
 3. Search for the signs backwards, in all logs that you have
-4. Then the behavior: what would somebody do after it? Theories 2, 6, 8
+4. Then the behavior: what would someone do after it? Theories 2, 6, 8
 5. Update, and search **again** after a week: the door may be closed, and the visitor inside
 
 ## A calendar
