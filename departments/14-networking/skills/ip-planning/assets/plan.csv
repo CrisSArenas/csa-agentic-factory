@@ -1,0 +1,5 @@
+cidr,name,owner,parent
+10.0.0.0/8,company,network team,
+10.32.0.0/11,cloud Europe,platform team,10.0.0.0/8
+10.32.0.0/14,production,platform team,10.32.0.0/11
+10.32.0.0/16,shop,shop team,10.32.0.0/14
