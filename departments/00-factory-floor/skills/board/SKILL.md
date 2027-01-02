@@ -1,6 +1,6 @@
 ---
 name: board
-description: "Keeps one list of who does what, what waits for what, and what is proven, so that several agents, sessions or days work together without losing anything. Use to add, claim, finish or block tasks with factory board, to see the state of a running job, when work is shared between sessions, when tasks are 'done' without proof, or when nobody knows anymore what is open."
+description: "Keeps one list of who does what, what waits for what, and what is proven, so that several agents, sessions or days work together without losing anything. Use to add, claim, finish or block tasks with factory board, to see the state of a running job, when work is shared between sessions, when tasks are 'done' without proof, or when nobody knows any more what is open."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,21 +9,21 @@ metadata:
 
 # Board
 
-The board is the memory of the work. Chats end, agents forget, people sleep. What stands on the board is still there tomorrow. Two rules make it valuable: what is not on it is not being done, and **done** is only what a check has confirmed.
+The board is the memory of the work. Chats end, agents forget, people sleep. What is on the board is still there tomorrow. Two rules make it valuable: what is not on it is not being done, and **done** is only what a check has confirmed.
 
 ## When to use
 
-- Work goes over more than one session or day
+- The work takes more than one session or day
 - Several agents or people take part
 - You want to know: what runs, what waits, what is stuck?
-- Somebody says "ready", and you want to see the proof
+- Someone says "ready", and you want to see the proof
 - At the beginning of each session, before anything else
 
 For one task in one sitting: not needed.
 
 ## Safety first
 
-The board is a folder with plain files (`.factory/`). Everybody who has the project reads it. No passwords, no data of customers, no private things. `done` runs the command in the field "check" on your computer: look at checks that others have written, before you run them.
+The board is a folder with plain files (`.factory/`). Everyone who has the project reads it. No passwords, no data of customers, no private things. `done` runs the command in the field "check" on your computer: look at checks that others have written, before you run them.
 
 ## Steps
 
@@ -68,7 +68,7 @@ New task. Do not let the present one grow.
 factory board done T-01
 ```
 
-The tool runs the check. Only if it passes, the task is done. Without a command: proof in words, that somebody else can look at.
+The tool runs the check. Only if it passes, the task is done. Without a command: proof in words, that someone else can look at.
 
 ### 7. Stuck?
 
@@ -88,7 +88,7 @@ See `decision-log`.
 
 ### 9. At the end of a session
 
-Each claimed task: done, note, or stuck. Nothing half open without a word. Then `handoff`, if somebody else goes on.
+Each claimed task: done, note, or stuck. Nothing half open without a word. Then `handoff`, if someone else goes on.
 
 ### 10. Once a day, for longer jobs
 
@@ -100,7 +100,7 @@ Without the tool: a file `BOARD.md` with the columns task, owner, state, needs, 
 
 - Everything that runs is on it, with a holder
 - Each finished task has a passed check or a proof
-- Somebody new can go on with the board alone
+- Someone new can go on with the board alone
 
 ## Common mistakes
 
