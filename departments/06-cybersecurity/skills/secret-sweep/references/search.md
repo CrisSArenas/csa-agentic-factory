@@ -26,9 +26,9 @@ TruffleHog normally **tries** finds at the service. This is a use, see "safety f
 | Page | JavaScript in the browser, source maps. Everything there is public |
 | Apps for phones | Same |
 | Notebooks | **Outputs** of cells |
-| Tickets, chat, wiki, mails | Search by forms, ask kindly |
+| Tickets, chat, wiki, emails | Search by forms, ask kindly |
 | Prompts, traces of agents | `agent-tracing` |
-| Terraform state, backups, old laptops | |
+| Terraform state, backups, old laptops | Ask each team, and search the files for `password`, `secret`, `key` |
 | Shared documents | "Accesses.xlsx" |
 
 ## Real or not?
