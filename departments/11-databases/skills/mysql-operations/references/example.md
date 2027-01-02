@@ -1,4 +1,4 @@
-# Example: the shop stands still at 11:04
+# Example: the shop stops at 11:04
 
 *Made up. Outputs are shortened.*
 
@@ -41,7 +41,7 @@ Now the story is clear. A reporting tool opened a transaction at 7:52, read from
 |---|---|
 | Restart | Ends everything, and the cache is empty. The shop is slow for an hour |
 | End 5120 | The `ALTER` starts, and holds the table for a moment. Then everything continues |
-| **End 7712, the `ALTER`** | Everybody continues at once. Nothing is lost. The change is made later |
+| **End 7712, the `ALTER`** | Everyone continues at once. Nothing is lost. The change is made later |
 
 With a yes from the owner: `KILL 7712`. At 11:09 all pages answer. `Threads_running` is 9.
 
@@ -54,7 +54,7 @@ set session lock_wait_timeout = 5;
 alter table orders add column gift tinyint not null default 0, algorithm=instant;
 ```
 
-It took 40 milliseconds. Had somebody held the table, it would have failed after 5 seconds, and not stopped the shop for 5 minutes.
+It took 40 milliseconds. Had someone held the table, it would have failed after 5 seconds, and not stopped the shop for 5 minutes.
 
 ## 6. Not again
 
