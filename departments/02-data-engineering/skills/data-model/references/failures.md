@@ -20,9 +20,9 @@ Find it by halving: one day, one store, one order that is only in one of both.
 |---|---|---|
 | More rows than before | Right side is not unique | Bring it to the same level first |
 | Fewer rows | Missing partners | `LEFT JOIN`, row "unknown", and count how many |
-| `DISTINCT` was added | Somebody has hidden it | Find the join |
-| Filter at the `LEFT JOIN` stands in `WHERE` | Becomes an inner join | Into `ON` |
-| Empty key joins nothing | `NULL` equals nothing | |
+| `DISTINCT` was added | Someone has hidden it | Find the join |
+| Filter at the `LEFT JOIN` is in `WHERE` | Becomes an inner join | Into `ON` |
+| Empty key joins nothing | `NULL` equals nothing | Give unknown ones a row of their own, for example with key `-1` |
 
 ## Averages
 
@@ -30,15 +30,15 @@ Average of averages. Average with empty values (are left out!). Percent of sums,
 
 ## A table that nobody trusts
 
-Nobody can say the sentence. Look at ten rows with somebody who knows the business. Mostly there are two kinds in it: cut it up, and give both good names.
+Nobody can say the sentence. Look at ten rows with someone who knows the business. Mostly there are two kinds in it: cut it up, and give both good names.
 
 ## Keys
 
 | | |
 |---|---|
-| Is unique, until it is not | Number of the order begins anew each year |
+| Is unique, until it is not | Number of the order starts again each year |
 | Two systems have customer 4711 | Key with the name of the system |
-| Article number was given out again | `valid_from`, or an own key |
+| Article number was given out again | `valid_from`, or a separate key |
 | Mail as a key | People change it |
 | Large and small letters, leading zeros | Keep as text, one form |
 
