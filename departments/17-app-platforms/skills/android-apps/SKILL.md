@@ -27,7 +27,7 @@ On Android, your app runs on thousands of kinds of phones, and the system may en
 | Building, tests, emulator, `adb` with a test phone | Upload to Play, changes of signing keys |
 | Reading crash reports | New permissions, new SDKs that collect data |
 
-The upload key never goes into git. No secret in the app: anybody can unpack it.
+The upload key never goes into git. No secret in the app: anyone can unpack it.
 
 ## Steps
 
@@ -71,7 +71,7 @@ Small functions without state ("state hoisting"). `LazyColumn` with `key`. Read 
 
 ### 5. Coroutines
 
-`viewModelScope`, never `GlobalScope`. `withContext(Dispatchers.IO)` belongs into the repository, and not into the screen. `CancellationException` is passed on. End times for everything.
+`viewModelScope`, never `GlobalScope`. `withContext(Dispatchers.IO)` belongs in the repository, and not into the screen. `CancellationException` is passed on. End times for everything.
 
 ### 6. Background
 
