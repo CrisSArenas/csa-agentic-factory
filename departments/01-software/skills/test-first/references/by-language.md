@@ -5,12 +5,12 @@ The quickest round wins. So first: how do I run **one** test, and how by itself 
 | | One | By itself | Slowest | In random order |
 |---|---|---|---|---|
 | Python, pytest | `pytest path::test -x` | `pytest-watcher` | `--durations=10` | `pytest-randomly` |
-| Node | `node --test --test-name-pattern="coupon"` | `--watch` | | |
+| Node | `node --test --test-name-pattern="coupon"` | `--watch` | In the report, with duration | Not built in. Use separate runs |
 | Vitest | `vitest run -t "coupon"` | `vitest` | Reporter `verbose` | `--sequence.shuffle` |
 | Java, Maven | `mvn test -Dtest=CouponTest#refusesExpired` | IDE | Reports of Surefire | `junit.jupiter.testmethod.order.default` |
-| .NET | `dotnet test --filter "Name~Coupon"` | `dotnet watch test` | | |
+| .NET | `dotnet test --filter "Name~Coupon"` | `dotnet watch test` | `--logger "trx"`, duration in the file | A test orderer in xUnit |
 | Go | `go test -run TestCoupon ./cart` | | `-json` | `-shuffle=on` |
-| Rust | `cargo test coupon` | `cargo watch -x test` | `cargo nextest` | |
+| Rust | `cargo test coupon` | `cargo watch -x test` | `cargo nextest` | Nightly: `-- -Z unstable-options --shuffle` |
 | Swift | `swift test --filter Coupon` | | | `.serialized` only where needed, others run mixed |
 | Playwright | `npx playwright test -g "coupon"` | `--ui` | HTML report | `fullyParallel` |
 
@@ -44,4 +44,4 @@ They print the **smallest** example that fails. Take it over as a normal test.
 
 ## In the pipeline
 
-All, side by side, in random order, with the seed in the output, so that one can repeat it. Nothing skipped without a task. Above five minutes: look at the ten slowest.
+All, side by side, in random order, with the seed in the output, so that you can repeat it. Nothing skipped without a task. Above five minutes: look at the ten slowest.
