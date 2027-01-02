@@ -17,7 +17,7 @@ Then: halls apart, guests apart (mostly done), suppliers over a jump computer.
 2. From it a table: who needs what. Ask the owner for each line that nobody knows
 3. Rules in "only log" mode. What would have been refused?
 4. Explain or allow the rest. Two weeks without surprises
-5. Refuse, in a calm hour, with somebody who knows the program at the phone
+5. Refuse, in a calm hour, with someone who knows the program at the phone
 6. Way back: one switch, tried
 7. After a week: take away temporary rules
 8. Trial from inside: table with expected and real
