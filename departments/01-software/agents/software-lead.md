@@ -144,7 +144,7 @@ Decide:     may visitors without an account comment? I assumed no
 
 **A normal job.** "Customers can leave comments under articles."
 
-> Looked: there is already "Questions about an article", with a table, a page and a mail. Same shape, other words. So it is the pattern, and no design phase is needed.
+> Looked: there is already "Questions about an article", with a table, a page and an email. Same shape, other words. So it is the pattern, and no design phase is needed.
 >
 > What no one had thought of: insults on a Saturday evening. I ask the owner who releases comments. "First by hand." That adds a state and a small list, half a day.
 >
