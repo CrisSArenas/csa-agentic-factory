@@ -2,14 +2,14 @@
 
 | Way | Example | Protects | Does not |
 |---|---|---|---|
-| Leave it away | | Completely | |
+| Leave it away | The birthday is not copied at all | Completely | Nothing, if nobody needs it later |
 | Group | 34 years -> 30 to 39, postcode -> first two digits | Well, if groups are large | Small groups |
 | Cut off | `****6411` | For looking | With other columns |
 | Random number, list apart | `p_8f2...` | Against those who do not have the list | It remains personal. Whoever has the list is back |
-| Keyed hash (HMAC, key apart) | Same person, same mark | Like above, without a list | |
+| Keyed hash (HMAC, key apart) | Same person, same mark | Like above, without a list | If the key leaks, all marks can be calculated again |
 | **Simple hash** of mail, telephone | `sha256("ana@...")` | **Almost nothing** | All telephone numbers of a country are calculated in minutes |
 | Encryption | | Against thieves of the disk | Against all who may read |
-| Noise added to sums | Differential privacy | Well, with proof | Needs somebody who can do it |
+| Noise added to sums | Differential privacy | Well, with proof | Needs someone who can do it |
 | Invented data | | If not learned from real ones, completely | If learned: rare cases can come through |
 
 ## Small groups
@@ -26,7 +26,7 @@ Groups below the limit: coarser, or away. The limit depends on who gets it: insi
 
 ## Traces
 
-Places, searches, purchases, times of work: the series itself is the fingerprint. Few points with time are often enough to recognize somebody, without any name. Therefore: no series for each person given out. Sums by area and hour.
+Places, searches, purchases, times of work: the series itself is the fingerprint. Few points with time are often enough to recognize someone, without any name. Therefore: no series for each person given out. Sums by area and hour.
 
 ## Several exports
 
@@ -34,7 +34,7 @@ Each one harmless, together not. "Sum of all" and "sum of all except Ana". Write
 
 ## In the warehouse
 
-- Persons in an own area. All others see a view without them
+- Persons in a separate area. All others see a view without them
 - Masks by role: Snowflake masking policies, BigQuery policy tags, Databricks column masks
 - Key instead of mail for joining
 - Results of queries below N persons: not shown
