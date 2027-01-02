@@ -4,7 +4,7 @@
 
 ## 1. Occasion
 
-A tool of the company shall become open source. 7 years, 4,100 commits. "We have looked, there are no passwords in it."
+A tool of the company should become open source. 7 years, 4,100 commits. "We have looked, there are no passwords in it."
 
 ## 2. Search
 
@@ -27,9 +27,9 @@ The images had been public for a long time. Nobody had counted them as "publishi
 | S1 | Cloud key | 2021, history and **image** | Yes | Write into all storage |
 | S2 | Database, test | 2019 | Yes | Test. And the password was the same as in **production** |
 | S3 | Chat webhook | 2022 | Yes | Write messages |
-| S4 | Key for signing sessions | 2020, image | No, changed 2023 | Until 2023: log in as anybody |
+| S4 | Key for signing sessions | 2020, image | No, changed 2023 | Until 2023: log in as anyone |
 | S5 | Token for publishing | Log of the pipeline, 2025 | Yes | Publish the package |
-| S6 | Key of a **customer** | 2023 | Unknown. Not tried | |
+| S6 | Key of a **customer** | 2023 | Unknown. Not tried | Unknown. We tell the customer today |
 
 (Some appear at several places: 6 different ones, 10 places.)
 
@@ -49,15 +49,15 @@ The images had been public for a long time. Nobody had counted them as "publishi
 
 ## 5. Was it used?
 
-S1: log for 400 days. Calls from own addresses, and on 9 days from two unknown ones: lists the storage, loads nothing. From February. So strangers have had it for 11 months.
+S1: log for 400 days. Calls from our own addresses, and on 9 days from two unknown ones: lists the storage, loads nothing. From February. So strangers have had it for 11 months.
 
 Is it an incident? Yes, a small one. Reported to those responsible. What could they have loaded: log for reading was not switched on for two storage places. Says so in the report. Switched on.
 
 ## 6. Clean up
 
-History? New repository with one commit, the old one stays closed. Three old developers were sad about the history. Their names stand in the file with thanks.
+History? New repository with one commit, the old one stays closed. Three old developers were sad about the history. Their names are in the file with thanks.
 
-Images and package: all old versions withdrawn. Built anew without `COPY . .`.
+Images and package: all old versions withdrawn. Built again without `COPY . .`.
 
 ## 7. Prevent
 
