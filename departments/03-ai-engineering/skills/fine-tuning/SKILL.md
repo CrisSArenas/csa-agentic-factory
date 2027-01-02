@@ -9,12 +9,12 @@ metadata:
 
 # Fine tuning
 
-Training changes **how** a model answers, and hardly what it knows. It is good for form, style, narrow tasks with many examples, and for making a small one do the work of a large one. It is bad for facts that change. And it is no single step: with each new base model, each new rule, one does it again. So first the question: has a good prompt with good examples really been tried? In most cases the project ends there, happily.
+Training changes **how** a model answers, and hardly what it knows. It is good for form, style, narrow tasks with many examples, and for making a small one do the work of a large one. It is bad for facts that change. And it is no single step: with each new base model, each new rule, you do it again. So first the question: has a good prompt with good examples really been tried? In most cases the project ends there, happily.
 
 ## When to use
 
 - The best prompt does not reach the limit, and the mistakes are of **form or judgment**
-- Very much volume, and a small model shall take over from the large one
+- Very much volume, and a small model should take over from the large one
 - Fixed style, own categories, own short language
 - A trained model has become worse, or forgets
 
