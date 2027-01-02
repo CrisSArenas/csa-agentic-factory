@@ -16,7 +16,7 @@ Equal with and without? Delete it, or you have not found the right places.
 
 ## List for judging
 
-Things that one can see: "Searched for readers before changing", "way back tried", "no step deletes something". Not: "good quality". See `evals`.
+Things that you can see: "Searched for readers before changing", "way back tried", "no step deletes something". Not: "good quality". See `evals`.
 
 ## Jobs
 
