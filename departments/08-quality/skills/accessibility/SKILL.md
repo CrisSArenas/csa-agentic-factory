@@ -13,7 +13,7 @@ If a button cannot be reached with the keyboard, it is not "a bit worse" for som
 
 ## When to use
 
-- New or changed pages, forms, dialogs, mails, documents
+- New or changed pages, forms, dialogs, emails, documents
 - Before a release, and when a contract or a law requires it
 - A user writes: "I can't get past this point"
 
@@ -57,7 +57,7 @@ Does it respect "less motion"? Can moving things be stopped? Does a time limit r
 
 | Level | Meaning |
 |---|---|
-| Shut out | Somebody cannot finish the task |
+| Shut out | Someone cannot finish the task |
 | Hard | Possible, with much effort |
 | Annoying | Possible, and uncomfortable |
 
@@ -72,7 +72,7 @@ The same way, the same tools. Then the automatic check into CI, and the keyboard
 - The most important tasks work with the keyboard only
 - And with at least one screen reader, in a browser that fits it
 - At 400 percent nothing is lost
-- No open problem shuts somebody out, or the owner knows it, with a date
+- No open problem shuts someone out, or the owner knows it, with a date
 - It is written down what was not tested
 
 ## Common mistakes
@@ -93,3 +93,4 @@ The same way, the same tools. Then the automatic check into CI, and the keyboard
 | [references/failures.md](references/failures.md) | Design, foreign parts, disputes, old products |
 | [references/example.md](references/example.md) | An order form that nobody could send |
 | `scripts/contrast.py` | Contrast of two colors, with the limits |
+| [assets/REPORT.md](assets/REPORT.md) | Writing down the result: the form |
