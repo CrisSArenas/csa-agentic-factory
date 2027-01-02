@@ -30,7 +30,7 @@ At 10:30, Jo had an idea about the cause: "I think it's a setting, I can add it 
 
 About 4 orders each minute are usual, 31 minutes: about 124 were not placed.
 
-And 9 payments were **charged, without an order**: the money was taken, and then the error came. Found by comparing both lists. Second person looks at it, then 9 orders created by hand, 9 mails written. Two customers had already ordered again. They got their money back.
+And 9 payments were **charged, without an order**: the money was taken, and then the error came. Found by comparing both lists. Second person looks at it, then 9 orders created by hand, 9 emails written. Two customers had already ordered again. They got their money back.
 
 Without step 7, these 9 would have become 9 angry calls.
 
@@ -40,7 +40,7 @@ Without step 7, these 9 would have become 9 angry calls.
 2. The program starts without it, and only notices at the first payment
 3. Tests set the value themselves
 4. The release was finished after "all servers are running". Nobody tried to pay
-5. The right to go back belongs to one person, and this stood nowhere
+5. The right to go back belongs to one person, and this was written nowhere
 
 ## Improvements
 
