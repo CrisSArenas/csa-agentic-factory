@@ -84,5 +84,5 @@ And one more: in October, 380 prices held at once. A supplier had sent prices wi
 ## What to notice
 
 - 126 green checks, and none asked "compared with yesterday?".
-- Who can decide gets the message, with two buttons.
+- Whoever can decide gets the message, with two buttons.
 - Deleting 107 checks was part of getting better.
