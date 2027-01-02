@@ -75,15 +75,15 @@ Tue 14:02  decide          Only parcels on the way are asked
 Tue 11:20  T-02  stuck     Limit 100/hour ...
 ```
 
-"Why do we only ask for those on the way?" asks a new colleague in autumn. It stands there. With the calculation.
+"Why do we only ask for those on the way?" asks a new colleague in autumn. It is written there. With the calculation.
 
 ## What was not on the board?
 
-On Tuesday, a1 had "quickly" made the logo in the mail larger. Nobody knew it. On Wednesday, the mail looked broken in one program. 40 minutes of searching, until somebody asked. Since then: what is not on the board is not done. Also not quickly.
+On Tuesday, a1 had "quickly" made the logo in the mail larger. Nobody knew it. On Wednesday, the mail looked broken in one program. 40 minutes of searching, until someone asked. Since then: what is not on the board is not done. Also not quickly.
 
 ## What to notice
 
 - One note and one new task saved the wrong date.
 - The crash cost ten minutes.
 - "Stuck" with a calculation got an answer in one sentence.
-- The only trouble came from the only thing that did not stand there.
+- The only trouble came from the only thing that was not there.
