@@ -9,12 +9,12 @@ metadata:
 
 # API design
 
-Code inside can be changed on any afternoon. An interface that others use, hardly ever again. Somebody will rely on everything that one can see: on the order, on a typing error, on an error text. So show **little**, and show it from the view of the one who uses it, and not as a picture of your tables.
+Code inside can be changed on any afternoon. An interface that others use, hardly ever again. Someone will rely on everything that you can see: on the order, on a typing error, on an error text. So show **little**, and show it from the view of the one who uses it, and not as a picture of your tables.
 
 ## When to use
 
 - Others will depend on it: team, partner, app, agent
-- A change at something that exists
+- A change to something that exists
 - Errors, lists, repeating, versions, rights
 - Users keep doing the same thing wrong
 
@@ -24,10 +24,10 @@ Only inside of one program: a good function is enough. Tools for AI agents: `too
 
 | Free to do | Needs a yes |
 |---|---|
-| Designing, examples, trying with a replacement | Each change that could break somebody |
+| Designing, examples, trying with a replacement | Each change that could break someone |
 | | New fields with personal data |
 
-Everything that goes out is read by somebody. Give only fields that are needed: never the complete record from the database.
+Everything that goes out is read by someone. Give only fields that are needed: never the complete record from the database.
 
 ## Steps
 
@@ -41,7 +41,7 @@ POST /v1/orders/ord_81/payment  { "card_token": "..." }                     -> 2
 GET  /v1/orders?state=paid&limit=50                                         -> 200 { "data": [...], "next": "c_9f" }
 ```
 
-Show it to somebody who will use it. What do they guess wrongly?
+Show it to someone who will use it. What do they guess wrongly?
 
 ### 2. Names from their world
 
@@ -49,7 +49,7 @@ Show it to somebody who will use it. What do they guess wrongly?
 
 ### 3. For each call: a small table
 
-Who may? What goes in, with limits? What comes out? What can go wrong? May one repeat it?
+Who may? What goes in, with limits? What comes out? What can go wrong? May the caller repeat it?
 
 ### 4. Rights to the record
 
@@ -73,27 +73,27 @@ Each list has one, each body has one, each caller has one (429 with `Retry-After
 
 ### 8. Changing
 
-Adding is fine. Removing, renaming, making stricter breaks somebody. Rules in [changes](references/changes.md).
+Adding is fine. Removing, renaming, making stricter breaks someone. Rules in [changes](references/changes.md).
 
 ### 9. Write it down in a form for machines
 
-OpenAPI, or `.proto`, or the schema of GraphQL. Checked in the pipeline: does the program fit to it, and does this change break anybody?
+OpenAPI, or `.proto`, or the schema of GraphQL. Checked in the pipeline: does the program match it, and does this change break anyone?
 
 ### 10. Try it as a stranger
 
-Somebody does the three tasks, only with the documentation. Watch. Say nothing. Where do they stop?
+Someone does the three tasks, only with the documentation. Watch. Say nothing. Where do they stop?
 
 ## Done when
 
 - A stranger has done the three tasks without asking you
-- For each call stands: who, limits, errors, repeat
-- Access with the account of somebody else was tried, and refused
+- For each call it is written down: who, limits, errors, repeat
+- Access with the account of someone else was tried, and refused
 - A check in the pipeline stops breaking changes
 
 ## Common mistakes
 
 - 200 with `"success": false` inside.
-- Ids that count up, and everybody can count your customers.
+- Ids that count up, and everyone can count your customers.
 - One call that does everything, with 14 switches.
 - List without an end. Works until the first large customer.
 - Error message with SQL and file path.
@@ -107,3 +107,4 @@ Somebody does the three tasks, only with the documentation. Watch. Say nothing. 
 | [references/changes.md](references/changes.md) | Changing without breaking, versions, ending something |
 | [references/failures.md](references/failures.md) | Users stumble, or suffer |
 | [references/example.md](references/example.md) | An interface for partners, second try |
+| [assets/CALLS.md](assets/CALLS.md) | Describing each call: the form |
