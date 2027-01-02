@@ -93,6 +93,6 @@ The complaints: many without a ticket, and nobody about the page. It showed a pl
 ## What to notice
 
 - The question "what may never happen?" decided more than the 20,000 a second.
-- The smallest limit stood in the contract of the payment provider.
+- The smallest limit was in the contract of the payment provider.
 - The waiting room made a small heart enough. No Kubernetes, no second region.
 - Four trials found two mistakes that no review had seen.
