@@ -10,7 +10,7 @@ A software company with 85 people, product for hospitals. In one week come: a cu
 
 Put side by side: ISO annex 93 possible measures, SOC 2 (security) 33 criteria, NIS2 ten fields. 136 lines.
 
-Sorted by what one must **do**: 31 measures. 88 of 136 lines hang on only 12 of them: login, rights, leaving, changes, updates, backup, logs, incidents, suppliers, training, risks, list of systems.
+Sorted by what you must **do**: 31 measures. 88 of 136 lines hang on only 12 of them: login, rights, leaving, changes, updates, backup, logs, incidents, suppliers, training, risks, list of systems.
 
 ## 3. Gaps, by showing
 
@@ -44,7 +44,7 @@ By danger, and not by the number in the standard:
 | Rights | List to each boss, answer by click. What was taken away is in the log | 20 min each, by quarter |
 | Backup | Record of the restore | Comes from the test |
 
-First month: 14 changes without a review. All of them by one robot, and two by the head of development, "only a typing error". The rule now counts for everybody. He has told it himself, in the team meeting.
+First month: 14 changes without a review. All of them by one robot, and two by the head of development, "only a typing error". The rule now counts for everyone. He has told it himself, in the team meeting.
 
 ## 6. The audits
 
