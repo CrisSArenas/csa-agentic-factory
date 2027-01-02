@@ -9,13 +9,13 @@ metadata:
 
 # AI gateway
 
-When the third team uses AI, nobody knows anymore who spends how much, which data go where, and what happens when a provider is down. A gateway is one door with a guard: it knows who you are, how much you may, which models are allowed, and it writes it down. But it is also a place through which **everything** goes. So it must be boring, small, and there twice.
+When the third team uses AI, nobody knows any more who spends how much, which data go where, and what happens when a provider is down. A gateway is one door with a guard: it knows who you are, how much you may, which models are allowed, and it writes it down. But it is also a place through which **everything** goes. So it must be boring, small, and there twice.
 
 ## When to use
 
 - Several teams or programs, several models
 - "Who spent 8,000 on Sunday?"
-- A provider fails, and everything stands still
+- A provider fails, and everything stops
 - Rules: these data only to these models
 - One program, one model: **not**. An SDK and a limit at the provider are enough
 
@@ -33,7 +33,7 @@ The gateway holds all keys. It is as valuable as the password store. Admin page 
 
 ### 1. What is it for?
 
-Choose at most three for the beginning: keys and limits, cost for each team, fallback, rules for data. A gateway for everything gets ready never.
+Choose at most three for the beginning: keys and limits, cost for each team, fallback, rules for data. A gateway for everything is never finished.
 
 ### 2. Which one?
 
@@ -94,7 +94,7 @@ Each Monday to the teams: cost, cost for each task, share from cache, errors, mo
 
 - A key with a limit of 1 was used up, and it **stopped**
 - Maker A was switched off in test, and programs went on
-- The report fits to the bill of the makers within 3%
+- The report matches the bill of the makers within 3%
 - Extra time by the gateway is measured: below about 20 ms
 
 ## Common mistakes
@@ -103,8 +103,8 @@ Each Monday to the teams: cost, cost for each task, share from cache, errors, mo
 - One key for all teams.
 - Fallback to another model that nobody tested.
 - Contents of all requests in a log that 60 people read.
-- A limit that only sends mails.
-- Caching answers by meaning ("similar question"), and somebody gets the answer of another customer.
+- A limit that only sends emails.
+- Caching answers by meaning ("similar question"), and someone gets the answer of another customer.
 
 ## Files
 
