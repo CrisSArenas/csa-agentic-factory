@@ -36,7 +36,7 @@ With the permission of the owner, in the test account with the same settings:
 
 Four minutes. The key for "S3 and Lambda" is a key for everything.
 
-Who can read this key? Everybody who may write to the repository can print it in a workflow: 34 people, and each of the 210 foreign packages that run during the build.
+Who can read this key? Everyone who may write to the repository can print it in a workflow: 34 people, and each of the 210 foreign packages that run during the build.
 
 ## 3. What does it need really?
 
@@ -49,7 +49,7 @@ Log of 90 days:
 | `iam:PassRole` | **0** |
 | Everything else | 0 |
 
-7 actions of several hundred. And the dangerous one was never used. Somebody had added it in 2022, for "if we make new functions one day".
+7 actions of several hundred. And the dangerous one was never used. Someone had added it in 2022, for "if we make new functions one day".
 
 ## 4. New
 
@@ -86,7 +86,7 @@ First try: refused. `GetFunction` is asked with the version at the end: `functio
 | Create a function with `admin-automation` | refused | refused |
 | Change the code of a function of another team | refused | refused |
 
-## 6. Was the key already used by somebody else?
+## 6. Was the key already used by someone else?
 
 Log of 90 days by address: all from GitHub, except one: 3 calls from a home connection. A developer had copied it to his laptop, "to test something". He was asked, and it was true.
 
