@@ -8,7 +8,7 @@
 | Limit, time limit | On purpose? |
 | `escape`, `sanitize`, parameters | What does it instead? |
 | `catch` became wider | Is a refusal now a yes? |
-| Log line for an important action | |
+| Log line for an important action | How would we notice misuse now? |
 | Test | Why? |
 | `required`, type, `unique` | Who relied on it? |
 
@@ -19,15 +19,15 @@ Show moved lines: `git diff --color-moved=dimmed-zebra`. What is then still red 
 | In the difference | May mean |
 |---|---|
 | `==` instead of `===`, `\|\|` instead of `&&`, `!` | Turned round |
-| `null` allowed | No owner = everybody? |
-| `public`, `*`, `0.0.0.0`, `777`, `any` | |
+| `null` allowed | No owner = everyone? |
+| `public`, `*`, `0.0.0.0`, `777`, `any` | Open to more people than before |
 | `verify=False`, `rejectUnauthorized: false`, `-k` | Check of the certificate is off |
-| `debug = true`, `NODE_ENV` | Error texts for everybody |
+| `debug = true`, `NODE_ENV` | Error texts for everyone |
 | Default value changed | For all old callers |
 | `await` missing in front of a check | Check is a promise, always true |
 | New `return` at the top | Jumps over something |
 | Regex changed | Anchors `^`, `$` still there? |
-| Name with letters from another alphabet | |
+| Name with letters from another alphabet | A foreign package or function that looks like ours |
 
 ## By place
 
