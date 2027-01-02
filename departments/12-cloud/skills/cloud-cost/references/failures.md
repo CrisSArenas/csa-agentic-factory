@@ -13,7 +13,7 @@
 | Line | Cause | Repair |
 |---|---|---|
 | NAT, by GB | Machines load images, packages, files from storage through it | Endpoints for storage and registry |
-| Between zones | Chatty services. Kafka. Kubernetes sends to any zone | Prefer the own zone |
+| Between zones | Chatty services. Kafka. Kubernetes sends to any zone | Prefer the same zone |
 | Between regions | Backup, logs, replication | Is it needed? Compressed? |
 | Out to the internet | Videos, downloads | CDN, storage without this price |
 | Public IPv4 addresses | By the hour, also if used | Fewer, IPv6, one load balancer for several things |
@@ -32,10 +32,10 @@
 |---|---|
 | Old versions without an end | `NoncurrentVersionExpiration`, or the same elsewhere |
 | Uploads that broke off, invisible in the normal list | Rule: delete after 7 days |
-| Snapshots of machines that no longer exist | |
+| Snapshots of machines that no longer exist | Nobody deletes them with the machine. Rule with an end date |
 | Cold class, and then read often | Getting it costs more than the saving |
 | Millions of small files in a cold class | Smallest size and smallest time are counted |
-| Soft delete for 90 days, with files that change daily | |
+| Soft delete for 90 days, with files that change daily | Each change is kept for 90 days. Shorten it for such folders |
 
 ## E. Databases
 
