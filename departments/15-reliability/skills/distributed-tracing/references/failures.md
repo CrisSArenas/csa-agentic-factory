@@ -51,7 +51,7 @@ processors:
       - { key: url.query, action: delete }
 ```
 
-Found something? Then it was visible for everybody with access. Change the token. Delete the traces.
+Found something? Then it was visible for everyone with access. Change the token. Delete the traces.
 
 ## F. The collector itself
 
@@ -61,4 +61,4 @@ Found something? Then it was visible for everybody with access. Change the token
 
 ## G. Nobody uses it
 
-The most frequent one. Once in two weeks, 20 minutes, the team opens the three slowest traces of the week together. After a month, everybody can do it, and three things were repaired.
+The most frequent one. Once in two weeks, 20 minutes, the team opens the three slowest traces of the week together. After a month, everyone can do it, and three things were repaired.
