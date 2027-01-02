@@ -43,7 +43,7 @@ In the whole project, also in `README`, `AGENTS.md`, comments, samples, error me
 
 ### 3. Do the quick start yourself
 
-Clean copy, clean machine or container, only what stands there. Type everything literally. Each time you have to know something that is not written there is a finding. See [trying](references/try.md).
+Clean copy, clean machine or container, only what is written there. Type everything literally. Each time you have to know something that is not written there is a finding. See [trying](references/try.md).
 
 ### 4. Order
 
@@ -65,7 +65,7 @@ Pages about things that are gone, old pictures, "coming soon" from last year. If
 
 ### 7. Have it read
 
-Somebody who does not know it does the most important task with the docs only. You watch, and say nothing.
+Someone who does not know it does the most important task with the docs only. You watch, and say nothing.
 
 ### 8. Keep it true
 
@@ -76,7 +76,7 @@ Check links in CI, run important examples automatically, create lists of setting
 - A new person reaches the first success with the docs only, and the time is known
 - No name from the "gone" list appears any more, except in the changelog
 - Each command in the quick start was really run, with the version and the date
-- What is not repaired stands in a list with an owner
+- What is not repaired is in a list with an owner
 
 ## Common mistakes
 
