@@ -56,7 +56,7 @@ Then ask the better question: must the dashboard ask every 30 minutes?
 | Classic clusters and jobs | Custom tags, forced by a compute policy | Serverless |
 | SQL warehouses | Tags on the warehouse | Who asked inside a shared warehouse. For that there is `system.billing.attributed_cost` (Beta) |
 | Serverless notebooks, jobs, pipelines, endpoints | Serverless usage policy | Classic. Old jobs also do not get it by themselves |
-| Everything else | The workspace, or the product | |
+| Everything else | The workspace, or the product | Anything without a tag |
 
 Two traps: if a person has several usage policies and chooses none, the **first in the alphabet** is used. So `a_marketing` collects the costs of other people. And tags are plain text that may be copied around the world. No names of people or customers.
 
@@ -79,7 +79,7 @@ So the answer to "we have a budget, so nothing can happen" is no. Put a timeout 
 | Table | Shows |
 |---|---|
 | `system.billing.usage` | DBUs and other units. Must be multiplied by a price |
-| `system.billing.list_prices` | List prices with start and end time. `pricing.effective_list.default` includes offers that count for everybody |
+| `system.billing.list_prices` | List prices with start and end time. `pricing.effective_list.default` includes offers that count for everyone |
 | `system.billing.cost` (Beta) | Dollars, also with your discount and with extra charges. Empty for the discount with some reseller contracts |
 
 Join prices by product name, cloud **and** time. Without the time, each price change doubles the rows.
