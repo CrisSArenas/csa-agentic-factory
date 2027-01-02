@@ -4,7 +4,7 @@
 
 ## 1. The wish
 
-Construction managers send photos with their phone. The system shall recognize the kind of work, show them on a map, and make a report each week. Nine people in the company, two of them developers.
+Construction managers send photos with their phone. The system should recognize the kind of work, show them on a map, and make a report each week. Nine people in the company, two of them developers.
 
 ## 2. Numbers
 
@@ -44,7 +44,7 @@ Weekly: Cloud Run job -> report
 | Program | Cloud Run | GKE: two developers |
 | Data | Cloud SQL PostgreSQL with PostGIS, high availability | Firestore: map and reports need sums and places |
 | Recognition | A ready-made model over its API, in groups | Own model: later, if 100,000 corrected photos exist |
-| Limit | At most 20 copies x 4 connections = 80 of 200 | |
+| Limit | At most 20 copies x 4 connections = 80 of 200 | No limit: a rush would use up the database |
 | Region | One | The photos are dual-region: they are the only thing that cannot come back |
 
 ## 5. The price of 540 TB
@@ -70,7 +70,7 @@ And: photos do not need 4 MB. The phone makes them 1.5 MB, without a visible dif
 | Recognition is down | Photos there, without a kind. Queue grows, later it catches up | Off for 3 hours: 40,000 waited, ready after 50 min |
 | The same message twice | Nothing. The name of the photo is the key | Yes, sent 1,000 twice |
 | Database switches | 50 s without a map. Uploads go on | Yes. **Fault found:** the program kept dead connections for 8 minutes. Now it checks them |
-| Somebody deletes the bucket | | Not possible: 30 days of soft delete, and a retention rule |
+| Someone deletes the bucket | | Not possible: 30 days of soft delete, and a retention rule |
 
 ## 7. After six months
 
