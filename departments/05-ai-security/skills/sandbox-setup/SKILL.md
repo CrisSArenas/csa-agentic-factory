@@ -9,14 +9,14 @@ metadata:
 
 # Sandbox setup
 
-Rules tell an agent what it shall not do. A wall takes care that it **cannot**. That is the difference that counts as soon as nobody watches, or foreign code runs. A good closed place is not only safer, but also more comfortable: inside, it may do much without asking, because there is nothing there that one could lose. Two things are forgotten most: the **network**, and the **way back**.
+Rules tell an agent what it should not do. A wall takes care that it **cannot**. That is the difference that counts as soon as nobody watches, or foreign code runs. A good closed place is not only safer, but also more comfortable: inside, it may do much without asking, because there is nothing there that you could lose. Two things are forgotten most: the **network**, and the **way back**.
 
 ## When to use
 
 - Agent works for hours, or alone
 - Code that a model has written is run
-- Foreign skill, package, repository shall be tried
-- Somebody wants to switch off the questions
+- Foreign skill, package, repository should be tried
+- Someone wants to switch off the questions
 
 Which rights at all: `permission-audit`. Images in production: `container-images`. Analyzing real malware: not here, that belongs to specialists.
 
@@ -33,7 +33,7 @@ Which rights at all: `permission-audit`. Images in production: `container-images
 
 | | Wall at least |
 |---|---|
-| Mistakes of an agent that one watches | Sandbox of the program for commands |
+| Mistakes of an agent that you watch | Sandbox of the program for commands |
 | Agent alone, own code | Container |
 | Code of strangers, of users | Container with own kernel (gVisor, Kata), micro machine, virtual machine |
 | Many customers on one machine | Virtual machine each, or a provider who does only that |
@@ -50,7 +50,7 @@ Outside. If something is needed: short, for one thing, few rights. Better: a hel
 
 ### 4. Network
 
-Closed. Then a short list: package source, git server, model. Through a proxy that checks names. Not: whole large sites where anybody can upload.
+Closed. Then a short list: package source, git server, model. Through a proxy that checks names. Not: whole large sites where anyone can upload.
 
 ### 5. Limits
 
@@ -81,7 +81,7 @@ Does the normal work run in it? Otherwise people go around it.
 - Ten breakouts tried, all failed, in the pipeline
 - No secret can be found inside, searched for
 - A normal job ends, result came out by review
-- It is thrown away and built anew with one command
+- It is thrown away and built new with one command
 
 ## Common mistakes
 
