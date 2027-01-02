@@ -26,7 +26,7 @@
 | `try: ... except: pass` | The fault goes on, without a witness |
 | `if value is None: return` | Why is it empty? |
 | `sleep(2)` | A race, made more seldom. It comes back on a slow day |
-| "Restart each night" | |
+| "Restart each night" | It hides the sign, and the cause grows |
 | Longer time limit | What does it wait for? |
 | Cleaning the data, and not the source | New ones tomorrow |
 | Repeat until it works | Three times as much load |
@@ -47,7 +47,7 @@ Don't repeat until green. Run the one 100 times alone, and then with all others,
 
 ## After the repair
 
-- Are wrong values still in the data? Since when, how many, who is affected, may one correct them?
+- Are wrong values still in the data? Since when, how many, who is affected, may they be corrected?
 - Who has worked with the wrong numbers?
 - Why did no test and no alarm see it? `learn`
 - Take out your traces: outputs, switches, test data
