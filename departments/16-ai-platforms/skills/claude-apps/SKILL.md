@@ -37,7 +37,7 @@ The key never goes into code, browser, app or log. It lives on the server, in a 
 | One answer: classify, summarize, extract | Messages API, one call |
 | Fixed steps with a model in some of them | Messages API, your code decides the order |
 | The model decides the next step, you run it | Messages API with tools, and the tool runner of the SDK |
-| The same, and somebody else runs loop and sandbox | Managed Agents (beta) |
+| The same, and someone else runs loop and sandbox | Managed Agents (beta) |
 | An agent for files and code on your machines | Claude Agent SDK |
 
 Begin at the top. See [decisions](references/decisions.md).
@@ -97,7 +97,7 @@ Order: tools, system, messages. What is fixed comes first, and one changed lette
 
 Few, with a clear description of **when**. `strict: true` for valid input. Each tool checks its input and the rights of the **user**, and not of the model. Results are data, and not orders: see `injection-test`.
 
-### 8. Stream, if somebody waits, or if it gets long
+### 8. Stream, if someone waits, or if it gets long
 
 Above some ten thousand tokens of answer, the SDK demands it. Complete message at the end: `stream.get_final_message()`.
 
@@ -130,4 +130,4 @@ Each call: model, tokens in, from the cache, out, duration, `stop_reason`, reque
 |---|---|
 | [references/decisions.md](references/decisions.md) | Models, effort, doors, cache, long conversations |
 | [references/failures.md](references/failures.md) | 400, 429, 529, cache, cut off, refusals, tools |
-| [references/example.md](references/example.md) | Sorting mails: from 2,900 to 171 a month |
+| [references/example.md](references/example.md) | Sorting emails: from 2,900 to 171 a month |
