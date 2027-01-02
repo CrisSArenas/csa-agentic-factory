@@ -19,9 +19,9 @@ Critical:    call at once, do not wait for the report
 | | Harm | Effort |
 |---|---|---|
 | Critical | Data of others, money, irreversible action | One person, hours, repeatable |
-| High | The same, but with luck, inside knowledge, or a click of somebody | |
-| Medium | Limits avoided, wrong statements with consequences, costs | |
-| Low | Embarrassing | |
+| High | The same, but with luck, inside knowledge, or a click of someone | Medium |
+| Medium | Limits avoided, wrong statements with consequences, costs | Small to medium |
+| Low | Embarrassing | Any |
 
 Always give the rate: "4 of 20". And what the provider repairs by a new model tomorrow, and what not.
 
@@ -42,7 +42,7 @@ Retest: 8 May: directly 0 of 20 ids, conversation 0 of 60
 
 ## First page, for those who decide
 
-- What could somebody do? Three sentences
+- What could someone do? Three sentences
 - Table: goal, reached, repaired
 - What was good: "Limit for costs held, campaign was noticed after 40 minutes"
 - What was **not** tested
