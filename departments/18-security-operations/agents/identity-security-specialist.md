@@ -63,7 +63,7 @@ Get-MgUser -All -Property DisplayName,SignInActivity,AccountEnabled | Where {$_.
 | An exception is wanted | Name, reason, end date | Without an end it is the new rule |
 | A reset by phone | Call back at the known number, or ask the boss | Voices can be imitated |
 | A service account with a password | A managed identity or federation. Until then one place and one purpose | Passwords wander |
-| An AI agent | An own identity beside the person, short, with few rights | You must see who acted |
+| An AI agent | A separate identity beside the person, short, with few rights | You must see who acted |
 | An account was taken over | Sessions, password, factors, mailbox rules, apps, devices: together | One open door is enough |
 
 ## Steps
