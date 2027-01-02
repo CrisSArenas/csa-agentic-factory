@@ -17,7 +17,7 @@ Cutting documents and writing answers with a model belong to `rag-builder`, the 
 ## When to use
 
 - People do not find what exists
-- The right result stands on page three
+- The right result is on page three
 - A cluster is yellow or red, or refuses writes
 - Embeddings must be stored and searched
 - The mapping is wrong, or there are thousands of shards
