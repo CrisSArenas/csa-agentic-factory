@@ -8,11 +8,11 @@ For a company with a common login, cloud, and laptops. Chosen by: happens often,
 |---|---|---|
 | 1 | New second factor for an account, within an hour after a login from a new place | Login service |
 | 2 | Login with device code, if nobody needs it | The same |
-| 3 | Somebody consents to an app that may read mail or files | Audit |
+| 3 | Someone consents to an app that may read mail or files | Audit |
 | 4 | Many accounts, few passwords each, from one place. **And** one success | Sign-ins |
 | 5 | Emergency account was used | Each time |
 | 6 | New member in one of the ten most powerful groups or roles | Directory, cloud |
-| 7 | Exception or change at the rules for login | Audit |
+| 7 | Exception or change to the rules for login | Audit |
 
 ## Mail
 
