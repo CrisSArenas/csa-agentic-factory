@@ -4,7 +4,7 @@
 
 ## 1. The reason
 
-Each second week, somebody writes what is new for customers. Agent does it, and each time the head of support corrects it: 40 minutes. First idea: a skill "Writing world-class release notes", 380 lines, made by a model in a minute. Result with it: the same as without. 38 minutes of correcting.
+Each second week, someone writes what is new for customers. Agent does it, and each time the head of support corrects it: 40 minutes. First idea: a skill "Writing world-class release notes", 380 lines, made by a model in a minute. Result with it: the same as without. 38 minutes of correcting.
 
 ## 2. Watched, without a skill
 
@@ -13,7 +13,7 @@ Three old releases, three times each. What did the head correct?
 | | Times of 9 |
 |---|---|
 | Contains things that customers do not see ("refactored the cache") | 9 |
-| Says what was built, and not what one can do now | 8 |
+| Says what was built, and not what you can do now | 8 |
 | Change that breaks something is at the bottom | 6 |
 | Feature that is still switched off for all | 4 |
 | Tone, spelling, structure | **0** |
@@ -32,13 +32,13 @@ description: "Writes what is new for customers of the booking app from merged ch
 2. For each one: can a customer SEE or DO something differently? No: leave it out.
    In doubt ask, and do not guess. Most changes fall out here. That is right.
 3. Is it behind a switch? `grep` its name in config/flags.yaml. Off: leave it out, and list it for us.
-4. Breaks something for somebody? At the top, with date and what they have to do.
+4. Breaks something for someone? At the top, with date and what they have to do.
 5. Write what they can do now, and not what we have built.
    "Added recurrence engine" -> "You can now repeat an appointment each week."
 6. At most 7 points. Hand back in addition: what was left out, one line each, so that we can check.
 ```
 
-22 lines. Step 6, second part: because somebody will ask.
+22 lines. Step 6, second part: because someone will ask.
 
 ## 4. Opens?
 
