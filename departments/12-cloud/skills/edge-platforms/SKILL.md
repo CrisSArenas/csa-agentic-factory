@@ -14,7 +14,7 @@ These platforms take away the servers, and give back speed: from code to the wor
 ## When to use
 
 - A website or web program should go online without own servers
-- Pages are old, or show things of somebody else
+- Pages are old, or show things of someone else
 - Functions are too slow, or are cut off
 - Cloudflare storage: KV, D1, R2, Durable Objects
 - The bill, limits, previews, moving away
@@ -67,7 +67,7 @@ See [decisions](references/decisions.md): what may be a minute old, and what mus
 
 ### 5. Secrets and stages
 
-Three sets of variables: production, preview, development. Everything that begins with `NEXT_PUBLIC_`, `VITE_` or `PUBLIC_` is readable for **everybody**.
+Three sets of variables: production, preview, development. Everything that begins with `NEXT_PUBLIC_`, `VITE_` or `PUBLIC_` is readable for **everyone**.
 
 ### 6. Limits
 
@@ -75,7 +75,7 @@ Time, memory, processor time, size of the request, size of the package. A table 
 
 ### 7. Money, before the release
 
-- An alarm **and** a stop. Most budgets only send a mail. Switch on the stop, if being offline is better for you than the bill. Decide it beforehand.
+- An alarm **and** a stop. Most budgets only send an email. Switch on the stop, if being offline is better for you than the bill. Decide it beforehand.
 - Large files and pictures: a storage without a price for traffic, or a CDN in front.
 - Robots: rules at the entrance. Each visit of a robot to a page "for each visit" costs like a human.
 
@@ -85,7 +85,7 @@ Preview with its own data -> tests against the preview address -> production -> 
 
 ### 9. Prove it
 
-From another part of the world: time to the first byte. Twice: is it from the cache (`cf-cache-status`, `x-vercel-cache`)? With two users, side by side: does each see only his things?
+From another part of the world: time to the first byte. Twice: is it from the cache (`cf-cache-status`, `x-vercel-cache`)? With two users, side by side: does each see only their own things?
 
 ## Done when
 
