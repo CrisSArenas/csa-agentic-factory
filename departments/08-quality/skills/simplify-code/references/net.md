@@ -24,7 +24,7 @@ def test_parse_amount_as_today():
 
 How to find the cases: read each branch, and choose an input for each. Add: empty, very long, wrong type, twice.
 
-If you find something wrong here, write it down as its own task. Do not repair it now. Perhaps somebody relies on it.
+If you find something wrong here, write it down as its own task. Do not repair it now. Perhaps someone relies on it.
 
 ## Old against new
 
@@ -63,7 +63,7 @@ Before something is deleted:
 
 1. Search for the name in the whole project, also in templates, settings, pipelines and docs.
 2. Search for parts of the name. Names are sometimes put together: `"export_" + kind`.
-3. Is it part of a package or an interface for others? Then outside users exist, until somebody proves the opposite.
+3. Is it part of a package or an interface for others? Then outside users exist, until someone proves the opposite.
 4. Is it started by a timer, a message or by hand? Ask the people who run it.
 5. Not sure? Add a log line, and wait for one full cycle. For a yearly report, that is a year.
 
