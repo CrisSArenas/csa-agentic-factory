@@ -14,12 +14,12 @@
 | of these: people who still work here | 17 |
 | of these: services | 19 |
 | of these: nobody knows | 5 |
-| May reset the password of a domain administrator (by an old right on a folder) | 212, the complete helpdesk group and everybody in it, also former ones |
+| May reset the password of a domain administrator (by an old right on a folder) | 212, the complete helpdesk group and everyone in it, also former ones |
 | Administrators of the hosts on which the controllers run | 9 |
 
 17 + 19 + 5 = 41. But the real number is larger: 41 + 212 + 9 = 262, minus 11 who are in two lists, = **251**.
 
-The line with 212 was the shock. In 2011, somebody had given the helpdesk "reset password" on the complete domain.
+The line with 212 was the shock. In 2011, someone had given the helpdesk "reset password" on the complete domain.
 
 ## 3. First week
 
@@ -27,7 +27,7 @@ The line with 212 was the shock. In 2011, somebody had given the helpdesk "reset
 |---|---|---|
 | The right of the helpdesk taken away from the folder with administrators | Low | Protected groups have their own rights. The mistake was in an extra rule |
 | The 5 unknown ones switched off, and not deleted | Middle | Alert at each try to log in. One came on day 3: a door system. It got its own account without rights |
-| An alert for each change of the powerful groups | None | |
+| An alert for each change of the powerful groups | None | Added a test account, and the alert came after 40 seconds |
 | Password for the restore mode tested on all four | None | On two it was unknown |
 
 ## 4. The 19 services
@@ -37,7 +37,7 @@ The line with 212 was the shock. In 2011, somebody had given the helpdesk "reset
 | Needs really | Number |
 |---|---|
 | Local administrator on some servers | 11 |
-| Read the directory (everybody can) | 5 |
+| Read the directory (everyone can) | 5 |
 | Nothing, the program is gone | 2 |
 | The highest rights: the backup of the controllers | 1 |
 
@@ -52,15 +52,15 @@ Each one got asked: "What did you do with it in the last 30 days?" The log helpe
 | Joining computers, resetting passwords | A right on exactly these folders |
 | Work on servers | Group for level 1 |
 | Policies | A right for some folders, with a test folder |
-| Really the domain | 3 people, with an own account, for hours, from a clean computer |
+| Really the domain | 3 people, with a separate account, for hours, from a clean computer |
 
-The most difficult talk was with the head of IT. He had not used it once in a year. He gave it back as the first one, and told everybody. After that, the other talks were short.
+The most difficult talk was with the head of IT. He had not used it once in a year. He gave it back as the first one, and told everyone. After that, the other talks were short.
 
 ## 6. Levels
 
 A policy forbids domain administrators to log in on servers and computers. It was first in "watching" mode for two weeks: 64 such logins, 58 of them by a program for inventory. It got a smaller account.
 
-On the day when it was switched on, two things stopped. Both were known after ten minutes, because somebody was waiting for them at the log.
+On the day when it was switched on, two things stopped. Both were known after ten minutes, because someone was waiting for them at the log.
 
 ## 7. After four months
 
@@ -78,4 +78,4 @@ The practise showed: the backup server was a member of the domain. After an atta
 - The answer from memory was 6, the group said 41, and the truth was 251.
 - "It needs domain admin" was wrong in 18 of 19 cases.
 - Everything was first watched, and then forbidden.
-- The most important find came from the practise, and not from a list.
+- The most important finding came from the practise, and not from a list.
