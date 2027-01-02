@@ -17,7 +17,7 @@ $ python scripts/lag_compare.py one.txt two.txt --minutes 5
 | 0 to 6, 8 to 11 | about 7,500 each | about 7,500 each | below 200 each |
 | **7** | **0** | 7,400 | **898,000** |
 
-Eleven partitions are healthy. One stands still. More partitions would repair nothing. They would even do harm: events of the same order would go to another partition, and their order would break.
+Eleven partitions are healthy. One stops. More partitions would repair nothing. They would even do harm: events of the same order would go to another partition, and their order would break.
 
 Since when? 898,000 / 7,400 = 121 measurements of 5 minutes = about 10 hours. So since about 4:15 in the morning.
 
