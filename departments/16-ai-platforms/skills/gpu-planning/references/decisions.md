@@ -1,6 +1,6 @@
 # GPU decisions
 
-## Is an own model worth it?
+## Is a separate model worth it?
 
 | Good reasons | Bad reasons |
 |---|---|
@@ -50,7 +50,7 @@ The newest card is often the cheapest **for a token**, and the most expensive by
 
 ## How many bits?
 
-8 bit (FP8): mostly no difference that one can measure. 4 bit: small loss, for difficult tasks and long inputs more. Below 4: for trying out. **Test with your examples**, and not with a table from the internet. Memory for the conversation can be stored in 8 bit too.
+8 bit (FP8): mostly no difference that you can measure. 4 bit: small loss, for difficult tasks and long inputs more. Below 4: for trying out. **Test with your examples**, and not with a table from the internet. Memory for the conversation can be stored in 8 bit too.
 
 ## Fine-tuning
 
@@ -66,7 +66,7 @@ Time: `examples x tokens x rounds / tokens a second when training`. 5,000 exampl
 
 ## Training from zero
 
-Almost never. The smallest useful ones cost millions. If somebody says it in a meeting, ask for the goal.
+Almost never. The smallest useful ones cost millions. If someone says it in a meeting, ask for the goal.
 
 ## Checked
 
