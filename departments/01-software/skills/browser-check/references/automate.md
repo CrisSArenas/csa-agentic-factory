@@ -1,6 +1,6 @@
 # From looking to a test
 
-Only for: ways that earn money, things that broke twice, things that one cannot test lower down. 5 to 15 in total.
+Only for: ways that earn money, things that broke twice, things that you cannot test lower down. 5 to 15 in total.
 
 ```ts
 import { test, expect } from "@playwright/test";
@@ -24,7 +24,7 @@ Never `waitForTimeout(2000)`. Wait for what a person would see: `await expect(pa
 
 ## Data
 
-Each test makes its own: by API or directly into the database, with a random mark. Nothing relies on order 417 that somebody else may delete. Login once, stored (`storageState`), by role.
+Each test makes its own: by API or directly into the database, with a random mark. Nothing relies on order 417 that someone else may delete. Login once, stored (`storageState`), by role.
 
 ## Others
 
@@ -32,7 +32,7 @@ Replace payment, mail, map: `page.route("**/pay/**", ...)`. With real recorded a
 
 ## Pictures
 
-`await expect(page).toHaveScreenshot()` for few, calm pages. Same machine as in the pipeline, clock fixed, animations off, changing things covered. With 200 pictures, somebody clicks "accept all".
+`await expect(page).toHaveScreenshot()` for few, calm pages. Same machine as in the pipeline, clock fixed, animations off, changing things covered. With 200 pictures, someone clicks "accept all".
 
 ## When it fails
 
