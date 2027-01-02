@@ -9,7 +9,7 @@ metadata:
 
 # Detection rules
 
-A rule is a question to the logs, asked each few minutes: "Has somebody done this?" A good one asks for a **behavior** that an attacker can hardly avoid, and that is rare in your house. A bad one asks for an address that is different tomorrow. And a rule that was never triggered by purpose is only a hope.
+A rule is a question to the logs, asked each few minutes: "Has someone done this?" A good one asks for a **behavior** that an attacker can hardly avoid, and that is rare in your house. A bad one asks for an address that is different tomorrow. And a rule that was never triggered on purpose is only a hope.
 
 ## When to use
 
@@ -23,16 +23,16 @@ A rule is a question to the logs, asked each few minutes: "Has somebody done thi
 
 | Free to do | Needs a yes |
 |---|---|
-| Writing, testing against old logs | A rule that wakes somebody, or that acts by itself (closing accounts) |
+| Writing, testing against old logs | A rule that wakes someone, or that acts by itself (closing accounts) |
 | | Imitating attacks, also harmless ones: with time, place, and the team informed |
 
-Imitate only on own test systems, with harmless steps. Rules contain knowledge about your gaps: not in a public place.
+Imitate only on your own test systems, with harmless steps. Rules contain knowledge about your gaps: not in a public place.
 
 ## Steps
 
 ### 1. One sentence
 
-"Somebody makes a rule for forwarding in a mailbox, shortly after a login from a new country." Who, what, where, why strange? Without this sentence, no rule.
+"Someone makes a rule for forwarding in a mailbox, shortly after a login from a new country." Who, what, where, why strange? Without this sentence, no rule.
 
 ### 2. Do we have the log?
 
@@ -62,7 +62,7 @@ Three to five steps: what to look at, what speaks for harmless, when to call. No
 
 | | |
 |---|---|
-| Wakes somebody | Almost always real, and every hour counts |
+| Wakes someone | Almost always real, and every hour counts |
 | Morning | Mostly real |
 | Collects points | Weak alone. Several for one account within a day: alarm |
 | Only for looking | For hunts |
@@ -78,8 +78,8 @@ Each quarter: how often, how many real, triggered on purpose again? Programs ren
 ## Done when
 
 - The rule rang on purpose, with time and proof
-- Share of real ones is known, and above about 20% for those that wake somebody
-- Somebody who did not write it solved an example with the steps
+- Share of real ones is known, and above about 20% for those that wake someone
+- Someone who did not write it solved an example with the steps
 - Rule, test and steps are in git
 
 ## Common mistakes
@@ -98,3 +98,4 @@ Each quarter: how often, how many real, triggered on purpose again? Programs ren
 | [references/starter-set.md](references/starter-set.md) | The first 20 rules for a company |
 | [references/failures.md](references/failures.md) | Silent, too loud, wrong |
 | [references/example.md](references/example.md) | From the incident to the rule, and back |
+| [assets/RULE-PAGE.md](assets/RULE-PAGE.md) | For the person who gets the alarm: the form |
