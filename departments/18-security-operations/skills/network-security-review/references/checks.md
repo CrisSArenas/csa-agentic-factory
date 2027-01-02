@@ -34,11 +34,11 @@ LLMNR and NetBIOS names: off. SMB without signing: off. IPv6 that nobody cares f
 
 ## Rules
 
-Read with `rules_check.py` from `firewall-rules`: everything to everybody, without use, without an owner, without an end.
+Read with `rules_check.py` from `firewall-rules`: everything to everyone, without use, without an owner, without an end.
 
 ## Wi-Fi
 
-Employees with certificates, guests only to the internet and not to each other, devices apart. Old common password: who knows it? Everybody who left.
+Employees with certificates, guests only to the internet and not to each other, devices apart. Old common password: who knows it? Everyone who left.
 
 ## DNS
 
@@ -51,7 +51,7 @@ Only own resolvers allowed to go out. DNS over other ways (DoH) from laptops: kn
 | Flows | From firewalls and core switches, 90 days |
 | Zeek | At the crossings: who with whom, which protocol, certificates, files |
 | Suricata | Known signs |
-| Encrypted | One sees names, sizes, times. That is mostly enough |
+| Encrypted | You see names, sizes, times. That is mostly enough |
 
 ## Reading commands
 
