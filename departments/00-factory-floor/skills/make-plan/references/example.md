@@ -9,7 +9,7 @@
 4. Write tests              5. Switch over
 ```
 
-When does one see something? After step 3. What if it does not work? "Then we repair it." 900 orders a day.
+When do you see something? After step 3. What if it does not work? "Then we repair it." 900 orders a day.
 
 ## 2. Looked at the real thing
 
@@ -36,9 +36,9 @@ And the unknown things:
 | 5 | New provider behind the same place, switched off | backend-builder | 1, 3, 4 | Tests with real answers from its test system: paid, refused, twice, late | high |
 | 6 | Entrance for its calls, with signature | backend-builder | 1 | Wrong signature refused, same call twice: one payment | high |
 | 7 | 5 employees pay with it | | 5, 6 | 5 payments, 1 refund, sums in accounting | high |
-| 8 | 5% of customers, two days | | 7 | Share of success not worse by more than 0.5% | |
-| 9 | 50%, then all | | 8 | The same | |
-| 10 | Old one only for refunds, 180 days | | 9 | | |
+| 8 | 5% of customers, two days | | 7 | Share of success not worse by more than 0.5% | high |
+| 9 | 50%, then all | | 8 | The same | high |
+| 10 | Old one only for refunds, 180 days | | 9 | No refund goes through the old one for 30 days | low |
 | 11 | Old one away | | 10 | No call for 30 days | cannot be undone |
 
 Joining: 1, 2, 3 and 4 run at the same time. They share no file.
@@ -49,7 +49,7 @@ Joining: 1, 2, 3 and 4 run at the same time. They share no file.
 
 **Task 2:** the missing kind of card: 3.1% of payments. 900 x 0.031 = 28 a day. Question to the owner: lose it, or keep the old one for it? "Keep." So task 10 changed: old one stays for this card. One line in `payments.charge()`. Found on day one, and not by 28 angry people.
 
-**Task 3** changed nothing for anybody, and made all others small. It went live on day 2. Calm.
+**Task 3** changed nothing for anyone, and made all others small. It went live on day 2. Calm.
 
 ## 5. The moment when the plan was changed
 
@@ -57,7 +57,7 @@ Task 8, second day: success 94.1% with the old one, 92.6% with the new one. Wors
 
 Why? 11 of 14 more refused ones came from people with a bank in one country, where the second question of the bank is answered by app. Our time limit was 5 minutes, the old provider had 15. Changed. Again 5%: 94.3%.
 
-Without a limit in the check, somebody would have said: "1.5% is surely chance."
+Without a limit in the check, someone would have said: "1.5% is surely chance."
 
 ## 6. Time
 
@@ -67,7 +67,7 @@ Without a limit in the check, somebody would have said: "1.5% is surely chance."
 | Until all | 12 to 15 | 16 |
 | Payments lost | 0 | 14 refused ones, 9 of them paid later |
 
-The first plan had said: 5 days. It would have been 5 days until the evening on which everybody calls.
+The first plan had said: 5 days. It would have been 5 days until the evening on which everyone calls.
 
 ## What to notice
 
