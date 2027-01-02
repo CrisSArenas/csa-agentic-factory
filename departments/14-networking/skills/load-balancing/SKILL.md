@@ -61,7 +61,7 @@ Round robin for equal and short requests. Least connections when they differ. By
 
 ### 5. No memory in the server
 
-Sessions belong into a shared store or a signed cookie. Sticky sessions are a bandage: the load gets uneven, and each release throws people out.
+Sessions belong in a shared store or a signed cookie. Sticky sessions are a bandage: the load gets uneven, and each release throws people out.
 
 ### 6. Leaving and entering
 
