@@ -50,7 +50,7 @@ Run `scripts/1_where_time_goes.sql`. It splits the time of all queries by hour:
 
 ### 3. Find the expensive work
 
-Run `scripts/2_expensive_queries.sql`. It puts queries together that differ only in their values. A query of 2 seconds that runs 40,000 times a day is a bigger problem than one of 10 minutes. Ask first if somebody needs it, and that often.
+Run `scripts/2_expensive_queries.sql`. It puts queries together that differ only in their values. A query of 2 seconds that runs 40,000 times a day is a bigger problem than one of 10 minutes. Ask first if someone needs it, and that often.
 
 ### 4. Read one query completely
 
@@ -101,7 +101,7 @@ Same query, same data, three runs without the result cache (`set enable_result_c
 ## Common mistakes
 
 - Resizing first. It is expensive, and the skew comes along.
-- The date as distribution key. Everybody asks for yesterday, and yesterday lives on a few slices.
+- The date as distribution key. Everyone asks for yesterday, and yesterday lives on a few slices.
 - `ALL` for a table that is loaded every hour.
 - Measuring the first run, with compile time, or the third, from the result cache.
 - Trusting primary keys. They are not enforced, and the planner believes them. Wrong keys can give wrong results.
