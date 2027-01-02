@@ -10,7 +10,7 @@ Ordered was a field, now there are 14 files.
 | "While I am here" | Out again, onto the board |
 | It was larger than thought | Back to `make-plan`, tell the owner |
 
-## B. It does not fit to the project
+## B. It does not fit the project
 
 Works, and looks foreign: other names, other errors, other library for the same thing. You have not looked for the similar thing. Find it, and make yours like it, also if you would prefer another way.
 
@@ -32,7 +32,7 @@ After six tries it runs. Take away one try after the other. What is really neede
 
 ## G. Broke something else
 
-Who else calls this function? `grep`, types, tests of the others. If a shared function gets a new parameter with a default: did somebody rely on the old behavior?
+Who else calls this function? `grep`, types, tests of the others. If a shared function gets a new parameter with a default: did someone rely on the old behavior?
 
 ## H. The reviewer says "too much"
 
