@@ -27,7 +27,7 @@ Automation makes a good change on 200 devices in ten minutes. It also makes a **
 | Running the checks on files | A new account or key on the devices |
 
 - Configurations contain secrets: shared words, password hashes, SNMP. Remove them **before** they enter git. The repository stays private anyway.
-- The automation has its own account, with few rights, and its key lies in a secret store.
+- The automation has its own account, with few rights, and its key is in a secret store.
 - Never use text from a device or a ticket as a command without a check.
 
 ## Steps
@@ -48,7 +48,7 @@ python scripts/config_check.py rules.json configs/
 
 It reads text files only, and shows for each device what is missing, what is forbidden and is there, and which interfaces break a rule. For example: each access port has BPDU guard, no Telnet, two time servers.
 
-Start with five rules that everybody agrees on. 200 rules with 3,000 findings will be read by nobody.
+Start with five rules that everyone agrees on. 200 rules with 3,000 findings will be read by nobody.
 
 ### 3. Repair the differences by hand first
 
@@ -76,7 +76,7 @@ Before and after each wave: neighbors, number of routes, errors, and a real test
 
 ### 8. Close the way by hand
 
-When a part is under automation, changes by hand are overwritten, and everybody knows it. For the emergency at night, by hand is allowed. In the morning it goes into git, or it disappears.
+When a part is under automation, changes by hand are overwritten, and everyone knows it. For the emergency at night, by hand is allowed. In the morning it goes into git, or it disappears.
 
 ## Done when
 
