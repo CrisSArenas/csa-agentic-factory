@@ -50,7 +50,7 @@ Empty headings are deleted. For three changed words, one sentence is enough.
 
 ## What does not belong in it
 
-- Names, mails or numbers of customers, also not in pictures
+- Names, emails or numbers of customers, also not in pictures
 - Keys, internal addresses, if the project is public
 - "Various improvements"
 - Claims without proof: "much faster"
@@ -60,7 +60,7 @@ Empty headings are deleted. For three changed words, one sentence is enough.
 1. Read it yourself in the view of the reviewer
 2. Explain with a comment what looks strange there. Better: put it into the code
 3. Checks are green. Otherwise mark it as a draft
-4. Ask two people at most, by name. "Somebody" means nobody
+4. Ask two people at most, by name. "Someone" means nobody
 
 ## During the review
 
@@ -71,7 +71,7 @@ Empty headings are deleted. For three changed words, one sentence is enough.
 | Not in this change | Create a task, and name it |
 | You do not understand it | Ask for an example |
 
-New commits instead of rewritten ones, as long as somebody is reading. Otherwise nobody can see what is new.
+New commits instead of rewritten ones, as long as someone is reading. Otherwise nobody can see what is new.
 
 ## Merging
 
