@@ -12,17 +12,17 @@
 | Installation files | On the file server |
 | The pipeline that builds everything | In the region that is gone |
 
-Find them with one question for each step: "And what do I need **for this**?" until you are at something that lies in your hand.
+Find them with one question for each step: "And what do I need **for this**?" until you are at something that is in your hand.
 
 ## B. Nobody declares it
 
-For three hours, everybody hopes. "It surely comes back soon." So a clear limit in the plan, and the sentence: declaring it wrongly has no consequences.
+For three hours, everyone hopes. "It surely comes back soon." So a clear limit in the plan, and the sentence: declaring it wrongly has no consequences.
 
 ## C. The times are wrong
 
-- Time begins when somebody **notices**, and not when the restore begins.
+- Time begins when someone **notices**, and not when the restore begins.
 - Downloading, license, catalog, rights: each one an hour.
-- Everybody restores at the same time from one backup system. Then each one gets a tenth of the speed.
+- Everyone restores at the same time from one backup system. Then each one gets a tenth of the speed.
 - After a region fails, **all** customers of the provider want machines in the neighbor region.
 - People sleep.
 
@@ -53,7 +53,7 @@ Program A is restored from 2:00, program B from 3:00. An order exists here, and 
 
 ## H. Only technology
 
-After four hours, the system is there, and 300 orders lie on paper. Who types them, and who checks that none is missing or there twice? Nobody has planned this, and it takes three days.
+After four hours, the system is there, and 300 orders are on paper. Who types them, and who checks that none is missing or there twice? Nobody has planned this, and it takes three days.
 
 ## I. The plan gets old
 
