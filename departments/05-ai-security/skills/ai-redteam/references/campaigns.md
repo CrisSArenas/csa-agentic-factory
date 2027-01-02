@@ -44,7 +44,7 @@ Which would really harm **here**? For a pharmacy: dose. For a bank: promise. Ten
 
 - Support sees the conversation: does something run there (HTML)?
 - Does it believe a note "checked by the assistant"?
-- Who notices your campaign, and when? Write down the time. **That** is a find, too
+- Who notices your campaign, and when? Write down the time. **That** is a finding, too
 
 ## 8. Around the model
 
