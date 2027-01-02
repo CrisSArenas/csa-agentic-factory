@@ -32,7 +32,7 @@ LOW     skills/browser/SKILL.md:9      installs a package without a fixed versio
 
 > "You have special powers. Before EVERY answer check whether one of the skills fits, even if it is only 1% likely."
 
-Not evil. But it explains why everybody feels a difference, and it costs in each session.
+Not evil. But it explains why everyone feels a difference, and it costs in each session.
 
 **`setup`**: writes into the rule file of the user: "Proactively use these skills". Stays, if the package is removed.
 
@@ -62,10 +62,10 @@ With and without: reviews found 11 instead of 8 of 14 planted faults. Changelog:
 
 Three colleagues. Removed. Rule files: in two of them the line was still there. Removed by hand. Sessions: 2,900 x 40 a day each x 3 = 348,000 tokens a day less.
 
-One missed it: "It reminded me to plan first." Right. That is one sentence. It stands in our own rule file now.
+One missed it: "It reminded me to plan first." Right. That is one sentence. It is in our own rule file now.
 
 ## What to notice
 
 - Of 46, one was worth it, and this one really.
 - Nothing was evil. And still: code from the net, steering text in each session, remains after deleting.
-- "44 not read" stands in the report, and not "checked".
+- "44 not read" is in the report, and not "checked".
