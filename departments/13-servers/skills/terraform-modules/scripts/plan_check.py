@@ -18,9 +18,9 @@ import json
 import re
 import sys
 
-DATA = re.compile(r"(^|_)(db|database|sql|rds|aurora|dynamodb|bigtable|spanner|cosmosdb|redis|elasticache|storage|bucket|s3_bucket|"
+DATA = re.compile(r"(^|_)(db|database|sql|postgresql|postgres|mysql|mssql|mariadb|mongo|mongodb|docdb|neptune|redshift|bigquery|dataset|filestore|firestore|memorydb|fsx|secret|rds|aurora|dynamodb|bigtable|spanner|cosmosdb|redis|elasticache|storage|bucket|s3_bucket|"
                   r"volume|ebs|efs|disk|filesystem|file_system|snapshot|backup|vault|kms|key|cluster|table|topic|queue|warehouse|opensearch|elasticsearch)(_|$)")
-NOT_DATA = re.compile(r"(policy|parameter_group|subnet_group|option_group|iam|attachment|association|notification|binding|member|alarm|public_access_block|key_pair|route_table|versioning|firewall_rule|monitoring)")
+NOT_DATA = re.compile(r"(policy|firewall|_configuration$|parameter_group|subnet_group|option_group|iam|attachment|association|notification|binding|member|alarm|public_access_block|key_pair|route_table|versioning|firewall_rule|monitoring)")
 RIGHTS = re.compile(r"(iam|role|policy|permission|access_control|binding|member)")
 PROTECTION = ("deletion_protection", "enable_deletion_protection", "deletion_protection_enabled", "termination_protection", "purge_protection_enabled",
               "storage_encrypted", "encrypted", "encryption_at_rest_enabled", "block_public_acls", "block_public_policy", "ignore_public_acls", "restrict_public_buckets")
