@@ -4,7 +4,7 @@
 
 ## 1. What we know
 
-Ubuntu, a version without support since three years. Uptime: 1,104 days. The man who built it left in 2022. A note at the host: "Important! Do not restart!"
+Ubuntu, a version without support for three years. Uptime: 1,104 days. The man who built it left in 2022. A note at the host: "Important! Do not restart!"
 
 The wish: "Move it to a new one. This week."
 
