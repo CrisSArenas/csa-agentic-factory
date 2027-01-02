@@ -78,4 +78,4 @@ grep -rnE 'hosts: *all|ignore_errors: *(true|yes)|state: *latest|StrictHostKeyCh
 
 ## H. After an upgrade of Ansible
 
-Modules moved into collections, and old syntax is an error now. The porting guide of each version has the list. Fix the versions in the runner (`requirements.txt`, `requirements.yml`, or an execution environment), so that everybody has the same.
+Modules moved into collections, and old syntax is an error now. The porting guide of each version has the list. Fix the versions in the runner (`requirements.txt`, `requirements.yml`, or an execution environment), so that everyone has the same.
