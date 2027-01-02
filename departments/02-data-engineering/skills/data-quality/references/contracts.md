@@ -1,13 +1,13 @@
 # Agreements with those who deliver
 
-Most faults come from outside: somebody has changed something, and did not know that you exist. An agreement is not a legal paper. It is half a page, and lies beside the code of **both**.
+Most faults come from outside: someone has changed something, and did not know that you exist. An agreement is not a legal paper. It is half a page, and is beside the code of **both**.
 
 ```yaml
 name: orders
-owner: shop team, channel #shop-data
+owner: "shop team, channel #shop-data"
 one row is: one order
 key: order_id, never used twice
-arrives: each day until 04:00, complete for the day before (time zone Europe/Madrid)
+arrives: "each day until 04:00, complete for the day before (time zone Europe/Madrid)"
 late changes: up to 30 days back
 columns:
   order_id:     {type: string, empty: no}
@@ -15,10 +15,10 @@ columns:
   currency:     {type: string, values: [EUR, CLP, USD]}
   coupon:       {type: string, empty: yes, means: "empty = none used"}
 personal: customer_email
-changes: new columns any time. Everything else: 30 days before, in the channel
+changes: "new columns any time. Everything else: 30 days before, in the channel"
 ```
 
-The column "means" is the most valuable. Kinds are checked by machines. Meaning only stands here.
+The column "means" is the most valuable. Kinds are checked by machines. The meaning is written only here.
 
 ## How do you get it, if nobody has time?
 
@@ -40,9 +40,9 @@ The column "means" is the most valuable. Kinds are checked by machines. Meaning 
 |---|---|
 | New column | Fine |
 | Column away, renamed, other kind | Break |
-| New value in a list | Mostly a break for somebody |
+| New value in a list | Mostly a break for someone |
 | **Same name, other meaning** | The worst. No machine sees it. Therefore: new meaning, new name |
-| Comes two hours later | Break, if somebody waits |
+| Comes two hours later | Break, if someone waits |
 
 ## When something must break
 
@@ -50,7 +50,7 @@ New one beside the old one, both filled, readers move, old one away. As in `sche
 
 ## Inside the house
 
-Your own tables are also delivered to somebody. Who reads them? Ask the log of the warehouse. Then write the same half page for the five that are read most.
+Your own tables are also delivered to someone. Who reads them? Ask the log of the warehouse. Then write the same half page for the five that are read most.
 
 ## Too much
 
