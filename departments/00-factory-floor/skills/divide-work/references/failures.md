@@ -4,10 +4,10 @@
 
 | Sign | Cause | Repair |
 |---|---|---|
-| Conflicts when joining, always in the same file | Everybody needs it | One owner, or split the file as a task before |
+| Conflicts when joining, always in the same file | Everyone needs it | One owner, or split the file as a task before |
 | Both have added a package | Lock file | One adds all. Or join one after the other, and make the lock file new |
 | Two migrations with the same number | | Numbers by time, one owner for the order |
-| Somebody's change has disappeared | Same folder for all | Each in an own copy (`git worktree`). The tool does this |
+| Someone's change has disappeared | Same folder for all | Each in a separate copy (`git worktree`). The tool does this |
 | Tests are red only when running together | Same database, same port, same account | Own ones |
 
 ## B. Parts that do not fit
@@ -16,11 +16,11 @@
 
 ## C. All wait for one
 
-The longest chain. Or one helper has three tasks that everybody needs. Let that be built first, and until then give a replacement with fixed answers.
+The longest chain. Or one helper has three tasks that everyone needs. Let that be built first, and until then give a replacement with fixed answers.
 
 ## D. Twice the same
 
-Two agents have written a function for dates each. Before beginning: "These things exist already, use them: ...". Shared helpers are an own small task at the front.
+Two agents have written a function for dates each. Before beginning: "These things exist already, use them: ...". Shared helpers are a separate small task at the front.
 
 ## E. Joining takes two days
 
@@ -32,7 +32,7 @@ Five windows, no board. Who has which file? Stop, collect, board, go on with two
 
 ## G. The swarm gives 60 different things
 
-60 pages by 5 agents, and each one has an own style. First **one** by hand, as a pattern. Then three as a trial, looked at. Then the other 57. And a machine check for everything that can be checked by a machine.
+60 pages by 5 agents, and each one has a separate style. First **one** by hand, as a pattern. Then three as a trial, looked at. Then the other 57. And a machine check for everything that can be checked by a machine.
 
 ## H. It cost more than it brought
 
