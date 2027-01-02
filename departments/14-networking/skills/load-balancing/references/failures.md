@@ -47,7 +47,7 @@ The session is in the memory of one server. Each release, each restart, each cha
 | All visitors have the address of the balancer | The application does not read the header, or the web server does not trust the balancer |
 | Endless redirect | The balancer speaks HTTPS outside and HTTP inside. The application sees HTTP, and sends to HTTPS. It must read `X-Forwarded-Proto` |
 | Limits for each user hit everyone | They count the address of the balancer |
-| Someone passes the limits | He writes `X-Forwarded-For` himself. Count from the **right** end: only what your own balancer has added is true |
+| Someone passes the limits | They write `X-Forwarded-For` themselves. Count from the **right** end: only what your own balancer has added is true |
 
 ## G. Everything is down at once
 
