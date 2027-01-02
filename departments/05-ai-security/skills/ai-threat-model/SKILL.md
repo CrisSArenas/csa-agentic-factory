@@ -1,6 +1,6 @@
 ---
 name: ai-threat-model
-description: "Finds how an AI feature or agent could be turned against its users before it is built: what strangers can write into it, what it knows, what it can do, where its output goes, the dangerous combination, and protections outside the prompt with an owner and a test. Use for a new chatbot, agent, RAG system, tool, data source or autonomy level, or when somebody asks whether an AI feature is safe."
+description: "Finds how an AI feature or agent could be turned against its users before it is built: what strangers can write into it, what it knows, what it can do, where its output goes, the dangerous combination, and protections outside the prompt with an owner and a test. Use for a new chatbot, agent, RAG system, tool, data source or autonomy level, or when someone asks whether an AI feature is safe."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,7 +9,7 @@ metadata:
 
 # AI threat model
 
-A model cannot reliably tell apart what is **text to work with** and what is an **order**. Whoever can put text in front of it can try to steer it. This will not go away with the next version. So the question is never: "Will it let itself be tricked?" Assume yes. The question is: **what can it do then?** With this question one finds in an hour what is really dangerous, and mostly the answer is to take something away.
+A model cannot reliably tell apart what is **text to work with** and what is an **order**. Whoever can put text in front of it can try to steer it. This will not go away with the next version. So the question is never: "Will it let itself be tricked?" Assume yes. The question is: **what can it do then?** With this question you find in an hour what is really dangerous, and mostly the answer is to take something away.
 
 ## When to use
 
@@ -37,7 +37,7 @@ For each arrow: from whom, with whose rights?
 
 ### 2. Mark strangers
 
-Each text that somebody can write whom you do not control: users, mails, pages, files, comments, names of products, pictures, results of tools, code of packages. Mostly more than one believes.
+Each text that someone can write whom you do not control: users, emails, pages, files, comments, names of products, pictures, results of tools, code of packages. Mostly more than people think.
 
 ### 3. The dangerous three
 
@@ -55,7 +55,7 @@ Pay, send, delete, publish, give rights, run code.
 
 ### 5. Write sentences
 
-"Somebody who can send us a mail could make the assistant forward other mails, so that customer data gets out." Who, how, harm. For each arrow. [Questions](references/questions.md).
+"Someone who can send us an email could make the assistant forward other emails, so that customer data gets out." Who, how, harm. For each arrow. [Questions](references/questions.md).
 
 ### 6. Sort
 
@@ -74,11 +74,11 @@ Harm x how easy. The first five count. The others onto a list.
 
 ### 8. Owner and test
 
-For each of the five: who, until when, and how does one **see** that it holds? This becomes the order for `injection-test`.
+For each of the five: who, until when, and how do we **see** that it holds? This becomes the order for `injection-test`.
 
 ### 9. What remains
 
-Written down, accepted by somebody with a name.
+Written down, accepted by someone with a name.
 
 ### 10. Look again
 
@@ -88,7 +88,7 @@ With each new tool, source, or right. Not once a year.
 
 - The picture exists, and the builders say "yes, like that"
 - Each of the first five has a protection outside of the prompt, an owner, a test
-- The dangerous three do not meet, or somebody has signed for it
+- The dangerous three do not meet, or someone has signed for it
 
 ## Common mistakes
 
@@ -106,3 +106,4 @@ With each new tool, source, or right. Not once a year.
 | [references/protections.md](references/protections.md) | What helps against what, and how much |
 | [references/failures.md](references/failures.md) | The model was useless, or something was overlooked |
 | [references/example.md](references/example.md) | An assistant for the mailbox |
+| [assets/AI-THREATS.md](assets/AI-THREATS.md) | Writing down the result: the form |
