@@ -61,11 +61,11 @@ First message within 15 to 30 minutes, then at the time you promised, also if th
 
 ### 6. Is it over?
 
-The sign is normal again, **and** somebody has done the main task by hand, **and** it stays calm for a time. Then give the all-clear.
+The sign is normal again, **and** someone has done the main task by hand, **and** it stays calm for a time. Then give the all-clear.
 
 ### 7. Clean up the damage
 
-Which orders, mails, data sets are missing, double or wrong? A list, a repair, a check by a second person. This part is often forgotten.
+Which orders, emails, data sets are missing, double or wrong? A list, a repair, a check by a second person. This part is often forgotten.
 
 ### 8. Cause
 
@@ -100,3 +100,4 @@ Within five working days: timeline, chain, what helped, three to five improvemen
 | [references/review.md](references/review.md) | Review without blame, template |
 | [references/failures.md](references/failures.md) | Nothing helps, unclear, alone, outside service |
 | [references/example.md](references/example.md) | Checkout is down for 31 minutes |
+| [assets/INCIDENT.md](assets/INCIDENT.md) | The review afterwards: the form |
