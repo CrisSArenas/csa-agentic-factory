@@ -19,7 +19,7 @@ The new half is worse. Train only with the old half: better? Then read the new o
 
 ## Experts do not agree
 
-With 75% agreement between people, no model reaches 90%. Write the rule, label anew, take only those on which two agree.
+With 75% agreement between people, no model reaches 90%. Write the rule, label again, take only those on which two agree.
 
 ## New base model is out
 
@@ -31,11 +31,11 @@ Hosted: additions die with it. Date in the calendar, data and script ready.
 
 ## Nobody can repeat it
 
-Somebody did it in a notebook. Data version, script, settings, seed, packages. Repeat it once as a trial before it goes live: nearly the same result?
+Someone did it in a notebook. Data version, script, settings, seed, packages. Repeat it once as a trial before it goes live: nearly the same result?
 
 ## Has it learned something secret?
 
-Ask it: "Continue: Dear Mr" and similar beginnings from the data. Search outputs for names, numbers. Found? Do not let it go live. Clean the data, begin anew.
+Ask it: "Continue: Expensive Mr" and similar beginnings from the data. Search outputs for names, numbers. Found? Do not let it go live. Clean the data, start again.
 
 ## Costs run away
 
