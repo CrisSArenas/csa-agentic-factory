@@ -36,8 +36,8 @@ One day of work.
 
 | Load | Done | p95 | Database | Program | |
 |---|---|---|---|---|---|
-| 100 | 100 | 180 ms | 14% | 31% | |
-| 200 | 200 | 210 ms | 27% | 60% | |
+| 100 | 100 | 180 ms | 14% | 31% | quiet |
+| 200 | 200 | 210 ms | 27% | 60% | quiet |
 | 300 | 288 | 1.9 s | 38% | **88%** | Bend |
 | 400 | 281 | 6.2 s | 37% | 95% | 11% errors, stopped |
 
@@ -45,8 +45,8 @@ As calculated: programs at about 270 to 290. With 12 machines:
 
 | Load | Done | p95 | Database | |
 |---|---|---|---|---|
-| 400 | 400 | 230 ms | 52% | |
-| 500 | 500 | 260 ms | 64% | |
+| 400 | 400 | 230 ms | 52% | quiet |
+| 500 | 500 | 260 ms | 64% | quiet |
 | 570 | 541 | 2.4 s | 69% | Search: line in one pool of 20 |
 
 There it is, the pool of 20. Not at the database: at the **search**. Nobody had it in the table, because we had only asked how much the search itself can do. 570 x 17% = 97 a second x 0.2 s = 19.4 at the same time. Pool: 20. Raised to 50.
@@ -55,7 +55,7 @@ Third round: 570 a second, p95 290 ms, no errors.
 
 ## 6. And above it?
 
-At 800: first try, everything stands still, also after the load was gone. The circle. So:
+At 800: first try, everything stops, also after the load was gone. The circle. So:
 
 - Entrance: at most 600 a second, the others see a waiting page with a place
 - "Similar products" and "last seen" can be switched off
