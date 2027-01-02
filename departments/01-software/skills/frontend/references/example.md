@@ -25,7 +25,7 @@ So it is no matter of design. It is: they must stand up.
 
 ## 3. For what one thing?
 
-"Somebody has just bought a bicycle, sits on the sofa, and wants to have it insured **before** they sleep."
+"Someone has just bought a bicycle, sits on the sofa, and wants to have it insured **before** they sleep."
 
 ## 4. What is needed tonight?
 
@@ -54,9 +54,9 @@ Account (IBAN)               [            ]      "First payment on 1 June"
 You can cancel each month.
 ```
 
-The price **first**: one sees what one gets. In the button: what happens, and what it costs.
+The price **first**: you see what you get. In the button: what happens, and what it costs.
 
-Afterwards: "You are insured since today, 21:40. One thing is missing: the frame number. It stands under the pedals, turn the bicycle over. [Picture] [Enter now] [Remind me tomorrow]".
+Afterwards: "You are insured since today, 21:40. One thing is missing: the frame number. It is under the pedals, turn the bicycle over. [Picture] [Enter now] [Remind me tomorrow]".
 
 ## 6. States
 
@@ -84,10 +84,10 @@ Tried: 360 pixels, thumb. Keyboard for numbers at price and birthday. Tab throug
 
 190 contracts a month became 580.
 
-The head of marketing missed "how did you hear of us". Now it stands on the page **afterwards**, one click, 44% answer. More than before.
+The head of marketing missed "how did you hear of us". Now it is on the page **afterwards**, one click, 44% answer. More than before.
 
 ## What to notice
 
 - "Better design" was: ask for less.
-- 41% in one field. Without numbers by field, one would have painted beautifully.
+- 41% in one field. Without numbers by field, you would have painted beautifully.
 - The question "what happens if this is missing?" deleted 14 fields.
