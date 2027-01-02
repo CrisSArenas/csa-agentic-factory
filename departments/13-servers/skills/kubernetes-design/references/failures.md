@@ -23,7 +23,7 @@ Each one works on the first day. Look for them before production.
 ## C. Traffic
 
 - Errors at each release: no `preStop`, no clean end. See `load-balancing`.
-- Requests go through the zones, and cost money for each GB. Prefer the own zone (`trafficDistribution`), if the load is even.
+- Requests go through the zones, and cost money for each GB. Prefer the same zone (`trafficDistribution`), if the load is even.
 - One long connection (gRPC) sticks to one pod. New pods stay empty.
 - The client address is missing. `externalTrafficPolicy: Local`, and its price: uneven load.
 
@@ -40,7 +40,7 @@ Each one works on the first day. Look for them before production.
 ## E. Security that only looks like it
 
 - Network policies exist, and the plugin does not support them. Test: try a connection that should be refused.
-- Namespaces as a wall, and everybody may create pods with host paths.
+- Namespaces as a wall, and everyone may create pods with host paths.
 - Secrets are only encoded in base64. Who may read them? `kubectl auth can-i get secrets --as=...`. Encryption in the store of the cluster on?
 - Each pod gets a token for the API, and nobody needs it: `automountServiceAccountToken: false`.
 - The CI has `cluster-admin`, and its key is in the settings of 30 projects.
