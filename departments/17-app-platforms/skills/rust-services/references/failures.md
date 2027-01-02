@@ -25,7 +25,7 @@ After half an hour at the same place: draw who owns what. If arrows go in a circ
 | `there is no reactor running` | No runtime in this thread | `#[tokio::main]`, `Handle::current()` |
 | `Cannot start a runtime from within a runtime` | `block_on` inside of async | `.await`, or `spawn_blocking` |
 
-**Everything stands still, and the processor is quiet or one core is full:** something blocks a worker. `tokio-console` shows "busy" per task. Look for: `std::fs`, `std::thread::sleep`, password hashes, large JSON, a loop without `await`, a C library.
+**Everything stops, and the processor is quiet or one core is full:** something blocks a worker. `tokio-console` shows "busy" per task. Look for: `std::fs`, `std::thread::sleep`, password hashes, large JSON, a loop without `await`, a C library.
 
 **Something disappears:** the task had a panic, and nobody looks at the `JoinHandle`. Or a `select!` has stopped a half-finished reading. Or the `JoinSet` was dropped: then all its tasks are stopped.
 
