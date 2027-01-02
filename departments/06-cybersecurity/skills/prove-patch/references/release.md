@@ -8,7 +8,7 @@
 4. At the same time the notice: which versions, how bad, what to do
 5. Details and test later, mostly 2 to 4 weeks, or when most have updated
 
-In open source, everybody reads the commits. Between commit and version there should be minutes or hours, and no days. Count on somebody finding the hole from the difference.
+In open source, everyone reads the commits. Between commit and version there should be minutes or hours, and no days. Count on someone finding the hole from the difference.
 
 ## Notice
 
@@ -30,7 +30,7 @@ Law, times, wording: not by you alone. `security-incident`, `data-privacy`.
 
 ## Older versions
 
-Which ones do you still care for? Repair there too, by an own test run: code is different there. Otherwise say clearly: "3.1 and older get no repair".
+Which ones do you still care for? Repair there too, by a separate test run: code is different there. Otherwise say clearly: "3.1 and older get no repair".
 
 ## Afterwards
 
