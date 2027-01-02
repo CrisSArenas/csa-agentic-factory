@@ -23,7 +23,7 @@ Same names in all services: `order_id` everywhere, and not `orderId`, `order` an
 
 | Level | Meaning | Example |
 |---|---|---|
-| error | Somebody did not get what they wanted, and it was our part | Payment cannot be done |
+| error | Someone did not get what they wanted, and it was our part | Payment cannot be done |
 | warn | Worked, but not normally | Third try successful |
 | info | Important step | Order created |
 | debug | For searching, normally off | Calculated values |
