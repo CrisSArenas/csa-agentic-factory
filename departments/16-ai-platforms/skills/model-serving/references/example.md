@@ -49,7 +49,7 @@ Why does 1 help so much? The equal 8,900 are stored **once** for all. 134,000 - 
 
 2: weights 24 instead of 48. Room 46 GB = 280,000 tokens. 271,000 / 6,000 = 45 users.
 
-3 changes nothing in the numbers. But one single contract with 120,000 tokens can no longer stop everybody. It gets a clear message, and its own way at night.
+3 changes nothing in the numbers. But one single contract with 120,000 tokens can no longer stop everyone. It gets a clear message, and its own way at night.
 
 ## 5. Does it still think well?
 
@@ -65,10 +65,10 @@ FP8: the 60 tasks of the test again. 16 bit: 51 good. FP8: 51, two others. Accep
 
 Limit set to 40. Number 41 waits, and sees it: "3 in front of you". In four weeks: 31 at most.
 
-The second card was not ordered. But: **one** card is no reserve. If it dies, the gateway sends to the same model at a provider, after a yes of the person for data protection, and only for contracts that are not marked as secret. Tried on a Tuesday: 40 seconds until it goes on.
+The second card was not ordered. But: **one** card is no reserve. If it dies, the gateway sends to the same model at a provider, after a yes from the person for data protection, and only for contracts that are not marked as secret. Tried on a Tuesday: 40 seconds until it goes on.
 
 ## What to notice
 
 - "97% busy" looked like too little power. It was a date in the first line.
-- The calculation explained the 9 exactly. Then one knows that one has understood it.
+- The calculation explained the 9 exactly. Then you know that you have understood it.
 - Each change alone, with the same 500 requests.
