@@ -1,0 +1,3 @@
+who,kind,right,where_it_is_set,used_in_last_90_days,reason,decision,owner,next_look
+coding agent,tool,Bash(npm test),.claude/settings.json,214 times,runs the tests,keep,platform team,2027-04-01
+coding agent,token,writes to all repositories,secret store ci/agent,only 1 repository,nobody knows,narrow to shop,platform team,2027-04-01
