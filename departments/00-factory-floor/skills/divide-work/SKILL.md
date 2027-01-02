@@ -1,6 +1,6 @@
 ---
 name: divide-work
-description: "Splits work between several agents or people so that nobody waits for or overwrites anybody: what is really separate, which shared parts are agreed first, who owns which files, how many helpers pay off, and in which order the parts are joined. Use before starting parallel agents, when two helpers keep colliding, when joining takes longer than building, or when asking whether a team is worth it at all."
+description: "Splits work between several agents or people so that nobody waits for or overwrites anyone: what is really separate, which shared parts are agreed first, who owns which files, how many helpers pay off, and in which order the parts are joined. Use before starting parallel agents, when two helpers keep colliding, when joining takes longer than building, or when asking whether a team is worth it at all."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,14 +9,14 @@ metadata:
 
 # Divide work
 
-More hands help only if the pieces do not touch each other. Two agents on separate files are twice as quick. Two agents on the same file are slower than one, and one of them loses work. So the real task is not giving out work. It is finding the **seams**, and agreeing on what crosses them, before anybody begins.
+More hands help only if the pieces do not touch each other. Two agents on separate files are twice as quick. Two agents on the same file are slower than one, and one of them loses work. So the real task is not giving out work. It is finding the **seams**, and agreeing on what crosses them, before anyone begins.
 
 ## When to use
 
 - At least three tasks that could be separate
 - One alone would take too long, or needs very different knowledge
 - Two helpers get into each other's way
-- "Shall we use five agents?"
+- "Should we use five agents?"
 
 Not if the design is still open. One mind until it is clear. How to cut tasks at all: `make-plan`.
 
@@ -44,7 +44,7 @@ Tasks with nothing before them can begin. The longest chain decides the time. If
 |---|---|
 | The same file | One owner. Or a small task before that cuts the file |
 | A form: names, types, answers of an API, columns | Agree and write it down **first**. It is a task of its own |
-| A list that all extend (routes, translations, migrations, packages) | One person enters all, or each in an own file |
+| A list that all extend (routes, translations, migrations, packages) | One person enters all, or each in a separate file |
 | A test database, a port | Each one their own |
 | A decision ("how do we show errors?") | The owner decides now |
 
@@ -62,11 +62,11 @@ One page or one file with types: [contracts](references/contracts.md). Each help
 | The design is open | 1 |
 | Joining takes longer than building | Fewer |
 
-Each helper costs: a brief, reading into it, a check, joining. About 20 to 40 minutes of work for it. Below an hour of own work per task, it does not pay.
+Each helper costs: a brief, reading into it, a check, joining. About 20 to 40 minutes of work for it. If a task is less than an hour of work, it does not pay.
 
 ### 6. Owner by knowledge
 
-Who fits? `AGENTS.md` of the department. Who builds does not approve: plan the review as an own task.
+Who fits? `AGENTS.md` of the department. Whoever builds does not approve: plan the review as a separate task.
 
 ### 7. Plan the joining
 
@@ -93,7 +93,7 @@ Two first. Do the agreement and the cut hold? Then the others.
 - "You take the upper half of the file."
 - Splitting because it is possible.
 - Six helpers, and one person who has to read everything.
-- Forgetting files that everybody touches: lock files, lists, translations.
+- Forgetting files that everyone touches: lock files, lists, translations.
 
 ## Files
 
