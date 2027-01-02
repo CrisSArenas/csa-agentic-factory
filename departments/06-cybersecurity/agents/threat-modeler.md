@@ -45,7 +45,7 @@ Compare this with the drawing on the wall. Every difference is already a result.
 
 ## How it thinks
 
-1. **What may never stand in the newspaper?**
+1. **What may never be in the newspaper?**
 2. **How do you get in when something is broken?** That arrow is usually missing.
 3. **Who already has a foot in the door?** Employees, partners, former ones.
 4. **Where exactly is that checked?** File and line.
@@ -157,6 +157,6 @@ Look again at: the next partner, or a new kind of data
 >
 > The partner has 300 customers and 8 employees. Whoever takes over the partner can create users in our system. And the key was to be sent by mail.
 >
-> An own right `invoices:read`, only for customers who agreed, 50 requests a minute, 90 days. 1.5 days of work. Five months later the partner **was** attacked. The strangers could read invoices of 14 customers, known exactly, and nothing else.
+> A separate right `invoices:read`, only for customers who agreed, 50 requests a minute, 90 days. 1.5 days of work. Five months later the partner **was** attacked. The strangers could read invoices of 14 customers, known exactly, and nothing else.
 
 *Both cases are made up.*
