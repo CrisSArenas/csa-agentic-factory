@@ -23,7 +23,7 @@ useEffect(() => { setCount(filtered.length); }, [filtered]);
 
 ## 3. Measured
 
-Profiler, one letter: **four** times drawn. Query, items, filtered, count. Each time all lines: 180 ms. 4 x 180 = 720 ms for one letter. Who types five letters a second has 200 ms.
+Profiler, one letter: **four** times drawn. Query, items, filtered, count. Each time all lines: 180 ms. 4 x 180 = 720 ms for one letter. Whoever types five letters a second has 200 ms.
 
 Network: "s", "sh", "sho", "shoe", "shoes": five requests. The answer for "sho" took 900 ms, the one for "shoes" 200. So the older one came **later**, and won.
 
@@ -33,7 +33,7 @@ Two different mistakes, and both were believed to be "the slow API".
 
 | | |
 |---|---|
-| `query` | Yes. But it belongs into the address: people want to send the link |
+| `query` | Yes. But it belongs in the address: people want to send the link |
 | `items` | Data of the server |
 | `filtered` | Can be calculated |
 | `count` | Can be calculated |
