@@ -18,7 +18,7 @@ Notice is genuine? Look in the account directly, not by the link. Often they hav
 | Agent has written it into the code | It should not see it. `permission-audit` |
 | Log prints requests | Allowed fields |
 
-## 300 finds, 290 false
+## 300 findings, 290 false
 
 Do not exclude the folder `test/`. Exclude single finds with a reason, in a file that is looked at in reviews. Begin with a base line: old ones as a list with a date, only new ones are red.
 
