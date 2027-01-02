@@ -1,0 +1,13 @@
+{
+  "product": "customer portal",
+  "signed_by": "NAME, ROLE, DATE",
+  "not_looked_at": ["the old phone app"],
+  "lines": [
+    {"id": "S-01", "promise": "A customer who asks for a foreign invoice gets 404", "owner": "Ana",
+     "proof": {"kind": "test", "where": "tests/security/test_invoices.py", "seen_red": "2027-01-09"}},
+    {"id": "S-02", "promise": "The backup can be restored within one hour", "owner": "Jo",
+     "proof": {"kind": "trial", "where": "restored to a test server, 38 minutes", "date": "2027-01-09", "valid_days": 90}},
+    {"id": "S-03", "promise": "Each route has an upper limit", "owner": "Ana",
+     "proof": {"kind": "accepted", "where": "only 4,000 known customers can log in", "by": "NAME", "until": "2027-01-27"}}
+  ]
+}
