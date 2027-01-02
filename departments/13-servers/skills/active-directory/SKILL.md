@@ -87,7 +87,7 @@ Once a year, in an isolated network: restore the forest from a backup. Read the 
 
 ## Common mistakes
 
-- Everybody in IT is a domain administrator.
+- Everyone in IT is a domain administrator.
 - The administrator account reads mail.
 - One domain controller, or two on the same host.
 - Changing the "Default Domain Policy" for everything. Make new ones.
