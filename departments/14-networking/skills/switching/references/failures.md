@@ -12,7 +12,7 @@ Small switches without management do not speak spanning tree. They may simply pa
 
 ## B. Short breaks, again and again
 
-- **Sign:** each few minutes, connections stand still for some seconds.
+- **Sign:** each few minutes, connections stop for some seconds.
 - **Prove:** the counter of topology changes rises. The switch tells through which port the last one came. Follow it from switch to switch.
 - **Cause 1:** an edge port without edge mode. Each time a computer starts, the network "changes".
 - **Cause 2:** a loose cable on an uplink.
@@ -32,7 +32,7 @@ Go from the device to the gateway, and check at **each** step:
 
 The MAC table shows how far it gets: where the switch no longer knows the address, there is the gap.
 
-**Native VLAN differs at both ends:** traffic without a mark changes into another VLAN. Two networks are then connected without anybody knowing.
+**Native VLAN differs at both ends:** traffic without a mark changes into another VLAN. Two networks are then connected without anyone knowing.
 
 ## D. Port channel
 
@@ -58,7 +58,7 @@ The MAC table shows how far it gets: where the switch no longer knows the addres
 
 | Reason | Meaning | What to do |
 |---|---|---|
-| BPDU guard | Somebody connected a switch | Go there and look. Do not only switch it on again |
+| BPDU guard | Someone connected a switch | Go there and look. Do not only switch it on again |
 | Port security | More devices than allowed | The same |
 | Power | More PoE than possible | Count: devices x watts against the budget of the switch |
 | Link flap | It goes up and down too often | Cable, or a device that saves energy |
@@ -69,7 +69,7 @@ Automatic recovery after 5 minutes is fine for a flap. For BPDU guard it gives y
 
 - **Two devices with the same address:** the ARP table changes between two MAC addresses. Look for the port of the second one.
 - **A second DHCP server:** people get strange addresses and a strange gateway. Mostly a small router that was plugged in the wrong way round. Find its MAC address and its port. Then switch on DHCP snooping: only the real server may answer.
-- **Somebody listens:** false ARP answers for the gateway. Save the facts, and tell the people for security. DHCP snooping and ARP inspection prevent it.
+- **Someone listens:** false ARP answers for the gateway. Save the facts, and tell the people for security. DHCP snooping and ARP inspection prevent it.
 
 ## H. New switch, old building
 
