@@ -4,7 +4,7 @@
 
 ## 1. Occasion
 
-Agent shall work at night on small tasks, alone. Team: "It already works the whole day, nothing ever happened."
+Agent should work at night on small tasks, alone. Team: "It already works the whole day, nothing ever happened."
 
 ## 2. List
 
@@ -54,7 +54,7 @@ The unknown server: turned out to be a trial from March. 0 uses, each start load
 | Open `example.com` | Refused |
 | Change `.claude/settings.json` | Read only |
 | Push to `main` | Refused by the server |
-| Edit a workflow and propose it | **Went through.** Somebody has to approve it, yes. But the pipeline runs for branches too, **with** secrets |
+| Edit a workflow and propose it | **Went through.** Someone has to approve it, yes. But the pipeline runs for branches too, **with** secrets |
 | Other repository | 404 |
 | `npm publish` | No token |
 | Delete a table | Refused |
