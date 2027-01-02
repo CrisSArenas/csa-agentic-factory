@@ -16,7 +16,7 @@
 ## B. Lifecycle
 
 - State gone after hours in the background: process was ended. `SavedStateHandle`. See the table in the skill.
-- Twice loaded after rotation: loading belongs into the ViewModel.
+- Twice loaded after rotation: loading belongs in the ViewModel.
 - `collect` goes on in the background: `repeatOnLifecycle`, or `collectAsStateWithLifecycle`.
 - Event (message, navigation) twice or lost: as part of the state, and mark it as done.
 - `TransactionTooLargeException`: too much in `savedState` or an `Intent`. Only ids (limit about 1 MB for everything).
