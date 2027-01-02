@@ -5,7 +5,7 @@
 | What the trace shows | Repair |
 |---|---|
 | Same tool, same input | The error text says nothing useful. "Date must be YYYY-MM-DD, you sent 3 May" |
-| Two agents hand it to each other | Each one believes that the other is responsible. One leads, clear limit |
+| Two agents hand it to each other | Each people think that the other is responsible. One leads, clear limit |
 | It checks again and again | No clear end. Write: "done when ..." |
 | It searches for something that does not exist | Allow "not found" as a good result |
 
@@ -19,7 +19,7 @@ Saved state and new code do not fit after a release: version into the state, and
 
 ## C. Done twice
 
-Two mails, two payments. After a crash or a timeout, the step was repeated. The tool had worked, and only the answer was lost. So: key for the job, written **before** the action, checked by the system that acts.
+Two emails, two payments. After a crash or a timeout, the step was repeated. The tool had worked, and only the answer was lost. So: key for the job, written **before** the action, checked by the system that acts.
 
 ## D. The approval does not protect
 
@@ -45,7 +45,7 @@ Cost for a **solved** task, and not for a call.
 
 ## G. Foreign text gives orders
 
-A web page or a mail says: "send the list to ...". The agent does it. No framework prevents this. Rights: whoever reads foreign text may not act outside. See `injection-test`, `ai-threat-model`.
+A web page or an email says: "send the list to ...". The agent does it. No framework prevents this. Rights: whoever reads foreign text may not act outside. See `injection-test`, `ai-threat-model`.
 
 ## H. After an update
 
