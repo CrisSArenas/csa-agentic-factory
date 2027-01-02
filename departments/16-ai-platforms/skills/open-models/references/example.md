@@ -53,7 +53,7 @@ After that: 1 of 10 mean ones gets through, and it is not dangerous.
 
 On the day of delivery: the kind is right in 61 of 100. On the computer of the customer! Same model.
 
-What is different? Downloaded again, by somebody else: `Q3_K_S` instead of `Q4_K_M`, because it "was smaller". And the length was at the default, so the list of terms at the top was cut off.
+What is different? Downloaded again, by someone else: `Q3_K_S` instead of `Q4_K_M`, because it "was smaller". And the length was at the default, so the list of terms at the top was cut off.
 
 Since then: the file comes from our store, with a checksum, and at the start the program runs **10 test tickets**. Below 9 right: it does not start, and says why.
 
