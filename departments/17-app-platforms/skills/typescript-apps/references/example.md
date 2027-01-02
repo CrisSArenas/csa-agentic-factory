@@ -42,7 +42,7 @@ Faults in the next four weeks: 2. Before: about 6 in four weeks.
 
 ## 4. Forgotten `await`
 
-Lint rule `no-floating-promises`: 44 places. 35 harmless (log, statistics), and 9 not: e-mails whose errors disappeared. In the log of the mail service: 212 mails in the last year that never went out.
+Lint rule `no-floating-promises`: 44 places. 35 harmless (log, statistics), and 9 not: e-emails whose errors disappeared. In the log of the mail service: 212 emails in the last year that never went out.
 
 ## 5. The 1,140
 
@@ -50,7 +50,7 @@ A file `strict-todo.json` lists 318 files that may have errors. All new and all 
 
 | Week | Errors | |
 |---|---|---|
-| 0 | 1,140 | |
+| 0 | 1,140 | Strict for all new files |
 | 2 | 790 | `noImplicitAny` in 40 helpers solves 350. Types flow |
 | 6 | 410 | Rule: who touches a file, repairs it |
 | 14 | 0 | Two people, half a day each week |
