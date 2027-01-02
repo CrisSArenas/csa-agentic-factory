@@ -4,9 +4,9 @@
 
 ## 1. The mail
 
-A small team, a directory for hiking trails. 14,000 pages, 40,000 visitors a month. The bill was always 96. On the 9th of the month, a mail: "You have reached 2,000% of your budget."
+A small team, a directory for hiking trails. 14,000 pages, 40,000 visitors a month. The bill was always 96. On the 9th of the month, an email: "You have reached 2,000% of your budget."
 
-"But we had set a limit!" They had set a **budget**. It sends a mail. The stop beside it was off.
+"But we had set a limit!" They had set a **budget**. It sends an email. The stop beside it was off.
 
 ## 2. What is expensive?
 
@@ -46,11 +46,11 @@ The page read the address in a way that made the **complete** route "for each vi
 | The stop is switched on, at 400 | Peace |
 | `robots.txt`: filters not allowed | For the polite ones |
 
-Discussed: shall the AI robots see the trail pages? The team wants to be found by assistants. So: yes for `/trail/...`, no for `/trails?...`. That is a decision of the owner, and not of technology.
+Discussed: should the AI robots see the trail pages? The team wants to be found by assistants. So: yes for `/trail/...`, no for `/trails?...`. That is a decision of the owner, and not of technology.
 
 ## 6. This week
 
-- Trail pages static, renewed when somebody changes one. The name at the top comes afterwards, from the browser
+- Trail pages static, renewed when someone changes one. The name at the top comes afterwards, from the browser
 - Filter page: the normal 40 regions static. The rest is filtered in the browser: 14,000 trails in short form are 380 KB compressed, loaded once
 - Pictures into a storage without a price for traffic
 
