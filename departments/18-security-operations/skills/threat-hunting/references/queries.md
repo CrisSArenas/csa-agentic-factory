@@ -46,7 +46,7 @@ Amount by machine and day against its **own** middle of 30 days. Ten times more,
 
 ## 5. Wrong parent, wrong place
 
-Word starts `powershell`. A program from `Downloads` or `Temp` makes a service. `svchost.exe` that does not lie in `System32`.
+Word starts `powershell`. A program from `Downloads` or `Temp` makes a service. `svchost.exe` that is not in `System32`.
 
 ## 6. Wrong order
 
