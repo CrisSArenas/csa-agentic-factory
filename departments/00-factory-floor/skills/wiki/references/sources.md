@@ -5,7 +5,7 @@
 1. Put the original into `sources/`, name begins with the date. It is never changed
 2. What is it, from whom, when, for what? How far do you believe it?
 3. Read it with the index beside it: **which pages know something about this?**
-4. Write down 3 to 15 facts that somebody will need. Not everything
+4. Write down 3 to 15 facts that someone will need. Not everything
 5. Each fact to its page: new, confirms, or contradicts?
 6. Link to the exact place: page, paragraph, minute
 7. Index and log
@@ -20,7 +20,7 @@ A source that changes no page was perhaps not needed. Also write that into the l
 | Minutes of a meeting | What was decided, by whom? Not who said what |
 | Talk with a person | Date, name of the role, "said", and not "is so". Ask if it may be written down |
 | Web page | Address **and** date. It can change: keep a copy, if the license allows it |
-| Table | What does a line mean, unit, date? Only the numbers that one needs, and the link |
+| Table | What does a line mean, unit, date? Only the numbers that you need, and the link |
 | Mail, chat | Only the answer. No private things, no signatures |
 | Another wiki, an AI answer | That is no source. Look for the one behind it |
 | Code | Link to the file and the version. Code is the truth about what runs |
@@ -34,7 +34,7 @@ A source that changes no page was perhaps not needed. Also write that into the l
 | "probably" | Our conclusion, with the reason |
 | "not clear" | Asked, or still to be asked |
 
-An agent that takes in sources marks its conclusions as such. What does not stand in the source does not go in, also if it is surely true.
+An agent that takes in sources marks its conclusions as such. What is not in the source does not go in, also if it is surely true.
 
 ## Many at once
 
