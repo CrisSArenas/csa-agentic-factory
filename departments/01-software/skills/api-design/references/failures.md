@@ -7,9 +7,9 @@ Then it is not them. Look at the last 50 requests with an error, by code. Which 
 | They do | Because | Repair |
 |---|---|---|
 | Send `price: 12.5` | It does not say cents | `price_cents`, and the error says it |
-| Forget the second call | One must know it | The first one does both, or the state says "next step" |
+| Forget the second call | You must know it | The first one does both, or the state says "next step" |
 | Ask each second | There is no message | Webhook, or `Retry-After` |
-| Load everything, and filter at home | Filter is missing | |
+| Load everything, and filter at home | Filter is missing | Add the filter they need, and ask which other one is missing |
 
 ## B. Errors that do not help
 
@@ -25,7 +25,7 @@ Access by id, and only the login was checked. The most frequent hole of all APIs
 
 ## E. Fat
 
-One call gives 60 fields, 4 levels deep, "because somebody could need it". Slow, dear, and every field is now a promise. Small by default, `?include=items` for more.
+One call gives 60 fields, 4 levels deep, "because someone could need it". Slow, expensive, and every field is now a promise. Small by default, `?include=items` for more.
 
 ## F. Your tables outside
 
