@@ -63,7 +63,7 @@ Limit for the points? They are hard to compare between questions. Better: the mo
 
 ## Let the model search itself
 
-For difficult questions: search as a tool, several times, with own words. Finds more, costs more, takes longer. Give it at most N searches. First try whether simple search is enough.
+For difficult questions: search as a tool, several times, with other words. Finds more, costs more, takes longer. Give it at most N searches. First try whether simple search is enough.
 
 ## Which embedding model?
 
