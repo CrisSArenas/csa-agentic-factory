@@ -9,7 +9,7 @@ metadata:
 
 # Failure testing
 
-Each system has parts that are only used when something breaks: the second database, the retry, the alarm, the page for the night. So nobody knows if they work, until the worst moment. Failure testing uses them on purpose, on a Tuesday at 10:00, with coffee and everybody awake.
+Each system has parts that are only used when something breaks: the second database, the retry, the alarm, the page for the night. So nobody knows if they work, until the worst moment. Failure testing uses them on purpose, on a Tuesday at 10:00, with coffee and everyone awake.
 
 ## When to use
 
@@ -31,7 +31,7 @@ Five conditions. One is missing: do not begin.
 1. You believe that it will **hold**. If you already know that it breaks, repair it first
 2. The harm is limited: one copy, 1% of the users, test data
 3. There is a stop, and it was tried. It works also if the ill part does not answer
-4. Somebody watches the numbers of the users
+4. Someone watches the numbers of the users
 5. Support and on-call know about it
 
 Never with: systems of others, data that cannot be restored, medical or safety systems in use, the last day before a holiday.
@@ -48,7 +48,7 @@ Walk along the picture of the system. For each part and each **arrow**: gone, sl
 
 ### 3. First on paper
 
-An hour with the team: "The cache is gone. What happens?" Each one writes **alone** what they believe. Different answers are the first find. Half of the weaknesses are found here, without breaking anything.
+An hour with the team: "The cache is gone. What happens?" Each one writes **alone** what they believe. Different answers are the first finding. Half of the weaknesses are found here, without breaking anything.
 
 ### 4. Choose
 
@@ -66,7 +66,7 @@ Then production, if the test environment is different in the important points: l
 
 ### 7. Do it
 
-Announce, write down the normal numbers, begin small, one thing at a time. Look for as long as you wrote down. Stop if: the number of the users falls below the limit, something unexpected happens, or somebody has a bad feeling.
+Announce, write down the normal numbers, begin small, one thing at a time. Look for as long as you wrote down. Stop if: the number of the users falls below the limit, something unexpected happens, or someone has a bad feeling.
 
 ### 8. Restore and look
 
@@ -103,3 +103,4 @@ After the repair the same again. What passed twice by hand runs each week in the
 | [references/decisions.md](references/decisions.md) | Where, how large, tools, game day |
 | [references/failures.md](references/failures.md) | What is mostly found, and experiments that went wrong |
 | [references/example.md](references/example.md) | The switch-over that took 9 minutes |
+| [assets/EXPERIMENT.md](assets/EXPERIMENT.md) | One experiment: the form |
