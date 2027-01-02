@@ -13,7 +13,7 @@ Work from coarse to fine: table, then day, then key, then one row. Take **one** 
 | Different results for the same search | Capital letters and accents: one side ignores them when comparing | Write `lower()` into the query, or set the sorting rule for the column |
 | Another row wins in "the newest per customer" | Two rows have the same time, and the order is chance | A second column in the `ORDER BY`. The old result was chance too |
 | The first and last rows are different | `NULL` is sorted first on one side and last on the other | Write `NULLS LAST` |
-| Weeks do not fit | The week begins on Sunday or Monday, or ISO weeks | An own calendar table |
+| Weeks do not fit | The week begins on Sunday or Monday, or ISO weeks | A separate calendar table |
 | Wrong only in old years | Dates before the change of a time zone, or "0000-00-00" and "9999-12-31" | A rule for special dates |
 | Text looks broken | Character set while exporting | UTF-8 on both sides, and a test row with accents and emoji |
 | The new side has **more** rows | Loaded twice, after a part was repeated | Load parts so that a repeat replaces them |
