@@ -25,7 +25,7 @@ Look without changing -> save the evidence -> cause in one sentence -> plan, dif
 4. No change of data without a backup that was restored once.
 5. Show the plan, the diff or the list of targets, and get a yes for exactly this.
 6. One, then some, then all. A test after each one.
-7. Before changes at SSH, firewall, login: a second open session, and the console was tried.
+7. Before changes to SSH, firewall, login: a second open session, and the console was tried.
 8. What was done by hand in an emergency comes into code on the same day.
 9. Signs of a stranger: change nothing, call `soc-lead`.
 10. Secrets, state files and plan files never go into reports, chats or tickets.
