@@ -1,0 +1,18 @@
+{
+  "name": "csa-defense",
+  "displayName": "Defense",
+  "version": "3.0.0",
+  "description": "Builds protection into apps, logins, interfaces and AI agents, proves it, and practices for attacks.",
+  "author": {
+    "name": "Cristian Arenas",
+    "url": "https://github.com/CrisSArenas"
+  },
+  "homepage": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "repository": "https://github.com/CrisSArenas/csa-agentic-factory",
+  "license": "Apache-2.0",
+  "keywords": [
+    "security",
+    "hardening",
+    "defense"
+  ]
+}
