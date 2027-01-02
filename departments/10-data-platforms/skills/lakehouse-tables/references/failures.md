@@ -32,13 +32,13 @@
 
 | Sign | Cause | Repair |
 |---|---|---|
-| "Unsupported reader version" or "feature not supported" | Somebody switched on a feature that this engine does not know | Update the reader. Removing features works only for some of them, and can need a complete rewrite. So test first |
+| "Unsupported reader version" or "feature not supported" | Someone switched on a feature that this engine does not know | Update the reader. Removing features works only for some of them, and can need a complete rewrite. So test first |
 | "File not found" in a long query | The cleanup removed files that this query still used | A retention longer than the longest query. Run it again |
 | Deleted rows are still there, in **one** engine | It ignores deletion vectors or delete files, or it reads the Parquet files directly | Always read through the catalog. For this engine, compact so that the deletions are in the files |
 | Different sums in two engines | Time zone, decimal numbers, or one of them reads an older version | Compare the version, and then one day, and then one row |
 | The Iceberg side is behind the Delta side | The translation works with a delay | Normal. Show the age of the version |
 
-## E. Somebody touched the files
+## E. Someone touched the files
 
 - **Sign:** error about missing files, right after a "cleanup" in the storage, or a rule that deletes files after 90 days.
 - **Prove:** the log of the storage, or its lifecycle rules.
