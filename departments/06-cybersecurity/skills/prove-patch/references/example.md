@@ -36,9 +36,9 @@ repair in again      passed  passed
 | Blocked account | 401 |
 | Link from the mail, token of Ben, number of Ana | 403 |
 | GraphQL `invoice(id: 7001)` | 404 |
-| Cache: Ana loads, then Ben the same address | **200**. Answer was stored for everybody for an hour |
+| Cache: Ana loads, then Ben the same address | **200**. Answer was stored for everyone for an hour |
 
-4 of 10. The repair stood at one door of five.
+4 of 10. The repair was at one door of five.
 
 ## 5. At the right place
 
@@ -50,7 +50,7 @@ def load_invoice(invoice_id, user):
     return row
 ```
 
-The old function `get_invoice(id)` **deleted**. Then the compiler and a search show everybody who used it: 11 places. 3 of them jobs without a user: they get their own function, whose name says it: `load_invoice_for_system`.
+The old function `get_invoice(id)` **deleted**. Then the compiler and a search show everyone who used it: 11 places. 3 of them jobs without a user: they get their own function, whose name says it: `load_invoice_for_system`.
 
 Cache: `private, no-store` for everything with an account.
 
