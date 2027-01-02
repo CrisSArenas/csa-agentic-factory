@@ -4,7 +4,7 @@ Checked on 2027-01-01: [Claude prompt caching](https://platform.claude.com/docs/
 
 ## The idea
 
-If the beginning of a request is **exactly** the same as shortly before, the provider does not have to read it anew. This part then costs a fraction, mostly a tenth or less, and it is faster. The comparison goes from the front, and ends at the first different sign.
+If the beginning of a request is **exactly** the same as shortly before, the provider does not have to read it again. This part then costs a fraction, mostly a tenth or less, and it is faster. The comparison goes from the front, and ends at the first different sign.
 
 So order everything from "never changes" to "always changes":
 
