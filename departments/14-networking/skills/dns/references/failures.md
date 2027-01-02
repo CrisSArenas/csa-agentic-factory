@@ -8,7 +8,7 @@
 | Right everywhere, and wrong on one computer | Hosts file, the memory of the system or the browser | `Resolve-DnsName NAME -DnsOnly`, and the hosts file | Delete the line, clear the cache |
 | Inside another one than outside | Split DNS | Ask the inner and a public server | Is it wanted? Then correct the forgotten side |
 | One of two name servers has the old one | The second did not get the change | `dig SOA example.com @each-server`. The serial numbers must be the same | Transfer between both, or the number was not raised |
-| After creating it: "does not exist" | Somebody asked before. "No" is remembered too | The SOA record shows for how long | Wait |
+| After creating it: "does not exist" | Someone asked before. "No" is remembered too | The SOA record shows for how long | Wait |
 
 ## B. `SERVFAIL`
 
@@ -25,12 +25,12 @@ If both fail: the servers of the zone do not answer, or the registrar points to 
 
 Look in this order:
 
-1. **Is it still registered?** `whois`. An expired domain is the most common and most embarrassing cause. Was the reminder sent to somebody who has left?
+1. **Is it still registered?** `whois`. An expired domain is the most common and most embarrassing cause. Was the reminder sent to someone who has left?
 2. Were the name servers changed at the registrar? By whom?
 3. Do the servers answer, and do they know the zone?
 4. DNSSEC, see B.
 
-Did a stranger change it? Call the registrar, save all logs, and tell the people for security. During that time, he could have created certificates and read mail.
+Did a stranger change it? Call the registrar, save all logs, and tell the people for security. During that time, they could have created certificates and read mail.
 
 ## D. Mail
 
