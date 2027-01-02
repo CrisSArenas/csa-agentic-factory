@@ -23,10 +23,10 @@
 | `gateway` | 61 | Each request, with all headers. 40% are health checks |
 | `import` | 38 | One line for each row: "row processed" |
 | `auth` | 14 | Debug since a fault in autumn |
-| 19 others | 24 | |
+| 19 others | 24 | normal lines |
 | **Sum** | 137 | x 30 = 4,110 GB |
 
-Three services write 82%. And in the headers of `gateway`: session cookies. Everybody with a login to the logs could have taken over any customer's session. This became the first task, and not the money. Cookies out, old logs of this service deleted, all sessions ended.
+Three services write 82%. And in the headers of `gateway`: session cookies. Everyone with a login to the logs could have taken over any customer's session. This became the first task, and not the money. Cookies out, old logs of this service deleted, all sessions ended.
 
 | Change | GB a day after |
 |---|---|
@@ -48,7 +48,7 @@ And one single metric had 610,000 of 890,000 series:
 shop_cart_duration{customer_id="...", pod="...", le="..."}
 ```
 
-Somebody wanted to know if one large customer is slow. A good question! Now this customer number is in the trace, and the label is gone.
+Someone wanted to know if one large customer is slow. A good question! Now this customer number is in the trace, and the label is gone.
 
 After: 74,000 series. 3,900 x 74 / 890 = **324**.
 
@@ -84,4 +84,4 @@ The next fault, five weeks later: payment with one kind of card. The line "order
 
 - The most expensive line contained the largest hole.
 - 82% came from three services, and 69% of the series from one label.
-- It became cheaper, and it finds more. Both, because somebody asked: who reads this?
+- It became cheaper, and it finds more. Both, because someone asked: who reads this?
