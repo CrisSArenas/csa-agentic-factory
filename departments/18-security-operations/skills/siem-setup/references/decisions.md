@@ -13,7 +13,7 @@ State of 2027-01-01. Look at the pages, and try with your own logs for two weeks
 | Microsoft Sentinel | Much Microsoft | Price by GB, some sources are free. After 31 March 2027 only in the Defender portal: move before |
 | Splunk | Large, experienced team | Price |
 | Elastic Security | Own people, flexible, also by yourself | Care for the cluster |
-| Google SecOps | Very much volume, long keeping | |
+| Google SecOps | Very much volume, long keeping | Its own query language, and which sources come ready |
 | CrowdStrike, Palo Alto and other makers of EDR | You already have their EDR | How well does it take foreign sources? |
 | Wazuh | Little money, own people | Work. Good for compliance and machines |
 | Own lake (object storage, OCSF, ClickHouse, Databricks, Snowflake) | Very much data, engineers | You build rules, alarms, surface |
@@ -33,7 +33,7 @@ Ask for: limit with an alarm, price for cheap storage, price for **getting your 
 Questions that separate good ones from others:
 
 1. Who looks at night? People, where, how many customers each?
-2. What **do** you do? Isolate a machine by yourselves, or send a mail?
+2. What **do** you do? Isolate a machine by yourselves, or send an email?
 3. Within what time, in the contract?
 4. Whose are the rules and data at the end?
 5. Show us three real cases, without names
