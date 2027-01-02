@@ -39,7 +39,7 @@ Base model: number of parameters x bytes. 8 billion in 16 bits = 16 GB, in 4 bit
 | Falls | Rises | Learns by heart. Take the saved one before |
 | Flat | Flat | Rate too small, form wrong |
 | Jumps | | Rate too large, broken examples |
-| Falls to 0 at once | | Data too easy, answer stands in the question |
+| Falls to 0 at once | | Data too easy, answer is in the question |
 
 The loss is no quality. At each saved state let 30 cases run, and read five.
 
@@ -49,7 +49,7 @@ First with examples, then by preference. Pairs: both plausible, **one** differen
 
 ## Reward by a checker
 
-It will find each hole in the checker. Tests that one can delete, a format that always gives points. Read outputs with the **highest** reward. Strange? Close the hole, begin anew.
+It will find each hole in the checker. Tests that you can delete, a format that always gives points. Read outputs with the **highest** reward. Strange? Close the hole, start again.
 
 ## Afterwards
 
