@@ -57,7 +57,7 @@ Three failures were made in the test system:
 |---|---|---|
 | Query returns nothing | 30 minutes (next check at 19:00) | 4 minutes |
 | Provider refuses everything | 30 minutes | 2 minutes |
-| Job does not start at all | **not at all** | |
+| Job does not start at all | **not at all** | a customer called |
 
 The third one: the alert "older than 25 hours" calculated from a number that the job itself writes. In the test system there had never been a run, so there was no value, and "no value" did not ring. Changed: missing value rings too. Tried again: rings.
 
