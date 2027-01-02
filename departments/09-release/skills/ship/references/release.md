@@ -10,7 +10,7 @@
 | New, and everything old works | MINOR |
 | Repair | PATCH |
 
-In doubt ask: "Could an update without reading break something for somebody?" Yes means MAJOR. For a website or a service, a date or the commit is enough.
+In doubt ask: "Could an update without reading break something for someone?" Yes means MAJOR. For a website or a service, a date or the commit is enough.
 
 ## Changelog
 
@@ -28,7 +28,7 @@ For people, and not a copy of the commits. Form after [Keep a Changelog](https:/
 - Coupons of other customers are refused. Please update.
 ```
 
-The most important things first. What the user has to do stands in the first words.
+The most important things first. What the user has to do is in the first words.
 
 ## Build once
 
@@ -55,7 +55,7 @@ The same thing moves on. Only settings are different. If you build again for pro
 
 > Release of 2.4.0 (commit 4f2a91c) to all customers, today at 14:00. New: coupons. Risk: wrong totals. Way back: previous version, 4 minutes, tried yesterday. Miriam and I will watch until 16:00. May I?
 
-The owner only has to say yes or no. Everything needed stands there.
+The owner only has to say yes or no. Everything needed is written there.
 
 ## Looking afterwards
 
@@ -64,7 +64,7 @@ The owner only has to say yes or no. Everything needed stands there.
 | At once | Version on the page or at `/version`, the main task done by hand |
 | 15 minutes | Errors, speed, queues, compared with before |
 | 1 hour | Number of orders, sign-ins: is something **missing**? |
-| Next day | Night jobs, mails, reports |
+| Next day | Night jobs, emails, reports |
 
 Missing things make no error. Therefore compare amounts, and not only errors.
 
