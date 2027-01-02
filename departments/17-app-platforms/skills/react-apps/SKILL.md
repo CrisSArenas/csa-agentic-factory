@@ -24,9 +24,9 @@ A component is a function: state in, picture out. Almost all trouble comes from 
 | Free to do | Needs a yes |
 |---|---|
 | Reading, building, tests, trying in the browser | New packages, upgrade of a main version |
-| | Changes at login, payment, caches for all |
+| | Changes to login, payment, caches for all |
 
-**Server functions (`"use server"`) are public doors.** Anybody can call them, with any input. Each one checks login, rights and input by itself. And keep React and Next.js current: in December 2025, a hole let strangers run code on servers with server components.
+**Server functions (`"use server"`) are public doors.** Anyone can call them, with any input. Each one checks login, rights and input by itself. And keep React and Next.js current: in December 2025, a hole let strangers run code on servers with server components.
 
 ## Steps
 
