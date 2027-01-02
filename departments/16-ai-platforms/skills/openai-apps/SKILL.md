@@ -9,7 +9,7 @@ metadata:
 
 # OpenAI applications
 
-The platform moves quickly: models are retired with a date, and the recommended door has changed from Chat Completions to **Responses**. So a good application here has two properties: the model stands in one place of the settings, and a test set tells within an hour if the next one is good enough.
+The platform moves quickly: models are retired with a date, and the recommended door has changed from Chat Completions to **Responses**. So a good application here has two properties: the model is in one place of the settings, and a test set tells within an hour if the next one is good enough.
 
 ## When to use
 
