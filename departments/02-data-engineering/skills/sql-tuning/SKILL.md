@@ -9,7 +9,7 @@ metadata:
 
 # SQL tuning
 
-A slow query does too much work: it reads too much, or does the same thing too often. The plan shows where. Almost all mistakes in tuning come from **not looking at the plan**: one adds an index, and the next one, and the query is still slow, and now writing is slow too. So: measure, look, one change, measure, and prove that the same thing comes out.
+A slow query does too much work: it reads too much, or does the same thing too often. The plan shows where. Almost all mistakes in tuning come from **not looking at the plan**: people add an index, and the next one, and the query is still slow, and now writing is slow too. So: measure, look, one change, measure, and prove that the same thing comes out.
 
 ## When to use
 
@@ -46,7 +46,7 @@ From the inside outward. Three questions: where does most of the time go? Where 
 
 ### 4. Less work, in this order
 
-1. Is it needed at all? Each time? For everybody?
+1. Is it needed at all? Each time? For everyone?
 2. Fewer rows, earlier: filter before joining
 3. Fewer columns. No `SELECT *`
 4. Fewer repeats: one query instead of one for each row
@@ -79,7 +79,7 @@ Index without blocking: `schema-change`, locks. Look after one day with the same
 
 ### 9. Write down
 
-Before, after, why. Otherwise somebody "simplifies" it next year.
+Before, after, why. Otherwise someone "simplifies" it next year.
 
 ## Done when
 
