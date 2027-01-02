@@ -10,7 +10,7 @@
 | Checker never stops | Each time new small things | List of what counts, at most two rounds |
 | Worse than one | Knowledge lost at handovers | Back to one |
 | Price times ten | Helpers start helpers, all read everything | Common budget, one floor |
-| One hangs, all wait | No time limit | Limit, start anew, go on without it |
+| One hangs, all wait | No time limit | Limit, start again, go on without it |
 | Manager does the work itself | Brief is more work than doing it | Then it was no job for a team |
 | Nobody knows who has decided it | | `decided` in the result, decision log |
 | Good result, and nobody can say why | No common trace | One id, parent, `agent-tracing` |
@@ -27,7 +27,7 @@ Voting helps if mistakes are by chance, and each one is right more often than no
 
 Customer -> manager -> lead -> builder. At the end it says "add export". It was "CSV for the tax office, until Friday". Give the original sentence along, always.
 
-## Everybody is responsible
+## Everyone is responsible
 
 Then nobody is. One owner for each part, and one for the whole.
 
