@@ -41,7 +41,7 @@ With 60 s:    1 min work +  1 min waiting =  2 min, 48 times a day = 1.6 h x 4 c
 Saving:       28.8 a day, about 634 in a month with 22 working days
 ```
 
-Ask also: does anybody look at this dashboard every 15 minutes? The owner says "once in the morning". An hourly refresh saves even more, but one change at a time.
+Ask also: does anyone look at this dashboard every 15 minutes? The owner says "once in the morning". An hourly refresh saves even more, but one change at a time.
 
 ## 4. Size
 
@@ -59,11 +59,11 @@ Large is the best. Medium is smaller **and** more expensive, because it spills.
 
 | # | Change | Saves per month | Risk | Way back | Your answer |
 |---|---|---|---|---|---|
-| 1 | Suspend clustering on `events` | 1,200 | None found | `alter table events resume recluster` | |
-| 2 | `bi_wh`: suspend after 60 s | about 634 | The first click after a pause may take a little longer | Set it to 600 | |
-| 3 | `load_wh`: Large | about 100 | The job ends 15 minutes later, still 3 hours before work begins | Set it to X-Large | |
-| 4 | Timeout of 30 minutes on `bi_wh` | Protection | A very long report would be cancelled. The longest one in 90 days took 6 minutes | Remove it | |
-| 5 | Monitor for both warehouses, budget for the account | Protection | Messages only, in the first month | Remove it | |
+| 1 | Suspend clustering on `events` | 1,200 | None found | `alter table events resume recluster` | yes / no |
+| 2 | `bi_wh`: suspend after 60 s | about 634 | The first click after a pause may take a little longer | Set it to 600 | yes / no |
+| 3 | `load_wh`: Large | about 100 | The job ends 15 minutes later, still 3 hours before work begins | Set it to X-Large | yes / no |
+| 4 | Timeout of 30 minutes on `bi_wh` | Protection | A very long report would be cancelled. The longest one in 90 days took 6 minutes | Remove it | yes / no |
+| 5 | Monitor for both warehouses, budget for the account | Protection | Messages only, in the first month | Remove it | yes / no |
 
 **Expected:** about 1,930 credits less, which is almost the whole growth.
 
