@@ -64,7 +64,7 @@ If the first two numbers differ, the "key" is not a key. Look at the doubled row
 | A phone number | Overwrite it | No one decides anything with the old one |
 | Two kinds of events, such as orders and returns | Never join them directly. Sum each first | A direct join multiplies rows |
 | Percentages and averages | Store both parts, divide at the end | They cannot be added |
-| The same customer in two systems | An own key, and a table with the keys of both | One of the systems will be replaced one day |
+| The same customer in two systems | A separate key, and a table with the keys of both | One of the systems will be replaced one day |
 | The partner row is missing | Point to a row called "unknown" | Nothing disappears silently from the sums |
 | "We might need it" | Leave it out | It is easier to add a column than to explain one |
 
