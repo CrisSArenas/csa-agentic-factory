@@ -62,7 +62,7 @@ Look at the **names**: a profile or deployment with "global" in it is calculated
 | Shared capacity is full every afternoon | Batch, another place, or reserved capacity | The limit is not yours alone |
 | Reserved capacity is offered | The load by hour for four weeks, then calculate | You pay for nights too |
 | A key is in the settings | A role, managed identity or service account | There is nothing to steal |
-| A filter stops medical texts | An own filter with a written reason and a test | Switching it off is a decision for the owner |
+| A filter stops medical texts | A separate filter with a written reason and a test | Switching it off is a decision for the owner |
 | The newest function is missing here | The maker directly, if the data rules allow it | Clouds are often some weeks behind |
 | Three teams with their own keys | A gateway with limits that stop | Reports alone stop nothing |
 | One program | No gateway | It would only be one more thing that can fail |
