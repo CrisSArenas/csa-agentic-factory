@@ -6,7 +6,7 @@
 
 An agent built notifications: mail, text message and a message in the app. It works. For one more field, a colleague needed half a day and eight files.
 
-**In two sentences:** When an order changes its state, the customer gets a message. Which way is used stands in the settings of the customer.
+**In two sentences:** When an order changes its state, the customer gets a message. Which way is used is in the settings of the customer.
 
 ## Weight
 
@@ -29,7 +29,7 @@ Sum: 18 + 31 + 44 + 81 + 38 = 212 lines in 7 files. For one message you read six
 
 ## The net
 
-There were tests for sending a mail, and nothing else. Six recording tests were added: each way, all three tries fail, `dry_run`, number with `00`, unknown way in the settings. The last one showed something: an unknown way is silently ignored. Strange, but this is today's behavior. Written down as a question for the owner.
+There were tests for sending an email, and nothing else. Six recording tests were added: each way, all three tries fail, `dry_run`, number with `00`, unknown way in the settings. The last one showed something: an unknown way is silently ignored. Strange, but this is today's behavior. Written down as a question for the owner.
 
 Trial: waiting time taken out. One test red. Good.
 
