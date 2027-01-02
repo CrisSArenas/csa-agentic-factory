@@ -12,12 +12,12 @@ All 143, in a table: what, when, what was done?
 
 | Kind | Number | Done |
 |---|---|---|
-| Queue for mails is long | 49 | "Waited. Went away" |
+| Queue for emails is long | 49 | "Waited. Went away" |
 | Service `import` does not answer | 38 | Restarted |
 | Disk of the build server | 21 | Deleted something |
 | Certificate test | 9 | Nothing. Wrong test |
-| Real cases | 26 | |
-| **Sum** | 143 | |
+| Real cases | 26 | Repaired, each with a note |
+| **Sum** | 143 | see below |
 
 117 of 143 (82%) brought nothing that could not wait until the morning, or that a machine could do.
 
@@ -25,7 +25,7 @@ All 143, in a table: what, when, what was done?
 
 | Kind | Cause | Repair |
 |---|---|---|
-| Queue | The newsletter, each time. 200,000 mails | Alarm by **age** of password mails, in an own queue. Newsletter may take hours |
+| Queue | The newsletter, each time. 200,000 emails | Alarm by **age** of password emails, in a separate queue. Newsletter may take hours |
 | `import` | A leak. Full after about 50 hours | Found in a day. In two years of restarts, nobody had looked |
 | Build server | No cleaning | Timer. Not an alarm at night at all |
 | Certificate | Asks an old address | Deleted. A new test for all certificates |
@@ -34,7 +34,7 @@ The product manager asked what these two weeks cost. Answer with a calculation: 
 
 ## 4. More people
 
-Four is too few. Together with the neighboring team: eight. They do not know the services. So: one page for each alarm (now 7 instead of 23), each one tried by somebody of the **other** team. 4 of 7 failed at the first time:
+Four is too few. Together with the neighboring team: eight. They do not know the services. So: one page for each alarm (now 7 instead of 23), each one tried by someone of the **other** team. 4 of 7 failed at the first time:
 
 - Twice: a right was missing
 - Once: the link led to a dashboard that had been deleted
@@ -53,7 +53,7 @@ Two weeks later again: 40 seconds.
 | Alarms in 13 weeks | 143 | 15 |
 | At night | 58 | 4 |
 | Real ones | 26 | 13 |
-| Time until somebody answers, half of the cases | 9 min | 2 min |
+| Time until someone answers, half of the cases | 9 min | 2 min |
 | Time until it is smaller, half of the cases | 51 min | 17 min |
 | People | 4 | 8 |
 
@@ -65,7 +65,7 @@ Jonas is still there. He now leads the monthly look at the numbers.
 
 A release had switched off orders for 23 minutes. The first draft said: "Mia forgot the setting."
 
-Asked again: how could she know? The setting stood in a document that is opened for each release, point 31 of 44. Three others had forgotten it too, with luck.
+Asked again: how could she know? The setting was in a document that is opened for each release, point 31 of 44. Three others had forgotten it too, with luck.
 
 Task: the program does not start without this setting, and the release goes back by itself. The list with 44 points has 9 now.
 
@@ -73,4 +73,4 @@ Task: the program does not start without this setting, and the release goes back
 
 - Nobody had counted for two years.
 - The restart had hidden the leak, each time.
-- People who do not know the service tested the pages. That is who stands there at night.
+- People who do not know the service tested the pages. That is who is written there at night.
