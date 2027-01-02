@@ -50,7 +50,7 @@ It is quiet by design. There is no "connected". Look at the time of the last han
 2. Packet size. Signs: small things quick, large ones hang or crawl. 1,420 is a common start for WireGuard, and 1,400 for IPsec. Then measure. Limit the segments.
 3. Processor: a small device can encrypt less than its line can carry. Look at the load during a copy.
 4. Distance: one connection over 150 ms is slow, also with a fast line. That is not the tunnel.
-5. Everybody through headquarters: a colleague in Lisbon, a cloud in Ireland, a VPN in Warsaw.
+5. Everyone through headquarters: a colleague in Lisbon, a cloud in Ireland, a VPN in Warsaw.
 
 ## F. Client VPN
 
@@ -59,9 +59,9 @@ It is quiet by design. There is no "connected". Look at the time of the last han
 | Login works, names don't | The inner DNS server is not set, or the computer asks another one first |
 | One inner server cannot be reached, only at home | The home has the same range. `ip-planning` |
 | Since the update, nobody can connect | The client or the certificate of the device. Test updates with five people first |
-| The second factor comes again and again, and nobody asked | Somebody has the password. Change it, and look at the log. Do not press "allow" |
+| The second factor comes again and again, and nobody asked | Someone has the password. Change it, and look at the log. Do not press "allow" |
 
-## G. Was somebody in there?
+## G. Was someone in there?
 
 Signs: a login from a strange country, a new account on the VPN device, a changed configuration, unknown processes, updates missing for weeks.
 
