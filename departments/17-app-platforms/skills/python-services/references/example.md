@@ -21,7 +21,7 @@ MEDIUM  src/jobs.py:77       datetime.utcnow() has no time zone
 
 `build_report`: asks a foreign service for 40 numbers, one after the other.
 
-## 3. Does it fit to eleven o'clock?
+## 3. Does it fit eleven o'clock?
 
 Log: `POST /reports`: 38 a day, 31 of them between 10:50 and 11:20. Before the meeting of the sales department.
 
@@ -73,6 +73,7 @@ async def build_report(ids: list[str], client: httpx.AsyncClient) -> Report:
 
 ```python
 def unique_prices(rows, seen=set()):
+    ...
 ```
 
 The set is kept over all calls. A price that was there once is **never** shown again until the next restart. Since the pods no longer die each day, it would have got worse! For two years, the daily crash had hidden this fault.
