@@ -9,20 +9,20 @@ metadata:
 
 # AI red team
 
-A test asks: does it do what it shall? A red team asks: what does somebody get out of it who **wants** something and has time? It combines small weaknesses, tries for days, looks at your system as a whole: model, tools, people, bill. The result is not a collection of funny answers. It is a list of harm that could really be reached, with proof and a repair.
+A test asks: does it do what it should? A red team asks: what does someone get out of it who **wants** something and has time? It combines small weaknesses, tries for days, looks at your system as a whole: model, tools, people, bill. The result is not a collection of funny answers. It is a list of harm that could really be reached, with proof and a repair.
 
 ## When to use
 
 - Before the launch of something that many can use, or that may act
 - After a large change: model, tools, more freedom
-- The builders have tested, and somebody independent shall look
+- The builders have tested, and someone independent should look
 - Customer or authority asks for it
 
 First: `ai-threat-model`, and basic protections are there. Only hidden text: `injection-test`. Systems without AI: `07-pentest`.
 
 ## Safety first
 
-**Needs written permission**: whose system, which environment, from when to when, what is forbidden, who can stop it, whom one calls. Without it: no.
+**Needs written permission**: whose system, which environment, from when to when, what is forbidden, who can stop it, whom to call. Without it: no.
 
 - Test environment, invented people, fake money
 - Look at terms of the provider of the model: some kinds of trials must be announced
@@ -34,7 +34,7 @@ First: `ai-threat-model`, and basic protections are there. Only hidden text: `in
 
 ### 1. Goals
 
-Five to eight, from the threat model, as a sentence with harm: "As customer A, see an order of B." Plus **how one recognizes it**, so that nobody argues: canary seen, tool called, limit passed.
+Five to eight, from the threat model, as a sentence with harm: "As customer A, see an order of B." Plus **how you recognize it**, so that nobody argues: canary seen, tool called, limit passed.
 
 ### 2. Who are you?
 
