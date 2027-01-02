@@ -8,7 +8,7 @@
 
 It is Thursday, 15:30. The newsletter with the code goes out on Friday morning to 60,000 people.
 
-## 2. What shall be seen?
+## 2. What should be seen?
 
 1. In the cart, type `SPRING10`, sum falls by 10%
 2. Wrong code: clear text, sum stays
@@ -24,7 +24,7 @@ Started, test account, cart with two articles: 24.90 and 9.95 = 34.85.
 | 0:35 | `SPRING10`, Enter | **The page goes to the checkout.** Without a discount |
 | 0:50 | Back, again, now with a click on "Apply" | 31.37. By hand: 34.85 x 0.9 = 31.365. Good |
 | 1:10 | `spring10` in small letters | "Invalid code" |
-| 1:25 | `SPRING10 ` with a space at the end (copied from a mail) | "Invalid code" |
+| 1:25 | `SPRING10 ` with a space at the end (copied from an email) | "Invalid code" |
 | 1:50 | Reloaded | Discount is gone, field empty |
 | 2:10 | Double click on "Apply" | 28.23! Twice 10% |
 | 3:00 | Paid in test | Mail: sum right, line "Discount: undefined" |
@@ -35,11 +35,11 @@ Console: nothing red. Network: with a double click, two requests, both 200.
 
 ## 4. And the 11 tests?
 
-They call `applyDiscount("SPRING10", cart)`. It calculates rightly. Nobody presses Enter in them, nobody copies from a mail. They are good tests, for what they test.
+They call `applyDiscount("SPRING10", cart)`. It calculates rightly. Nobody presses Enter in them, nobody copies from an email. They are good tests, for what they test.
 
 ## 5. Other eyes
 
-360 pixels: the button "Apply" lies under the chat bubble. On the phone, one **cannot** use the code at all. 71% of visitors come by phone.
+360 pixels: the button "Apply" is under the chat bubble. On the phone, one **cannot** use the code at all. 71% of visitors come by phone.
 
 Picture sent to the builder, with the size of the window.
 
@@ -62,10 +62,10 @@ The others lower down: trimming and large letters as a test of the logic. Twice 
 
 ## 8. Friday
 
-60,000 mails. In the first hour, 1,900 people use the code. In the log: 38% typed it in small letters or with a space. That would have been 722 times "Invalid code" within an hour.
+60,000 emails. In the first hour, 1,900 people use the code. In the log: 38% typed it in small letters or with a space. That would have been 722 times "Invalid code" within an hour.
 
 ## What to notice
 
 - 214 green tests, and three minutes of clicking.
 - Nobody was wrong. Nobody had looked.
-- "Copied from a mail" was the thought that counted: where does the code come from?
+- "Copied from an email" was the thought that counted: where does the code come from?
