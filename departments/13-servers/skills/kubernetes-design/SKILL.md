@@ -94,14 +94,14 @@ On a normal day: delete a node. Close a zone. Release a broken version. Restore 
 ## Done when
 
 - The four tests were done with numbers
-- A new cluster can be built from git, and somebody did it
+- A new cluster can be built from git, and someone did it
 - Each namespace has limits, policies and an owner
 - The next upgrade has a date
 
 ## Common mistakes
 
 - Kubernetes for one website.
-- Databases in the cluster, without anybody who knows operators, storage and backup.
+- Databases in the cluster, without anyone who knows operators, storage and backup.
 - No requests. Then the cluster looks empty, and falls over.
 - `cluster-admin` for all developers.
 - 40 additional tools in the first month. Each one wants updates.
