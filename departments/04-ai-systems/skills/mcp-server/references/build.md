@@ -75,6 +75,6 @@ async def test_unknown_article_helps():
     assert "search_articles" in result.content[0].text
 ```
 
-In memory, without a network, and **without** the login. That needs an own test over HTTP.
+In memory, without a network, and **without** the login. That needs a separate test over HTTP.
 
 By hand: `uv run mcp dev server.py` opens the Inspector.
