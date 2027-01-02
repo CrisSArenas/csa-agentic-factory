@@ -17,11 +17,11 @@ With the reason, the model decides rightly in cases that you had not thought of.
 
 ## What to do, instead of what not to
 
-"Do not mention competitors" -> "If somebody asks about another brand, say what our bicycle can do, and offer a test ride."
+"Do not mention competitors" -> "If someone asks about another brand, say what our bicycle can do, and offer a test ride."
 
 ## Words that mean something
 
-`often`, `short`, `important`, `relevant` mean something different to everybody. A number, or an example.
+`often`, `short`, `important`, `relevant` mean something different to everyone. A number, or an example.
 
 ## Examples
 
