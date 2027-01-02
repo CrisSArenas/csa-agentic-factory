@@ -4,14 +4,14 @@
 
 ## 1. The reason
 
-Shop, six years old. Kinds of payment: card, invoice, PayPal. Wanted: direct debit. Estimated: 9 days. "Why so long?" Because the kind stands in nine places:
+Shop, six years old. Kinds of payment: card, invoice, PayPal. Wanted: direct debit. Estimated: 9 days. "Why so long?" Because the kind is in nine places:
 
 ```
 $ grep -rn "'paypal'" src | wc -l
 31    in 9 files
 ```
 
-Fees, texts, refund, export for accounting, mails ... everywhere `if (kind === 'card') ... else if ...`. The last new kind (PayPal) had forgotten one place: refunds went into nowhere for three weeks.
+Fees, texts, refund, export for accounting, emails ... everywhere `if (kind === 'card') ... else if ...`. The last new kind (PayPal) had forgotten one place: refunds went into nowhere for three weeks.
 
 **Sentence:** "Afterwards, a new kind of payment is one file, and the compiler says what is missing in it."
 
@@ -36,7 +36,7 @@ Not: classes, a factory, plugins from outside.
 
 ## 4. Steps
 
-| # | | Minutes | Green |
+| # | Step | Minutes | Green |
 |---|---|---|---|
 | 1 | `kinds` with only `label`. First of the 9 files uses it | 10 | Yes |
 | 2 to 4 | `label` in the three other places, old `if` away | 20 | Yes |
@@ -44,11 +44,15 @@ Not: classes, a factory, plugins from outside.
 
 Stop. Which one is right? Not decided here: both values stay, as they are (`fee`, `exportFee`), with a comment and a question to accounting. Green. Go on.
 
-| 6 to 11 | `refund`, `accountCode`, texts in mails ... | 90 | Yes, each one |
-| 12 | `switch` in the report: has a case `'cash'`. Does that exist? | 15 | |
+| # | Step | Minutes | Green |
+|---|---|---|---|
+| 6 to 11 | `refund`, `accountCode`, texts in emails ... | 90 | Yes, each one |
+| 12 | `switch` in the report: has a case `'cash'`. Does that exist? | 15 | Yes |
 
-Query: 0 orders with cash since 2021. Asked: a trial of back then. Deleted, as an own commit.
+Query: 0 orders with cash since 2021. Someone remembered: it was a trial. The case is deleted, as a separate commit.
 
+| # | Step | Minutes | Green |
+|---|---|---|---|
 | 13 | Old helpers away. `grep "=== 'paypal'"`: 0 | 10 | Yes |
 
 13 steps, 13 commits, a day and a half. Merged in four portions, each reviewed on the same day.
