@@ -44,7 +44,7 @@ Get-WinEvent -FilterHashtable @{ LogName='System'; Level=1,2; StartTime='2026-05
 | Log | Id | Means |
 |---|---|---|
 | System | 41 | Went off without a proper end: power, blue screen, hard reset |
-| System | 1074 | Somebody or something asked for a restart. The text says who |
+| System | 1074 | Someone or something asked for a restart. The text says who |
 | System | 6008 | The last end was unexpected |
 | System | 7031, 7034 | A service died |
 | System | 7000, 7009 | A service did not start, or not in time |
