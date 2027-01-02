@@ -18,7 +18,7 @@ Building zones and rules belongs to `network-architect` and `firewall-specialist
 
 - Everything is in one network
 - "Would ransomware spread here?"
-- VPN or firewall devices stand in the internet
+- VPN or firewall devices are in the internet
 - Factories, hospitals, buildings with many devices
 - An attack is running: what do we cut?
 - Not for one rule. That is `firewall-specialist`
