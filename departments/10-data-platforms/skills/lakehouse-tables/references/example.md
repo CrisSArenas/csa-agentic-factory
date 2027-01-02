@@ -19,7 +19,7 @@ Twice the data, and 322 times the files. So the question is not "why is the quer
 
 ## 3. Who writes?
 
-In February, the stream was changed from "every 15 minutes" to "every 5 seconds", because somebody wanted "real time". It runs with 12 parallel writers.
+In February, the stream was changed from "every 15 minutes" to "every 5 seconds", because someone wanted "real time". It runs with 12 parallel writers.
 
 ```
 Each day: 24 x 60 x 60 / 5 = 17,280 commits
@@ -77,5 +77,5 @@ The last line is a price. It was named, and accepted by the owner of the dashboa
 ## What to notice
 
 - "Only doubled" was true for the data, and wrong for the files.
-- The query was innocent. The cause was a setting in the writer, changed two weeks before somebody complained.
+- The query was innocent. The cause was a setting in the writer, changed two weeks before someone complained.
 - The order of the repair matters: first stop the cause, then clean up.
