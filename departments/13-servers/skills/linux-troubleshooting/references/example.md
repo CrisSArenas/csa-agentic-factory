@@ -4,7 +4,7 @@
 
 ## 1. Saturday, 7:12
 
-> "The shop shows errors. Somebody has already restarted it. It worked for ten minutes."
+> "The shop shows errors. Someone has already restarted it. It worked for ten minutes."
 
 ```
 $ python3 scripts/linux_look.py
@@ -78,7 +78,7 @@ And the rotation of logs had `rotate 7`, `daily`, no size. In one day, 184 GB wo
 |---|---|---|
 | Debug in production | The start refuses `debug`, unless a second variable with an end time is set | Yes |
 | Rotation only by day | `maxsize 500M`, checked each hour, with `copytruncate`, because the program cannot open it again | Filled by hand: turned after 500 MB |
-| Logs on the disk of the system | `/var/log` gets its own 20 GB. If it is full, logs are missing, and the shop lives | |
+| Logs on the disk of the system | `/var/log` gets its own 20 GB. If it is full, logs are missing, and the shop lives | Filled on the test server: orders went on |
 | The alert came at 95% | Now: "full in less than 24 hours at this speed" | With this speed, it would have come on Friday at 21:20 |
 
 The alert by **speed** is the best of them. 95% of a slowly filling disk are two months. 30% of a quickly filling one are seven hours.
