@@ -15,8 +15,8 @@ After each incident, the same sentence: "For this, we have no logs." And at the 
 
 - New: what do we log, for how long?
 - After an incident with gaps
-- Audit log in an own program
-- Too much, too dear, or with personal data
+- Audit log in a separate program
+- Too much, too expensive, or with personal data
 - Demands of an audit
 - For the place where it all comes together: `siem-setup`. For logs of operation: `monitoring-stack`
 
@@ -33,7 +33,7 @@ Never in logs: passwords, tokens, complete card numbers, health data, contents o
 
 ### 1. Ten questions
 
-Who logged in, from where, with what? Who gave somebody rights? Who read or exported much? What ran on this machine? With whom did it talk? Who changed settings or switched off logs? What did the attacker do after the first step? For each question: which log answers it today? Try it with a real example.
+Who logged in, from where, with what? Who gave someone rights? Who read or exported much? What ran on this machine? With whom did it talk? Who changed settings or switched off logs? What did the attacker do after the first step? For each question: which log answers it today? Try it with a real example.
 
 ### 2. Order
 
@@ -41,8 +41,8 @@ Who logged in, from where, with what? Who gave somebody rights? Who read or expo
 |---|---|
 | Login service, directory | Most attacks go through it |
 | Administration of the cloud | Little volume, much value |
-| Mail: rules, delegates, apps | |
-| Laptops and servers: programs that run, by EDR | |
+| Mail: rules, delegates, apps | Attackers who read mail change exactly these |
+| Laptops and servers: programs that run, by EDR | Most attacks begin there |
 | VPN, remote access, devices at the edge | Common way in |
 | Own programs: audit log | Only you can build it |
 | DNS, proxy, firewall | More volume |
@@ -58,7 +58,7 @@ Each line answers: when (UTC, with milliseconds), who (account, and for whom it 
 
 ### 5. Own programs
 
-Audit log as an own thing, separate from debugging. Table in [own-apps](references/own-apps.md).
+Audit log as a separate thing, separate from debugging. Table in [own-apps](references/own-apps.md).
 
 ### 6. Away from the machine, at once
 
@@ -84,7 +84,7 @@ Alarm if a source sends nothing for an hour, although it normally does. And if l
 
 ### 10. Try it
 
-Once a quarter: a harmless story is played (login, new right, export). Somebody who does not know it tells it again **from the logs**. What is missing is the next task.
+Once a quarter: a harmless story is played (login, new right, export). Someone who does not know it tells it again **from the logs**. What is missing is the next task.
 
 ## Done when
 
