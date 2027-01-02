@@ -13,7 +13,7 @@ Exactly as later in use: the same system text, same marks, same order.
   {"role": "assistant", "content": "incomplete"}]}
 ```
 
-Trained with the prompt A and used with B: bad. The chat form (template) must fit to the base model exactly: take the one that comes with the tokenizer.
+Trained with the prompt A and used with B: bad. The chat form (template) must fit the base model exactly: take the one that comes with the tokenizer.
 
 ## How many?
 
@@ -29,7 +29,7 @@ Train with 25, 50, 100% of it. Does the curve still rise? Then more helps. Is it
 ## From where?
 
 - Work that people have really done **and that was good**. Not all tickets, only those solved well
-- Strong model makes drafts, people correct. Much quicker than writing. But: does anybody correct after the 50th?
+- Strong model makes drafts, people correct. Much quicker than writing. But: does anyone correct after the 50th?
 - Generated ones: many different beginnings, otherwise all sound the same. Throw away nearly equal ones
 
 ## Cleaning
@@ -39,7 +39,7 @@ Train with 25, 50, 100% of it. Does the curve still rise? Then more helps. Is it
 | Same input, different outputs | It learns to throw dice |
 | Nearly equal ones | Count too much. Compare by similar words or vectors |
 | "As an AI language model ..." | Stolen from somewhere |
-| Names, mails, numbers, keys | It can say them again later |
+| Names, emails, numbers, keys | It can say them again later |
 | Extremes of length | Cut off? |
 | Share of each class | 92% "other": it will always say "other" |
 
@@ -49,7 +49,7 @@ Read 100 by chance, and the 20 that the first trained model got wrong: half of t
 
 - "I do not know", "that is not possible": 5 to 10%
 - Difficult ones at the border
-- Things that it shall refuse
+- Things that it should refuse
 - Some general tasks (5 to 10%), so that it does not forget
 
 ## Splitting
@@ -68,4 +68,4 @@ def alike(a, b):
 
 ## Version and rights
 
-Each pile has a number and a check sum. Beside it: from where, who has allowed it, which persons, until when. If somebody demands deletion: `data-privacy`, requests.
+Each pile has a number and a check sum. Beside it: from where, who has allowed it, which persons, until when. If someone demands deletion: `data-privacy`, requests.
