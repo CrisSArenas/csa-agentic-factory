@@ -41,7 +41,7 @@ The most important question before a decision:
 
 | | How |
 |---|---|
-| Easy to take back | Decide at once, alone, try it. Waiting is dearer than a mistake |
+| Easy to take back | Decide at once, alone, try it. Waiting is more expensive than a mistake |
 | Hard to take back | Sleep a night over it, ask two people, a small trial, write it **before** |
 
 Most decisions are of the first kind and are treated like the second.
@@ -51,7 +51,7 @@ Most decisions are of the first kind and are treated like the second.
 1. What is the question, in one sentence?
 2. What may **not** happen in any case?
 3. At least three options. One of them: do nothing
-4. Criteria with weight, before one looks at the options
+4. Criteria with weight, before you look at the options
 5. What do we not know? Can a trial of a day show it?
 6. The strongest reason **against** the favorite. Write it down
 7. Decide. Date. Look again at ...
@@ -61,7 +61,7 @@ Most decisions are of the first kind and are treated like the second.
 | Reads like a reason | Ask |
 |---|---|
 | "Best practice" | For whom, and why for us? |
-| "Everybody uses it" | For which problem? |
+| "Everyone uses it" | For which problem? |
 | "We know it" | That **is** a reason. Write it openly |
 | "It is modern" | What gets better for the user? |
 | "The boss wants it" | Write: "Given by ..., reason not known to us" |
@@ -86,4 +86,4 @@ Each one: what, why, price, when to look again. Thirty to fifty words. More is s
 
 ## Collecting them
 
-A list in `docs/decisions/README.md`: number, title, state. Nothing else. Who is new reads the titles in five minutes, and then knows the project better than after a week in the code.
+A list in `docs/decisions/README.md`: number, title, state. Nothing else. Anyone new reads the titles in five minutes, and then knows the project better than after a week in the code.
