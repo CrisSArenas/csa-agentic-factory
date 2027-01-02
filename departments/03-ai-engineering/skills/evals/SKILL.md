@@ -9,7 +9,7 @@ metadata:
 
 # Evals
 
-With AI, one always finds three examples on which the new version is better. And three on which it is worse. Without measuring, the one who talks loudest wins. An eval is a collection of real cases, a rule for what is right, and a limit that was written down **before** the run. The hardest part is not the tool, it is to say what "good" is. Whoever has done that work is often half finished with the product.
+With AI, you always find three examples on which the new version is better. And three on which it is worse. Without measuring, the one who talks loudest wins. An eval is a collection of real cases, a rule for what is right, and a limit that was written down **before** the run. The hardest part is not the tool, it is to say what "good" is. Whoever has done that work is often half finished with the product.
 
 ## When to use
 
@@ -65,7 +65,7 @@ Compare **case by case**. How many became better, how many worse? 24 against 26 
 
 ### 9. Read
 
-All failures, and 10 good ones. In groups: why? The largest group is the next task. Often one finds: the case was wrong.
+All failures, and 10 good ones. In groups: why? The largest group is the next task. Often you find: the case was wrong.
 
 ### 10. Keep it alive
 
@@ -73,7 +73,7 @@ Each real fault from production becomes a case. Keep a part hidden, which nobody
 
 ## Done when
 
-- Limit, baseline, result, spread, costs stand on one page
+- Limit, baseline, result, spread, costs are on one page
 - The grader agrees with people in at least nine of ten cases, **measured**
 - All failures were read and grouped
 - One command repeats it
@@ -94,5 +94,6 @@ Each real fault from production becomes a case. Keep a part hidden, which nobody
 | [references/graders.md](references/graders.md) | Code, model as judge, people |
 | [references/numbers.md](references/numbers.md) | How many cases, luck, rare bad things |
 | [references/failures.md](references/failures.md) | The eval says good, and the users say bad |
-| [references/example.md](references/example.md) | Two prompts for support mails |
+| [references/example.md](references/example.md) | Two prompts for support emails |
 | [scripts/compare_runs.py](scripts/compare_runs.py) | Compares two runs case by case |
+| [assets/RESULT.md](assets/RESULT.md) | One page for the decision: the form |
