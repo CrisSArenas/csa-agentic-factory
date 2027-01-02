@@ -6,13 +6,13 @@
 |---|---|---|
 | `failed to start and listen on the port defined by the PORT` | It listens on `127.0.0.1` or another port, or dies before. Most often: a missing setting | Log of this **revision**. Locally: `docker run -e PORT=8080 -p 8080:8080` |
 | `exec format error` | Built on a Mac with ARM | `--platform linux/amd64`, or Cloud Build |
-| 503, `The request failed because the instance could not start` | The same, at scaling | |
+| 503, `The request failed because the instance could not start` | The same, at scaling | Look at the log of the new copy, and try it with the same memory on your computer |
 | 429, `no available instance` | Largest number reached, or it cannot grow so quickly | Is the limit there on purpose (database)? |
 | 504 | Longer than the time limit | Job or queue |
-| `Memory limit of 512 MiB exceeded` | Too small, leak, or files in `/tmp`. **That is memory here** | |
-| First call slow | Cold start. Smallest number 1, startup CPU boost, smaller package | |
+| `Memory limit of 512 MiB exceeded` | Too small, leak, or files in `/tmp`. **That is memory here** | More memory, stream files instead of storing them |
+| First call slow | Cold start. Smallest number 1, startup CPU boost, smaller package | First measure which part is slow |
 | Work after the answer does not happen | The processor is taken away | Cloud Tasks |
-| 403 before the program | The caller has no `run.invoker`, or `ingress` does not allow this way | |
+| 403 before the program | The caller has no `run.invoker`, or `ingress` does not allow this way | Give the caller `run.invoker`, or change `ingress`. Never `allUsers` as a quick way |
 | The release is ready, and nothing changes | Traffic is fixed to an old revision | See [example](example.md) |
 
 ## B. Load balancer
@@ -33,7 +33,7 @@
 | `password authentication failed` with login by identity | Name of the user without `.gserviceaccount.com`, role `cloudsql.instanceUser` is missing |
 | `connection refused` or timeout from Cloud Run | No way into the network, or the connector without `cloudsql.client` |
 | Disk grows, and nobody writes | Logs for point-in-time, or a replication slot that nobody reads |
-| Short break in the night | Maintenance. Set the window. Does the program connect again? |
+| Short break at night | Maintenance. Set the window. Does the program connect again? |
 | Everything slow at 10:00 | Query Insights. Then `sql-tuning` |
 
 ## D. Pub/Sub
@@ -64,7 +64,7 @@ Pods: `kubernetes-troubleshooting`. Special here:
 | `PERMISSION_DENIED`, 403 | `cloud-identity`, part C |
 | `SERVICE_DISABLED` | The API is not switched on in this project |
 | `FAILED_PRECONDITION` | Something is missing before. The text says what |
-| `billing account ... disabled` | Payment failed, or somebody took it away. Everything stops. **Hurry:** after some weeks things are deleted |
+| `billing account ... disabled` | Payment failed, or someone took it away. Everything stops. **Hurry:** after some weeks things are deleted |
 
 ## G. Deleted by mistake
 
@@ -79,4 +79,4 @@ Pods: `kubernetes-troubleshooting`. Special here:
 
 ## H. Money, today
 
-A budget sends mails. It does not stop anything, except where a spend cap is offered and set. Unknown machines, other regions: a stolen key. `cloud-identity`, part F.
+A budget sends emails. It does not stop anything, except where a spend cap is offered and set. Unknown machines, other regions: a stolen key. `cloud-identity`, part F.
