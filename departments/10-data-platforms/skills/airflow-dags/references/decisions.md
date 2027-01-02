@@ -13,7 +13,7 @@ Written for Airflow 3.4. Some features are younger than 3.0, such as `AssetAndTi
 | `Dataset` | `Asset`, from `airflow.sdk` | Import errors |
 | `BashOperator` in the core | In the package `apache-airflow-providers-standard` | Import errors |
 | SLA | Removed. Deadline Alerts, still experimental | Nobody is told about late runs |
-| SubDAG | Removed. Task groups or assets | |
+| SubDAG | Removed. Task groups or assets | Waiting inside SubDAGs could block all workers. Groups only change the picture |
 | The scheduler reads the files | `airflow dag-processor` must run as its own process | No Dag appears after the upgrade |
 
 Check with `ruff check dags/ --select AIR301,AIR302`. Decide about the schedule **before** the upgrade. If you switch later, one scheduled run is skipped.
