@@ -84,7 +84,7 @@ Attention: a required check which does not run because of `paths` stays open for
 
 ## Publishing is another job
 
-Anything with secrets goes into its own workflow, which starts only from the main branch or from a tag, with an `environment` that somebody has to approve. For cloud providers use short-lived identities (OIDC) in place of saved keys. More in `pipeline-audit` and `ship`.
+Anything with secrets goes into its own workflow, which starts only from the main branch or from a tag, with an `environment` that someone has to approve. For cloud providers use short-lived identities (OIDC) in place of saved keys. More in `pipeline-audit` and `ship`.
 
 ## Dangerous
 
