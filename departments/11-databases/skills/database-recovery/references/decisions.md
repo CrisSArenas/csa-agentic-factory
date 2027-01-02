@@ -5,7 +5,7 @@
 | | Question to the owner | Bad answer | Good answer |
 |---|---|---|---|
 | **RPO** | If we must go back, how much work may be lost? | "Nothing" | "5 minutes for orders, 1 day for statistics" |
-| **RTO** | How long may it stand still? | "As short as possible" | "2 hours, each further hour costs about 8,000" |
+| **RTO** | How long may it be down? | "As short as possible" | "2 hours, each further hour costs about 8,000" |
 
 Do it for each database, and not once for the company. "Nothing" has a price. Show it.
 
@@ -70,7 +70,7 @@ Large and important databases use the first, and once a week the second too.
 
 | Part | How |
 |---|---|
-| Who | Somebody who did **not** set it up, with the written guide only |
+| Who | Someone who did **not** set it up, with the written guide only |
 | What | A random database and a random moment, chosen by dice |
 | Where | On a separate machine, with the key from the emergency place |
 | Check | It starts, five known records are right, the engine's check is clean |
