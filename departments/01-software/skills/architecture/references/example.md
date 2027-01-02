@@ -4,7 +4,7 @@
 
 ## 1. The wish
 
-A town wants a system: clubs book halls. An offer lies there: 7 services, Kafka, Kubernetes, 380,000.
+A town wants a system: clubs book halls. An offer is there: 7 services, Kafka, Kubernetes, 380,000.
 
 ## 2. Numbers
 
@@ -22,7 +22,7 @@ A town wants a system: clubs book halls. An offer lies there: 7 services, Kafka,
 ## 3. What may never happen?
 
 1. Two clubs at the same time in the same hall
-2. Somebody sees telephone numbers of youth trainers without a right
+2. Someone sees telephone numbers of youth trainers without a right
 
 ## 4. Design
 
@@ -41,7 +41,7 @@ ALTER TABLE bookings ADD CONSTRAINT one_club_at_a_time
   EXCLUDE USING gist (hall_id WITH =, during WITH &&) WHERE (state = 'valid');
 ```
 
-Two at the same millisecond: one gets a clear message. No lock, no service, no Kafka.
+Two at the same millisecond: you get a clear message. No lock, no service, no Kafka.
 
 ## 5. Modules
 
@@ -55,8 +55,8 @@ Why invoices apart? They change for another reason: price list of the council. A
 |---|---|---|
 | Program gone | Nobody can book. Lists for caretakers were printed yesterday evening | Yes |
 | 400 at 8:00 | Calculated: each booking 15 ms. 400 x 15 = 6 s, one after the other. In truth, side by side. **Tried** with 1,000: slowest 2.1 s | Yes |
-| Everybody presses again | The same club, same hall, same time: refused, "you have it already" | Yes |
-| Somebody deletes a hall | Bookings hang on it: refused. Only "closed from ..." | Yes |
+| Everyone presses again | The same club, same hall, same time: refused, "you have it already" | Yes |
+| Someone deletes a hall | Bookings hang on it: refused. Only "closed from ..." | Yes |
 | Mail server gone | Stays in the table, goes out later | Yes |
 | Club wants its data deleted | Names out, bookings stay as numbers | Yes, written down |
 | The one person is ill | **No.** Second person of the town's IT has practised the release | Now yes |
@@ -81,5 +81,5 @@ Why invoices apart? They change for another reason: price list of the council. A
 ## What to notice
 
 - 112 a day. This number made six services disappear.
-- The most important rule stands in one line of SQL.
-- `town_id` was the one thing for later that was worth it, because it is dear to add.
+- The most important rule is in one line of SQL.
+- `town_id` was the one thing for later that was worth it, because it is expensive to add.
