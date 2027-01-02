@@ -16,7 +16,7 @@ A tool of the company should become open source. 7 years, 4,100 commits. "We hav
 | Package, already published | 1 | 1 |
 | Logs of the pipeline | 12 | 1 |
 
-88 finds read, two hours. 61 times the same test key, 21 check sums.
+88 findings read, two hours. 61 times the same test key, 21 check sums.
 
 The images had been public for a long time. Nobody had counted them as "publishing".
 
