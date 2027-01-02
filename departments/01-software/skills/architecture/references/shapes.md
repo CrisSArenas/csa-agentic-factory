@@ -1,19 +1,19 @@
 # Shapes
 
-## From simple to dear
+## From simple to expensive
 
 | Shape | Good if | Price |
 |---|---|---|
 | One program, one database | Almost always at the beginning | Discipline inside |
 | **One program with modules** | Several subjects, up to 20 or 30 people | Borders must be checked by a machine, otherwise they melt |
-| The same, plus workers | Long work, mails, files | A queue |
+| The same, plus workers | Long work, emails, files | A queue |
 | One service cut out | One part has **other** needs: much load, other language, other safety | Network, releases, traces |
 | Several services by teams | Teams hinder each other | Platform team, contracts, much experience |
 | Events between all | Many want to know what happened | Order, doubles, old events, difficult to follow |
 
 Go one step up only if the present one hurts, and you can say with a number where.
 
-## Good reasons for an own service
+## Good reasons for a separate service
 
 - Scales quite differently: 100 times the load of the rest
 - Must live if the rest is dead, or the other way round
@@ -21,24 +21,24 @@ Go one step up only if the present one hurts, and you can say with a number wher
 - Another team, other rhythm of releases
 - Bought, or in another language for a good reason
 
-Not: "cleaner", "modern", "so that one can reuse it".
+Not: "cleaner", "modern", "so that you can reuse it".
 
 ## How data travel
 
 | | Use | Look at |
 |---|---|---|
 | Ask directly | The answer is needed now | If B is gone, A is gone too |
-| Send an event | Others shall know of it, later is fine | May come twice, in another order |
+| Send an event | Others should know of it, later is fine | May come twice, in another order |
 | Copy by night | Reports | Old by a day, and that is mostly fine |
-| Common table | Never between two owners | |
+| Common table | Never between two owners | Who else writes into it? Every change then needs both teams |
 
-Event and database together: first into an own table in the same transaction (outbox), then send. Otherwise one of both gets lost.
+Event and database together: first into a separate table in the same transaction (outbox), then send. Otherwise one of both gets lost.
 
 ## Long actions over several parts
 
-Order: reserve, pay, send. There is no common transaction. So steps with a **counter-step** for each: pay back, release. And a job that finds and finishes what has got stuck. A state that one can see: `reserved, paid, sent, cancelled`.
+Order: reserve, pay, send. There is no common transaction. So steps with a **counter-step** for each: pay back, release. And a job that finds and finishes what has got stuck. A state that you can see: `reserved, paid, sent, cancelled`.
 
-## What does one take?
+## What do you take?
 
 | Question | Start with |
 |---|---|
