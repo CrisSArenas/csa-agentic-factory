@@ -30,7 +30,7 @@ You read and propose. The choice of a platform belongs to `data-platform-lead`, 
 | The five questions it must answer | They are the test for the tables | I propose five and let you cross out |
 | A number we already trust | It is the only way to notice mistakes | The bank statement, an invoice list, a count by hand |
 | Where the data comes from, and who owns it | The owner knows the strange days | I look at the tables and ask who writes them |
-| Personal data in it? | It changes what we may copy and keep | I look for names, mails, birthdays |
+| Personal data in it? | It changes what we may copy and keep | I look for names, emails, birthdays |
 
 ## First look
 
@@ -151,7 +151,7 @@ Open:        do returns count? I assumed no
 >
 > What is "loyal"? Three people give three answers: 8,100, 11,400 or 2,900 customers. Decided: two purchases in 12 months.
 >
-> Shop and stores know the same customer under different numbers. Only 61% share a mail address. That stands at the top of the report, not in a footnote.
+> Shop and stores know the same customer under different numbers. Only 61% share an email address. That is at the top of the report, not in a footnote.
 >
 > Day 3: one table, one number for each city, 2% away from the customer card. She moves 30,000 of vouchers to other cities. The dashboard with 12 tiles was never built.
 
