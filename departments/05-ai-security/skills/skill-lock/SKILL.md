@@ -13,7 +13,7 @@ A skill is an instruction that your agent follows with your rights. You have rea
 
 ## When to use
 
-- Skills were checked, and shall stay like that
+- Skills were checked, and should stay like that
 - Agent works alone, or in the pipeline
 - Several people change common skills
 - "Since last week it does something different"
@@ -22,13 +22,13 @@ Checking the content: `skill-scan`. Servers with tools: `mcp-audit`. Packages of
 
 ## Safety first
 
-Reading and comparing is free. **Saving new fingerprints is an approval**: only after somebody has read the difference, and never by the agent whose skills they are.
+Reading and comparing is free. **Saving new fingerprints is an approval**: only after someone has read the difference, and never by the agent whose skills they are.
 
 ## Steps
 
 ### 1. Check first
 
-`skill-scan` for everything that lies there. Otherwise you lock in the evil too.
+`skill-scan` for everything that is there. Otherwise you lock in the evil too.
 
 ### 2. Save
 
@@ -64,7 +64,7 @@ Before each run without a person. In the pipeline. Before a release. Daily on ma
 
 ### 7. Something is different
 
-Read the difference. Who, when, why? Wanted: check, save anew, commit both **together**. Not wanted: put the old one back, and search for how it got in.
+Read the difference. Who, when, why? Wanted: check, save again, commit both **together**. Not wanted: put the old one back, and search for how it got in.
 
 ### 8. Try it
 
@@ -72,7 +72,7 @@ Change one letter in a copy. Add a file. Delete one. All three must be reported.
 
 ### 9. Keep the list small
 
-Each locked skill is one that somebody has to read again at each update. Not opened in three months? Delete it, save anew, commit. Ten that somebody knows are safer than 60 that nobody has read.
+Each locked skill is one that someone has to read again at each update. Not opened in three months? Delete it, save again, commit. Ten that someone knows are safer than 60 that nobody has read.
 
 ## Done when
 
