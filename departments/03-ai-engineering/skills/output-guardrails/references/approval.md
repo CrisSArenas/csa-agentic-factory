@@ -4,8 +4,8 @@
 
 | | Alone | Person |
 |---|---|---|
-| Read, search, draft | Yes | |
-| Change, can be taken back, own things | Yes, with "Undo" and log | |
+| Read, search, draft | Yes | Not needed |
+| Change, can be taken back, own things | Yes, with "Undo" and log | Sees it in the log, can take it back |
 | Send to outside | Small, always the same kind: yes | Otherwise |
 | Money | Below a limit, with a limit per day | Above |
 | Delete, sign, rights, health, law | | Always |
@@ -39,11 +39,11 @@ Between "yes" and doing, nothing may change. Store the action with its check sum
 
 ## Who?
 
-Somebody who may do it themselves, and understands it. Not the one who has asked the bot. Large sums: two.
+Someone who may do it themselves, and understands it. Not the one who has asked the bot. Large sums: two.
 
 ## Nobody there?
 
-At night: collect, tell the customer honestly "Somebody will look at it tomorrow until 10". Time runs out = no. Never = yes.
+At night: collect, tell the customer honestly "Someone will look at it tomorrow until 10". Time runs out = no. Never = yes.
 
 ## Learn from it
 
