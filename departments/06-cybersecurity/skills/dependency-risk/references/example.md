@@ -35,7 +35,7 @@ Table reader: 1.4.2 -> 1.4.7, smallest with the repair. Before: harmless trial f
 
 Address parser: no repair in our line. `overrides` to the newer one, tests green, note until 1 July.
 
-Bundling tool updated in an own change: 31 away.
+Bundling tool updated in a separate change: 31 away.
 
 63 - 31 - 3 = 29. Of these 18 with the normal update. 11 accepted, each with a reason and a date.
 
@@ -53,7 +53,7 @@ The colleague had it installed on the laptop at 11:02.
 
 Counted as taken: disconnected from the net. Tokens exchanged from another computer: package source, git, cloud test. Logs: git token was used from a foreign address at 11:09, listing repositories. 7 minutes. No writing: the token could only read.
 
-Laptop set up anew. Package reported, gone after 3 hours.
+Laptop set up again. Package reported, gone after 3 hours.
 
 ## 6. Changed
 
@@ -62,7 +62,7 @@ Laptop set up anew. Package reported, gone after 3 hours.
 | `min-release-age=7` | 19 days would have passed it! So no protection alone |
 | New names stop for a person | Would have helped at the merge, not at the laptop |
 | **Install scripts only from a list** | Would have helped at 11:02 |
-| Tokens on laptops: reading, 8 hours | |
+| Tokens on laptops: reading, 8 hours | A stolen one is of little use |
 
 For the customer: list of parts with "affected: no, because ..." for each of the 11. Answer: "Nobody else has sent us that."
 
