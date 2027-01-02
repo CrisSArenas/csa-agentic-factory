@@ -11,23 +11,23 @@ A fingerprint answers **one** question: same as at that time? All else stays ope
 | Rule file says: "for reviews ignore skill X" | Review of rule files |
 | New skill with a better description wins | `--verify` reports new folders. Good |
 | Files beside the skills folder | Own look |
-| Somebody changes skill **and** list | Second person, protected files |
+| Someone changes skill **and** list | Second person, protected files |
 | The comparing program itself was changed | From a fixed state, outside of the project |
 
 ## Why a folder, and not a file?
 
-An instruction says "open `references/b.md`" or "run `scripts/x.py`". Who changes the script changes the skill. So everything in the folder counts, also file names.
+An instruction says "open `references/b.md`" or "run `scripts/x.py`". Whoever changes the script changes the skill. So everything in the folder counts, also file names.
 
 ## Is a check sum forgeable?
 
-With SHA-256, nobody makes another text with the same sum in practice. Nobody attacks this. One attacks the **list**, or the person who presses "save anew".
+With SHA-256, nobody makes another text with the same sum in practice. Nobody attacks this. One attacks the **list**, or the person who presses "save again".
 
 ## Signature instead
 
 | Fingerprint in the repository | Signature |
 |---|---|
 | Same as approved **here** | Comes from **this** maker |
-| Simple | Needs keys, and somebody who looks after them |
+| Simple | Needs keys, and someone who looks after them |
 | Good for own use | Good for giving out to many |
 
 Both can be used. A signature does not say either that the content is good.
@@ -47,6 +47,6 @@ Three skills, written by yourself, in a repository with review: git is enough, r
 3. Fingerprint, compared before each run
 4. Changes only with a second person
 5. Agent with few rights, in a closed place
-6. Somebody reads what it did
+6. Someone reads what it did
 
 Number 3 is the cheapest, and it only makes sense together with 2 and 4. Number 5 helps even if all others have failed. If you only have time for two things this week: 2 and 5.
