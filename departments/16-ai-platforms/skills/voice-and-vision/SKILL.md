@@ -44,7 +44,7 @@ A PDF with real text: take the text out, without AI. A form on the web is better
 | | Chain: listening -> text model -> speaking | Live model: voice in, voice out |
 |---|---|---|
 | Good | Each step can be seen, changed, checked. Cheaper | Quick, natural, hears the tone |
-| Bad | Slower, tone is lost | Dearer, difficult to check |
+| Bad | Slower, tone is lost | More expensive, difficult to check |
 | For | Telephone with rules, other languages, strict fields | Talking freely, learning, games |
 
 ### 4. The budget of time
@@ -84,7 +84,7 @@ Share finished alone, by field how often people correct, time until the first so
 - Goal for each field was reached with 100 real cases, and by group
 - p95 until the first sound is measured on the **real** way (telephone, mobile network)
 - Invented values: counted, and caught by checks
-- Consent, notice and time of deletion are written, and somebody responsible has signed
+- Consent, notice and time of deletion are written, and someone responsible has signed
 
 ## Common mistakes
 
