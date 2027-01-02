@@ -76,7 +76,7 @@ On Windows, git can turn line endings. Then everything is different there. Fix i
 | Role | May |
 |---|---|
 | Agent | Read skills. Nothing else |
-| Everybody in the team | Compare, propose a change |
+| Everyone in the team | Compare, propose a change |
 | Two named people | Approve a new state of the list |
 | Pipeline | Compare. It has no right to write |
 
