@@ -9,7 +9,7 @@ metadata:
 
 # Switching
 
-Switches are fast and trusting. They learn who is where, and send everything they don't know to everybody. That is why one wrong cable can stop a whole building in two seconds. Good switching means: small areas, clear ports, and protection against the cable that somebody will plug in one day.
+Switches are fast and trusting. They learn who is where, and send everything they don't know to everyone. That is why one wrong cable can stop a whole building in two seconds. Good switching means: small areas, clear ports, and protection against the cable that someone will plug in one day.
 
 ## When to use
 
@@ -78,7 +78,7 @@ Save the configuration. Use the timer. On a trunk, add one VLAN at a time, on bo
 
 ### 7. Prove it
 
-Traffic from a real device in the VLAN to its gateway and back. Counters stand still. Spanning tree has not changed for an hour. And pull one uplink.
+Traffic from a real device in the VLAN to its gateway and back. Counters stop. Spanning tree has not changed for an hour. And pull one uplink.
 
 ## Done when
 
@@ -101,4 +101,4 @@ Traffic from a real device in the VLAN to its gateway and back. Counters stand s
 |---|---|
 | [references/failures.md](references/failures.md) | Loop, flapping, VLAN missing, errors, PoE |
 | [references/decisions.md](references/decisions.md) | Spanning tree, aggregation, access control, stacks |
-| [references/example.md](references/example.md) | A building that stood still each Tuesday |
+| [references/example.md](references/example.md) | A building that stopped each Tuesday |
