@@ -7,8 +7,8 @@
 | `=`, `<`, `>`, `BETWEEN`, `ORDER BY` | B-tree | Right for nine of ten cases. This share is a rule of thumb |
 | `jsonb @>`, arrays, text search | GIN | Slow to write, good to read |
 | `LIKE '%word%'`, similar words | GIN with `pg_trgm` | Needs at least three letters |
-| Ranges, overlap, "nearest" | GiST | |
-| A huge table that only grows, filtered by time | BRIN | Tiny. Works only if the rows lie in this order on disk |
+| Ranges, overlap, "nearest" | GiST | Needed for rules such as "no two bookings overlap" |
+| A huge table that only grows, filtered by time | BRIN | Tiny. Works only if the rows are in this order on disk |
 | Nearest vectors | HNSW from pgvector | See `vector-search` |
 
 ### The order of the columns
