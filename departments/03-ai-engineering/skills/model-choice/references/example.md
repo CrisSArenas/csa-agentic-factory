@@ -58,11 +58,11 @@ Small one reads, code checks. Fits: done. Otherwise the strong one: 12% of 18,60
 
 Calls: 20 + 69 = 89. Corrections: of these, strong gets about three quarters right, rest 3%: 1,116. Not noticed: remains that of the small one, 3,906. Together 5,111. **Worse** than strong alone. Because the unnoticed ones of the small one come through.
 
-Without calculating, everybody would have bet on this form.
+Without calculating, everyone would have bet on this form.
 
 ## 8. Decision
 
-Strong. 577 a month. And: two weeks later, a second check in code (sum against the order, before booking): unnoticed falls to 0.3%. Calculated anew: then middle costs 167 + 1,996 + 502 = 2,665 and strong 577 + 1,376 + 502 = 2,455. The distance shrinks from 644 to 210.
+Strong. 577 a month. And: two weeks later, a second check in code (sum against the order, before booking): unnoticed falls to 0.3%. Calculated again: then middle costs 167 + 1,996 + 502 = 2,665 and strong 577 + 1,376 + 502 = 2,455. The distance shrinks from 644 to 210.
 
 Stays strong. "Look again if: new version, or price falls."
 
