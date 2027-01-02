@@ -24,7 +24,7 @@ Programs do a lot of it better: loops over parts, collecting, sorting out double
 
 ## Different views
 
-Three checkers with the same order find the same. Give each one its own lens: security, wrong numbers, missing cases. Then collect, take out doubles, and let a last one try to **disprove** each find.
+Three checkers with the same order find the same. Give each one its own lens: security, wrong numbers, missing cases. Then collect, take out doubles, and let a last one try to **disprove** each finding.
 
 ## How many at once?
 
