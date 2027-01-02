@@ -32,13 +32,13 @@ Small models forget brackets and invent fields. Force the form through the **ser
 1. Is the card used? Ollama: `ollama ps` shows `100% GPU`, or a part on the processor.
 2. Model is larger than the memory of the card: a smaller one is mostly better than a half-loaded large one.
 3. Thinking is on: 800 invisible words for "yes".
-4. Long input: counts anew each time.
+4. Long input: counts again each time.
 
 ## E. The license is discovered late
 
-Signs: in production since March, and somebody reads the license in June. So the license is step 2. Now: list of places, talk with a lawyer, a second model with Apache or MIT that has passed the test already. That is why you test three to five.
+Signs: in production since March, and someone reads the license in June. So the license is step 2. Now: list of places, talk with a lawyer, a second model with Apache or MIT that has passed the test already. That is why you test three to five.
 
-## F. Somebody has published a "better" version
+## F. Someone has published a "better" version
 
 `name-uncensored-merged-v3-final`. Nobody knows what is in it. Tests of the filters are gone, license unclear, perhaps with a hidden behavior for a certain word. Not for work.
 
@@ -48,4 +48,4 @@ The tasks of the ranking were in the training. The order is made by users who li
 
 ## H. Cleaning up
 
-Models lie in large folders (`~/.cache/huggingface`, `~/.ollama/models`): 20 to 200 GB each. List them, ask, then delete. And stop servers that you started: they hold the memory of the card, also when nobody asks.
+Models are in large folders (`~/.cache/huggingface`, `~/.ollama/models`): 20 to 200 GB each. List them, ask, then delete. And stop servers that you started: they hold the memory of the card, also when nobody asks.
