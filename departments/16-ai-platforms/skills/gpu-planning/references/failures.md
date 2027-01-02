@@ -22,11 +22,11 @@ Memory of the card is not memory of the machine. And the machine needs room too:
 4. Many are slow: too many at the same time, or long inputs. Waiting line, cache for equal beginnings.
 5. Several cards: how are they connected? Over the normal bus instead of NVLink, sharing can be slower than one card.
 6. Heat: `nvidia-smi -q -d PERFORMANCE`. Cards slow down by themselves.
-7. Part of the model lies in the normal memory ("offload"): 10 to 50 times slower.
+7. Part of the model is in the normal memory ("offload"): 10 to 50 times slower.
 
 ## C. Answers are strange
 
-Only since fewer bits? Compare with 16 bit, same examples. Wrong chat template: the model gets other marks than it knows. This is the most frequent cause at own servers. Or a different version of the tokenizer.
+Only since fewer bits? Compare with 16 bit, same examples. Wrong chat template: the model gets other marks than it knows. This is the most frequent cause on your own servers. Or a different version of the tokenizer.
 
 ## D. The card waits
 
@@ -43,7 +43,7 @@ Region or kind is sold out. Ask for other regions, older kinds, other providers.
 
 ## F. The forgotten machine
 
-8 cards, rented on Friday for "a quick test", found on the 30th. 20 an hour x 24 x 25 days = 12,000. So: end time at the start, alarm by price on the same day, and everybody in the team sees the list.
+8 cards, rented on Friday for "a quick test", found on the 30th. 20 an hour x 24 x 25 days = 12,000. So: end time at the start, alarm by price on the same day, and everyone in the team sees the list.
 
 ## G. The error of the card itself
 
