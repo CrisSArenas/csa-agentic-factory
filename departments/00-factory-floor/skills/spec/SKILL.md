@@ -1,6 +1,6 @@
 ---
 name: spec
-description: "Writes down what will be true for the user afterwards, with checks that anyone can run, limits, and what is left out, so that somebody else can build it without asking. Use before building a feature that touches several files or people, before giving work to agents, when 'done' is unclear, for acceptance criteria, or to find out afterwards what was promised."
+description: "Writes down what will be true for the user afterwards, with checks that anyone can run, limits, and what is left out, so that someone else can build it without asking. Use before building a feature that touches several files or people, before giving work to agents, when 'done' is unclear, for acceptance criteria, or to find out afterwards what was promised."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,12 +9,12 @@ metadata:
 
 # Spec
 
-A spec is a promise that can be checked. Not a novel about the feature, and not a design for the code. A good one is short, and somebody who was not there can say at the end: kept, or not kept. The most valuable part is mostly two lines: what we do **not** do, and what happens when something goes wrong.
+A spec is a promise that can be checked. Not a novel about the feature, and not a design for the code. A good one is short, and someone who was not there can say at the end: kept, or not kept. The most valuable part is mostly two lines: what we do **not** do, and what happens when something goes wrong.
 
 ## When to use
 
 - A feature that touches more than one file or person
-- Somebody else, or an agent, will build it
+- Someone else, or an agent, will build it
 - "Done" means something different for each one
 - Afterwards, when nobody knows what was promised
 
@@ -22,13 +22,13 @@ Not for a small change, and not when the goal is still vague. Then first `interv
 
 ## Safety first
 
-Writing is free. If the spec contains rights, personal data, money or deletion, then somebody who may decide it reads exactly these lines and says yes.
+Writing is free. If the spec contains rights, personal data, money or deletion, then someone who may decide it reads exactly these lines and says yes.
 
 ## Steps
 
 ### 1. Goal and reason
 
-One sentence each: "Customers download their invoices by themselves. Support gets 140 requests a month for it." With the number, one knows later if it was worth it.
+One sentence each: "Customers download their invoices by themselves. Support gets 140 requests a month for it." With the number, you know later if it was worth it.
 
 ### 2. What can the user do afterwards?
 
@@ -55,7 +55,7 @@ Speed, size, cost, privacy, who may, languages, devices, until when. Only what i
 
 ### 5. Not included
 
-"No invoices before 2024. No sending by mail. No changes at the layout." Each line saves a discussion.
+"No invoices before 2024. No sending by mail. No changes to the layout." Each line saves a discussion.
 
 ### 6. Risks and open questions
 
@@ -71,7 +71,7 @@ Strike out each sentence that would not change what is built. Goal: one to two p
 
 ### 9. Let it be read
 
-By somebody who builds: "What would you have to guess?" Each answer goes into it. Then the yes of the owner.
+By someone who builds: "What would you have to guess?" Each answer goes into it. Then the yes from the owner.
 
 ### 10. Keep it true
 
@@ -81,7 +81,7 @@ The template is [SPEC.md](https://github.com/CrisSArenas/csa-agentic-factory/blo
 
 ## Done when
 
-- Somebody who was not there could check each line with yes or no
+- Someone who was not there could check each line with yes or no
 - All six kinds of checks are there, or it says why one does not apply
 - The builder has no question left
 - The owner has said yes, also to "not included"
@@ -91,8 +91,8 @@ The template is [SPEC.md](https://github.com/CrisSArenas/csa-agentic-factory/blo
 - Words without a measure: quick, easy, modern, robust, as usual.
 - The design in it: tables, classes, libraries. How is the matter of the builder.
 - Only the normal case.
-- Who may **not** is missing.
-- 14 pages that nobody reads, and the important thing stands on page 9.
+- It does not say who may **not**.
+- 14 pages that nobody reads, and the important thing is on page 9.
 
 ## Files
 
@@ -101,3 +101,4 @@ The template is [SPEC.md](https://github.com/CrisSArenas/csa-agentic-factory/blo
 | [references/checks.md](references/checks.md) | You write checks, or "done" is vague |
 | [references/failures.md](references/failures.md) | The spec is too long, too vague, or ignored |
 | [references/example.md](references/example.md) | A complete one, with what it prevented |
+| [assets/SPEC.md](assets/SPEC.md) | Writing one: the form |
