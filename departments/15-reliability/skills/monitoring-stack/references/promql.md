@@ -1,4 +1,4 @@
-# The PromQL that one needs
+# The PromQL that you need
 
 `[5m]` must be at least four times the distance between two measurements.
 
