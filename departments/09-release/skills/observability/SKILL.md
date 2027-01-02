@@ -9,7 +9,7 @@ metadata:
 
 # Observability
 
-You do not add logs in order to have logs. You add them so that somebody who is tired finds the answer at three o'clock at night. So begin with the **questions**: "Can people buy?" "Since when not?" "Who is affected?" "Which part?" Everything that answers none of these questions costs money and hides the rest.
+You do not add logs in order to have logs. You add them so that someone who is tired finds the answer at three o'clock at night. So begin with the **questions**: "Can people buy?" "Since when not?" "Who is affected?" "Which part?" Everything that answers none of these questions costs money and hides the rest.
 
 ## When to use
 
@@ -77,7 +77,7 @@ Each month: alerts without an action are deleted, missing ones added. After each
 - "Error: something went wrong".
 - Everything is stored forever, and the bill is larger than that for the servers.
 - A job that does not run makes no error. Nobody notices it.
-- Identifier of the user as a label of a number: millions of curves, and the system stands still.
+- Identifier of the user as a label of a number: millions of curves, and the system stops.
 
 ## Files
 
