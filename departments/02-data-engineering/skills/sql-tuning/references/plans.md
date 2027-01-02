@@ -39,13 +39,13 @@ Nested Loop  (cost=0.43..812 rows=12 width=40) (actual time=0.1..9120 rows=18400
 |---|---|---|
 | Seq Scan / Full Scan | Reads everything | Small table, or most rows are needed |
 | Index Scan | Jumps for each row | Few rows |
-| Index Only Scan | Does not need the table | |
+| Index Only Scan | Does not need the table | The table was cleaned recently, so `Heap Fetches` is small |
 | Bitmap Scan | Collects places, then reads in order | Middle amounts |
 | Nested Loop | For each row on the left, look on the right | Few on the left, index on the right |
 | Hash Join | One into memory, the other passes by | Many, without order |
 | Merge Join | Both sorted | Already sorted |
 | Sort ... Disk | Does not fit into memory | Never nice |
-| Batches: 16 | Hash does not fit | |
+| Batches: 16 | Hash does not fit | It is 1. More means disk, so more `work_mem` or fewer rows |
 
 ## Warehouses
 
