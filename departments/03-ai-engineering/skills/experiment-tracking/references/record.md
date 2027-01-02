@@ -7,17 +7,17 @@
 | `id` | `r_0417` | Nobody finds it |
 | `question` | "Does X raise Y by Z?" | Trying around |
 | `parent` | `r_0412` | Compared with what? |
-| `changed` | `rerank: none -> v2` | |
+| `changed` | `rerank: none -> v2` | Nobody knows why the number moved |
 | `code` | Commit, and "clean" or the difference | "It was different then" |
 | `data`, `cases` | Version or check sum | Numbers that cannot be compared |
-| `settings` | All, as a file | |
-| `model` | Exact name out of the answer | |
-| `seed` | 7, 8, 9 | |
-| `score` by group, `spread` | 0.81 (0.79 to 0.83) | |
-| `price`, `minutes` | | |
+| `settings` | All, as a file | A run cannot be repeated |
+| `model` | Exact name out of the answer | The provider changes what the short name means |
+| `seed` | 7, 8, 9 | Luck looks like progress |
+| `score` by group, `spread` | 0.81 (0.79 to 0.83) | A group gets worse, and the average hides it |
+| `price`, `minutes` | 0.42, 11 min | A small gain at ten times the price goes unnoticed |
 | `outputs` | Path to **all** outputs | You cannot look anymore |
-| `state` | done, failed, stopped | |
-| `learned` | One sentence | |
+| `state` | done, failed, stopped | Broken runs are counted as bad results |
+| `learned` | One sentence | The same idea is tried again in March |
 
 ## Smallest form
 
@@ -51,7 +51,7 @@ Not `best`, `final`, `new2`. The number of the run. And one place where stands w
 
 ## Data
 
-Do not copy, but name: version in the table format, date of the snapshot, check sum. Never changed in place. New cases = new version, and the two best old runs are calculated anew with it, so that there is a bridge.
+Do not copy, but name: version in the table format, date of the snapshot, check sum. Never changed in place. New cases = new version, and the two best old runs are calculated again with it, so that there is a bridge.
 
 ## Keep for how long?
 
