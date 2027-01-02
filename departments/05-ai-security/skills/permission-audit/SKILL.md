@@ -9,11 +9,11 @@ metadata:
 
 # Permission audit
 
-Rights grow. Nobody takes them away. Each "always allow", pressed when one was tired, stays for years. For an agent this is worse than for a person: it reads foreign text, it is quick, and it uses whatever it has. What it **may** is the upper limit of what can go wrong. So you do not ask "is it nice?", but: what could it do at worst with everything that it has, today, in combination?
+Rights grow. Nobody takes them away. Each "always allow", pressed by someone who was tired, stays for years. For an agent this is worse than for a person: it reads foreign text, it is quick, and it uses whatever it has. What it **may** is the upper limit of what can go wrong. So you do not ask "is it nice?", but: what could it do at worst with everything that it has, today, in combination?
 
 ## When to use
 
-- Before an agent works without anybody watching
+- Before an agent works without anyone watching
 - New token, new tool, new server, new hook
 - The list of allowed things is long, and nobody knows why
 - After an incident
@@ -37,7 +37,7 @@ Agents, jobs, pipelines, apps. For each one: settings, tokens, servers, hooks, a
 
 ### 2. What may it really do?
 
-Not what the rule is called. `Bash(npm run *)` may run everything that stands in `package.json`, and the agent can write into `package.json`. So: everything.
+Not what the rule is called. `Bash(npm run *)` may run everything that is in `package.json`, and the agent can write into `package.json`. So: everything.
 
 ### 3. What did it use?
 
@@ -94,3 +94,4 @@ Each right has an owner and a reason. In three months again, takes half an hour 
 | [references/narrow.md](references/narrow.md) | From wide to narrow, with examples |
 | [references/failures.md](references/failures.md) | It no longer works, or it still goes through |
 | [references/example.md](references/example.md) | 74 rules of a coding agent |
+| [assets/RIGHTS.csv](assets/RIGHTS.csv) | The list of rights: the table |
