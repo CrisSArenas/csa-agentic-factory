@@ -34,7 +34,7 @@ Ask at each stop:
 | iPhone | VoiceOver | Safari | Settings, Accessibility |
 | Android | TalkBack | Chrome | Settings, Accessibility |
 
-Installing a program needs the yes of the owner of the computer. First steps with NVDA: H jumps to headings, B to buttons, F to form fields, Insert+F7 opens the list of links and headings.
+Installing a program needs the yes from the owner of the computer. First steps with NVDA: H jumps to headings, B to buttons, F to form fields, Insert+F7 opens the list of links and headings.
 
 Listen for:
 
@@ -60,7 +60,7 @@ Turn off the screen and try the task again. This is the most honest trial.
 | Large text: from 24 px, or from about 18.7 px bold | 3 to 1 | 1.4.3 |
 | Edges of fields, icons, state | 3 to 1 | 1.4.11 |
 
-Also check: text on pictures, placeholder, visited links, dark mode, and the color while the mouse is on it. Inactive buttons are an exception, but often a riddle for everybody.
+Also check: text on pictures, placeholder, visited links, dark mode, and the color while the mouse is on it. Inactive buttons are an exception, but often a riddle for everyone.
 
 ## What you note
 
