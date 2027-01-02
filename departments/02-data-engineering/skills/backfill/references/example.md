@@ -2,7 +2,7 @@
 
 *Made up. The arithmetic is real.*
 
-## 1. The find
+## 1. The finding
 
 Chain of cafes with 61 shops. Someone plans staff by "sales by hour", and notices: "In the four shops on the Canary Islands, breakfast is always at nine. I am there at eight, and it is full."
 
