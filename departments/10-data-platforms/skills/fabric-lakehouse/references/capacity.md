@@ -69,7 +69,7 @@ All four change something, so the owner decides. Write down the time and the sta
 In this order, because the first ones cost nothing:
 
 1. **Do less.** Refresh only what changed. Replace the import of large tables by Direct Lake. Remove unused refreshes.
-2. **Protect people from jobs.** Surge protection for the capacity refuses **new** background jobs above a threshold, for example 80%, and accepts them again below a second one. It can also block a single workspace. Jobs are refused then, so somebody must see it.
+2. **Protect people from jobs.** Surge protection for the capacity refuses **new** background jobs above a threshold, for example 80%, and accepts them again below a second one. It can also block a single workspace. Jobs are refused then, so someone must see it.
 3. **Separate.** What must never fail gets its own capacity. Tests and backfills get another one.
 4. **Pay by use for peaks.** On-demand billing for Spark takes these jobs out of the capacity, with a limit that you set. On-demand billing for other kinds of work is in preview. Its limits are checked every five minutes, so the real use can go above them.
 5. **Larger size.** If 1 to 3 are done, and normal days are above 80%.
