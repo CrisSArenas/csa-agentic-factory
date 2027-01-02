@@ -48,7 +48,7 @@ There is almost never an error message. So measure first which of the three ques
 |---|---|---|
 | A user sees a foreign text | The filter was missing in one query | The filter belongs to the server, in one place. In PostgreSQL, row-level security can enforce it. Write a test with two tenants |
 | A deleted document still appears | Its vectors, or the cached answer, are still there | Delete by the id of the source, everywhere. Check the count afterwards |
-| Somebody wants to export "only the vectors" | They seem harmless | Much of the text can be guessed from them. Treat them like the text |
+| Someone wants to export "only the vectors" | They seem harmless | Much of the text can be guessed from them. Treat them like the text |
 
 ## F. "The new model is better"
 
