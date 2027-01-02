@@ -17,7 +17,7 @@ The proxy asked, and got no sensible answer. The error log of the proxy has the 
 
 ## 504 Gateway Timeout
 
-The program runs, and does not answer in time. Do not simply raise the time. What does it wait for? Long work belongs into a queue, with an answer at once and a place to ask.
+The program runs, and does not answer in time. Do not simply raise the time. What does it wait for? Long work belongs in a queue, with an answer at once and a place to ask.
 
 Exactly 60.0 seconds in the log is the default time of the proxy.
 
@@ -34,7 +34,7 @@ Body, address or headers too large. `client_max_body_size`, and the limit of the
 | Cause | Prove |
 |---|---|
 | Rights: each folder on the way needs `x` for the user of the server | `namei -l /srv/www/shop/index.html` |
-| No index file | |
+| No index file | `ls` in the folder of `root`, and the word `index` in the configuration |
 | SELinux | `ausearch -m avc -ts recent`, `restorecon -Rv /srv/www` |
 | A rule, or a WAF in front | Its log |
 
@@ -54,7 +54,7 @@ No site fits the name, so the first one answers. Order, `default_server`, typing
 
 ## The address of the visitor is always the same
 
-It is the one of the proxy in front. `real_ip`. And with it: limits by address count all visitors together, so they suddenly lock out everybody.
+It is the one of the proxy in front. `real_ip`. And with it: limits by address count all visitors together, so they suddenly lock out everyone.
 
 ## Websockets and streams
 
@@ -72,4 +72,4 @@ It is the one of the proxy in front. `real_ip`. And with it: limits by address c
 
 ## Reload without effect
 
-Error in the configuration: nginx keeps the old one, and says it only in the log. Old workers live on, as long as somebody is connected (`worker_shutdown_timeout`). Another file than you think: `nginx -T | head`.
+Error in the configuration: nginx keeps the old one, and says it only in the log. Old workers live on, as long as someone is connected (`worker_shutdown_timeout`). Another file than you think: `nginx -T | head`.
