@@ -21,14 +21,14 @@ What is in there:
 
 | | Why |
 |---|---|
-| `user`, `run` come from the program | The model cannot name somebody else |
+| `user`, `run` come from the program | The model cannot name someone else |
 | `owner=user.id` in the query | No forgotten check afterwards |
 | Foreign and missing: same answer | Does not tell what exists |
 | Amount from the database | Cannot be negotiated |
 | Already done = friendly, no error | Repeats do no harm |
 | Limit across the day | 20 small ones are a large one |
 | Key against doubles, time limit | Network |
-| Log with run and person | Afterwards one can see who |
+| Log with run and person | Afterwards you can see who |
 
 ## Levels
 
