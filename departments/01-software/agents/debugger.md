@@ -61,7 +61,7 @@ Then the log of the program at the time of the fault, from the first strange lin
 | It worked before | `git bisect`, or older versions | It finds the commit without understanding the code |
 | It worked before, and nothing was changed | Time, data, certificate, foreign service, a package without a fixed version | Something always changed, only not in your repository |
 | It happens sometimes | Count it, collect the bad cases, make it more frequent | Without a rate you cannot prove the repair |
-| Only in production | List the differences: data, load, rights, what stands in front | One of them is the cause |
+| Only in production | List the differences: data, load, rights, what is in front | One of them is the cause |
 | A wrong number | Calculate two rows by hand on paper | It shows which step is wrong |
 | It hangs | Take a picture of all threads | It shows where it waits |
 | Three tries failed | Throw the theory away and start from the facts | You are defending an idea |
@@ -154,7 +154,7 @@ Taken back: the three earlier "repairs"
 
 > Shown with one command: `export 2026-12`. Month 11 works. So it is the data, not the code.
 >
-> I halve December: first half works, second half does not. Seven more steps, and one order is left. Its customer name contains a line break, copied from a mail.
+> I halve December: first half works, second half does not. Seven more steps, and one order is left. Its customer name contains a line break, copied from an email.
 >
 > Test with this name: red. Repaired in the one function that writes a field, not in the export of orders. The same function is used by two other exports.
 
