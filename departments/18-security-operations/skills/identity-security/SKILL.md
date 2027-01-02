@@ -9,7 +9,7 @@ metadata:
 
 # Identity security
 
-Attackers do not break in anymore, they log in. With a stolen session, a code that somebody typed in, a friendly call to the help desk. So the password is almost no subject now. The questions are: can the login be tricked, how long does a stolen session live, and what may this account do?
+Attackers no longer break in, they log in. With a stolen session, a code that someone typed in, a friendly call to the help desk. So the password is hardly the question now. The questions are: can the login be tricked, how long does a stolen session live, and what may this account do?
 
 ## When to use
 
@@ -24,8 +24,8 @@ Attackers do not break in anymore, they log in. With a stolen session, a code th
 
 | Free to do | Needs a yes |
 |---|---|
-| Reading settings, reports, proposals | Each change at rules for login: with two emergency accounts, tried **before** |
-| Rules in report mode | Switching on a rule for everybody, closing accounts |
+| Reading settings, reports, proposals | Each change to rules for login: with two emergency accounts, tried **before** |
+| Rules in report mode | Switching on a rule for everyone, closing accounts |
 
 A wrong rule locks out the whole company, including you. First report mode, then a group, then all.
 
@@ -56,7 +56,7 @@ An account is as strong as its **weakest** way in.
 1. All: strong login
 2. Administrators: only passkey, only from managed devices, short sessions
 3. Sensitive programs: managed device
-4. Strange risk: close, or strong login anew
+4. Strange risk: close, or strong login again
 5. Not needed countries and protocols: closed
 6. Exceptions: a group, with a name and an end date. Empty is the goal
 
@@ -78,18 +78,18 @@ More than people. Each with an owner, purpose, few rights, no long secret. AI ag
 
 ### 9. Coming and going
 
-Comes from the personnel system. Who leaves: closed within an hour, sessions and tokens too, and everything that they own (apps, keys, flows) gets a new owner. Change of department: rights **away**, and not only new ones.
+Comes from the HR system. Who leaves: closed within an hour, sessions and tokens too, and everything that they own (apps, keys, flows) gets a new owner. Change of department: rights **away**, and not only new ones.
 
 ### 10. Prove it
 
-With an own test account: try each side door from step 3. Each one refused? Friendly call to the help desk. An app asks for consent. A session copied to another computer, in the test tenant.
+With a separate test account: try each side door from step 3. Each one refused? Friendly call to the help desk. An app asks for consent. A session copied to another computer, in the test tenant.
 
 ## Done when
 
 - Administrators can only log in with something that cannot be tricked
 - All trials from step 10 were refused, with date
 - Exceptions: each has a name and an end
-- Who left on Friday, could do nothing on Friday evening. Tried
+- Whoever left on Friday could do nothing on Friday evening. Tried
 
 ## Common mistakes
 
