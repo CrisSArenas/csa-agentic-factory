@@ -152,7 +152,7 @@ Open:        5 random failures without a known cause
 
 **A normal job.** "Our small library has no checks. Please add some."
 
-> In a fresh clone the tests fail: one reads a file that exists only on the laptop of the author. That is the first find, before any pipeline exists.
+> In a fresh clone the tests fail: one reads a file that exists only on the laptop of the author. That is the first finding, before any pipeline exists.
 >
 > One workflow: install from the lock file, lint, test, on the two versions the library promises. Rights: read. 90 seconds.
 >
