@@ -24,7 +24,7 @@
 | | Wildcard `*.example.com` | Many names in one | One for each service |
 |---|---|---|---|
 | Good | Few to manage | For one website with several names | A stolen key harms one service |
-| Bad | The key lies in many places. `a.b.example.com` is not included | One name fails in the proof, and all of them fail | Needs automation |
+| Bad | The key is in many places. `a.b.example.com` is not included | One name fails in the proof, and all of them fail | Needs automation |
 | Take it | At **one** place: load balancer, CDN | One service | The normal case |
 
 ## Which key?
