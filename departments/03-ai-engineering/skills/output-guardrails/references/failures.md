@@ -15,12 +15,12 @@ Not: one more sentence in the prompt.
 
 | Sign | Remedy |
 |---|---|
-| Words: "kill the process", "breast cancer" | No word lists for meaning. Look at what shall be **done** |
+| Words: "kill the process", "breast cancer" | No word lists for meaning. Look at what should be **done** |
 | A guard model refuses 8% of normal questions | Measure on 200 normal ones. Move the limit, give examples |
 | Schema too narrow: name with 41 letters | Limits from real data |
 | Users go around it (write "k1ll") | They want something legitimate, and do not get it |
 
-Count both: missed bad ones, blocked good ones. Who only counts the first ends with a bot that says no.
+Count both: missed bad ones, blocked good ones. Whoever only counts the first ends with a bot that says no.
 
 ## JSON breaks
 
