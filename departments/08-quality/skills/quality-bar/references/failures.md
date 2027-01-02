@@ -18,7 +18,7 @@ The limit was a wish. Set each value to what you measure today. The bar must pas
 | Slow ones to the night | The rest becomes quick |
 | Delete double tests | See `test-audit` |
 
-Limit for the run before merging: ten minutes. What takes longer goes into the night, and somebody has to look at it in the morning. Name who.
+Limit for the run before merging: ten minutes. What takes longer goes into the night, and someone has to look at it in the morning. Name who.
 
 ## The number improves, and the product does not
 
@@ -44,11 +44,11 @@ An agent is told "make it green", and it changes the test. This is a mistake in 
 
 ## The teams want different things
 
-One bar for everybody is either too low or too high. Make a small common part: secrets, known holes, tests pass, can be built. Everything else is decided by each project. Let nobody lower the common part alone.
+One bar for everyone is either too low or too high. Make a small common part: secrets, known holes, tests pass, can be built. Everything else is decided by each project. Let nobody lower the common part alone.
 
 ## The outside tool changed
 
-After an update, the check finds 80 new things. Fix the version of each tool, and raise it in its own change. Then the new messages are visible, and do not block somebody who changed a text.
+After an update, the check finds 80 new things. Fix the version of each tool, and raise it in its own change. Then the new messages are visible, and do not block someone who changed a text.
 
 ## Nobody knows why a line is there
 
