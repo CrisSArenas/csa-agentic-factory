@@ -30,7 +30,7 @@ Round robin is bad here: requests are very different in length, and equal beginn
 
 ## Chat and batch on the same card?
 
-Yes, if chat has priority (`--scheduling-policy priority`), and batch is stopped when somebody waits. Or by time: batch at night. That is the best way to fill an empty card.
+Yes, if chat has priority (`--scheduling-policy priority`), and batch is stopped when someone waits. Or by time: batch at night. That is the best way to fill an empty card.
 
 ## How do I get answers in a fixed form?
 
@@ -39,7 +39,7 @@ The server forces it: `response_format` with a schema. 100% valid JSON, with lit
 ## Safety
 
 - In front: login, TLS, limits, log. Behind: only the gateway may reach the server
-- Each customer's conversation: the prefix cache is shared. Time differences can show that somebody else has sent the same text. For separate customers: `cache_salt`
+- Each customer's conversation: the prefix cache is shared. Time differences can show that someone else has sent the same text. For separate customers: `cache_salt`
 - No tools inside of the model server. It only calculates
 - Models and server versions fixed, from your own store. Holes in these servers are found often: updates each month
 - Inputs and outputs in logs: only if needed, short, few readers
