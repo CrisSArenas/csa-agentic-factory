@@ -21,7 +21,7 @@ Large or dangerous: afterwards `rollout`. Judging the change: `review-code`. Som
 
 ## Safety first
 
-Merging, publishing, deploying and announcing need a yes of the owner, **for this time**. An old yes does not count for a new release. A published version can often not be taken back: packages are copied within minutes. Secrets come from the store, and never into a command line, text or picture.
+Merging, publishing, deploying and announcing need a yes from the owner, **for this time**. An old yes does not count for a new release. A published version can often not be taken back: packages are copied within minutes. Secrets come from the store, and never into a command line, text or picture.
 
 ## Steps
 
@@ -75,7 +75,7 @@ Changelog, docs (`docs-sync`), ticket, old branches, tell those who were waiting
 
 - The owner has said yes to exactly this commit
 - The real system runs this version, and you have seen it
-- The way back is written down, and somebody is there who can go it
+- The way back is written down, and someone is there who can go it
 - Changelog and docs fit
 
 ## Common mistakes
