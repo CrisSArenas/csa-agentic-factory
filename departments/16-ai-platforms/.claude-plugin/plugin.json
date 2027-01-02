@@ -1,7 +1,7 @@
 {
   "name": "csa-ai-platforms",
   "displayName": "AI platforms",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Specialists for Claude, OpenAI, cloud AI services, open models, model serving, agent frameworks and MLOps.",
   "author": {
     "name": "Cristian Arenas",
