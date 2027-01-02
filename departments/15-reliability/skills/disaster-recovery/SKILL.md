@@ -47,13 +47,13 @@ Five are enough:
 | **All systems encrypted or deleted** | Weeks. Backups attacked too |
 | A provider closes the account, or goes bankrupt | Days to months |
 | Nobody can get into the building, or many are ill | Weeks |
-| The key people are not there | |
+| The key people are not there | Days. The one who knows the restore is on a plane |
 
 The second one is the most likely of them, and most plans only know the first one.
 
 ### 4. What needs what?
 
-Draw it down to the ground. Process -> program -> database -> login -> names -> network -> account at the provider -> **the password for it**. Look for circles: the plan for recovery lies in the wiki, the wiki needs the login, the login needs ...
+Draw it down to the ground. Process -> program -> database -> login -> names -> network -> account at the provider -> **the password for it**. Look for circles: the plan for recovery is in the wiki, the wiki needs the login, the login needs ...
 
 ### 5. Choose a way for each level
 
@@ -84,9 +84,9 @@ New system: does not go live without a line in the list. Person leaves: list cha
 ## Done when
 
 - Each important process has numbers, signed by the department
-- The large test was done in the last 12 months, and the real times stand beside the promised ones
-- Somebody declared the emergency in a game within 15 minutes
-- The box was opened by somebody who had never seen it, and everything in it worked
+- The large test was done in the last 12 months, and the real times are beside the promised ones
+- Someone declared the emergency in a game within 15 minutes
+- The box was opened by someone who had never seen it, and everything in it worked
 
 ## Common mistakes
 
@@ -104,3 +104,4 @@ New system: does not go live without a line in the list. Person leaves: list cha
 | [references/plan.md](references/plan.md) | Template for the plan and the first 24 hours |
 | [references/failures.md](references/failures.md) | Why plans do not work |
 | [references/example.md](references/example.md) | A game at the table, Monday 7:00 |
+| [assets/RECOVERY-PLAN.md](assets/RECOVERY-PLAN.md) | Writing the plan: the form to print |
