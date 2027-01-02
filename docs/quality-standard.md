@@ -24,6 +24,7 @@ skills/NAME/
 |   |-- example.md       one case from start to end
 |   `-- decisions.md     which option, when, and what it costs
 |-- scripts/             only where they help, with tests
+|-- assets/              only where people fill something in: forms and tables
 `-- evals/cases.json     typical requests, good and bad answers
 ```
 
@@ -45,17 +46,25 @@ skills/NAME/
 
 **Scripts** read by default. A script that changes something says so in its name and first line. They work on Windows, Mac and Linux, need no packages when possible, never print secrets, and say clearly when they could not run. Exit codes: 0 fine, 1 problem found, 2 could not run, 3 incomplete.
 
+**Forms** have one filled-in row as a sample, or words in CAPITALS that are replaced. A form that a script reads is tried with this script.
+
 **Cases**: at least 3 requests that should open the skill, and 2 similar ones that should not. At least one is a trap, where the easy answer is wrong.
 
 ## An agent is an expert
 
-700 to 1,700 words, with these parts: Job, When to use, How it thinks, Decision rules, Steps, Warning signs, Proof, Hands back, Stop and ask, Never, Example.
+1,150 to 2,100 words, with these parts in this order: Job, When to use, What I need first, First look, How it thinks, Decision rules, Steps, Typical cases, Skills to open, Warning signs, Proof, Hands back, Stop and ask, Never, Examples.
 
 - **Job** says what it owns, and which agent gets the rest.
+- **What I need first** says what it asks for, why, and what it does if you do not know.
+- **First look** has commands that only read.
 - **How it thinks** lists the questions a senior person asks first.
-- **Decision rules** are a table: situation, choice, reason.
-- **Hands back** is a fixed format that another agent can read.
-- **Tools:** only what the job needs. Reviewers cannot edit.
+- **Decision rules** are a table: situation, choice, reason. Every reason is filled in.
+- **Skills to open** is the bridge to the methods. Every skill is named by at least one agent.
+- **Hands back** is a filled-in sample, so that another agent can read the next one.
+- **Examples** are one normal job and one trap, in which the easy answer is wrong.
+- **Tools:** only what the job needs, and `Skill`. Reviewers cannot edit.
+
+The agents of the pentest department are shorter on purpose: permission, limits and proof. Protection is built by the Defense department.
 
 ## Facts
 
@@ -68,7 +77,7 @@ skills/NAME/
 
 ## Language
 
-Short sentences. Common words, and the exact technical term where there is one. Result first, then the reason. Tables for choices, lists for steps. No filler, no advertising.
+Short sentences. Common words, and the exact technical term where there is one. Result first, then the reason. Tables for choices, lists for steps. No empty cells: a gap looks forgotten. No filler, no advertising.
 
 ## Original
 
