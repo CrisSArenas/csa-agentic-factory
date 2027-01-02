@@ -7,7 +7,7 @@
 | Smoke | Does the test itself work? | 1 to 5 users, a minute |
 | Normal | Is the busiest minute of today fine? | Expected load, 30 min |
 | **To the limit** | Where does it break, and how? | Up in steps of 10 to 20%, each 5 min |
-| Peak | A mail goes out, all come at once | From 10% to 300% in 30 s |
+| Peak | An email goes out, all come at once | From 10% to 300% in 30 s |
 | Long | Leaks, full disks, pools? | 70%, 8 to 24 hours |
 
 If there is time for only one: to the limit.
@@ -57,11 +57,11 @@ export default function () {
 | Size | Same machines. If it is half: calculate with care. Databases do not halve simply |
 | Way | Through the real entrance, with TLS |
 
-Traces of the test must be recognizable (header), so that they get out of statistics, and mails do not go to real people.
+Traces of the test must be recognizable (header), so that they get out of statistics, and emails do not go to real people.
 
 ## In production?
 
-The most honest place, and the most dangerous one. Only with: a yes, a quiet hour, a second person at the stop, only reading or marked ways, steps of 10%, and everybody knows about it. Also the provider, if he demands it.
+The most honest place, and the most dangerous one. Only with: a yes, a quiet hour, a second person at the stop, only reading or marked ways, steps of 10%, and everyone knows about it. Also the provider, if he demands it.
 
 ## Reading
 
@@ -70,7 +70,7 @@ For each step, in one table:
 | Load | Done | p95 | Errors | Processor | Connections | Waiting for |
 |---|---|---|---|---|---|---|
 
-Look for the **bend**: load goes up, and "done" does not. What was full in this moment? Only one thing. If nothing looks full: pools, threads, locks, a limit of somebody else, or the test machine.
+Look for the **bend**: load goes up, and "done" does not. What was full in this moment? Only one thing. If nothing looks full: pools, threads, locks, a limit of someone else, or the test machine.
 
 Repair this one, and test again: the next one appears. Mostly three to four rounds.
 
