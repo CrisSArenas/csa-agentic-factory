@@ -9,7 +9,7 @@ metadata:
 
 # Start
 
-This is the front door. It costs one minute, and saves hours of doing the wrong thing well. Most requests need **less** process than one believes. Some need much more. The difference is not the size of the work, but what happens if it goes wrong.
+This is the front door. It costs one minute, and saves hours of doing the wrong thing well. Most requests need **less** process than people think. Some need much more. The difference is not the size of the work, but what happens if it goes wrong.
 
 ## When to use
 
@@ -45,8 +45,8 @@ One sentence, in your words: "You want customers to get their invoice as a PDF, 
 | If it goes wrong | Care |
 |---|---|
 | Easy to undo | Checks are enough |
-| Hard to undo | Checks, and a review by somebody else |
-| Cannot be undone: data lost, secrets out, messages sent, money spent | Checks, two independent reviews, and a yes of the owner |
+| Hard to undo | Checks, and a review by someone else |
+| Cannot be undone: data lost, secrets out, messages sent, money spent | Checks, two independent reviews, and a yes from the owner |
 
 This question decides more than "how many lines?".
 
@@ -85,7 +85,7 @@ Cut it: "Repair the login, and also make the page nicer, and can we have a repor
 
 ## Done when
 
-- The goal stands in one sentence, and the owner would say yes to it
+- The goal is in one sentence, and the owner would say yes to it
 - One path is chosen and named, with the level of care
 - Its first step has begun
 
