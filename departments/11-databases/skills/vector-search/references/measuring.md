@@ -75,8 +75,8 @@ Exit codes for the build: 0 fine, 1 below `--min`, 2 could not run, 3 some quest
 | `ef_search` | Recall@10 | Middle time | Slowest 5% |
 |---|---|---|---|
 | 40 | fill in | fill in | fill in |
-| 100 | | | |
-| 200 | | | |
+| 100 | measure | measure | measure |
+| 200 | measure | measure | measure |
 
 Use the same questions, a warm cache, and the normal load next to it. Choose the **smallest** value that reaches the target. After that the curve is flat: you pay time, and get almost nothing.
 
