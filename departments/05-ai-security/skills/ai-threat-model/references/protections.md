@@ -1,6 +1,6 @@
 # What helps
 
-## How much can one rely on it?
+## How much can you rely on it?
 
 | Protection | Holds if the model is completely taken over? |
 |---|---|
