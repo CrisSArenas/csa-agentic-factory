@@ -43,7 +43,7 @@ See [decisions](references/decisions.md). In short: the `slim` version of the of
 FROM python:3.13-slim@sha256:...
 ```
 
-A tool (Renovate, Dependabot) then suggests new digests. A digest without such a tool gets old without anybody noticing.
+A tool (Renovate, Dependabot) then suggests new digests. A digest without such a tool gets old without anyone noticing.
 
 ### 3. Two stages
 
