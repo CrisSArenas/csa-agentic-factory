@@ -22,7 +22,7 @@ Decision:  install after change: step 1 deleted, right narrowed
 By:        Ana, 4 May. Look again at each update
 ```
 
-Everything that was not done stands there too.
+Everything that was not done is written there too.
 
 ## Large collections
 
