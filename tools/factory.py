@@ -1724,8 +1724,9 @@ def add_guard(target, project):
 
 # -------------------------------------------------------------------- check
 
-AGENT_PARTS = ("Job", "When to use", "Steps", "Hands back", "Never")
-DEEP_AGENT_PARTS = ("How it thinks", "Decision rules", "Warning signs", "Proof", "Stop and ask", "Example")
+AGENT_PARTS = ("Job", "When to use", "Steps", "Skills to open", "Hands back", "Never")
+DEEP_AGENT_PARTS = ("Job", "When to use", "What I need first", "First look", "How it thinks", "Decision rules", "Steps",
+                    "Typical cases", "Skills to open", "Warning signs", "Proof", "Hands back", "Stop and ask", "Never", "Examples")
 SKILL_PARTS = ("When to use", "Steps", "Done when", "Common mistakes")
 NEEDED = ("README.md", "AGENTS.md", "CLAUDE.md", "TEAM.md", "SKILLS.md", "ORCHESTRATION.md", "SECURITY.md",
           "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "NOTICE", "CITATION.cff", ".claude-plugin/marketplace.json")
@@ -1790,6 +1791,12 @@ def skill_problems(folder, platform):
     for reference in references:
         if f"references/{reference.name}" not in read_text(main):
             found.append(f"SKILL.md does not mention references/{reference.name}")
+    for form in (folder / "assets").glob("*"):
+        if f"assets/{form.name}" not in read_text(main):
+            found.append(f"SKILL.md does not mention assets/{form.name}")
+        template = ROOT / "templates" / form.name
+        if template.exists() and read_text(template) != read_text(form):
+            found.append(f"assets/{form.name} and templates/{form.name} are not the same")
     if platform:
         dates = re.findall(r"\b20\d\d-\d\d-\d\d\b", "".join(read_text(p) for p in references))
         if not any("hecked" in read_text(p) for p in references) or not dates:
@@ -1817,6 +1824,20 @@ def skill_problems(folder, platform):
     except (ValueError, KeyError, TypeError):
         found.append("evals/cases.json has a wrong format")
     return found
+
+
+def empty_cells(text):
+    """Rows of a table that end with an empty cell. The reader does not know if it was forgotten."""
+    body = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
+    lines = body.splitlines() + [""]
+    return [line.strip()[:60] for line, after in zip(lines, lines[1:])
+            if line.startswith("|") and re.search(r"\|\s*\|\s*$", line) and not re.match(r"\|[\s:|-]+\|\s*$", after)]
+
+
+def names_in(text, part):
+    """The names in `code` inside one section."""
+    body = re.search(rf"^## {part}\n(.*?)(?=^## |\Z)", text, re.DOTALL | re.MULTILINE)
+    return re.findall(r"`([a-z0-9-]+)`", body.group(1)) if body else []
 
 
 def routing(entries):
@@ -1872,7 +1893,7 @@ def cmd_check(args):
     skills = {meta.get("name") for e in catalog() for _, meta in e["skills"]}
     pages = {
         "TEAM.md": list_page("The team", f"{len(agents)} agents in {len(entries)} departments. Each one has one job.", "agents", entries),
-        "SKILLS.md": list_page("The skills", f"{len(skills)} skills in {len(entries)} departments. Each one is about a page long.", "skills", entries),
+        "SKILLS.md": list_page("The skills", f"{len(skills)} skills in {len(entries)} departments. Each one is a kit: a method, reference pages, an example, and sometimes a script or a form.", "skills", entries),
     }
     for name, text in ({} if args.only else pages).items():
         if args.fix:
@@ -1907,22 +1928,44 @@ def cmd_check(args):
                 if AUTHOR not in text:
                     bad(path, "has no author credit")
                 deep = args.strict or entry["path"].name >= "10" or (path.parent / "references").exists() or "\n## How it thinks\n" in text
-                if len(text.split()) > (1700 if kind == "agents" else 1300):
+                if len(text.split()) > (2100 if kind == "agents" else 1300):
                     bad(path, "is too long. Move details to a reference file")
-                if deep and kind == "agents" and len(text.split()) < 700:
-                    bad(path, f"has only {len(text.split())} words. An expert needs 700 or more")
+                if deep and kind == "agents" and len(text.split()) < 1150:
+                    bad(path, f"has only {len(text.split())} words. An expert needs 1,150 or more")
+                if kind == "agents":
+                    if "Skill" not in re.split(r"[,\s]+", str(meta.get("tools", "Skill"))):
+                        bad(path, "cannot open skills. Add Skill to its tools")
+                    for named in names_in(text, "Skills to open"):
+                        if named not in skills:
+                            bad(path, f"section 'Skills to open' names a skill that does not exist: {named}")
+                    guide = entry["path"] / "AGENTS.md"
+                    if guide.exists() and f"`{name}`" not in read_text(guide):
+                        bad(guide, f"does not say when to use {name}")
                 if deep and kind == "skills":
                     for problem in skill_problems(path.parent, entry["path"].name >= "10"):
                         bad(path.parent, problem)
-                for part in parts + (DEEP_AGENT_PARTS if deep and kind == "agents" else ()):
+                for part in DEEP_AGENT_PARTS if deep and kind == "agents" else parts:
                     body = re.search(rf"^## {part}\n(.*?)(?=^## |\Z)", text, re.DOTALL | re.MULTILINE)
                     if not body or len(body.group(1).split()) < 4:
                         bad(path, f"section '{part}' is missing or empty")
     files = [p for p in ROOT.rglob("*.md") if not {".git", "node_modules", "worktrees"} & set(p.parts) and not p.name.startswith("PLAN")]
     if args.only:
         files = [p for p in files if any(e["path"] in p.parents for e in entries)]
+    used = {name for e in catalog() for path, _ in e["agents"] for name in names_in(read_text(path), "Skills to open")}
+    for entry in entries:
+        for path, meta in entry["skills"]:
+            if meta.get("name") not in used:
+                bad(path.parent, "is not named by any agent in 'Skills to open', so no agent will open it")
+    roles = {name.rsplit("-", 1)[-1] for name in agents if name and "-" in name} - {"case"}
     for path in files:
         text = read_text(path)
+        if (ROOT / "departments") in path.parents and "assets" not in path.parts:
+            for row in empty_cells(text):
+                bad(path, f"has a table row with an empty last cell: {row}")
+        if "templates" not in path.parts and path.name != "CHANGELOG.md":
+            for name in set(re.findall(r"`([a-z0-9]+(?:-[a-z0-9]+)+)`", re.sub(r"```.*?```", "", text, flags=re.DOTALL))):
+                if name.rsplit("-", 1)[-1] in roles and name not in agents and name not in skills:
+                    bad(path, f"mentions an agent that does not exist: {name}")
         if re.search(r"\b(?:TODO|FIXME|TBD|lorem ipsum)\b", text):
             bad(path, "has unfinished text")
         body = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
@@ -1933,6 +1976,12 @@ def cmd_check(args):
             if kind not in (skills if name == "skill" else agents):
                 bad(path, f"mentions a {name} that does not exist: {kind}")
     market = json.loads(read_text(ROOT / ".claude-plugin" / "marketplace.json"))
+    versions = {p["version"] for p in market["plugins"]} | {e["plugin"]["version"] for e in catalog()}
+    if versions != {VERSION} or f'version: "{VERSION}"' not in read_text(ROOT / "CITATION.cff") or f"## {VERSION} " not in read_text(ROOT / "CHANGELOG.md"):
+        bad(".claude-plugin/marketplace.json", f"versions differ. All plugins, CITATION.cff, CHANGELOG.md and the tool must say {VERSION}")
+    counts = f"agents-{len(agents)}-", f"skills-{len(skills)}-", f"departments-{len(catalog())}-"
+    if not all(count in read_text(ROOT / "README.md") for count in counts):
+        bad("README.md", f"has old numbers. It needs {', '.join(c.strip('-') for c in counts)}")
     listed = {p["source"] for p in market["plugins"]}
     for entry in entries:
         if f"./departments/{entry['path'].name}" not in listed:
