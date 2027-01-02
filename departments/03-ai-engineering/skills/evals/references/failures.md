@@ -16,11 +16,11 @@ Cases too easy, or the grader lets everything pass. Give it a stupid answer. The
 
 ## Jumps without a change
 
-Model behind the name was updated, judge was updated, data of the tools have changed, somebody has corrected cases. Keep: exact name of the model, version of cases, judge. Let the old version run along each time as a check.
+Model behind the name was updated, judge was updated, data of the tools have changed, someone has corrected cases. Keep: exact name of the model, version of cases, judge. Let the old version run along each time as a check.
 
 ## It gets better in the eval and not in life
 
-Learned by heart: prompt contains answers from the cases, or the 30 cases were looked at so often. Hidden pile. And look in the prompt: does it contain sentences that only fit to one case?
+Learned by heart: prompt contains answers from the cases, or the 30 cases were looked at so often. Hidden pile. And look in the prompt: does it contain sentences that only fit one case?
 
 ## The agent finds a shortcut
 
@@ -40,7 +40,7 @@ Three piles: 20 cases in a minute with each change; 200 before a release; everyt
 
 ## It costs too much
 
-Judge by a small model, if it agrees well enough with people. Keep answers and judge them anew without calling again. Batch. Fewer repeats for stable cases.
+Judge by a small model, if it agrees well enough with people. Keep answers and judge them again without calling again. Batch. Fewer repeats for stable cases.
 
 ## Only the number is passed on
 
