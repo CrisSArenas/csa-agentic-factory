@@ -64,14 +64,14 @@ Without round 9: 188. Then by hand on a real phone, slow network:
 
 | | Before | After |
 |---|---|---|
-| Until one can use it | 6.1 s | 3.4 s |
+| Until you can use it | 6.1 s | 3.4 s |
 
 Merged in two parts, each one readable: libraries (2, 3, 6), browsers (8, 10).
 
 ## 7. What stays
 
 - `bench/size.js` in the pipeline: above 210 is red
-- The list of tries is in the repository. In half a year, somebody proposes the slider in CSS again. There it stands why not
+- The list of tries is in the repository. In half a year, someone proposes the slider in CSS again. There it stands why not
 - Round 7 was a good idea, only not for this loop. Task on the board: search index on the server
 
 ## What to notice
