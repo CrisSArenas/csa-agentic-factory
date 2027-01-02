@@ -76,7 +76,7 @@ Trend with range, and the day. Then minus the time that you need for enlarging. 
 
 ### 8. Choose
 
-Cheapest first: do less (remember answers, ask once), make it quicker (index), later (queue), larger, more, build it anew.
+Cheapest first: do less (remember answers, ask once), make it quicker (index), later (queue), larger, more, build it new.
 
 ### 9. For the large day
 
@@ -110,3 +110,4 @@ Expected against real. The next plan is better by this.
 | [references/failures.md](references/failures.md) | How systems fall over, and the way back |
 | [references/example.md](references/example.md) | Black Friday with a pool of 20 |
 | `scripts/forecast.py` | On which day is it full? Reads a CSV |
+| [assets/LOAD-PLAN.md](assets/LOAD-PLAN.md) | A large day: the form |
