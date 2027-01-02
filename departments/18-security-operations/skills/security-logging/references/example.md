@@ -42,14 +42,14 @@ On Tuesday, two others get only the question: "What happened yesterday between 1
 
 | | GB a day | |
 |---|---|---|
-| Refused ones: only counted, by hour | 96 -> 0.1 | |
-| Load balancer into cheap storage, 12 months, fetched when needed | 61 -> 0 in the SIEM | |
-| Programs: into the system for operation | 48 -> 0 | |
-| Mailbox audit, all kinds of sign-ins | + 2 | |
-| DNS | + 6 | |
-| Own audit log | + 0.3 | |
-| Rest | 15 | |
-| **In the SIEM** | 23.4 | |
+| Refused ones: only counted, by hour | 96 -> 0.1 | One line an hour shows a wave too |
+| Load balancer into cheap storage, 12 months, fetched when needed | 61 -> 0 in the SIEM | Needed twice a year |
+| Programs: into the system for operation | 48 -> 0 | They help developers, not defenders |
+| Mailbox audit, all kinds of sign-ins | + 2 | What the last attack would have shown |
+| DNS | + 6 | Names that only one computer asks for |
+| Own audit log | + 0.3 | Who changed the SIEM itself |
+| Rest | 15 | unchanged |
+| **In the SIEM** | 23.4 | before: 220 |
 
 Price: 220 x 30 x 1.10 = 7,260 a month before. Now 23.4 x 30 x 1.10 = 772, plus storage 190.
 
@@ -63,11 +63,11 @@ One test failed in a good way: export of a list with `=cmd|...` as a name. In th
 
 Another story, other people. 10 of 10, in 25 minutes. "18,240 records, list 9, for tenant 31, from the VPN address, two minutes after the new role."
 
-And question 10: an administrator of the cluster tries to delete lines in the log account. Refused, and after 4 minutes somebody called them.
+And question 10: an administrator of the cluster tries to delete lines in the log account. Refused, and after 4 minutes someone called them.
 
 ## 7. Two months after that
 
-A customer: "Somebody has our list of contacts." Answer on the same day, from the audit log: no export by support, no strange login. One export, by an employee of the **customer**, one day before he left. They could show the line.
+A customer: "Someone has our list of contacts." Answer on the same day, from the audit log: no export by support, no strange login. One export, by an employee of the **customer**, one day before he left. They could show the line.
 
 That ended the matter in one telephone call.
 
