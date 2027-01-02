@@ -11,7 +11,7 @@ if (!canDelete(user, project)) return res.status(403).end();
 await db.project.delete({ where: { id: project.id } });
 ```
 
-`canDelete` had become `async` in March, because it now asks the database. Without `await` it is a promise. `!promise` is always false. So: everybody may. For two months, tests green, because they only tried the administrator.
+`canDelete` had become `async` in March, because it now asks the database. Without `await` it is a promise. `!promise` is always false. So: everyone may. For two months, tests green, because they only tried the administrator.
 
 Repair: `await`. One word. "Closed."
 
@@ -45,7 +45,7 @@ This one is worse than the original. And has no `await` at all.
 
 ## 5. Count
 
-6 + 3 = 9 with the original. Reachable by everybody: 2. By users: 5. Internal: 2.
+6 + 3 = 9 with the original. Reachable by everyone: 2. By users: 5. Internal: 2.
 
 Was the webhook used? Log: compared 14 months of "paid" with the payment service: all exist there. No.
 
@@ -66,7 +66,7 @@ Test over all addresses that delete or change, with a normal user: expects 403. 
 
 ## 9. Told
 
-"If a check is `async` and you forget `await`, everybody gets in. Please use `require...()`, it throws." Two lines, in the channel. Template for new services changed as well: it contained the old form.
+"If a check is `async` and you forget `await`, everyone gets in. Please use `require...()`, it throws." Two lines, in the channel. Template for new services changed as well: it contained the old form.
 
 Three other repositories of the company: 4 more.
 
