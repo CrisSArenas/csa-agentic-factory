@@ -14,9 +14,9 @@ trip_id, customer_hash, start_time, start_lat, start_lon, end_time, end_lat, end
 
 ## 2. Is it?
 
-`customer_hash` = simple hash of the customer number. Numbers run from 1 to 41,000. All calculated in under a second: number known, and who has the customer list, has everybody.
+`customer_hash` = simple hash of the customer number. Numbers run from 1 to 41,000. All calculated in under a second: number known, and who has the customer list, has everyone.
 
-Without the hash then? Tried on the own data, with a yes, and with a colleague who agreed: "Ana starts on workdays at about 7:40 near her home, and goes to our office."
+Without the hash then? Tried on our own data, with a yes, and with a colleague who agreed: "Ana starts on workdays at about 7:40 near her home, and goes to our office."
 
 ```sql
 SELECT customer_hash, COUNT(*) FROM trips
@@ -58,7 +58,7 @@ Cells with "below 10": 38% of the cells, but only 2.1% of the trips. Good for th
 
 Trap: in a dead-end street with two houses, sums of months allow conclusions, by taking them from each other. Sections with fewer than 5 houses joined with the neighbor.
 
-Gender and age wanted after all? As an own table by district and year. Not combined.
+Gender and age wanted after all? As a separate table by district and year. Not combined.
 
 ## 6. And at home?
 
