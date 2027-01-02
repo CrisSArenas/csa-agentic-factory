@@ -9,7 +9,7 @@ metadata:
 
 # Test audit
 
-A test is an alarm. You do not judge an alarm by its number of wires, but by one question: **does it ring when somebody breaks in?** So this audit breaks things on purpose and listens. Coverage only says which lines were run. It does not say that anybody looked at the result.
+A test is an alarm. You do not judge an alarm by its number of wires, but by one question: **does it ring when someone breaks in?** So this audit breaks things on purpose and listens. Coverage only says which lines were run. It does not say that anyone looked at the result.
 
 ## When to use
 
@@ -22,7 +22,7 @@ Writing tests for a new feature: `test-first`. Setting limits for the project: `
 
 ## Safety first
 
-Break code only in a copy or on your own branch, and check at the end that nothing of it remains. Look where the tests go: do they use a real database, real mails, real payments? Then stop and report it at once. Do not delete a test before you can say what it protected.
+Break code only in a copy or on your own branch, and check at the end that nothing of it remains. Look where the tests go: do they use a real database, real emails, real payments? Then stop and report it at once. Do not delete a test before you can say what it protected.
 
 ## Steps
 
