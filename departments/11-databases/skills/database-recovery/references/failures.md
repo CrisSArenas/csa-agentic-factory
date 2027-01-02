@@ -40,7 +40,7 @@ Signs: `invalid page in block` (PostgreSQL), `Database page corruption` (InnoDB)
    - SQL Server: `REPAIR_ALLOW_DATA_LOSS` on a copy. Then look at what is missing.
 6. **Find the cause** before you trust this machine again: disk, controller, memory, a file copied while the server was running.
 
-Damage is often weeks old when somebody finds it. Then it is in all newer backups too. That is the reason for regular checks.
+Damage is often weeks old when someone finds it. Then it is in all newer backups too. That is the reason for regular checks.
 
 ## E. Ransomware, or a stolen account
 
@@ -55,7 +55,7 @@ Damage is often weeks old when somebody finds it. Then it is in all newer backup
 | Sign | Cause | Repair |
 |---|---|---|
 | "Duplicate key" when adding new rows | The counter is behind the highest id | Set the sequence or `AUTO_INCREMENT` to the maximum |
-| Customers get old mails again | Jobs ran on the restored server | Switch off jobs **before** the start. Tell the customers |
+| Customers get old emails again | Jobs ran on the restored server | Switch off jobs **before** the start. Tell the customers |
 | Search and reports show other numbers | They were not restored to the same moment | Fill them again from the database |
 | Files and rows do not fit together | The files live in other storage, with their own backup | Compare both lists. Plan the same moment for both |
 | A payment exists at the bank, and not here | It happened after the chosen moment | A list from the other system, and enter it by hand |
