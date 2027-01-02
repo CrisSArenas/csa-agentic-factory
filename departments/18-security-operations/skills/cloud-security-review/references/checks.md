@@ -26,7 +26,7 @@ Each one with: yes, no, not looked at. Commands only read.
 
 ## Data
 
-17. Which storage has personal data? Does somebody know?
+17. Which storage has personal data? Does someone know?
 18. Versions, lock, protection against deletion?
 19. Backup in another account?
 20. Secrets in a store, or in settings?
@@ -51,7 +51,7 @@ Each one with: yes, no, not looked at. Commands only read.
 
 31. Administration logged in **all** regions and accounts, to another account?
 32. Accesses to sensitive data?
-33. Can somebody from here delete them?
+33. Can someone from here delete them?
 34. Threat detection of the cloud on (GuardDuty, Defender, Security Command Center)?
 35. Who gets the alarm, when was the last one answered?
 
