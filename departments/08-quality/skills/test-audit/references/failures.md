@@ -10,7 +10,7 @@ Then the audit is short: everything is a hole. Do not ask for 500 tests. Propose
 
 ## The tests touch something real
 
-The test run writes to a real database, sends mails or makes payments. Stop. Tell the owner at once which system and since when, without printing any keys. First separate the systems, then go on. Tests that are started with real keys are an open door.
+The test run writes to a real database, sends emails or makes payments. Stop. Tell the owner at once which system and since when, without printing any keys. First separate the systems, then go on. Tests that are started with real keys are an open door.
 
 ## Nobody has time for repairs
 
