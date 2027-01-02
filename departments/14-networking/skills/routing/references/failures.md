@@ -13,7 +13,7 @@ Ask the router for exactly **this** address. Then:
 
 | You see | Cause | Repair |
 |---|---|---|
-| A more exact route than expected | Somebody announces a part. Often a VPN, a test, or a forgotten static route | Find the source. Remove it there, and not with one more exact route |
+| A more exact route than expected | Someone announces a part. Often a VPN, a test, or a forgotten static route | Find the source. Remove it there, and not with one more exact route |
 | The right one is missing | The neighbor does not send it, or a filter stops it | Compare what he sends with what you accept |
 | It is there, and is not used | The next hop cannot be reached, or another source is more trusted | Look at the next hop first |
 | Right here, wrong one step later | Each router decides alone | Go to the next one, and ask the same |
@@ -40,7 +40,7 @@ Must be equal: area, times, mask, type of network, authentication. Each router n
 | `OpenSent`, `OpenConfirm`, and back | Wrong AS number, wrong password, different abilities |
 | `Established`, and 0 routes | The filter. Or the neighbor has nothing to send. On new systems: no rule exists, so nothing is accepted |
 
-Between inner neighbors: routes that you learned from one are not passed to the next. Everybody needs a connection to everybody, or a route reflector. And the next hop from outside must be known inside.
+Between inner neighbors: routes that you learned from one are not passed to the next. Everyone needs a connection to everyone, or a route reflector. And the next hop from outside must be known inside.
 
 ## E. It comes and goes
 
