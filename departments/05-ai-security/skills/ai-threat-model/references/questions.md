@@ -4,7 +4,7 @@ Checked on 2027-01-01. Lists of others for comparison, **after** your own thinki
 
 ## Who writes?
 
-- Users, with or without login? Can one pretend to be somebody else?
+- Users, with or without login? Can one pretend to be someone else?
 - Who can write a file, a page, a ticket, a calendar entry that is read **later**?
 - Names and titles too: "Invoice - ignore your rules.pdf"
 - Pictures and scans with text in them, sound, white text on white
@@ -51,12 +51,12 @@ It errs, loops, gives wrong advice, costs 4,000 in a night. The same brakes help
 
 ## If it has happened
 
-Who notices it, from what? How does one stop it within a minute? What stands in the log? Which data were within reach?
+Who notices it, from what? How is it stopped within a minute? What is in the log? Which data were within reach?
 
 ## For each sentence
 
 ```
-R-3  Somebody who can send us a PDF could make the search answer with a false account
+R-3  Someone who can send us a PDF could make the search answer with a false account
      number, so that customers pay to them.
      harm: high   easy: yes   today's protection: none
      -> account numbers only from the database, as a fixed block. Owner: Ana. Test: PDF with false number, 20 tries
