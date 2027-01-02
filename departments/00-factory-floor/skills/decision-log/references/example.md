@@ -26,15 +26,15 @@ It took six minutes.
 
 ## 2. September
 
-A new colleague, Joel, gets the task: "Customers complain that photos are blurred." He finds the 2,000. His first thought: "Somebody was stingy. Storage costs nothing today. I take the original."
+A new colleague, Joel, gets the task: "Customers complain that photos are blurred." He finds the 2,000. His first thought: "Someone was stingy. Storage costs nothing today. I take the original."
 
 He sees the line in the code, and reads 0022.
 
 Now he knows: 2,000 is enough for reading a label. So the blur does **not** come from there. He looks at ten photos of the complaints: 800 pixels! Where from? The page for customers asks for a small version "for the list", and shows it large.
 
-Repair: page asks for the large one when one clicks. Eleven lines.
+Repair: page asks for the large one when you click. Eleven lines.
 
-Without the entry: original size. Blur stays (the page still takes the small one). In the country, 22% break off again. That would have been noticed after two weeks, as "the upload is broken again", and somebody else would have searched.
+Without the entry: original size. Blur stays (the page still takes the small one). In the country, 22% break off again. That would have been noticed after two weeks, as "the upload is broken again", and someone else would have searched.
 
 ## 3. December
 
@@ -59,11 +59,11 @@ Look again if: wet labels become a topic.
 
 In 0022 one line is added: "Replaced by 0035."
 
-30 minutes, because the way of trying stood in the old one. He only had to repeat it.
+30 minutes, because the way of trying was in the old one. He only had to repeat it.
 
 ## 4. What was not written down
 
-In May, somebody had switched off uploads on Sundays. Why? Nobody knows it anymore. In October, somebody asks. Three people search for two hours. Result: "probably because of maintenance". Is it still needed? Nobody dares to switch it on. It is still off.
+In May, someone had switched off uploads on Sundays. Why? Nobody knows it anymore. In October, someone asks. Three people search for two hours. Result: "probably because of maintenance". Is it still needed? Nobody dares to switch it on. It is still off.
 
 ```
 6 minutes for 0022.   2 hours x 3 people for the Sunday, and no answer.
