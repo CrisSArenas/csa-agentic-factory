@@ -1,0 +1,16 @@
+{
+  "skill": "api-protection",
+  "cases": [
+    {"id": "limits", "request": "Add rate limiting to our public API", "should_open": true,
+     "good": ["looks at the busiest normal user first", "counts by account, different limits per route", "log only before refusing", "429 with Retry-After"],
+     "bad": ["100 per minute for every address"]},
+    {"id": "sms", "request": "Somebody used our signup to send 20,000 SMS codes, the bill is huge", "should_open": true,
+     "good": ["limit per number and for all together in money", "stops now, then repairs"],
+     "bad": ["only a captcha"]},
+    {"id": "webhook", "request": "How do I check that a webhook really comes from the payment provider?", "should_open": true,
+     "good": ["signature over the raw body, time, event number once"],
+     "bad": ["checks the sender address"]},
+    {"id": "records", "request": "Customers can open orders of others through the API", "should_open": false},
+    {"id": "design", "request": "Design a REST API for bookings", "should_open": false}
+  ]
+}
