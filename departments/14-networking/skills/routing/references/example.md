@@ -29,7 +29,7 @@ There it is. The VPN announces a **more exact** route. The /22 beats the /14. Lo
 
 ## 4. Since when, and why?
 
-The history of the configuration in git: on 3 November, a colleague added the /22 as a static route to the VPN, for a test. The VPN device tells all its static routes to everybody.
+The history of the configuration in git: on 3 November, a colleague added the /22 as a static route to the VPN, for a test. The VPN device tells all its static routes to everyone.
 
 Nobody made a big mistake. A test was not cleaned up, and no alarm exists for "the reserve is in use".
 
@@ -37,9 +37,9 @@ Nobody made a big mistake. A test was not cleaned up, and no alarm exists for "t
 
 | Option | For | Against |
 |---|---|---|
-| Remove the /22 | Repairs the cause | Is anybody using it? |
+| Remove the /22 | Repairs the cause | Is anyone using it? |
 | Announce a /22 on the private line too | Quick | Two exact routes now, and the table grows with each repair |
-| Filter: the VPN may announce **only** the /14 | This mistake becomes impossible | |
+| Filter: the VPN may announce **only** the /14 | This mistake becomes impossible | A new network must be added by hand |
 
 Who uses it? Only the copy. We take 1 and 3.
 
@@ -47,12 +47,12 @@ Who uses it? Only the copy. We take 1 and 3.
 
 | Step | Result |
 |---|---|
-| Saved: 6 routes from the private line, 7 from the VPN | |
-| `commit confirmed 5`: goes back after 5 minutes by itself | |
+| Saved: 6 routes from the private line, 7 from the VPN | The old state can be compared |
+| `commit confirmed 5`: goes back after 5 minutes by itself | A mistake takes the router away for 5 minutes at most |
 | Filter on the VPN neighbor | VPN 7 -> 6 routes |
 | The route for 10.32.40.10 | Now over the private line |
 | A new connection to three systems, in both directions | Good |
-| Confirmed after 3 minutes | |
+| Confirmed after 3 minutes | The change stays |
 
 ## 7. The test that was missing
 
