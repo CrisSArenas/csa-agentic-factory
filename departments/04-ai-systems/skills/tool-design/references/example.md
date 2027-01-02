@@ -4,7 +4,7 @@
 
 ## 1. State
 
-An agent for a property management. Somebody has turned the complete interface of the program into tools: 31, each address one. 14,200 tokens of descriptions. Success on 60 jobs: 34 = 57%. In the middle 19 steps.
+An agent for a property management. Someone has turned the complete interface of the program into tools: 31, each address one. 14,200 tokens of descriptions. Success on 60 jobs: 34 = 57%. In the middle 19 steps.
 
 ## 2. Counted
 
@@ -14,7 +14,7 @@ An agent for a property management. Somebody has turned the complete interface o
 | `get_tenants` | 388 | 41% |
 | `get_contracts` | 301 | 22% |
 | `patch_ticket` | 95 | 64% |
-| 17 others | 0 | |
+| 17 others | 0 | Nobody uses them. Remove |
 
 `get_tenants` 41%: wants `unit_uuid`. `get_units` gives `uuid`, `unit_no`, `ref`. Which one is it? It tries all three.
 
@@ -43,7 +43,7 @@ An agent for a property management. Somebody has turned the complete interface o
 
 Before, a flat:
 
-```json
+```text
 {"uuid":"8f0c...","unit_no":"0207","ref":"MZ12-2L","st":3,"ctr":[{"id":"...","b":"2021-03-01T00:00:00Z","e":null,"prs":["b1e...","77a..."]}], ... 148 more lines
 ```
 
