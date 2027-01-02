@@ -5,9 +5,9 @@
 | Sign | Cause | Repair (through the console) |
 |---|---|---|
 | `Permission denied (publickey)` | Rights: home folder, `.ssh` (700), `authorized_keys` (600), or the wrong user | `journalctl -u ssh`. It names the reason: "bad ownership or modes" |
-| The same, and the rights are right | `AllowGroups` without you. Or SELinux after copying the home folder: `restorecon -R` on the folder with the keys | |
+| The same, and the rights are right | `AllowGroups` without you. Or SELinux after copying the home folder: `restorecon -R` on the folder with the keys | Add your group, run `restorecon`, try with a second window |
 | `Connection refused` | The service does not run, because of a typing error | `sshd -t` |
-| Timeout | Firewall | |
+| Timeout | Firewall | Allow the port, for your network only |
 | `Too many authentication failures` | Your computer offers ten keys, one after the other | `ssh -o IdentitiesOnly=yes -i KEY` |
 | `sudo: not in the sudoers file` | The group was changed in this session | Root through the console, or boot into rescue |
 
@@ -46,7 +46,7 @@
 | The same point returns each month | It was repaired by hand. Into code |
 | The rule makes no sense here | Exception with reason, name, date. That is allowed |
 
-## E. Is somebody inside?
+## E. Is someone inside?
 
 Look, **without changing anything**:
 
@@ -57,9 +57,9 @@ Look, **without changing anything**:
 | Timers, crontabs, enabled services | New ones, with harmless names |
 | `ss -tnp` | Long connections to unknown addresses |
 | `ls -l /proc/*/exe | grep deleted` | Programs whose file is gone |
-| Files in `/tmp`, `/dev/shm`, `/var/tmp` that are executable | |
+| Files in `/tmp`, `/dev/shm`, `/var/tmp` that are executable | A program without a package, started from there |
 | `rpm -Va`, `debsums -c` | Changed system programs |
-| Gaps in the log | |
+| Gaps in the log | Hours without a line on a busy server |
 
 The tools on this machine can lie. Look at the central logs and at the network too.
 
@@ -68,5 +68,5 @@ Found something? Do not delete it. Take the network away (in the cloud: an empty
 ## F. Too much of it
 
 - Passwords that change each 30 days: people write them on paper. Long ones, without a fixed change, and a second factor.
-- Accounts locked after 3 tries: anybody can lock out everybody. Slow down instead of locking.
+- Accounts locked after 3 tries: anyone can lock out everyone. Slow down instead of locking.
 - 60 alerts a day: nobody looks at number 61, which is the real one.
