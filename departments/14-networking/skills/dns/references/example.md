@@ -28,8 +28,8 @@ Among the 21 old ones: `promo2022`, a CNAME to a cloud service that no longer ex
 | Step | What changes | What stays |
 |---|---|---|
 | A, Tuesday | Only the DNS provider. The new zone is an exact copy | Website and mail |
-| B, Thursday | Only the website | |
-| C, the Tuesday after | Only the mail | |
+| B, Thursday | Only the website | Mail, and all other names |
+| C, the Tuesday after | Only the mail | The website |
 
 Each step has one possible cause, if something fails.
 
@@ -61,7 +61,7 @@ Certificate, pages, login: good. Change on Thursday at 10:00. At 10:05, 97% of t
 
 ## 6. Step C, mail
 
-MX with a TTL of 300 since Sunday. New mail system: its SPF and DKIM are added **before** the change, and the old ones stay for two weeks. So mails from both systems are valid in between.
+MX with a TTL of 300 since Sunday. New mail system: its SPF and DKIM are added **before** the change, and the old ones stay for two weeks. So emails from both systems are valid in between.
 
 Test mail to three large providers: SPF, DKIM and DMARC pass.
 
@@ -71,7 +71,7 @@ What nobody had thought of: the **printer** on floor 2 sends scans as mail, dire
 
 - Zone in git, with review. The check refuses a name without a comment
 - `p=none` -> the reports showed two more senders -> after 5 weeks `p=quarantine` -> after 9 weeks `p=reject`
-- The registrar has a second factor, two people, and a mail address in another domain
+- The registrar has a second factor, two people, and an email address in another domain
 
 ## What to notice
 
