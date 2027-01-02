@@ -32,7 +32,7 @@ Five windows, no board. Who has which file? Stop, collect, board, go on with two
 
 ## G. The swarm gives 60 different things
 
-60 pages by 5 agents, and each one has a separate style. First **one** by hand, as a pattern. Then three as a trial, looked at. Then the other 57. And a machine check for everything that can be checked by a machine.
+60 pages by 5 agents, and each one has its own style. First **one** by hand, as a pattern. Then three as a trial, looked at. Then the other 57. And a machine check for everything that can be checked by a machine.
 
 ## H. It cost more than it brought
 
