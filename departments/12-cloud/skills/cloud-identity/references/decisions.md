@@ -2,16 +2,16 @@
 
 ## Actions that are more than they look
 
-Who has one of these can mostly make himself stronger.
+Whoever has one of these can mostly make themselves stronger.
 
 | Cloud | Action | Why |
 |---|---|---|
 | AWS | `iam:PassRole` with `*`, plus starting a machine, function or job | Starts something with a stronger role |
-| AWS | `iam:CreatePolicyVersion`, `PutRolePolicy`, `AttachRolePolicy`, `UpdateAssumeRolePolicy` | Writes his own rights |
+| AWS | `iam:CreatePolicyVersion`, `PutRolePolicy`, `AttachRolePolicy`, `UpdateAssumeRolePolicy` | Writes their own rights |
 | AWS | `iam:CreateAccessKey`, `CreateLoginProfile` for others | Becomes another person |
 | AWS | `lambda:UpdateFunctionCode`, `ssm:SendCommand`, `cloudformation:*` | Uses the role of the function or machine |
 | AWS | `kms:PutKeyPolicy`, `s3:PutBucketPolicy`, `secretsmanager:GetSecretValue` with `*` | Opens data |
-| Azure | `Owner`, `User Access Administrator`, `Microsoft.Authorization/roleAssignments/write` | Gives himself everything |
+| Azure | `Owner`, `User Access Administrator`, `Microsoft.Authorization/roleAssignments/write` | Gives themselves everything |
 | Azure | `Contributor` on things with a strong managed identity. `runCommand` on machines | Uses its identity |
 | Azure | Application Administrator in Entra | Gives a new secret to a strong application |
 | Google | `roles/editor`, `roles/owner` | Almost everything |
@@ -40,10 +40,12 @@ Teams should make roles for their programs by themselves. A boundary (AWS permis
 ## Who may come in, for a pipeline
 
 ```json
-"Condition": {
-  "StringEquals": {
-    "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-    "token.actions.githubusercontent.com:sub": "repo:corp/shop:environment:production"
+{
+  "Condition": {
+    "StringEquals": {
+      "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+      "token.actions.githubusercontent.com:sub": "repo:corp/shop:environment:production"
+    }
   }
 }
 ```
@@ -52,7 +54,7 @@ Two roles: reading (plan) for pull requests, writing only for the protected envi
 
 ## Supplier
 
-A role in **your** account, trust to his account, with an `ExternalId` that the supplier makes and that is different for each customer. Why: otherwise, another customer of his could tell him your role. Reading only, if possible. End date of the contract = end date of the role.
+A role in **your** account, trust in their account, with an `ExternalId` that the supplier makes and that is different for each customer. Why: otherwise, another customer of theirs could name your role. Reading only, if possible. End date of the contract = end date of the role.
 
 ## Is it worth removing the last key?
 
@@ -66,7 +68,7 @@ Two. Not through the company login, because that may be down. Strong, excluded f
 
 ## Access review that is not theater
 
-A list with 4,000 lines that a boss confirms with one click is worth nothing. Better: each quarter, only what is **strange**. Not used for 90 days, strong, new since last time, without an owner. That are 30 lines, and each one gets a real answer.
+A list with 4,000 lines that a boss confirms with one click is worth nothing. Better: each quarter, only what is **strange**. Not used for 90 days, strong, new since last time, without an owner. That is 30 lines, and each one gets a real answer.
 
 ## Checked
 
