@@ -4,16 +4,16 @@
 
 ## 1. What was there
 
-A property management. Mails of tenants are sorted: what is it about, how urgent? The prompt: 61 rules, 1,480 words, grown for 14 months. Rules 12 and 47:
+A property management. Emails of tenants are sorted: what is it about, how urgent? The prompt: 61 rules, 1,480 words, grown for 14 months. Rules 12 and 47:
 
 > 12. ALWAYS mark water as urgent.
 > 47. IMPORTANT: do not mark as urgent if the tenant only asks about the water bill!!
 
-Result on 120 real mails: 79% right. Each new rule broke something else.
+Result on 120 real emails: 79% right. Each new rule broke something else.
 
 ## 2. What is right?
 
-Two administrators sorted 40 mails on their own. Agreed: 29. About the 11 others, they argued for an hour. Then there was **one** sentence:
+Two administrators sorted 40 emails on their own. Agreed: 29. About the 11 others, they argued for an hour. Then there was **one** sentence:
 
 > "Urgent is what damages the house or a person if nobody comes until tomorrow."
 
@@ -53,13 +53,13 @@ Plus schema. 14 lines without the examples.
 | Wrongly urgent (98) | 13 | 7 |
 | Words | 1,480 | 190 |
 
-Case by case: 18 better, 3 worse. Read the three: twice "key", tenant locked out, at night, child inside. Urgent? By the sentence: yes, a person. The **old** label was wrong. Corrected, with a yes of the administrators.
+Case by case: 18 better, 3 worse. Read the three: twice "key", tenant locked out, at night, child inside. Urgent? By the sentence: yes, a person. The **old** label was wrong. Corrected, with a yes from the administrators.
 
 One real mistake: "It smells strange in the staircase." Not marked. Gas? Example added. Again all 120: this one right, no other changed.
 
 ## 5. Hidden pile
 
-80 new mails: 90%. Urgent ones 14 of 14. 14 is little: the real rate of missed ones could still be up to 21%. So in addition: the word list (gas, smoke, fire, flood) in code calls a person anyway, and each Friday somebody looks at 20 that were **not** urgent.
+80 new emails: 90%. Urgent ones 14 of 14. 14 is little: the real rate of missed ones could still be up to 21%. So in addition: the word list (gas, smoke, fire, flood) in code calls a person anyway, and each Friday someone looks at 20 that were **not** urgent.
 
 ## 6. Cut
 
@@ -67,7 +67,7 @@ Took away one paragraph each: "bill" example: 4 worse, back in. "One too many co
 
 ## 7. What was deleted
 
-61 rules. For 9, somebody still knew the mail from which they came: all became cases. For 52, nobody knew it anymore. The cases run with them gone.
+61 rules. For 9, someone still knew the mail from which they came: all became cases. For 52, nobody knew it anymore. The cases run with them gone.
 
 Costs: 7.8 times fewer words of instruction. Was nice, and was not the point.
 
