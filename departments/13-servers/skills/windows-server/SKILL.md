@@ -78,14 +78,14 @@ Restart. Do all services start? Does the program answer to a real request? Then 
 
 ## Done when
 
-- The server can be built again from files, and somebody has done it
+- The server can be built again from files, and someone has done it
 - After a restart, everything runs without a login
 - Updates, backup and alerts were each seen working
 - No person's account runs a service or a task
 
 ## Common mistakes
 
-- A scheduled task with the account of a colleague. He changes his password, and it stops.
+- A scheduled task with the account of a colleague. They change their password, and it stops.
 - "Everyone: full control" on the share, and trying to repair it with the rights of the folder.
 - Restarting after each red event.
 - Cleaning `C:\Windows\WinSxS` or `C:\Windows\Installer` by hand. Then nothing can be updated or removed.
