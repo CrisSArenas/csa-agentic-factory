@@ -16,7 +16,7 @@ The question is not "does it run?", but "can we build it again tomorrow, without
 - A new server, or an old one that must be moved
 - A program should run as a service
 - Updates, restarts, end of support
-- Taking over servers from somebody who has left
+- Taking over servers from someone who has left
 - For safety settings use `linux-hardening`. For a fault use `linux-troubleshooting`
 
 ## First: do you need a server?
@@ -28,7 +28,7 @@ The question is not "does it run?", but "can we build it again tomorrow, without
 | A database | A managed one. See `database-lead` |
 | A job each night | The scheduler of the platform that you already have |
 
-Each server needs updates, backups, monitoring and somebody at night. Is there a good reason? Then go on.
+Each server needs updates, backups, monitoring and someone at night. Is there a good reason? Then go on.
 
 ## Safety first
 
@@ -102,7 +102,7 @@ See `backup-and-restore`. The server itself does not need a backup if it can be 
 
 ### 10. Prove it
 
-Restart it: does **everything** come back alone? Cut the power of the test machine. Then let somebody else build it, with the page and the code only. Measure the time.
+Restart it: does **everything** come back alone? Cut the power of the test machine. Then let someone else build it, with the page and the code only. Measure the time.
 
 ## Done when
 
@@ -116,7 +116,7 @@ Restart it: does **everything** come back alone? Cut the power of the test machi
 - "Only quickly by hand". Two years later, nobody knows what was done.
 - No restart for 900 days, and being proud of it. Nobody knows if it comes back.
 - The program runs as root, because the port is below 1024. Use `AmbientCapabilities=CAP_NET_BIND_SERVICE`, or a proxy.
-- Secrets in the unit file. Everybody on the machine can read it.
+- Secrets in the unit file. Everyone on the machine can read it.
 - Everything on one disk.
 - A cron job whose errors go nowhere.
 
@@ -127,3 +127,4 @@ Restart it: does **everything** come back alone? Cut the power of the test machi
 | [references/decisions.md](references/decisions.md) | System, size, disks, updates, timer or cron |
 | [references/failures.md](references/failures.md) | After updates, restarts, moves. Taking over an old one |
 | [references/example.md](references/example.md) | Moving a server that nobody knew anymore |
+| [assets/SERVER-PAGE.md](assets/SERVER-PAGE.md) | One page for each server: the form |
