@@ -10,7 +10,7 @@
 | Database with a standby | In the **same** zone, chosen when it was made |
 | A SKU "Basic" in the middle of the chain | The smallest promise decides for all |
 
-Multiply the promises of all services in the chain: 0.9995 x 0.9999 x 0.999 x 0.9995 = 0.9979. That are about 18 hours a year, if they fail one after the other.
+Multiply the promises of all services in the chain: 0.9995 x 0.9999 x 0.999 x 0.9995 = 0.9979. That is about 18 hours a year, if they fail one after the other.
 
 ## B. The way out
 
