@@ -67,7 +67,7 @@ What talks much with each other moves **together**. Otherwise, 5 ms become 30 ms
 time = size / real speed.   20 TB over 1 Gbit/s at 70%: 2.6 days
 ```
 
-Small: copy in the night of the move. Large: copy before, then only the changes. Very large, or a thin line: devices by mail. Compare afterwards: number, sums, samples.
+Small: copy at night of the move. Large: copy before, then only the changes. Very large, or a thin line: devices by mail. Compare afterwards: number, sums, samples.
 
 ### 7. Trial move
 
@@ -97,7 +97,7 @@ Off, 30 days of waiting, final backup, deleted, contract ended. Only now it is r
 
 - Moving everything as it is, and then being surprised by the bill.
 - Building everything new, and after two years nothing has moved.
-- No numbers from before. Then everybody feels that it is slower.
+- No numbers from before. Then everyone feels that it is slower.
 - Forgetting jobs, mail, printers, scanners, certificates.
 - Paying for two places for a year, because nobody finishes the last 5%.
 
@@ -109,3 +109,4 @@ Off, 30 days of waiting, final backup, deleted, contract ended. Only now it is r
 | [references/runbook.md](references/runbook.md) | The plan for the night |
 | [references/failures.md](references/failures.md) | What is forgotten, and a move that is stuck |
 | [references/example.md](references/example.md) | 74 servers in eight months |
+| [assets/MOVE-NIGHT.md](assets/MOVE-NIGHT.md) | The night of the move: the form |
