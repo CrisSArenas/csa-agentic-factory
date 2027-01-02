@@ -147,7 +147,7 @@ Open:     the calendar itself allows overlaps -> backend-builder
 
 > By hand I need: search, read one, add a note. So three tools, not the 24 endpoints.
 >
-> `get_ticket` returned 9,000 tokens because of old mails. Now it gives the last three messages and "17 older ones, ask with page=2". The right comes from the login of the user. A foreign ticket answers "not found", the same as a ticket that does not exist.
+> `get_ticket` returned 9,000 tokens because of old emails. Now it gives the last three messages and "17 older ones, ask with page=2". The right comes from the login of the user. A foreign ticket answers "not found", the same as a ticket that does not exist.
 
 **A trap.** "The agent books rooms twice. Tell it in the prompt to be careful."
 
