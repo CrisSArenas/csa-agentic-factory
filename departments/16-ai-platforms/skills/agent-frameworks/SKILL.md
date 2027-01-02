@@ -9,11 +9,11 @@ metadata:
 
 # Agent frameworks
 
-An agent is a loop: ask the model, run the tool, give back the result, until done. That are thirty lines. A framework is worth it for what comes **around** it: saving state, waiting for a person, going on after a crash, showing what happened. If you need none of this, the framework is only one more thing between you and the fault.
+An agent is a loop: ask the model, run the tool, give back the result, until done. That is thirty lines. A framework is worth it for what comes **around** it: saving state, waiting for a person, going on after a crash, showing what happened. If you need none of this, the framework is only one more thing between you and the fault.
 
 ## When to use
 
-- "Which framework shall we take?"
+- "Which framework should we take?"
 - An agent must survive a restart, or wait for an approval
 - Nobody understands what the agent did
 - Leaving a framework, or two of them meet
@@ -42,13 +42,13 @@ Use the SDK of the model, two tools, an end after N rounds, and a log. One real 
 
 | Need | Yes? |
 |---|---|
-| State survives a restart | |
-| Waits hours for a person | |
-| Several agents with different rights | |
-| Several models or makers | |
-| Seeing each step afterwards | |
-| Running code in a closed room | |
-| Somebody else shall run it | |
+| State survives a restart | yes / no |
+| Waits hours for a person | yes / no |
+| Several agents with different rights | yes / no |
+| Several models or makers | yes / no |
+| Seeing each step afterwards | yes / no |
+| Running code in a closed room | yes / no |
+| Someone else should run it | yes / no |
 
 None or one: stay with your own code. Three or more: a framework.
 
@@ -93,7 +93,7 @@ One trace for each run: each model call, each tool, input and output (without se
 - The reason for (or against) the framework is written in three sentences
 - Killed in the middle, it goes on, and nothing is done twice
 - All limits have been triggered once in a test
-- Somebody else found the wrong step in a trace within ten minutes
+- Someone else found the wrong step in a trace within ten minutes
 
 ## Common mistakes
 
