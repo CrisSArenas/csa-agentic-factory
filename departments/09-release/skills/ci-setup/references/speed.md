@@ -13,7 +13,7 @@ Open ten normal runs, and write down: waiting for a machine, setup, installing, 
 | Side by side | Tests longer than 5 minutes | Each job installs again. More than 4 to 6 parts seldom pay off |
 | Cancel old runs | Always for pull requests | Not for releases |
 | Only affected parts | Repository with many projects | A mistake in the rule lets errors through. At night, run everything |
-| Ready image | Installing takes minutes | Somebody has to keep it up to date |
+| Ready image | Installing takes minutes | Someone has to keep it up to date |
 | Larger machine | The processor is really busy | Costs more for each minute |
 | Fewer large tests | Large tests take most of the time | See `test-audit` |
 
@@ -24,9 +24,9 @@ Open ten normal runs, and write down: waiting for a machine, setup, installing, 
 | Each change | Form, types, small and medium tests, build, secrets | up to 10 minutes |
 | After merging | The same, plus large tests | up to 30 |
 | At night | All systems and versions, packages, load | no matter |
-| Before the release | Exactly the thing that will be released | |
+| Before the release | Exactly the thing that will be released | As long as it needs |
 
-What runs at night needs somebody who looks at it in the morning. Otherwise leave it out.
+What runs at night needs someone who looks at it in the morning. Otherwise leave it out.
 
 ## Saving: what is safe?
 
@@ -50,9 +50,9 @@ Made-up calculation: 40 runs a day, 12 minutes each, 22 working days. 40 x 12 x 
 A red run has to say what is wrong within ten seconds:
 
 1. The name of the job says what it checks
-2. The error stands at the end, and not in line 3,000
+2. The error is at the end, and not in line 3,000
 3. Pictures, logs and reports of failed tests are saved, for a few days
-4. The command for repeating it at home stands there
+4. The command for repeating it at home is written there
 
 ```yaml
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
