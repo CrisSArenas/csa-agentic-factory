@@ -19,7 +19,7 @@ One protocol for each job. Between two protocols there is one place, with a filt
 2. With equal length: the more trusted source. Typical values on many devices: connected 0, static 1, BGP from outside 20, OSPF 110, BGP from inside 200. They differ between makers.
 3. Inside one protocol: the best value of this protocol.
 
-Use rule 1 on purpose: to keep a way as a reserve, announce the **shorter** route there and the exact ones on the main way. And watch it as a danger: somebody who announces a more exact route takes your traffic.
+Use rule 1 on purpose: to keep a way as a reserve, announce the **shorter** route there and the exact ones on the main way. And watch it as a danger: someone who announces a more exact route takes your traffic.
 
 ## How do I influence BGP?
 
