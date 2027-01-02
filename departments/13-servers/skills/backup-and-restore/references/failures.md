@@ -2,7 +2,7 @@
 
 ## A. Green, and worthless
 
-| What was wrong | How one could have seen it |
+| What was wrong | How you could have seen it |
 |---|---|
 | A new disk `/data2` was never added | Compare the list of mounted disks with the list in the backup, each night |
 | The folder was empty, because the drive was not mounted | Size against yesterday |
@@ -33,7 +33,7 @@
 |---|---|---|
 | Checksum is wrong | Damaged | The one before, or another copy. Then: why? Disk, memory |
 | Files there, rights gone | Another user, another system | Restore as root, or with a list of rights |
-| Starts, and does not find anything | Names, addresses, license, secrets | That belongs into the page |
+| Starts, and does not find anything | Names, addresses, license, secrets | That belongs in the page |
 | Far too slow | Small files, one stream, cold storage | Several streams. The most important folders first |
 | The machine starts, and is thrown out of the domain | Its password is older | See `active-directory` |
 | Two of them exist now | The old one came back to life | Only one on the network |
@@ -56,12 +56,12 @@ The normal time is days to weeks, and not hours. Say that on the first day.
 
 - Stop writing. On a server: unmount, or read-only. On an SSD with `TRIM`, it is mostly gone.
 - Is a program still running that has it open? `/proc/PID/fd/`.
-- Snapshots of the storage, of the host, of the cloud? Old copies at a colleague, in a mail, in the test system, at the customer?
+- Snapshots of the storage, of the host, of the cloud? Old copies at a colleague, in an email, in the test system, at the customer?
 - Cloud: many services can get back deleted things for some days. Call **today**.
 - Copy the disk completely, and only search in the copy.
 
 ## F. The lock is a problem
 
-- Personal data must be deleted, and it is locked. Plan before: short times, or an own key for each customer. Throw the key away, and it is deleted.
+- Personal data must be deleted, and it is locked. Plan before: short times, or a separate key for each customer. Throw the key away, and it is deleted.
 - 40 TB locked by mistake for 7 years. So first with a day.
 - Keeping for longer than the law allows is also a fault.
