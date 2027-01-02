@@ -47,7 +47,28 @@ T-04 needs you: used all 5 rounds. Last problem: failed: npm run test:docs
 | Everything passes, but it is bad | The checks are weak. Improve them first |
 | Agents do extra work | Add `--files`, and write what is not included |
 
-More: [ORCHESTRATION.md](../ORCHESTRATION.md)
+## Your own time is the limit
+
+Five agents build more in an hour than one person can read in a day. Work that no one has read is not finished, it is only waiting. So:
+
+- Begin with one agent, and add the second when you are bored
+- Small tasks, because a small change can be read in five minutes
+- Automatic checks for everything that a machine can judge
+- Read tests first, then files that you did not expect, then the rest
+- Two open jobs are better than six that are nearly done
+
+## A first evening with three agents
+
+```
+python .factory/factory.py doctor
+python .factory/factory.py run goal "Members can add a photo to their profile"
+python .factory/factory.py board
+python .factory/factory.py run goal --yes --agents 3 --minutes 45 --budget 8
+```
+
+The second command plans and stops. Read the tasks: does each have a check, and do they share files? Then the last one builds. In the morning read `report.md` in `.factory/runs/`, and the change itself.
+
+More: [ORCHESTRATION.md](../ORCHESTRATION.md), with starting texts in each [orchestrator](../orchestrators/README.md) guide.
 
 ---
 
