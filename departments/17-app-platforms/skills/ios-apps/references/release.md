@@ -18,7 +18,7 @@ Let Xcode do it ("automatic"), and in the pipeline with an App Store Connect key
 
 | Message | Means |
 |---|---|
-| `No signing certificate found` | The private key lies on another computer |
+| `No signing certificate found` | The private key is on another computer |
 | `Provisioning profile doesn't include the ... entitlement` | Function is not switched on for this app id |
 | `Missing compliance` | Question about encryption. `ITSAppUsesNonExemptEncryption` in the settings |
 
@@ -26,11 +26,11 @@ Let Xcode do it ("automatic"), and in the pipeline with an App Store Connect key
 
 - [ ] Version and build number raised
 - [ ] Test account with data for the reviewer, **that works**. Server is reachable from the USA
-- [ ] Note: what is new, how does one find it, why each permission
-- [ ] Deleting the account is possible in the app, if one can make one there
+- [ ] Note: what is new, how do people find it, why each permission
+- [ ] Deleting the account is possible in the app, if you can make one there
 - [ ] "Sign in with Apple" or an equal one, if there are logins of others
 - [ ] Digital things are sold by the rules of the store. They differ by country, and change: read the current ones
-- [ ] Privacy answers fit to what the app **and its SDKs** really send. Look with a proxy
+- [ ] Privacy answers fit what the app **and its SDKs** really send. Look with a proxy
 - [ ] Tracking asks before (ATT)
 - [ ] Pictures show the real app
 - [ ] No text such as "beta", "coming soon", empty screens
