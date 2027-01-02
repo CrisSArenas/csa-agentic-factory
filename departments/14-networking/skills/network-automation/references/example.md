@@ -14,7 +14,7 @@ A ready tool stores all configurations each night, without passwords. On the fir
 |---|---|
 | Wrong password, nobody knows it | 5 |
 | Does not exist anymore | 3 |
-| Is there, and was in no list | 1 (found through the neighbors. It stands in a cleaning room) |
+| Is there, and was in no list | 1 (found through the neighbors. It is in a cleaning room) |
 
 One week, no change, and already three surprises.
 
