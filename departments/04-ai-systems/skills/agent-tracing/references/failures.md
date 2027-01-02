@@ -40,7 +40,7 @@ Exchange the key. Delete, also copies and exports. Who has read it? Then: allowe
 
 ## Numbers good, people unhappy
 
-"Success" measures the wrong thing. Does the customer write again within 3 days? Does somebody change the draft? Is the button "helpful" only pressed by friends? Take 20 complaints and look at their runs.
+"Success" measures the wrong thing. Does the customer write again within 3 days? Does someone change the draft? Is the button "helpful" only pressed by friends? Take 20 complaints and look at their runs.
 
 ## Repeat a run
 
