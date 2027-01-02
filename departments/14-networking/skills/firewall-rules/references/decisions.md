@@ -33,7 +33,7 @@ Filtering by address is hard for services in large clouds: their addresses chang
 
 | | Drop, without an answer | Reject, with an answer |
 |---|---|---|
-| From the internet | Yes | |
+| From the internet | Yes | No. It would tell strangers which ports exist |
 | Inside | | Yes. Programs see the error at once, and nobody waits two minutes |
 
 ## Order
