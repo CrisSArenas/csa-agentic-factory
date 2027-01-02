@@ -38,7 +38,7 @@ One command that shows the fault. Run it: it must be **red**. "Sometimes"? Run i
 
 ### 2. Read the message
 
-Completely, from the first line. The first error, and not the last one. Most answers stand there.
+Completely, from the first line. The first error, and not the last one. Most answers are there.
 
 ### 3. Make it small
 
@@ -53,7 +53,7 @@ git bisect start BAD GOOD
 git bisect run ./show-fault.sh      # exit 0 = good, 1 = bad
 ```
 
-Nothing in the code? Then data, time, load, settings, packages, certificate, somebody else's service.
+Nothing in the code? Then data, time, load, settings, packages, certificate, someone else's service.
 
 ### 5. Write down causes
 
@@ -95,7 +95,7 @@ Stop. Your picture is wrong. Draw it new, or give it to a fresh agent, **without
 - Changing three things at once. "Now it works." Which one was it?
 - Catching the error, so that it is no longer visible.
 - "It has solved itself." It has hidden.
-- Searching where there is light: in the code that one knows.
+- Searching where there is light: in the code that you know.
 - Believing the report: "I have changed nothing."
 
 ## Files
