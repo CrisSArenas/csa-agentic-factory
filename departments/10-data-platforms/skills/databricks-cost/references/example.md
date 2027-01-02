@@ -58,11 +58,11 @@ The history of `web.events` shows a `CREATE OR REPLACE TABLE` every hour, with a
 
 | # | Change | Saves a month | Who notices | Way back | Your answer |
 |---|---|---|---|---|---|
-| 1 | `team_shared`: auto termination 30 minutes | 2,750 | The first person in the morning waits a few minutes | Set it to the old value | |
-| 2 | `etl_temp`: becomes a job on serverless, standard mode | 1,320 | Nobody. It is ready at 03:40 instead of 03:10 | The old notebook stays for 14 days | |
-| 3 | `web.events`: replace only the last day | 2,480 | Nobody | The old job is in git | |
-| 4 | Compute policy: at most 60 minutes auto termination, tag `team` required | Protection | People who create clusters | Remove the policy | |
-| 5 | Budget of 22,000 with mails at 75% and 100% | Protection. It stops nothing | The platform team | Delete it | |
+| 1 | `team_shared`: auto termination 30 minutes | 2,750 | The first person in the morning waits a few minutes | Set it to the old value | yes / no |
+| 2 | `etl_temp`: becomes a job on serverless, standard mode | 1,320 | Nobody. It is ready at 03:40 instead of 03:10 | The old notebook stays for 14 days | yes / no |
+| 3 | `web.events`: replace only the last day | 2,480 | Nobody | The old job is in git | yes / no |
+| 4 | Compute policy: at most 60 minutes auto termination, tag `team` required | Protection | People who create clusters | Remove the policy | yes / no |
+| 5 | Budget of 22,000 with emails at 75% and 100% | Protection. It stops nothing | The platform team | Delete it | yes / no |
 
 How number 2 was calculated: three test runs in the development workspace cost 21.00 each.
 
