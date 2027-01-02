@@ -15,7 +15,7 @@ And the largest fault of the year (payment failed for 2 hours 10 min) came from 
 | "Processor above 80%" | 96, nothing done |
 | "Pod restarted" | 51, nothing done |
 | "Disk 85%" | 22, something done on the next day |
-| "Error rate above 1%" for two minutes | 31, gone before anybody was awake |
+| "Error rate above 1%" for two minutes | 31, gone before anyone was awake |
 | Real faults | 14 |
 
 14 / 214 = 6.5%. Whoever is woken 15 times for one real case stops hurrying.
