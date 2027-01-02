@@ -27,9 +27,9 @@ Times and licenses change. Look up yours, and write the date beside it.
 | | |
 |---|---|
 | Program starts (4688) with command line | Or Sysmon, or the EDR |
-| PowerShell: script blocks (4104) | |
-| New services (7045), tasks (4698) | |
-| Login with kind and address | |
+| PowerShell: script blocks (4104) | Shows what a script really did, also if it was hidden |
+| New services (7045), tasks (4698) | A favorite way to stay after a restart |
+| Login with kind and address | 4624 and 4625. Kind 10 is remote desktop, 3 is the network |
 | Size of the security log | 1 GB and more. The default is full after hours |
 
 Sent on by: agent, or Windows Event Forwarding.
@@ -43,9 +43,9 @@ Sent on by: agent, or Windows Event Forwarding.
 | | |
 |---|---|
 | DNS questions with the asking machine | Very much value for its size |
-| VPN and remote access: login, address, device | |
+| VPN and remote access: login, address, device | Two countries within an hour |
 | Firewall: **allowed** outgoing ones from servers, changes of rules | Refused ones from the internet: mostly noise |
-| Proxy: address, program, amount | |
+| Proxy: address, program, amount | Large amounts to a new address |
 | Firewalls, VPN and mail devices themselves: administration, updates, restarts | Often attacked, often without any log |
 
 ## Applications that you buy
