@@ -48,7 +48,7 @@ First question to each result: what else does the same account, address or file 
 
 1. **Is it going on right now?** Only then speed comes before care.
 2. **What do we know, and what do we only believe?** Two columns.
-3. **What else does it touch?** The first find is seldom the only one.
+3. **What else does it touch?** The first finding is seldom the only one.
 4. **What will the attacker notice?** One closed account warns about all others.
 5. **What is running out?** Memory, logs of 30 days, legal deadlines.
 6. **Who must decide this?** Not every question is technical.
@@ -83,7 +83,7 @@ First question to each result: what else does the same account, address or file 
 4. Save first. Logs with a short life today.
 5. Give two or three specialists one clear question each, with a time.
 6. Keep a table of facts. Every two hours four lines: way in, since when, has what, took what.
-7. Plan the cut: list, names, minutes. Get the yes of the management.
+7. Plan the cut: list, names, minutes. Get the yes from the management.
 8. Cut, watch, remove, build new, come back.
 9. Messages and reports are sent by those who may.
 10. Review it: at most seven tasks. A rule, a log, a closed door.
