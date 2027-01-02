@@ -10,7 +10,7 @@ Customer moves in June from Spain to Chile. Revenue in May by country: Spain or 
 | The value at the moment of an event | Store it **at the event** | Price, country of delivery, tax rate at the order line |
 | All values over time | One row for each version | Customer segment, price list, seller of a region |
 
-The second one is the simplest and the most forgotten. An invoice never changes because somebody moves.
+The second one is the simplest and the most forgotten. An invoice never changes because someone moves.
 
 ## Versions
 
@@ -41,7 +41,7 @@ Three checks, each day:
 
 ## When is a new version made?
 
-Only if a column changes that somebody asks about. Otherwise, each "last login" makes a new version, and 50,000 customers become 90 million rows.
+Only if a column changes that someone asks about. Otherwise, each "last login" makes a new version, and 50,000 customers become 90 million rows.
 
 ## Two times
 
