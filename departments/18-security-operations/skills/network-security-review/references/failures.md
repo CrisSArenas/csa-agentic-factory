@@ -10,7 +10,7 @@
 | Rules are strict | For IPv4. IPv6 goes through |
 | Guests only to the internet | And from there to the public address of the VPN page, without limits |
 | "Nobody knows this address" | Found in seconds |
-| Access over a jump computer | Everybody is administrator on it |
+| Access over a jump computer | Everyone is administrator on it |
 
 So always try it. Table, date, who.
 
@@ -41,7 +41,7 @@ A scan stopped a label printer, a heart monitor, a press. Scan slowly, few ports
 
 ## F. Everything encrypted, so we see nothing
 
-One sees: who with whom, how much, when, which name, which certificate, which kind of program (fingerprint). Regular small talk with a new name is visible. Breaking up TLS in the middle: costs trust, breaks programs, makes a new target. Mostly the EDR on the machine is the better place.
+You see: who with whom, how much, when, which name, which certificate, which kind of program (fingerprint). Regular small talk with a new name is visible. Breaking up TLS in the middle: costs trust, breaks programs, makes a new target. Mostly the EDR on the machine is the better place.
 
 ## G. Shadow
 
