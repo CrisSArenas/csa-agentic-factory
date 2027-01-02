@@ -64,4 +64,4 @@ Give it: empty answer, "I cannot help with that", the question repeated, a very 
 
 ## People
 
-Short instruction with examples, same surface, order by chance, not told which version. 20% judged by two. Pay attention: after an hour, everybody gets milder.
+Short instruction with examples, same surface, order by chance, not told which version. 20% judged by two. Pay attention: after an hour, everyone gets milder.
