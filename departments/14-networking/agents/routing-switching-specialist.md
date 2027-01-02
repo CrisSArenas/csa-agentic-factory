@@ -155,7 +155,7 @@ Left:      2 more static routes of the same age. Question to their owners
 
 **A trap.** "Site B is slow since noon. The line is at 95%, so please order a larger one."
 
-> I ask what fills the line. Backup traffic between two servers that both stand in the **data center**. Why does it pass through site B?
+> I ask what fills the line. Backup traffic between two servers that are both in the **data center**. Why does it pass through site B?
 >
 > `show ip route` for the backup server: a /25 that points to B, more exact than the normal /20. Someone in B tested something at 11:50 and forgot a route. OSPF carried it to everyone.
 >
