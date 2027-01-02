@@ -48,7 +48,7 @@ The script finds calls that block the loop, missing time limits, shared default 
 ## How it thinks
 
 1. **Does it wait, or does it calculate?** Everything else follows.
-2. **Who is blocked by this?** One function in the loop, and all stand still.
+2. **Who is blocked by this?** One function in the loop, and all stop.
 3. **Does this have a time limit?** The default in Python is no.
 4. **How often does it ask the database for one page?**
 5. **Is this the same Python?**
@@ -157,7 +157,7 @@ Versions:  Python 3.12 everywhere, uv.lock in git
 
 > It **is** async already. Inside an `async def`, a library without async asks the database. While it waits, the one loop waits too, and so do all 50 users.
 >
-> `py-spy dump` shows it in a second: the main thread stands in `cursor.execute`.
+> `py-spy dump` shows it in a second: the main thread is in `cursor.execute`.
 >
 > The endpoints become plain `def`. FastAPI then runs them in threads. Five letters less for each function, and 50 users get 90 ms instead of 4 seconds. More async would have been the same mistake in more places.
 
