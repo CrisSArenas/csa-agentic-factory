@@ -41,9 +41,9 @@ Better still: build it so that there is nothing to close. Two links to a **pair*
 | 1 | Unused ports off | Visitors |
 | 2 | Limited number of addresses for each port | The small switch under the desk |
 | 3 | **802.1X**: the device shows a certificate | Strangers, and your own devices that are not managed |
-| 4 | 802.1X, and the answer chooses the VLAN | The same port for everybody |
+| 4 | 802.1X, and the answer chooses the VLAN | The same port for everyone |
 
-Begin 802.1X in watching mode for some weeks. You will find printers, door systems and projectors. For these, there is a list by MAC address, in a zone with few rights, because addresses can be faked. And decide what happens when the login server is dead: normally, everybody in a small emergency VLAN.
+Begin 802.1X in watching mode for some weeks. You will find printers, door systems and projectors. For these, there is a list by MAC address, in a zone with few rights, because addresses can be faked. And decide what happens when the login server is dead: normally, everyone in a small emergency VLAN.
 
 ## Limits worth setting everywhere
 
@@ -52,7 +52,7 @@ Begin 802.1X in watching mode for some weeks. You will find printers, door syste
 | BPDU guard on edge ports | Loops, and strange switches |
 | Storm control | The effect of a loop |
 | DHCP snooping | The second DHCP server |
-| ARP inspection | Somebody who pretends to be the gateway. Needs DHCP snooping first |
+| ARP inspection | Someone who pretends to be the gateway. Needs DHCP snooping first |
 | Router advertisement guard | The same for IPv6 |
 | Time, central logs, login by account | The question "who changed this, and when?" |
 
