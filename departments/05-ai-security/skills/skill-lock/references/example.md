@@ -38,7 +38,7 @@ Treated as an attack. 6:40:
 - Nightly agents stopped
 - Ben's tokens withdrawn. One of them lay in a container of a build machine, with an end date "never"
 - Common repository back to Monday 12:00
-- Question: what came into `auth/` since 22:40? One proposal, merged at 23:15 with "no finds" from the agent and a tired yes by a person. It made the check of the signature accept an empty one
+- Question: what came into `auth/` since 22:40? One proposal, merged at 23:15 with "no findings" from the agent and a tired yes by a person. It made the check of the signature accept an empty one
 
 Merged, not released. Release would have been on Wednesday.
 
@@ -48,7 +48,7 @@ Merged, not released. Release would have been on Wednesday.
 |---|---|
 | Skills were treated as texts | They are instructions with rights |
 | Copied each night, without anyone looking | So a change arrives overnight |
-| "No finds" from the agent counted as half a yes | A reading by an agent is no yes of a person |
+| "No findings" from the agent counted as half a yes | A reading by an agent is no yes of a person |
 | One project had fingerprints, by chance | That one showed the change |
 
 ## 6. Changed
