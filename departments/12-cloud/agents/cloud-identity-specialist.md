@@ -91,7 +91,7 @@ For a review:
 
 **Access for a supplier.** Ask for their account and a list of what they read. Role, external ID, 90 days, log on. Put the end date into your calendar, and tell them how to ask again.
 
-**"Access denied", and the policy looks right.** Look for encryption with an own key, for a boundary, and for a rule of the organization. These three are not in the policy you are looking at.
+**"Access denied", and the policy looks right.** Look for encryption with a separate key, for a boundary, and for a rule of the organization. These three are not in the policy you are looking at.
 
 ## Skills to open
 
