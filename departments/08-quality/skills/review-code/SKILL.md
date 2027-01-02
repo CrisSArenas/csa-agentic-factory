@@ -9,11 +9,11 @@ metadata:
 
 # Review code
 
-A review answers one question: **is the product better and still safe after this change?** It is not a hunt for differences between the code and your taste. The value lies in the one comment that stops a real failure, and a list of thirty remarks hides that comment. So look for harm first, prove it, and keep the rest short.
+A review answers one question: **is the product better and still safe after this change?** It is not a hunt for differences between the code and your taste. The value is in the one comment that stops a real failure, and a list of thirty remarks hides that comment. So look for harm first, prove it, and keep the rest short.
 
 ## When to use
 
-- A change is ready and somebody wants to merge it, even a small one
+- A change is ready and someone wants to merge it, even a small one
 - Code is pasted into the chat with "is this okay?"
 - An agent has written code and nobody has read it yet
 
@@ -76,7 +76,7 @@ After the repair, read the new lines and run the checks again. The verdict belon
 
 ## Done when
 
-- The verdict stands at the top, with the commit it is about
+- The verdict is at the top, with the commit it is about
 - Every blocking problem has a place, an input, a harm and a way to repair it
 - Callers and tests were read, and not only the difference
 - "Not checked" is filled in, even if it says "nothing"
