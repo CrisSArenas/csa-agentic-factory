@@ -28,7 +28,7 @@ Two requests compared:
 > "Current time: 2026-05-04 10:15:11"
 ```
 
-First line of the instructions. Somebody had put it there for "orders of today".
+First line of the instructions. Someone had put it there for "orders of today".
 
 Day is enough, and to the end. Afterwards: 85% from cache.
 
@@ -64,7 +64,7 @@ Tried: 84%, limit is 90. No. Same model with less effort: 91%, output -35%: 0.17
 
 ## 7. Batch?
 
-Somebody waits. No. Except for the nightly part (30% of runs): half the price there. 0.134 x (0.7 + 0.3 x 0.5) = 0.114.
+Someone waits. No. Except for the nightly part (30% of runs): half the price there. 0.134 x (0.7 + 0.3 x 0.5) = 0.114.
 
 ## 8. Limits
 
