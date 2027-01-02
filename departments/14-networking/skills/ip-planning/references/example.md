@@ -4,7 +4,7 @@
 
 ## 1. The situation
 
-A company with 3 sites and AWS buys another one with 2 sites and Azure. Both must share a directory, a wiki and a ticket system. And a new Kubernetes cluster shall be built.
+A company with 3 sites and AWS buys another one with 2 sites and Azure. Both must share a directory, a wiki and a ticket system. And a new Kubernetes cluster should be built.
 
 ## 2. What exists
 
@@ -69,7 +69,7 @@ in 3 zones: each zone must carry half, if one dies: 1,913
 each zone: a /20 has 4,096 - 5 = 4,091 usable  -> 47% used
 ```
 
-The first draft had said "/24 for each zone". That are 251 addresses: full with the fifth node.
+The first draft had said "/24 for each zone". That is 251 addresses: full with the fifth node.
 
 | | Range |
 |---|---|
@@ -91,7 +91,7 @@ New range beside the old one on the router. Names in the DNS changed, TTL 300 si
 |---|---|---|
 | Overlaps | 2 | 1 (the emptying Azure network) |
 | Lines in the routing table between both | | 4 |
-| Time to get a new range | 2 days and 3 mails | A change in git, checked by the script |
+| Time to get a new range | 2 days and 3 emails | A change in git, checked by the script |
 
 ## What to notice
 
