@@ -1,4 +1,4 @@
-# Alerts that somebody takes seriously
+# Alerts that someone takes seriously
 
 ## The question before each alert
 
