@@ -9,7 +9,7 @@ metadata:
 
 # Quality bar
 
-Quality seldom falls with a bang. It sinks: one skipped test, one higher limit, one "only this time". A quality bar stops that, because it does not ask people but **commands**. It is the lowest line, and not the goal. Above it everybody may decide freely. Below it nothing gets in, no matter who wrote it and how urgent it is.
+Quality seldom falls with a bang. It sinks: one skipped test, one higher limit, one "only this time". A quality bar stops that, because it does not ask people but **commands**. It is the lowest line, and not the goal. Above it everyone may decide freely. Below it nothing gets in, no matter who wrote it and how urgent it is.
 
 ## When to use
 
@@ -92,3 +92,4 @@ Is the value better than the limit for four weeks? Pull the limit up. Each quart
 | [references/guard.md](references/guard.md) | Quiet ways around it, exceptions, old debt |
 | [references/failures.md](references/failures.md) | Ignored, too slow, gamed, emergency |
 | [references/example.md](references/example.md) | An old project, no stop on the first day |
+| [assets/QUALITY.md](assets/QUALITY.md) | Writing the bar: the form |
