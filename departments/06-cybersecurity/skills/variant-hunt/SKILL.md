@@ -9,7 +9,7 @@ metadata:
 
 # Variant hunt
 
-A mistake is seldom alone. Somebody did not know something, and they wrote more than one place. Or others copied it. Who finds a hole, repairs it and closes the ticket leaves the others for the next one who is searching. And this person now knows **what** to look for, because the repair shows it. So after each serious find: how does this kind of mistake look in general, and where else is it?
+A mistake is seldom alone. Someone did not know something, and they wrote more than one place. Or others copied it. Whoever finds a hole, repairs it and closes the ticket leaves the others for the next one who is searching. And this person now knows **what** to look for, because the repair shows it. So after each serious find: how does this kind of mistake look in general, and where else is it?
 
 ## When to use
 
@@ -22,13 +22,13 @@ Is the cause not known yet: `debugging`. Proving the repair: `prove-patch`. Sear
 
 ## Safety first
 
-Searching and reading is free. Results are a list of open holes: keep it confidential. Trying out only in your own environment, harmlessly. Changing many places is an own change, with tests.
+Searching and reading is free. Results are a list of open holes: keep it confidential. Trying out only in your own environment, harmlessly. Changing many places is a separate change, with tests.
 
 ## Steps
 
 ### 1. Cause in one sentence
 
-Without names from the code. "An id comes from outside, and the record is loaded without asking for the owner." Test: would somebody from another project understand it?
+Without names from the code. "An id comes from outside, and the record is loaded without asking for the owner." Test: would someone from another project understand it?
 
 ### 2. What makes it up?
 
@@ -71,7 +71,7 @@ Search becomes a rule in the pipeline (Semgrep, CodeQL, linter, a test over all 
 
 ### 10. Tell it
 
-Two sentences to all: what, how one recognizes it, what one takes instead. No blame.
+Two sentences to all: what, how you recognize it, what you take instead. No blame.
 
 ## Done when
 
@@ -85,7 +85,7 @@ Two sentences to all: what, how one recognizes it, what one takes instead. No bl
 - Searching only for the name of the function.
 - At once so wide that 900 hits come, and nobody reads them.
 - First sibling found, happy, finished.
-- Only in the own repository.
+- Only in your own repository.
 - "Safe", because the code looks tidy.
 
 ## Files
