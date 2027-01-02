@@ -42,8 +42,8 @@ Honest order: first the second factor, then rights by group **in the existing VP
 | A tunnel into the network of the supplier | A page that shows exactly one machine, in the browser |
 | One account for the company | One for each person, with a second factor |
 | Permanent | Opened for 4 hours, by a person here, with a ticket |
-| "They know what they do" | Recorded, and somebody looks at a sample |
-| Ends when somebody thinks of it | Ends by itself after 90 days |
+| "They know what they do" | Recorded, and someone looks at a sample |
+| Ends when someone thinks of it | Ends by itself after 90 days |
 
 Many large break-ins began at a supplier. It is the best place to start.
 
@@ -62,7 +62,7 @@ Calculate the connections: n sites, each with each, need n x (n - 1) / 2. 12 sit
 
 ## Rights by what?
 
-Rules with: group of the person, state of the device, sensitivity of the application, place and time as a **sign** and not as proof. Not with: the address. An address says only where somebody is, and not who.
+Rules with: group of the person, state of the device, sensitivity of the application, place and time as a **sign** and not as proof. Not with: the address. An address says only where someone is, and not who.
 
 ## Checked
 
