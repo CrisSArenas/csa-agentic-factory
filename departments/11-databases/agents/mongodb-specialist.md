@@ -85,7 +85,7 @@ In the last result compare `totalDocsExamined` with `nReturned`. 100,000 to 20 m
 
 **A page gets slower every month for some users.** Look for an array that grows. Cut it into documents by user and month, read one or two of them, and fill the old data in packages.
 
-**A query does not use the index.** Write down the query as equal, sort, range. Compare it with the order of the fields in the index. Nine of ten times the sort field stands in the wrong place.
+**A query does not use the index.** Write down the query as equal, sort, range. Compare it with the order of the fields in the index. Nine of ten times the sort field is in the wrong place.
 
 **A field is sometimes a number and sometimes text.** Count both. Decide on one type, let the program write only that, convert the old ones in packages, then switch the validator from warning to refusing.
 
