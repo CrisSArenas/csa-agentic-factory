@@ -6,7 +6,7 @@ One sentence in a ticket, or a talk in the hallway. Do not stop, and do not inve
 
 ## The spec contradicts itself
 
-Put both sentences side by side, with their places. Say what each would mean for the user. Propose one. Do not choose quietly, because whichever you take, somebody will rely on the other one.
+Put both sentences side by side, with their places. Say what each would mean for the user. Propose one. Do not choose quietly, because whichever you take, someone will rely on the other one.
 
 ## The spec is old
 
@@ -23,7 +23,7 @@ Never check against a version that nobody believes in any more. First ask which 
 A classic dispute at acceptance. Separate three things:
 
 1. **What is written?** Quote it with its place.
-2. **What would anybody expect?** Such as: saved data is still there tomorrow.
+2. **What would anyone expect?** Such as: saved data is still there tomorrow.
 3. **What is a new wish?** Good idea, own task, own decision about time and cost.
 
 Your part is to sort. The decision about 2 and 3 belongs to the owner. With a contract and money, you give the facts, and not a legal opinion.
@@ -36,9 +36,9 @@ The builder found a better way. This is "different", and not "met". Praise it, s
 
 Extras come from good intentions: one more option, one more export. Each one costs care, tests and explanations. Ask for each: who uses it, who looks after it? Without an answer, propose to take it out. Extras that touch rights, data or packages are named at the top of the report.
 
-## Everybody says it is done
+## Everyone says it is done
 
-Pressure often comes with the sentence "these are only details". Do not argue about the word "done". Show the table. The owner may accept it with open points: then these stand there with a name and a date. What you never do is turn "missing" into "met" because a date is near.
+Pressure often comes with the sentence "these are only details". Do not argue about the word "done". Show the table. The owner may accept it with open points: then these are there with a name and a date. What you never do is turn "missing" into "met" because a date is near.
 
 ## The check takes too long
 
