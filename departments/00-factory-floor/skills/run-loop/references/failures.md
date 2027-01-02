@@ -8,7 +8,7 @@ Round 3 takes back what round 2 did. Reasons:
 |---|---|
 | Each round begins without knowing the others | A list of what was tried goes into each round. The tool keeps `.factory/lessons.md` |
 | The error text does not say what is wrong | Improve the output of the check: expected, got, where |
-| It cannot be solved with what it may change | Look: which file would one have to touch? |
+| It cannot be solved with what it may change | Look: which file would you have to touch? |
 | Two checks contradict each other | Then a person decides |
 
 Three times the same problem: it stops. That is right. Do not raise the limit.
@@ -51,7 +51,7 @@ Hold some back. The loop never sees them. Decide at the end by these. A large di
 
 ## G. It did something outside
 
-Installed packages, called a service, sent mails from a test. In a loop, each mistake happens N times. So: closed room, no real access, replaced outside services. See `sandbox-setup`.
+Installed packages, called a service, sent emails from a test. In a loop, each mistake happens N times. So: closed room, no real access, replaced outside services. See `sandbox-setup`.
 
 ## H. Nobody reads the result
 
