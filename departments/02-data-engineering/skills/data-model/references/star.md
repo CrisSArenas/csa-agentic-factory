@@ -11,13 +11,13 @@ calendar  ----+
 
 ## The table in the middle (fact)
 
-- Finest useful level: line of an order, and not the order. One can add up later, and never cut up
-- Contains: keys to the things, **numbers that one can add**, time
+- Finest useful level: line of an order, and not the order. You can add up later, and never cut up
+- Contains: keys to the things, **numbers that you can add**, time
 - Number that cannot be added (price for a piece, percent): store the parts (sum, amount), and calculate it at the end
 
 | Kind | Example | Careful |
 |---|---|---|
-| Event | Order line, click | |
+| Event | Order line, click | Never changed afterwards. Corrections are new rows |
 | State for each day | Stock each evening | Do not add over days. Average or last day |
 | Life of a thing | Order: ordered, packed, sent, paid, each with a time | Row is changed |
 
