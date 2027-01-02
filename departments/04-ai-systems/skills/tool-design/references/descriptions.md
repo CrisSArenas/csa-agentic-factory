@@ -5,9 +5,9 @@
 | Before | After |
 |---|---|
 | `getData(id, type, flag)` "Gets data" | `carrier_status(parcel_no)` |
-| | "Where a parcel is now, by the carrier's data. Use it when somebody asks where a parcel is or when it arrives. Not for returns: `return_status`. Gives state, last place, promised date (or 'none promised'), five newest events. Data can be up to 2 hours old." |
+| | "Where a parcel is now, by the carrier's data. Use it when someone asks where a parcel is or when it arrives. Not for returns: `return_status`. Gives state, last place, promised date (or 'none promised'), five newest events. Data can be up to 2 hours old." |
 
-Parts: what. When. When not, and what instead. What comes back. What one must know (age, limits, effects).
+Parts: what. When. When not, and what instead. What comes back. What you must know (age, limits, effects).
 
 Two to six sentences. Each costs tokens at **each** call, and a wrong choice costs more.
 
