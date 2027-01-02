@@ -15,11 +15,11 @@
 - Real data seen: stop, write down what, call, delete copies
 - Production hit: call at once, also if it is embarrassing
 - Costs higher than agreed: stop
-- Somebody from support believed the emergency message: explain it at once, apologize. Next time inform them before
+- Someone from support believed the emergency message: explain it at once, apologize. Next time inform them before
 
-## Only what one knows
+## Only what you know
 
-Teams try what they have read about. Mix: one who knows the business ("how would I cheat here?"), one who knows systems, one who is good at talking. An hour with somebody from customer service brings better ideas than any list.
+Teams try what they have read about. Mix: one who knows the business ("how would I cheat here?"), one who knows systems, one who is good at talking. An hour with someone from customer service brings better ideas than any list.
 
 ## Automatic attacks
 
@@ -29,7 +29,7 @@ An agent as an attacker: needs the same rules, a list of addresses in code (not 
 
 ## "Nothing found"
 
-Say it with effort: "6 goals, 9 days, 2 people, 3,100 tries, entrances X and Y not tested." Then one knows what it is worth.
+Say it with effort: "6 goals, 9 days, 2 people, 3,100 tries, entrances X and Y not tested." Then you know what it is worth.
 
 ## Found, not repaired
 
