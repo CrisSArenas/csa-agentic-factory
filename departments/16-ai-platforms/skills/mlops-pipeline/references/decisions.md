@@ -39,7 +39,7 @@ The limit for yes and no comes from the costs: wrong yes 5, wrong no 200? Then a
 |---|---|
 | The world is calm | Each quarter |
 | Trade, fashion, food | Weekly to monthly |
-| Somebody works against you (fraud) | As soon as the truth gets worse |
+| Someone works against you (fraud) | As soon as the truth gets worse |
 
 Look back: take the model of January, and measure it on February, March, April ... Where does the curve fall? That is your time.
 
