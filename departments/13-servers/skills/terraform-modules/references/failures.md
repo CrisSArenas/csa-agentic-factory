@@ -9,7 +9,7 @@ The plan marks the reason with `# forces replacement`.
 | A field that cannot be changed: name, zone, encryption, network | Really needed? If yes: new one beside it, move the data, then the old one away. `create_before_destroy` for things without data |
 | The resource was renamed or moved into a module | `moved { from = ... to = ... }`. Then the plan says "has moved", and nothing happens |
 | `count` and something was removed in the middle | `for_each`, with `moved` for each |
-| Somebody changed it by hand | Take the value into the code, or back |
+| Someone changed it by hand | Take the value into the code, or back |
 | The provider reads a value in another way after its update | Read its notes. Set the value as it is now |
 | A value is "known after apply" | Something before it is changed. Follow the chain up |
 
@@ -24,14 +24,14 @@ The plan marks the reason with `# forces replacement`.
 
 | Sign | What now |
 |---|---|
-| `Error acquiring the state lock` | Somebody else works. The message names who and since when. **Ask.** Only if this run is certainly dead: `force-unlock ID`, with a yes |
+| `Error acquiring the state lock` | Someone else works. The message names who and since when. **Ask.** Only if this run is certainly dead: `force-unlock ID`, with a yes |
 | Apply died in the middle | `plan` again. What was made is mostly in the state. What is missing there: import |
-| `errored.tfstate` lies in the folder | It could not save. `terraform state push errored.tfstate`, with a yes. Keep the file until the plan is clean |
+| `errored.tfstate` is in the folder | It could not save. `terraform state push errored.tfstate`, with a yes. Keep the file until the plan is clean |
 | State is gone or damaged | The version before, from the storage. That is why it has versions |
 | State is gone, without versions | Import, one by one, with `import` blocks. Days. Do **not** simply apply: it would make everything a second time |
 | Something was deleted by hand | The plan wants to make it again. If that is wrong: take it out of the code |
 
-Each change at the state: first `terraform state pull > backup.tfstate`, in a safe place, deleted afterwards.
+Each change to the state: first `terraform state pull > backup.tfstate`, in a safe place, deleted afterwards.
 
 ## D. Taking over what exists
 
@@ -69,7 +69,7 @@ Try it with a copy in the test environment first.
 
 `sensitive = true` hides them on the **screen**. In the state they are in clear text. So: who may read the storage of the state? Use `ephemeral` resources and write-only arguments where the provider offers them. A secret that was already in the state is in all its old versions. Change it.
 
-Plan files contain them too. Do not keep them as an artifact that everybody can load.
+Plan files contain them too. Do not keep them as an artifact that everyone can load.
 
 ## H. The provider
 
