@@ -18,7 +18,7 @@ So probably it is not about charts.
 
 ## 3. First round
 
-> I have understood: you want to see how sales are going, without waiting for somebody.
+> I have understood: you want to see how sales are going, without waiting for someone.
 >
 > 1. Is it for the meeting on Monday at 10:00? I would build it exactly for this.
 > 2. What did you do with Tim's report **last** Monday? Could you show it to me?
@@ -36,7 +36,7 @@ Not "all numbers". But: "On Monday at 8:00, Nora knows whom to call." 85%.
 
 ## 5. Second round
 
-> Then I would propose: no dashboard. A mail on Monday at 8:00 with at most five names: who is behind plan, by how much, since when, and the largest open offer of each. Good?
+> Then I would propose: no dashboard. An email on Monday at 8:00 with at most five names: who is behind plan, by how much, since when, and the largest open offer of each. Good?
 >
 > One question: what does "behind" mean? I would take: less than 80% of plan, two weeks in a row. Last Monday, that would have been Ana, Joel and Petra.
 
