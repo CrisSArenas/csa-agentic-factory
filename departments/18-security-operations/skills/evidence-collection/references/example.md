@@ -10,7 +10,7 @@ A web server sends much data to an unknown address. Found Friday, 16:20. Adminis
 
 | UTC | What | How | Size |
 |---|---|---|---|
-| 14:31 | Out of the load balancer, empty security group, protection against deletion | Cloud | |
+| 14:31 | Out of the load balancer, empty security group, protection against deletion | Cloud | none |
 | 14:38 | Memory and disk | Snapshot of the host | 16 + 80 GB |
 | 14:55 | Flow logs, load balancer, CloudTrail, 90 days | Export | 41 GB |
 | 15:20 | Central log of the program | Export | 3 GB |
@@ -51,7 +51,7 @@ The log of the program has about 1,100 lines each hour. Between 01:30 and 02:30 
 |---|---|
 | Nobody came | Load balancer: no requests |
 | Log way broken | Other servers have the same hole |
-| Somebody deleted them | Load balancer has requests, other servers have lines |
+| Someone deleted them | Load balancer has requests, other servers have lines |
 
 Load balancer: 1,074 requests in this hour to this server. Other servers: normal. So deleted, before the agent had sent them (it sends each 60 minutes! That was the setting).
 
@@ -92,5 +92,5 @@ And the same value is in the notebook of Friday, and in the mail to the second p
 ## What to notice
 
 - The most important file existed only in the memory.
-- The effect stood before the cause: two time zones.
+- The effect came before the cause: two time zones.
 - The hole was no lack of evidence. It **was** evidence.
