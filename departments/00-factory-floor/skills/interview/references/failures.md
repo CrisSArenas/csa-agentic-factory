@@ -13,7 +13,7 @@
 
 ## B. Two people want opposite things
 
-Do not choose in secret. Put both sentences side by side, with what each costs, and give them to the person who may decide. Often both are right, for different cases: "For large customers by hand, for small ones by itself."
+Do not choose silently. Put both sentences side by side, with what each costs, and give them to the person who may decide. Often both are right, for different cases: "For large customers by hand, for small ones by itself."
 
 ## C. The owner wants to begin, and no questions
 
@@ -21,7 +21,7 @@ Then: 1. your guess with assumptions, in six lines. 2. "I begin with this. Stop 
 
 ## D. You ask too much
 
-Signs: answers get shorter. "I said that already." Questions about details of step 9. Stop. Read back, begin. What is open stands in the list.
+Signs: answers get shorter. "I said that already." Questions about details of step 9. Stop. Read back, begin. What is open is in the list.
 
 ## E. You ask too little
 
@@ -29,7 +29,7 @@ Signs: you write "probably" for the third time. You are building two variants, j
 
 Measure: cost of a wrong guess against cost of asking. Changing a color later: don't ask. Form of the data that others will read: ask.
 
-## F. Wishes of somebody who is not there
+## F. Wishes of someone who is not there
 
 "The users want ...". Who has talked with them? Find one. Fifteen minutes with a real person who does the work change more than an hour with their boss.
 
@@ -43,7 +43,7 @@ After four questions it turns out: it is not worth it. Or a setting in a bought 
 
 ## I. Written down, and lost
 
-The read-back belongs into `SPEC.md` or onto the board, and not only into the chat. Who comes tomorrow was not there.
+The read-back belongs in `SPEC.md` or onto the board, and not only into the chat. Whoever comes tomorrow was not there.
 
 ## J. Asked the wrong way
 
