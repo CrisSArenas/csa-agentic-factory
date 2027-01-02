@@ -52,7 +52,7 @@ So after the end: 30 minutes of looking, and only then "closed".
 | 40 open tasks from last year | Close 30 honestly, do 10 |
 | The same case a third time | Nobody compared. Read the old reviews first |
 | Only technology is there | The product and support often know more about the harm |
-| People are afraid to speak | Someone was blamed. The leader begins with a separate mistake |
+| People are afraid to speak | Someone was blamed. The leader begins with a mistake of their own |
 
 ## G. Too many cases after releases
 
