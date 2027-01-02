@@ -26,7 +26,7 @@ CMD gunicorn shop:app
 
 ## 2. Before the cleaning: the token
 
-`docker history --no-trunc` shows line 6, with the token. The image lies in a registry that 140 people can read, for two years.
+`docker history --no-trunc` shows line 6, with the token. The image is in a registry that 140 people can read, for two years.
 
 That comes **first**. New token, 14 minutes. The old one is dead. In the log of the package server: only known addresses. Written down in the report.
 
