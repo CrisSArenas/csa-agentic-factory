@@ -50,7 +50,7 @@ Write down the `request-id`. Support asks for it.
 | Sign | Cause |
 |---|---|
 | `tool_use ids were found without tool_result` | A result is missing. Each call needs one, also a failed one: `is_error: true` with a helpful text |
-| It no longer calls several at once | Results were sent in several messages. All belong into **one** |
+| It no longer calls several at once | Results were sent in several messages. All belong in **one** |
 | Wrong tool | Two have almost the same description. Say when **not** |
 | Invents input | Field description, `enum`, `strict: true`. "If it is missing, ask" |
 | Circle | An end after N rounds. And the error text tells it nothing new |
@@ -66,7 +66,7 @@ Time until the first word: long input without cache, high effort, large model. T
 
 ## H. The answer got worse, and nobody changed anything
 
-Somebody did. Prompt, data of the search, length of the history, an old ID that now leads to something else? That is why each call writes down the version of prompt and model.
+Someone did. Prompt, data of the search, length of the history, an old ID that now leads to something else? That is why each call writes down the version of prompt and model.
 
 ## Checked
 
