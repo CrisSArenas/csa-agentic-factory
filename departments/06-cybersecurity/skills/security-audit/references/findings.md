@@ -26,7 +26,7 @@ Save findings in `.audit/findings.json`, as a list. `audit.py report` checks it.
 
 | Status | Must have | Must not have |
 |---|---|---|
-| `confirmed` | All parts above. `checked_by` is somebody else than `found_by` | |
+| `confirmed` | All parts above. `checked_by` is someone else than `found_by` | "Probably", or a part that nobody has tried |
 | `needs proof` | `unknown`: what is missing to decide | A severity |
 | `rejected` | `reason`: the line or setting that stops it | A severity |
 
