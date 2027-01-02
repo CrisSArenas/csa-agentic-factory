@@ -44,7 +44,7 @@ Empty container, only the README:
 | 4 | Started. Page on 8000 does not answer | wrong |
 | 5 | Empty page. What now? | missing |
 
-With knowledge from the code: 26 minutes instead of 5. Somebody without it would have given up at number 1.
+With knowledge from the code: 26 minutes instead of 5. Someone without it would have given up at number 1.
 
 ## The repair
 
@@ -65,7 +65,7 @@ The long list of settings moved to its own page, and is now created from the cod
 
 The error message was changed, and a small addition made the largest difference: `roomctl init` still exists, and says "This is now called `roomctl setup`."
 
-## Somebody who does not know it
+## Someone who does not know it
 
 A colleague from accounting, docs only, the writer is silent beside her. 7 minutes. She hesitated once: "What is localhost?" One half sentence added.
 
@@ -82,7 +82,7 @@ After two weeks, the night run was red: a package needed a system library. Found
 | | Before | After four weeks |
 |---|---|---|
 | Time to the first success | 26 minutes, with help | 7 minutes, without |
-| Mails about the installation, each week | 22 | 5 |
+| Emails about the installation, each week | 22 | 5 |
 | Lines in `README` and `install.md` | 340 | 120 |
 
 ## What can be learned
