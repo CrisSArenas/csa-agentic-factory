@@ -17,7 +17,7 @@ Before writing, go down, and stop at the first step that does it:
 
 | Tempting | Instead |
 |---|---|
-| "We could also allow other currencies" | One currency. The day that the second one comes, one knows how |
+| "We could also allow other currencies" | One currency. The day that the second one comes, you know how |
 | Settings for everything | A constant, with a name |
 | Interface, factory, strategy for one case | The case |
 | Generic function with six parameters | Two simple ones |
@@ -29,16 +29,16 @@ Third time the same? **Now** put it together. Two similar things are not yet one
 ## Readable
 
 - Names from the world of the user. `unpaidInvoices`, and not `filteredData2`
-- Errors and special cases first, then `return`. So the main way stands at the left
+- Errors and special cases first, then `return`. So the main way is at the left
 - A function does one thing on one level
 - Comments say **why**: "The partner sends the price as text, since 2019"
-- No cleverness that one must explain
+- No cleverness that you must explain
 
 ## The change itself
 
 | | |
 |---|---|
-| Size | Up to about 300 lines that one must really read |
+| Size | Up to about 300 lines that you must really read |
 | Larger? | Cut: first prepare (moving, without new behavior), then the new thing |
 | Formatting | Never mixed in. Own commit |
 | Generated things | Apart, and marked |
