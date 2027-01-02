@@ -16,7 +16,7 @@
 1. Which **computer** sends the wrong password? On the PDC: event 4740. The field "Caller Computer Name" says it.
 2. There: stored passwords, mapped drives, scheduled tasks, services, a phone with old mail settings, a remote session that is still open.
 3. The name is empty or strange? Mostly a VPN, Wi-Fi or mail server that passes logins on. Look into **its** log.
-4. Many accounts at once: somebody tries passwords. `soc-lead`.
+4. Many accounts at once: someone tries passwords. `soc-lead`.
 
 Unlocking alone helps for ten minutes.
 
@@ -62,11 +62,11 @@ On the computer: `gpresult /h report.html /scope computer` (and `user`). It name
 
 | Sign | |
 |---|---|
-| New member in a powerful group, for some minutes | |
-| A login of an administrator at 3 in the morning, from a normal computer | |
-| Many requests for service tickets from one account | Somebody collects tickets to guess passwords |
-| Replication requests from a machine that is **not** a controller | Somebody copies all passwords |
-| Log cleared (1102) | |
+| New member in a powerful group, for some minutes | Someone gave themselves rights, and removed the traces |
+| A login of an administrator at 3 in the morning, from a normal computer | A stolen login, or a task that runs as administrator |
+| Many requests for service tickets from one account | Someone collects tickets to guess passwords |
+| Replication requests from a machine that is **not** a controller | Someone copies all passwords |
+| Log cleared (1102) | Someone hides something. Treat it as an incident |
 | New policy linked to everything | Often minutes before the encryption |
 
 Do not log in there with an administrator account "to look". Take the network away, save the facts, `security-incident`.
