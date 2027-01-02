@@ -26,7 +26,7 @@ Nobody had lied. Three people had each known one part.
 |---|---|---|---|
 | Global | World | 100% | 4 million |
 | EU | Regions in the EU, listed on the page | 110% | 1 million |
-| Only Frankfurt | One region | not offered for this model | |
+| Only Frankfurt | One region | not offered for this model | not relevant then |
 
 (Made up.) Question to the person for data protection: is a list of seven EU regions enough? Yes, in writing.
 
