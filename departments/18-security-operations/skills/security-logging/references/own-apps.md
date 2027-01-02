@@ -6,14 +6,14 @@ Nobody else can build it. And in many incidents, it is the only thing that says 
 
 | Always | |
 |---|---|
-| Login: success, failure, new device, second factor changed, password reset | |
-| Rights: role given, taken, invitation, new API key | |
+| Login: success, failure, new device, second factor changed, password reset | With the address and the kind of factor |
+| Rights: role given, taken, invitation, new API key | Who gave it to whom |
 | Support looks into an account of a customer | With a reason. Customers ask for it |
 | Export, mass download, report with personal data | With the **number** of records |
 | Changed: bank details, mail address, payment | Before and after, sensitive things shortened |
-| Deleted | |
-| Refused because of missing rights | Many of them by one account: somebody is trying |
-| Settings of the program, logs on or off | |
+| Deleted | What, by whom, and if it can be restored |
+| Refused because of missing rights | Many of them by one account: someone is trying |
+| Settings of the program, logs on or off | Attackers switch logs off first |
 
 Not: each click, each reading of a single normal record. Exception: health, money, where the law asks for it.
 
@@ -34,8 +34,8 @@ Not: each click, each reading of a single normal record. Exception: health, mone
 ```
 
 - Ids, and not names. The name is looked up when needed
-- `count` turns "somebody exported" into "18,240 people"
-- `on_behalf_of` for support, scripts, agents. An AI agent is an own kind of actor, **with** the person for whom it acts
+- `count` turns "someone exported" into "18,240 people"
+- `on_behalf_of` for support, scripts, agents. An AI agent is a separate kind of actor, **with** the person for whom it acts
 - `result` also for refused ones
 
 ## How is it written?
@@ -44,7 +44,7 @@ Not: each click, each reading of a single normal record. Exception: health, mone
 2. Only adding. The program has no right to change or delete
 3. Out of the machine within seconds, into the central place
 4. If logging fails: for rights and money, refuse the action. For others: go on, and ring
-5. Foreign text is data: line breaks and control characters out, length limited. Otherwise somebody writes his own lines
+5. Foreign text is data: line breaks and control characters out, length limited. Otherwise someone writes his own lines
 
 ## For customers
 
