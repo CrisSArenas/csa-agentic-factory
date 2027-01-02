@@ -15,8 +15,8 @@ For 30 days:
 
 | Uses | In | Burn rate | Look also at | Does |
 |---|---|---|---|---|
-| 2% of the budget | 1 hour | 14.4 | 5 minutes | Wakes somebody |
-| 5% | 6 hours | 6 | 30 minutes | Wakes somebody |
+| 2% of the budget | 1 hour | 14.4 | 5 minutes | Wakes someone |
+| 5% | 6 hours | 6 | 30 minutes | Wakes someone |
 | 10% | 3 days | 1 | 6 hours | Ticket for the morning |
 
 These values come from the public SRE workbook of Google, and are a good start.
