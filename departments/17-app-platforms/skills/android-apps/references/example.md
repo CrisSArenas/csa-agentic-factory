@@ -72,7 +72,7 @@ Start on the old phone: 6.9 s -> 1.6 s. Nobody had asked for that. In the review
 
 ## 7. What stays
 
-- A phone with 3 GB, bought for 90, lies on the table. Each release is tested on it
+- A phone with 3 GB, bought for 90, is on the table. Each release is tested on it
 - `StrictMode` in debug: reading from disk on the main thread is a crash
 - Macrobenchmark in the pipeline: start above 2 s is red
 - Alarm at 0.3%, and not first when Google writes
