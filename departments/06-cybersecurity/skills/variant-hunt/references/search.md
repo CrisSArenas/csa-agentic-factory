@@ -24,8 +24,8 @@ rules:
     severity: ERROR
     message: Load records with their owner. Use loadOwned().
     patterns:
-      - pattern: $DB.$TABLE.findUnique({ where: { id: $ID }, ... })
-      - metavariable-regex: { metavariable: $TABLE, regex: ^(offer|invoice|order|contract)$ }
+      - pattern: "$DB.$TABLE.findUnique({ where: { id: $ID }, ... })"
+      - metavariable-regex: { metavariable: $TABLE, regex: "^(offer|invoice|order|contract)$" }
     paths: { exclude: ["src/system/**"] }
 ```
 
