@@ -13,9 +13,9 @@ First reflex in IT: "New password for Karin, done." It would have been the end o
 | UTC | |
 |---|---|
 | 8:14 | Call. Lead: Omar. Writer: Lea. They talk by telephone, and **not** by mail |
-| 8:20 | Is money on the way? The customer has not paid. Who else got such a mail? |
+| 8:20 | Is money on the way? The customer has not paid. Who else got such an email? |
 | 8:31 | Logs of sign-ins are kept for only 30 days: exported, checksum written down |
-| 8:40 | In Karin's mailbox: a rule, name ".", moves mails with "bank", "invoice", "IBAN" into the folder "RSS". Saved, **not** yet deleted |
+| 8:40 | In Karin's mailbox: a rule, name ".", moves emails with "bank", "invoice", "IBAN" into the folder "RSS". Saved, **not** yet deleted |
 
 Not yet: if the rule goes away, the other side knows.
 
@@ -25,13 +25,13 @@ Sign-ins of Karin: for 23 days, in addition from an address at a hosting company
 
 So the token was stolen with the help of the real login. A new password alone would have ended nothing.
 
-## 4. The same address, everybody
+## 4. The same address, everyone
 
 | Account | Since | What |
 |---|---|---|
-| Karin, accounting | 23 days | Read 1,900 mails, rule, 4 mails sent |
-| Jens, sales | 20 days | Read 310 mails |
-| `scan-service` | **11 days** | 0 mails. But: consent for an app "Backup Pro", may read **all** mailboxes |
+| Karin, accounting | 23 days | Read 1,900 emails, rule, 4 emails sent |
+| Jens, sales | 20 days | Read 310 emails |
+| `scan-service` | **11 days** | 0 emails. But: consent for an app "Backup Pro", may read **all** mailboxes |
 
 The third one is the real find. Jens is administrator for the telephone system, and there was the password of `scan-service` in a note in his mailbox. This account was allowed to give consent for apps. Since then, the attacker needs neither Karin nor Jens.
 
@@ -47,22 +47,22 @@ Prepared as a list with names and minutes:
 | 0 | Karin, Jens, `scan-service`: closed, sessions ended | Mia |
 | 1 | Address blocked, device code flow forbidden for all | Mia |
 | 3 | Rules saved and deleted | Lea |
-| 10 | Second factors of all three made new, in person | |
-| 30 | Is somebody trying? Yes: 11:47, 14 failed sign-ins for `scan-service` | |
+| 10 | Second factors of all three made new, in person | Mia |
+| 30 | Is someone trying? Yes: 11:47, 14 failed sign-ins for `scan-service` | Lea |
 
 ## 6. What was taken?
 
-Log of the app: 61,000 mails from 9 mailboxes, all of management and accounting. In them: offers, contracts, 340 applications with CVs. So personal data.
+Log of the app: 61,000 emails from 9 mailboxes, all of management and accounting. In them: offers, contracts, 340 applications with CVs. So personal data.
 
 10:05 was the moment when that was probable. The clock for the authority: 72 hours, until Friday 10:05. Reported on Wednesday, 16:00, with "number of people: about 340 to 2,000, we are counting". Lawyer and insurance: Tuesday, 12:00.
 
-Money: 4 mails with the false account. Two customers had paid: 18,400 and 7,950. Bank called at 9:40: the first one came back (it was two days old), the second one was gone.
+Money: 4 emails with the false account. Two customers had paid: 18,400 and 7,950. Bank called at 9:40: the first one came back (it was two days old), the second one was gone.
 
 ## 7. What made it possible, and what made it large?
 
 | | Repair |
 |---|---|
-| Device code flow was allowed for everybody, nobody needed it | Forbidden. One setting |
+| Device code flow was allowed for everyone, nobody needed it | Forbidden. One setting |
 | Each account may give consent for apps | Only administrators, after a request |
 | `scan-service`: password since 2019, in a note, no second factor | Gone. Managed identity |
 | Nobody looked at new rules and apps | Two detection rules, alarm within minutes |
