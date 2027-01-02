@@ -4,7 +4,7 @@ Take the first one that is enough.
 
 | Form | How | Example |
 |---|---|---|
-| One call | Input -> model -> check | Sort a mail |
+| One call | Input -> model -> check | Sort an email |
 | Chain | Fixed steps, check by code between them | Take out facts -> check -> write |
 | Branch | Sort first, then one of several ways | Bill question -> A, fault -> B |
 | Side by side | Same thing for many, or several views | 40 contracts at once |
@@ -28,7 +28,7 @@ Mixed is often best: a chain, and **one** step in it is a small agent with three
 Questions that help:
 
 - Did ten people who do this work go the same way? Chain
-- Is there an end that one can recognize? No: no agent
+- Is there an end that you can recognize? No: no agent
 - What happens with a wrong step? Cannot be taken back: person in between
 
 ## The loop
@@ -53,7 +53,7 @@ def run(job, tools, limits):
 
 Three things that are missing in most examples: `execute` checks, `job.check()` is code, and `Stopped` is a proper result.
 
-Other reasons for stopping of the model (length reached, refused) also need an own way.
+Other reasons for stopping of the model (length reached, refused) also need a separate way.
 
 ## Own loop or ready one?
 
@@ -61,4 +61,4 @@ The loop is 60 lines. Everything around it is the work: limits, approval, storin
 
 ## Where does state live?
 
-Not in the conversation. Job, steps done, results: in a table or file. Then it can crash and go on, somebody can look in, and a new window can take over.
+Not in the conversation. Job, steps done, results: in a table or file. Then it can crash and go on, someone can look in, and a new window can take over.
