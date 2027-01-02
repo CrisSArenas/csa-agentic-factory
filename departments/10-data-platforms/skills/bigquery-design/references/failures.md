@@ -27,7 +27,7 @@ One job may change 4,000 partitions. Load the history in several jobs, for examp
 Many small load or query jobs write to many partitions. The limit cannot be raised. Put files together in one job, use larger partitions, or stream. DML statements and streaming do not count here.
 
 **`Too many DML statements outstanding against table ..., limit is 20`**
-Somebody uses BigQuery like an application database: one `UPDATE` for each event. Two changing statements run at a time, and 20 wait. Collect changes in a staging table, and run one `MERGE`.
+Someone uses BigQuery like an application database: one `UPDATE` for each event. Two changing statements run at a time, and 20 wait. Collect changes in a staging table, and run one `MERGE`.
 
 **`Exceeded rate limits: too many table update operations for this table`**
 A loop changes the table every second. Find the job in `INFORMATION_SCHEMA.JOBS` by `destination_table`, and batch it.
@@ -81,4 +81,4 @@ Usually not a missing table. The job runs in another location than the dataset. 
 | Old partitions are gone | `partition_expiration_days`, perhaps taken from the dataset default | Restore the **whole** table from a time before. You cannot restore one partition. The restored table also gets the expiration, so change it first |
 | A table was replaced by mistake | `CREATE OR REPLACE` or a load with truncate | Query `FOR SYSTEM_TIME AS OF` inside the time travel window: 7 days by default, 2 at least |
 | It is older than the window | It is in fail-safe for 7 more days | Call Google support at once. The copy must end before the 7 days are over |
-| Suddenly everybody sees all rows | The last row policy is gone, usually after a replace | Take the access to the table away first. Then repair. See [security](security.md) |
+| Suddenly everyone sees all rows | The last row policy is gone, usually after a replace | Take the access to the table away first. Then repair. See [security](security.md) |
