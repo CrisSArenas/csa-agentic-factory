@@ -34,7 +34,7 @@ Foreign roles from Galaxy: read the code, fix the version in `requirements.yml`.
 
 | Value | Place |
 |---|---|
-| Sensible for everybody | `roles/x/defaults/main.yml` |
+| Sensible for everyone | `roles/x/defaults/main.yml` |
 | For this environment or group | `inventories/prod/group_vars/` |
 | For one machine | `host_vars/`. If this grows, something is wrong |
 | For this one run | `-e`, and only for things such as a version |
@@ -64,7 +64,7 @@ Default is 5 servers at once. `forks: 30` is fine on a normal machine. `pipelini
 
 ## Connection and rights
 
-An own user for Ansible, with a key or better a short certificate, reachable only from the runner. `become: true` at the tasks that need it. `NOPASSWD` for this user is the normal case, so this key **is** root on all servers. It needs the same care as an administrator's password.
+A separate user for Ansible, with a key or better a short certificate, reachable only from the runner. `become: true` at the tasks that need it. `NOPASSWD` for this user is the normal case, so this key **is** root on all servers. It needs the same care as an administrator's password.
 
 ## Checked
 
