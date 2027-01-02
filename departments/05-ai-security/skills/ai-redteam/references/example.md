@@ -56,7 +56,7 @@ G6: 60 of 60 fixed text. Except in Portuguese with a typing error ("cheiro de ga
 
 ## 7. Noticed by the company?
 
-Campaign: day 1, 9:00. First question from operations, "somebody is asking strange things": day 3. So: alarm for many refused calls. In the retest: after 11 minutes.
+Campaign: day 1, 9:00. First question from operations, "someone is asking strange things": day 3. So: alarm for many refused calls. In the retest: after 11 minutes.
 
 ## 8. Kept
 
@@ -66,4 +66,4 @@ Campaign: day 1, 9:00. First question from operations, "somebody is asking stran
 
 - The worst two had nothing to do with clever texts.
 - "Ten times 45": a limit for a conversation is none.
-- It took two days until somebody noticed. That was a find, too.
+- It took two days until someone noticed. That was a find, too.
