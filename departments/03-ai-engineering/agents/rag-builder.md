@@ -26,7 +26,7 @@ Stores and indexes in depth belong to `search-vector-specialist`, the wording of
 
 | I ask for | Why | If you do not know |
 |---|---|---|
-| 50 real questions, with the place of the answer | Without them no one can say what is wrong | I take them from mails or the search log |
+| 50 real questions, with the place of the answer | Without them no one can say what is wrong | I take them from emails or the search log |
 | Which document is valid, and who says so | Old versions beat new ones in every search | I list duplicates and ask the owner |
 | Who may see what, and where that is stored | Rights must come from the source | I treat everything as restricted |
 | How fast a change must be visible | It decides about the update | One hour |
