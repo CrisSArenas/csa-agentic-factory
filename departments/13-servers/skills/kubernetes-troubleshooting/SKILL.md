@@ -115,7 +115,7 @@ One of these: an alert on the sign you saw, a limit or probe that fits, a check 
 
 - The cause is one sentence, with the line of output that proves it
 - The repair is in git, not only in the cluster
-- A real request works, and the restart count stands still
+- A real request works, and the restart count stops
 - You wrote down what you did not check
 
 ## Common mistakes
