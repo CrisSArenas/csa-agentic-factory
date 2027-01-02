@@ -4,7 +4,7 @@
 
 ## 1. The report
 
-> "The sum in the daily report does not fit to the bank. Not always. Sometimes one cent, sometimes three. Since weeks. We correct it by hand."
+> "The sum in the daily report does not fit the bank. Not always. Sometimes one cent, sometimes three. Since weeks. We correct it by hand."
 
 Three people have already "repaired" it: rounding added (twice), a tolerance of 5 cents in the comparison.
 
