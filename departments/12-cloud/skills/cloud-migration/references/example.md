@@ -53,7 +53,7 @@ Counted again: 14 + 11 = 25 applications are moved by ourselves. 2 in wave 1, 22
 
 | Trial | Time | Found |
 |---|---|---|
-| 1 | 9 h 20 min | Index built for 5 h. Now before, and not in the night |
+| 1 | 9 h 20 min | Index built for 5 h. Now before, and not at night |
 | 2 | 3 h 05 min | Printing of delivery notes goes to an address in the old house |
 | 3 | 2 h 40 min | Nothing |
 
