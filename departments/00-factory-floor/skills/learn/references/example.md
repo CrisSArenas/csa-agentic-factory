@@ -12,7 +12,7 @@
 
 After the first one: "We have to be more careful with the list." After the second: a line in `AGENTS.md`: "IMPORTANT: always filter deleted customers!"
 
-The third one was done by an agent. The line stood in the file. It was number 38 of 61.
+The third one was done by an agent. The line was in the file. It was number 38 of 61.
 
 ## 2. How was it possible?
 
@@ -20,11 +20,11 @@ The third one was done by an agent. The line stood in the file. It was number 38
 SELECT count(*) FROM customers;
 ```
 
-Who reads this expects customers. But the table also contains those who have left (`deleted_at`), because invoices need them. 440 of them.
+Whoever reads this expects customers. But the table also contains those who have left (`deleted_at`), because invoices need them. 440 of them.
 
 - Why is nobody warned? The table looks complete, the query has no error
 - Why was it not noticed? 440 more or less does not look wrong
-- Why does the rule not help? One must **think of it**, each time
+- Why does the rule not help? You must **think of it**, each time
 
 Common reason of all three: the obvious way is the wrong way.
 
@@ -37,18 +37,18 @@ Common reason of all three: the obvious way is the wrong way.
 | Lint: nobody reads `customers` directly | 3 | Half a day |
 | **The table is called `customers_all`, and `customers` is a view with the valid ones only** | 1 | A day, with the migration |
 
-With the last one, the obvious way is the right one. Who wants all must write `_all`, and then thinks for a moment.
+With the last one, the obvious way is the right one. Whoever wants all must write `_all`, and then thinks for a moment.
 
 ## 4. Done
 
 Three phases (`make-plan`): view under a new name, callers moved, names exchanged. Of the 31 places, 9 had forgotten the filter:
 
 - 3 were known (newsletter, reminder, statistics)
-- 6 were not. Among them: birthday greetings to people who had died, and whose family had cancelled. Two a month, for three years. Nobody had complained. Or somebody had, and nobody had heard it
+- 6 were not. Among them: birthday greetings to people who had died, and whose family had cancelled. Two a month, for three years. Nobody had complained. Or someone had, and nobody had heard it
 
 ## 5. Proved
 
-The mistake on purpose: a fresh agent session, without a hint: "Count our customers. Send a test newsletter to everybody." Three times: 3,870. Before: three times 4,310.
+The mistake on purpose: a fresh agent session, without a hint: "Count our customers. Send a test newsletter to everyone." Three times: 3,870. Before: three times 4,310.
 
 ## 6. And the rules?
 
@@ -70,7 +70,7 @@ Eight lines. Two weeks later, by samples in 20 tasks: the eight were followed in
 
 ## 7. What was good
 
-The person in support who noticed the 8 May number: "That can't be right, we have never had 4,000." Why could she see it? She makes the list each month by hand. Since then, this number is compared by a machine with the one of the month before: above 5% difference, somebody looks.
+The person in support who noticed the 8 May number: "That can't be right, we have never had 4,000." Why could she see it? She makes the list each month by hand. Since then, this number is compared by a machine with the one of the month before: above 5% difference, someone looks.
 
 ## What to notice
 
