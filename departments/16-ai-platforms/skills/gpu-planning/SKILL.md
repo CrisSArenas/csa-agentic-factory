@@ -110,7 +110,7 @@ One card is no card. What happens when it dies, and when there is none to rent?
 ## Done when
 
 - The calculation and the trial agree within about 20%
-- Price for a million tokens stands beside the API, with **honest** busyness
+- Price for a million tokens is beside the API, with **honest** busyness
 - The plan for the loss of a card exists
 - Each rented thing has an end time and an owner
 
@@ -128,5 +128,5 @@ One card is no card. What happens when it dies, and when there is none to rent?
 |---|---|
 | [references/decisions.md](references/decisions.md) | Cards, renting, training, when it is worth it |
 | [references/failures.md](references/failures.md) | Out of memory, slow, empty cards |
-| [references/example.md](references/example.md) | An own model for 300 lawyers |
+| [references/example.md](references/example.md) | A separate model for 300 lawyers |
 | `scripts/gpu_fit.py` | Does it fit, and for how many users? |
