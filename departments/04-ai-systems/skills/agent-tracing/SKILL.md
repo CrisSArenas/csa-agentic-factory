@@ -16,7 +16,7 @@ A normal program does the same thing tomorrow. An agent goes another way each ti
 - An agent works while nobody watches
 - "Why did it do that?"
 - Price rises, success falls, it goes in circles
-- Faults from life shall become test cases
+- Faults from life should become test cases
 
 Measuring quality: `evals`. Programs in general: `observability`, `distributed-tracing`. Costs: `ai-cost`.
 
@@ -41,7 +41,7 @@ For each run, passed on to each tool, each helper, each service behind it.
 
 ### 3. Each step
 
-Kind, name, parent, begin, duration, tokens, price, success, why it stopped. And the versions: prompt, model (as it stands in the answer), tools. [Fields](references/fields.md).
+Kind, name, parent, begin, duration, tokens, price, success, why it stopped. And the versions: prompt, model (as it is in the answer), tools. [Fields](references/fields.md).
 
 ### 4. Contents
 
@@ -53,7 +53,7 @@ Success by **code or person**, and not "ended without an error". Plus: finished,
 
 ### 6. One view
 
-A run from top to bottom, indented, long and dear steps visible. Somebody new understands it in five minutes.
+A run from top to bottom, indented, long and expensive steps visible. Someone new understands it in five minutes.
 
 ### 7. Few numbers each day
 
@@ -65,7 +65,7 @@ Alarm: price for each hour, success, no runs at all. Brakes are in the code of t
 
 ### 9. Read
 
-Each week 20 runs: 10 failed, 5 the most expensive, 5 good ones by chance. In the good ones one finds the strange ways.
+Each week 20 runs: 10 failed, 5 the most expensive, 5 good ones by chance. In the good ones you find the strange ways.
 
 ### 10. Close the circle
 
@@ -73,10 +73,10 @@ Each important failure -> case in `evals`, with its state.
 
 ## Done when
 
-- For any run of the last days somebody tells in five minutes what happened
+- For any run of the last days someone tells in five minutes what happened
 - Price of a success is known, by version
 - A limit was reached on purpose: stopped, and visible
-- A search for a mail and a key in the traces finds nothing
+- A search for an email and a key in the traces finds nothing
 
 ## Common mistakes
 
