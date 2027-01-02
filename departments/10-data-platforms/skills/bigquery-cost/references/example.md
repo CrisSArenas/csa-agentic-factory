@@ -26,8 +26,8 @@ Script 2, for 30 days:
 | Live sales tile | 8,640 | 691 | Dashboard account |
 | Nightly build | 30 | 210 | Pipeline account |
 | `select *` in notebooks | 410 | 140 | 6 people |
-| All others | | 359 | |
-| **Sum** | | **1,400** | |
+| All others | many | 359 | everyone else |
+| **Sum** | all | **1,400** | all |
 
 8,640 runs are one every five minutes, day and night. The tile was released on the 1st. Each run reads 0.08 TiB, because it filters on `updated_at`, and the table is partitioned by `order_date`. So it reads 548 days to show two.
 
@@ -70,17 +70,17 @@ The same switch saves $310 in one dataset, and would cost $254 more in the other
 
 ## 5. Limits
 
-We wanted 5 TiB a day for each user. Then we looked at the pipeline account: 210 TiB in 30 days is 7 TiB a day. The quota has one number for everybody, so it would have stopped the nightly build on the first night. The pipeline moves to its own project first.
+We wanted 5 TiB a day for each user. Then we looked at the pipeline account: 210 TiB in 30 days is 7 TiB a day. The quota has one number for everyone, so it would have stopped the nightly build on the first night. The pipeline moves to its own project first.
 
 ## 6. The plan for the owner
 
 | # | Change | Saves a month | Who may notice | Way back | Your answer |
 |---|---|---|---|---|---|
-| 1 | Date filter in the sales tile | $4,303 | Nobody | Old query | |
-| 2 | `raw` to physical storage | $310 | Nobody | Back after 14 days | |
-| 3 | Pipeline into its own project | Protection | The data team, one day | Old project stays two weeks | |
-| 4 | Quota: 5 TiB for each user, 50 TiB for the project | Protection | Heavy users see a message | Raise it | |
-| 5 | Two weeks of slots for the nightly build | About $0 in the test | The build may end later | Remove the assignment | |
+| 1 | Date filter in the sales tile | $4,303 | Nobody | Old query | yes / no |
+| 2 | `raw` to physical storage | $310 | Nobody | Back after 14 days | yes / no |
+| 3 | Pipeline into its own project | Protection | The data team, one day | Old project stays two weeks | yes / no |
+| 4 | Quota: 5 TiB for each user, 50 TiB for the project | Protection | Heavy users see a message | Raise it | yes / no |
+| 5 | Two weeks of slots for the nightly build | About $0 in the test | The build may end later | Remove the assignment | yes / no |
 
 **Not looked at:** the project of the marketing team, where we have no rights. 23 queries on protected tables hide their bytes.
 
@@ -91,7 +91,7 @@ We wanted 5 TiB a day for each user. Then we looked at the pipeline account: 210
 | On-demand | $8,750 | $4,410 | Yes, 1% more queries |
 | Storage | $1,300 | $985 | Yes |
 | Streaming | $250 | $250 | Yes |
-| **Sum** | **$10,300** | **$5,645** | |
+| **Sum** | **$10,300** | **$5,645** | Yes |
 
 The slot test ended with no: the nightly build needed 90 minutes instead of 40 with 400 slots, and the saving was $60.
 
