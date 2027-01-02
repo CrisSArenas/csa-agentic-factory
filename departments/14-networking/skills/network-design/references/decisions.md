@@ -17,7 +17,7 @@
 | Inside one rack or one floor | Between racks, floors, buildings, sites |
 | When an old system finds its partners only by broadcast | Everywhere else |
 
-Each layer 2 area is a place where one mistake hits everybody. Spanning tree protects you, and it also switches links off. Routed links are all used, and they recover quickly.
+Each layer 2 area is a place where one mistake hits everyone. Spanning tree protects you, and it also switches links off. Routed links are all used, and they recover quickly.
 
 ## How much redundancy?
 
