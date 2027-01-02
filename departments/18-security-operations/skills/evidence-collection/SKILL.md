@@ -15,13 +15,13 @@ Evidence has two enemies: time, which deletes it, and helpful people, who change
 
 - Before a machine is switched off, cleaned, built new
 - Logs will soon be deleted by their time limit
-- Somebody asks: "what exactly happened, in which order?"
-- Police, insurance, court, personnel department may be involved
+- Someone asks: "what exactly happened, in which order?"
+- Police, insurance, court, HR department may be involved
 - For leading the case: `security-incident`
 
 ## Safety first
 
-| Free to do | Needs a yes of the lead |
+| Free to do | Needs a yes from the lead |
 |---|---|
 | Exporting central logs, snapshots in the cloud | Everything directly on the affected machine |
 | Calculating checksums | Private devices, mailboxes of people: with a lawyer, perhaps the works council |
@@ -75,7 +75,7 @@ Encrypted, in a place where nobody can change it (lock on the storage). Work onl
 
 ### 7. One timeline
 
-All sources into one table, in **UTC**, with source and how sure. Look for holes: times without lines are a find too. See [timeline](references/timeline.md).
+All sources into one table, in **UTC**, with source and how sure. Look for holes: times without lines are a finding too. See [timeline](references/timeline.md).
 
 ### 8. Say what it means, and what not
 
