@@ -14,8 +14,8 @@ A loop is patience for sale: try, measure, try again. It is wonderful when a com
 ## When to use
 
 - The work repeats, and a command decides
-- Red checks shall become green
-- A number shall get better: size, time, share of right answers, price
+- Red checks should become green
+- A number should get better: size, time, share of right answers, price
 - Small upkeep from the board
 - A loop that is stuck, or brings strange results
 
@@ -28,7 +28,7 @@ Not if only a person can judge: texts, looks, decisions. Then short rounds **wit
 | Writing the check, one round by hand | Starting: rounds, minutes, money |
 | | Leaving it alone on a computer with secrets. First `sandbox-setup` |
 
-The tool works in a copy of your code, on an own branch.
+The tool works in a copy of your code, on a separate branch.
 
 ## Steps
 
