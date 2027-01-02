@@ -9,7 +9,7 @@ metadata:
 
 # Ansible
 
-A playbook describes how a server should **be**, and not what should be done. If it is good, you can run it ten times, and the second run changes nothing. And it has one property that one should respect: it makes a mistake on 400 servers as quickly as on one.
+A playbook describes how a server should **be**, and not what should be done. If it is good, you can run it ten times, and the second run changes nothing. And it has one property that you should respect: it makes a mistake on 400 servers as quickly as on one.
 
 ## When to use
 
@@ -101,7 +101,7 @@ Second run: `changed=0`. One server looked at by hand. A request of a user.
 
 ### 9. Keep it true
 
-Each night with `--check --diff`. A difference is an alert: somebody did something by hand. First only as a report, and later it repairs by itself.
+Each night with `--check --diff`. A difference is an alert: someone did something by hand. First only as a report, and later it repairs by itself.
 
 ## Done when
 
