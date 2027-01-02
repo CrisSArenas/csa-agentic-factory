@@ -1,6 +1,6 @@
 ---
 name: decision-log
-description: "Writes down choices that are costly to change, with the reason, the facts behind it, the options that lost, and what would change it, so that nobody has to guess or discuss it again. Use after choosing a technology, form of data, limit, supplier or rule, when somebody asks 'why is it like this', when the same discussion comes back, or before overturning an old decision."
+description: "Writes down choices that are costly to change, with the reason, the facts behind it, the options that lost, and what would change it, so that nobody has to guess or discuss it again. Use after choosing a technology, form of data, limit, supplier or rule, when someone asks 'why is it like this', when the same discussion comes back, or before overturning an old decision."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,21 +9,21 @@ metadata:
 
 # Decision log
 
-Code shows **what** was decided. Never why. Half a year later somebody finds a strange limit of 2,000 pixels, believes that it is a mistake, and repairs it. Then comes the reason again, this time as a fault. Six lines would have prevented it.
+Code shows **what** was decided. Never why. Half a year later someone finds a strange limit of 2,000 pixels, believes that it is a mistake, and repairs it. Then comes the reason again, this time as a fault. Six lines would have prevented it.
 
 ## When to use
 
 - The choice would be costly to change
-- Somebody new would ask: "Why on earth is it like this?"
+- Someone new would ask: "Why on earth is it like this?"
 - The same discussion for the second time
 - You deviate from what is usual
 - You want to overturn something old: first read why it was so
 
-Not for everything. What the code explains by itself, or what one can change in an hour, does not belong here.
+Not for everything. What the code explains by itself, or what you can change in an hour, does not belong here.
 
 ## Safety first
 
-The log is read by everybody, also later and outside. No names with blame, no salaries, no secrets, no weak points that are still open.
+The log is read by everyone, also later and outside. No names with blame, no salaries, no secrets, no weak points that are still open.
 
 ## Steps
 
@@ -37,7 +37,7 @@ What was known on this day? With numbers and source: "Customers in 9 countries. 
 
 ### 3. What lost
 
-Each option in one honest line: what would have been good about it, and why not. Who reads it later will propose exactly these.
+Each option in one honest line: what would have been good about it, and why not. Whoever reads it later will propose exactly these.
 
 ### 4. The price
 
@@ -57,9 +57,9 @@ Date, and who decided it. For large ones: who was asked.
 factory board decide "We store all times in UTC" --why "9 countries, two faults in March. Price: each display converts."
 ```
 
-Small ones so. Large ones as an own file, `docs/decisions/0014-times-in-utc.md`, with the [template](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/templates/DECISION.md). In the same pull request as the change.
+That is enough for small ones. Large ones get their own file, `docs/decisions/0014-times-in-utc.md`, with the [template](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/templates/DECISION.md). In the same pull request as the change.
 
-### 8. Put a hint where one stumbles over it
+### 8. Put a hint where you stumble over it
 
 At the strange place in the code, one line: `// 2000 px: see decision 0014`.
 
@@ -73,7 +73,7 @@ Twice a year, ten minutes: where has the reason gone away?
 
 ## Done when
 
-- Somebody who was not there understands it in a year, without asking
+- Someone who was not there understands it in a year, without asking
 - The losing options and the price are there
 - The next person who wants to change it knows what to look at
 
@@ -92,3 +92,4 @@ Twice a year, ten minutes: where has the reason gone away?
 | [references/writing.md](references/writing.md) | Small or large, how to decide well, examples |
 | [references/failures.md](references/failures.md) | The log does not help, or is fought over |
 | [references/example.md](references/example.md) | A limit that was nearly "repaired" |
+| [assets/DECISION.md](assets/DECISION.md) | A large decision: the form |
