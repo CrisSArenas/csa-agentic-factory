@@ -28,7 +28,7 @@ Each family counts differently. The same text can be a third more at another pro
 
 | | Look at |
 |---|---|
-| Somebody waits and reads | First word below 1 to 2 s, then stream |
+| Someone waits and reads | First word below 1 to 2 s, then stream |
 | Program waits | Until the end, 95 of 100 |
 | Nobody waits | Batch, mostly about half the price |
 
@@ -37,12 +37,12 @@ Each family counts differently. The same text can be a third more at another pro
 | | A | B | C |
 |---|---|---|---|
 | Hard rules | ok | ok | no: data leaves the EU |
-| Right (180 cases) | 91% | 88% | |
-| Worst group | 85% | 71% | |
-| Bad ones (promise) | 0 | 2 | |
-| Price for each result | | | |
-| p50 / p95 | | | |
-| Ends on | | | |
+| Right (180 cases) | 91% | 88% | not tried |
+| Worst group | 85% | 71% | not tried |
+| Bad ones (promise) | 0 | 2 | not tried |
+| Price for each result | 0.9 cents | 0.4 cents | not tried |
+| p50 / p95 | 2.1 / 5.8 s | 1.2 / 3.0 s | not tried |
+| Ends on | No date known | 30 June | not looked up |
 
 Differences below about 5 points at 180 cases are luck. Then price and time decide.
 
@@ -51,7 +51,7 @@ Differences below about 5 points at 180 cases are luck. Then price and time deci
 | Form | Fits if | Trap |
 |---|---|---|
 | By kind of task: a fixed rule in code | Kinds are clearly different | Simple, good |
-| First small, if unsure then strong | One can **recognize** unsure: check by code fails | A model that says "I am sure" is no check |
+| First small, if unsure then strong | You can **recognize** unsure: check by code fails | A model that says "I am sure" is no check |
 | A model chooses the model | Seldom | One more thing that errs |
 | Strong plans, small ones work | Large tasks with many equal parts | Handover loses knowledge |
 
