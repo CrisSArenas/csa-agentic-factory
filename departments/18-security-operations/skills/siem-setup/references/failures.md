@@ -21,9 +21,9 @@
 
 ## C. Nobody believes it anymore
 
-Somebody closes 60 alarms in 10 minutes. That is no laziness, that is the 60. Look at closed ones together, each month. Show what was found. Praise "rule is wrong" as a result.
+Someone closes 60 alarms in 10 minutes. That is no laziness, that is the 60. Look at closed ones together, each month. Show what was found. Praise "rule is wrong" as a result.
 
-## D. Too dear
+## D. Too expensive
 
 | Look at | |
 |---|---|
@@ -40,11 +40,11 @@ Never save first at logins, administration, EDR.
 - It closed the account of the director during a presentation. Limits, list of exceptions **with** an alarm.
 - A flow failed, and nobody noticed: an alarm for each failed flow.
 - It has more rights than each person. Its key is a target. Few rights for each flow.
-- Text from a mail went into a command. Foreign text is data.
+- Text from an email went into a command. Foreign text is data.
 
 ## F. The service provider does not help
 
-Sends 30 mails a week: "suspicious login, please check". Ask by contract: who checks, what was ruled out, recommendation? Play an attack, and look together at the result. No change after two talks: another one.
+Sends 30 emails a week: "suspicious login, please check". Ask by contract: who checks, what was ruled out, recommendation? Play an attack, and look together at the result. No change after two talks: another one.
 
 ## G. Project without an end
 
