@@ -52,7 +52,7 @@ One line each: one row is one **what**, the key, who reads it, how fresh it must
 
 | Layer | Does | Does not |
 |---|---|---|
-| Source | Names the raw table, and how fresh it must be | |
+| Source | Names the raw table, and how fresh it must be | Change anything |
 | Staging, one model per source table | Renames, casts, removes exact duplicates | Join or aggregate |
 | Intermediate | One clear step that several models need, or a change of the row | Get queried by people |
 | Mart | One business thing, at its own row level | Exist twice for two teams |
