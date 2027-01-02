@@ -9,7 +9,7 @@ metadata:
 
 # Cloud security review
 
-A tool finds 1,200 red points in ten minutes. An attacker needs **three** that fit together: something reachable, an identity on it, and a right that leads further. So a good review looks for ways, and not for points. The report has ten lines, and each begins with: "Somebody from outside can ..."
+A tool finds 1,200 red points in ten minutes. An attacker needs **three** that fit together: something reachable, an identity on it, and a right that leads further. So a good review looks for ways, and not for points. The report has ten lines, and each begins with: "Someone from outside can ..."
 
 ## When to use
 
@@ -44,7 +44,7 @@ As a start, and not as the report. Put equal things together.
 
 ### 3. From outside
 
-What can everybody reach? Public storage, databases, machines with open administration, snapshots and images shared with all, functions without login, forgotten test pages, names that lead nowhere (`dns`). Look from outside **and** in the settings.
+What can everyone reach? Public storage, databases, machines with open administration, snapshots and images shared with all, functions without login, forgotten test pages, names that lead nowhere (`dns`). Look from outside **and** in the settings.
 
 ### 4. Who can become administrator?
 
@@ -58,7 +58,7 @@ Long keys: age, last use, owner. Secrets in settings of functions, start scripts
 
 Encrypted, versions, lock, who may read? Backup in another account, which nobody from here can delete?
 
-### 7. Would one notice?
+### 7. Would anyone notice?
 
 Logs on, everywhere, out of the account? Who gets the alarms? Trial: make a harmless new key, and count the minutes.
 
@@ -67,17 +67,17 @@ Logs on, everywhere, out of the account? Who gets the alarms? Trial: make a harm
 Put 3 to 7 together:
 
 ```
-Somebody outside -> test page without login -> role of this function -> may read all secrets -> database of customers
+Someone outside -> test page without login -> role of this function -> may read all secrets -> database of customers
 3 steps. Needed: nothing. Would be noticed: no
 ```
 
 ### 9. Order
 
-By: how easy x what happens x would one notice. Then **which single change cuts most ways**?
+By: how easy x what happens x would anyone notice. Then **which single change cuts most ways**?
 
 ### 10. Report
 
-One page for management, ten finds with proof, repair, owner, date. The list of the tool as an appendix. And what was **not** looked at.
+One page for management, ten findings with proof, repair, owner, date. The list of the tool as an appendix. And what was **not** looked at.
 
 ### 11. Look again
 
@@ -85,7 +85,7 @@ After the repair, the same ways. Then as a rule that prevents it: organization p
 
 ## Done when
 
-- Each find in the top ten was proven by settings, and understood by its owner
+- Each finding in the top ten was proven by settings, and understood by its owner
 - The ways are drawn, with the change that cuts them
 - The most important repairs were checked again
 - What was not seen is written down
@@ -94,9 +94,9 @@ After the repair, the same ways. Then as a rule that prevents it: organization p
 
 - 1,200 points as an Excel file to the team.
 - A percentage as a goal. 92%, and one public backup.
-- Only looking at the accounts that everybody knows.
+- Only looking at the accounts that everyone knows.
 - Forgetting the pipeline: it mostly may do everything.
-- "Encrypted" as an answer. With a key that everybody may use.
+- "Encrypted" as an answer. With a key that everyone may use.
 
 ## Files
 
