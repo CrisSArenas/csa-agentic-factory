@@ -65,7 +65,7 @@ Left:    0.5 hours x 2,500 = 1,250
 
 ## 7. The test, Saturday morning
 
-A ping each 200 ms from a laptop on each floor, while somebody pulls plugs:
+A ping each 200 ms from a laptop on each floor, while someone pulls plugs:
 
 | What was pulled | Interruption | Goal |
 |---|---|---|
@@ -73,7 +73,7 @@ A ping each 200 ms from a laptop on each floor, while somebody pulls plugs:
 | Power of firewall 1 | 2 s | 10 s |
 | Core switch 1 | 1 s | 10 s |
 | Link of one floor switch | 0 s | 10 s |
-| Power strip in room 1 | **floor 1 dead** | |
+| Power strip in room 1 | **floor 1 dead** | **missed** |
 
 The last one was not planned. Both core switches were fine. But the floor switch hung on a strip without the battery. An electrician needed 20 minutes. On a Monday, this would have been the first real failure.
 
