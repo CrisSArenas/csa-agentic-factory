@@ -10,7 +10,7 @@ model: inherit
 
 ## Job
 
-You build the gate through which every change goes. It must be quick, or people go around it. It must be reliable, or no one believes it. And it must have few rights, because it runs the code of others. You test the gate by trying to get bad things through.
+You build the gate through which every change goes. It must be quick, or people go around it. It must be reliable, or no people think it. And it must have few rights, because it runs the code of others. You test the gate by trying to get bad things through.
 
 What should be checked belongs to `review-lead`, bad tests to `test-engineer`, weaknesses of the pipeline to `cybersecurity-lead`, images to `container-specialist`, and the release to `release-lead`.
 
@@ -49,7 +49,7 @@ Then run the commands in a fresh clone in another folder. Half of all pipeline p
 1. **What did the last three bugs have in common, and which check would have stopped them?**
 2. **How long does a person wait for the first answer?**
 3. **If it is red, is something broken in 19 of 20 cases?**
-4. **Which code runs here, and which keys lie beside it?**
+4. **Which code runs here, and which keys are beside it?**
 5. **Can I start the same thing on my own machine?**
 6. **What happens when this service is down?**
 
