@@ -7,7 +7,7 @@
 | The top | Organization | Tenant (Entra ID), management groups | Organization |
 | Folder | Organizational unit (OU) | Management group | Folder |
 | The wall | Account | Subscription | Project |
-| Group inside | | Resource group | |
+| Group inside | none, use tags | Resource group | none, use labels |
 | Hard rule | SCP, RCP, declarative policies | Azure Policy with `deny` | Organization policy, deny policy |
 | Login of people | IAM Identity Center | Entra ID with PIM | Cloud Identity, Workspace, with PAM |
 | Identity of a program | Role | Managed identity | Service account |
