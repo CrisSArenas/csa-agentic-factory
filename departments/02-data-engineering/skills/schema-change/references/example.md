@@ -4,7 +4,7 @@
 
 ## 1. The wish
 
-"Customers shall be able to store several addresses." Table `customers`, 3.2 million rows, with `street`, `zip`, `city`. First draft by somebody: new table `addresses`, copy everything, delete the columns, release. "An hour on Sunday."
+"Customers should be able to store several addresses." Table `customers`, 3.2 million rows, with `street`, `zip`, `city`. First draft by someone: new table `addresses`, copy everything, delete the columns, release. "An hour on Sunday."
 
 ## 2. Who uses it?
 
