@@ -14,7 +14,7 @@ Three to five look at the same thing, without knowing of each other: safety, spe
 
 - **Good** for reviews, and decisions that are hard to undo.
 - Each one has an **own** question. Three times "review this" brings three times the same.
-- Then someone puts it together: what do several say, what contradicts, what is proven? A find without proof is a guess, also if three have it.
+- Then someone puts it together: what do several say, what contradicts, what is proven? A finding without proof is a guess, also if three have it.
 
 ## Arena
 
