@@ -42,7 +42,7 @@ The advice is at least 1 GB for each partition, and no partitions at all under 1
 | Table | One row is | Kind | Why it exists |
 |---|---|---|---|
 | `sales_prod.bronze.order_events` | One change event, as it was sent | Streaming table, Auto Loader | The database log is deleted after 3 days. Without bronze we could never rebuild |
-| `sales_prod.silver.orders` | One order, newest state | Streaming table, `AUTO CDC` | Everybody needs the same newest state |
+| `sales_prod.silver.orders` | One order, newest state | Streaming table, `AUTO CDC` | Everyone needs the same newest state |
 | `sales_prod.silver.order_events_bad` | One event that broke a rule | Streaming table | So that we can name the missing ones |
 | Gold | | **Not built** | One view over silver answers the question in 2 seconds |
 
