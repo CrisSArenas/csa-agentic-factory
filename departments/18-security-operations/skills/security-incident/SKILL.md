@@ -1,6 +1,6 @@
 ---
 name: security-incident
-description: "Leads through a suspected or confirmed attack: first hour, evidence, containing without warning the attacker, how far it reaches, removing, coming back, legal clocks, messages and review. Use for ransomware, a hacked account or server, leaked keys or customer data, a strange admin, malware, business email fraud, a supplier that was breached, or when somebody asks 'are we hacked?'"
+description: "Leads through a suspected or confirmed attack: first hour, evidence, containing without warning the attacker, how far it reaches, removing, coming back, legal clocks, messages and review. Use for ransomware, a hacked account or server, leaked keys or customer data, a strange admin, malware, business email fraud, a supplier that was breached, or when someone asks 'are we hacked?'"
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,7 +9,7 @@ metadata:
 
 # Security incident
 
-Two reflexes do the most harm: switching everything off, and cleaning at once. The first destroys the traces, the second shows the attacker that he was seen, and leaves his second door open. So slow down for five minutes: **save, look, then cut off everything at the same moment**. Exception: if something is being encrypted or carried out right now, cut first.
+Two reflexes do the most harm: switching everything off, and cleaning at once. The first destroys the traces, the second shows the attacker that you have seen them, and leaves their second door open. So slow down for five minutes: **save, look, then cut off everything at the same moment**. Exception: if something is being encrypted or carried out right now, cut first.
 
 ## When to use
 
@@ -22,7 +22,7 @@ Two reflexes do the most harm: switching everything off, and cleaning at once. T
 
 ## Safety first
 
-| Free to do | Needs a yes of the lead |
+| Free to do | Needs a yes from the lead |
 |---|---|
 | Looking in central logs, writing down, calling people | Cutting off machines, accounts, network |
 | | Each message to outside. Paying. Talking with the attacker |
@@ -85,7 +85,7 @@ Within two weeks. How in, why not seen, what made it large, what made it long? A
 
 - Way in, first time, reach and what was taken are known, or it is said openly that they are not
 - All doors are closed, and it was watched for 30 days
-- Duties to report were decided, in writing, by somebody who may
+- Duties to report were decided, in writing, by someone who may
 - Evidence has checksums and a place
 
 ## Common mistakes
@@ -95,7 +95,7 @@ Within two weeks. How in, why not seen, what made it large, what made it long? A
 - Discussing in the chat that the attacker reads.
 - Restoring yesterday's backup, with the door in it.
 - Waiting for certainty before calling the lawyer.
-- Looking for somebody to blame. Who clicked and reported it at once has helped.
+- Looking for someone to blame. Whoever clicked and reported it at once has helped.
 
 ## Files
 
@@ -104,5 +104,6 @@ Within two weeks. How in, why not seen, what made it large, what made it long? A
 | [references/playbooks.md](references/playbooks.md) | Ransomware, mailbox, key, server, supplier, money |
 | [references/questions.md](references/questions.md) | How far does it reach? Where to look |
 | [references/clocks.md](references/clocks.md) | Whom to tell, until when |
-| [references/failures.md](references/failures.md) | What goes wrong in a case, and why he comes back |
+| [references/failures.md](references/failures.md) | What goes wrong in a case, and why they come back |
 | [references/example.md](references/example.md) | One mailbox, and what hung on it |
+| [assets/INCIDENT-LOG.md](assets/INCIDENT-LOG.md) | From the first minute: the form |
