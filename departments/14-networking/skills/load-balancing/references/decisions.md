@@ -6,7 +6,7 @@
 |---|---|---|
 | Round robin | Equal servers, short equal requests | Requests of 10 ms and 30 s mixed |
 | Least connections | Different or long requests | Very short ones. No difference there |
-| Two random ones, the better wins | Many balancers that do not know each other | |
+| Two random ones, the better wins | Many balancers that do not know each other | Requests that must stay on one server |
 | Hash of a key | Caches, WebSocket rooms | Few large customers |
 | Weights | Different machines, slow rollout of a new version | As a permanent answer to one slow server |
 
@@ -54,7 +54,7 @@ The balancer is the easy part. The hard question is the **data**: may both regio
 
 | Place | Wait for the answer | Keep quiet connections |
 |---|---|---|
-| CDN | 30 s | |
+| CDN | 30 s | see the page of the provider |
 | Load balancer | 20 s | 60 s |
 | Proxy | 15 s | 65 s |
 | Application | 10 s | 75 s |
@@ -78,7 +78,7 @@ Long things (reports, uploads, WebSocket) get their own address with their own t
 - A limit for each customer or key, and not only for each address.
 - Maximum size for body and header.
 - Maximum time until the complete request has arrived. Otherwise, slow clients take all places.
-- When overloaded: say no **quickly** (429 or 503 with `Retry-After`), instead of letting everybody wait.
+- When overloaded: say no **quickly** (429 or 503 with `Retry-After`), instead of letting everyone wait.
 
 ## Checked
 
