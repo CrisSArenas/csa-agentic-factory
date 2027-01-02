@@ -6,12 +6,14 @@ Checked on 2027-01-01: [secure use of GitHub Actions](https://docs.github.com/en
 
 ```yaml
 # dangerous: the title becomes part of the script
-- run: echo "Title: ${{ github.event.pull_request.title }}"
+- run: |
+    echo "Title: ${{ github.event.pull_request.title }}"
 
 # good: as a variable, in quotes
 - env:
     TITLE: ${{ github.event.pull_request.title }}
-  run: printf 'Title: %s\n' "$TITLE"
+  run: |
+    printf 'Title: %s\n' "$TITLE"
 ```
 
 Strangers' text: title, text, comments, **names of branches**, names of authors, commit messages, labels, names of files. Also in `actions/github-script`: via `process.env`, and not inserted.
@@ -46,7 +48,7 @@ Without `persist-credentials: false`, the token remains in the folder, and every
 
 ## Cache and artifacts
 
-A job of strangers writes into the cache, and the release job reads it: poisoned. Release without a cache, or with an own key. Artifacts: unpack into an empty folder, check form and size, never run.
+A job of strangers writes into the cache, and the release job reads it: poisoned. Release without a cache, or with a separate key. Artifacts: unpack into an empty folder, check form and size, never run.
 
 ## Agents in the pipeline
 
