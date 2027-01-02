@@ -14,7 +14,7 @@ From one year of query logs:
 |---|---|---|
 | Tables | 412 | 100% |
 | Read in the last 12 months | 143 | 35% |
-| Read only by jobs that fill other unread tables | 58 | |
+| Read only by jobs that fill other unread tables | 58 | 14% |
 | **Really needed** | **85** | **21%** |
 
 412 - 85 = 327 tables are not moved. Their owners got a list and two weeks. 9 were claimed back. So 94 tables move.
@@ -25,11 +25,11 @@ Of 61 reports, 22 were opened in the last half year. And one, for the auditors, 
 
 | Way | Tables | Reports |
 |---|---|---|
-| Move as it is | 61 | |
+| Move as it is | 61 | 0 |
 | Translate | 30 | 21 |
 | Build new | 3 | 2 |
 
-"Build new" are three tables of a procedure with 2,400 lines, which nobody understands anymore.
+"Build new" are three tables of a procedure with 2,400 lines, which nobody understands any more.
 
 ## 4. Running both
 
