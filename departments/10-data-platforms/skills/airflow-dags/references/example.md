@@ -30,7 +30,7 @@ At 2:10, sorted by operator:
 |---|---|---|
 | `S3KeySensor`, waiting for files from partners | 26 | close to zero |
 | Real work | 6 | normal |
-| Together | 32 | |
+| Together | 32 | low |
 
 26 of 32 slots, 81%, wait for files that arrive between 2:30 and 2:50. Two weeks ago it was 11 sensors. Since then 15 partners were added, each with its own Dag.
 
