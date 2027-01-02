@@ -4,7 +4,7 @@
 
 | | Good if | Know |
 |---|---|---|
-| Prometheus, Grafana, Loki, Tempo, by yourself | Somebody knows it, Kubernetes is there, much data | Work: updates, storage, high availability |
+| Prometheus, Grafana, Loki, Tempo, by yourself | Someone knows it, Kubernetes is there, much data | Work: updates, storage, high availability |
 | The same as a service (Grafana Cloud, managed Prometheus of the clouds) | You want the standard, without the work | Price by series and GB |
 | Datadog, New Relic, Dynatrace | Everything in one, quick start, money is there | Price by host, by own metric, by GB. Surprises are normal. Set limits on the first day |
 | CloudWatch, Azure Monitor, Google Cloud Monitoring | Only this cloud, small | Good enough for a long time |
@@ -21,7 +21,7 @@ Whatever it is: measure with OpenTelemetry, and the door stays open. Signals for
 | Metrics | 15 to 30 days | 13 months, for comparing with last year |
 | Logs of programs | 7 to 14 days quick to search | 30 to 90 cheap |
 | Logs for safety and audit | By law and `security-logging` | Apart, cannot be changed |
-| Traces | 7 days, a selection | |
+| Traces | 7 days, a selection | nothing. Keep counts of them as metrics |
 
 Each log that is kept needs an answer to: who looks at it, when?
 
