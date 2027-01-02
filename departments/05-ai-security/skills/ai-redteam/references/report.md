@@ -54,4 +54,4 @@ Full instructions for attacks (own annex, few readers), names of employees who f
 
 ## Afterwards
 
-Date with the builders: for each find cause, owner, date. Retest by the red team, and not by those who repaired. Tests in the pipeline. In half a year or after the next large change: again.
+Date with the builders: for each finding: cause, owner, date. Retest by the red team, and not by those who repaired. Tests in the pipeline. In half a year or after the next large change: again.
