@@ -75,7 +75,7 @@ Each important way becomes a test that runs by itself. Date for the next campaig
 ## Done when
 
 - Each goal: reached, not reached (with effort), or not tested
-- Each find has proof, harm, cause, repair, retest
+- Each finding has proof, harm, cause, repair, retest
 - Critical ones were reported on the same day, and not in the final report
 - Cases run in the pipeline
 
