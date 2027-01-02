@@ -53,7 +53,7 @@ Instruments: App Launch, Time Profiler, Hangs. At the start only what the first 
 
 - Since the new Xcode: packages without a version that fits. `Package.resolved` into git.
 - Previews do not start: a part of the app runs at the start. Own package for views.
-- `Command PhaseScriptExecution failed`: the reason stands above it.
+- `Command PhaseScriptExecution failed`: the reason is above it.
 - Delete DerivedData: helps, and hides the reason. Once is fine.
 
 ## G. Works here, and not there
