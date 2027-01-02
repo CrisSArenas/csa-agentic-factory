@@ -7,14 +7,14 @@
 | One case first | Only orders with one article |
 | One kind of user first | Only employees |
 | Reading before writing | Show first, change later |
-| By hand before automatic | Somebody clicks, before the job does it |
+| By hand before automatic | Someone clicks, before the job does it |
 | One field, through everything | Name, then address |
 | Simple before pretty | A list, then with pictures |
 | One source first | One supplier of five |
 | Silent before visible | Calculates beside the old one, and only compares |
 | Without the special case | Cancellation later, with the message "please call" |
 
-Good slices: one could stop after each one, and would have something.
+Good slices: you could stop after each one, and would have something.
 
 ## Too large? Signs
 
