@@ -17,7 +17,7 @@ A healthy plan begins with "retire", and "build new" is the exception. If more t
 | | One weekend | Waves |
 |---|---|---|
 | Good for | Below some hundred tables, one team, few users | Everything larger |
-| Danger | One mistake stops everybody | Two systems for months, and data that must go both ways |
+| Danger | One mistake stops everyone | Two systems for months, and data that must go both ways |
 | Needs | A rehearsal with the full size | A bridge: who feeds which side, until when? |
 
 **The bridge.** During the waves, tables on one side need data from the other. Rule: data flows in **one** direction, from the old to the new. If something must go back, it needs its own name, an owner and an end date.
@@ -63,7 +63,7 @@ Agree **before** you compare:
 | Estimates, such as `APPROX_COUNT_DISTINCT` | Do not compare. Use the exact count for the test |
 | Random samples, models | Compare the input, and not the output |
 
-A difference that somebody explains is not yet accepted. It needs a name and a date in `accepted.csv`. If it changes later, the script reports it again.
+A difference that someone explains is not yet accepted. It needs a name and a date in `accepted.csv`. If it changes later, the script reports it again.
 
 ## The switch
 
