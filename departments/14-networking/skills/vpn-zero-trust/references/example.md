@@ -35,7 +35,7 @@ So within seven days, without a new product, the largest part of the risk was go
 
 ## 4. The order
 
-1. **The wiki:** everybody uses it, and nobody dies if it fails. 340 people learn the new way in a week. Questions: 23, and 15 of them about the same word in the login window. It was changed.
+1. **The wiki:** everyone uses it, and nobody dies if it fails. 340 people learn the new way in a week. Questions: 23, and 15 of them about the same word in the login window. It was changed.
 2. **Administration:** 9 people, the largest danger.
 3. **The other 10,** two each week.
 4. **The supplier.** Access for 4 hours, opened by the house technician. Since then, he was there 5 times.
@@ -55,7 +55,7 @@ For each application: move it, wait two weeks, then **close** the way through th
 | Servers that an average account can reach | 412 | 0. It opens applications |
 | External accounts, permanent | 61 | 0 |
 | Load on the line of headquarters, midday | 84% | 31% |
-| Time until somebody who leaves has lost everything | "some days" | 20 minutes, measured with three people |
+| Time until someone who leaves has lost everything | "some days" | 20 minutes, measured with three people |
 
 The load went down because video and cloud no longer travel through headquarters.
 
