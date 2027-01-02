@@ -7,13 +7,13 @@ After three steps without effect, stop, and think for five minutes:
 1. Is our picture right? Say again what is **proven**.
 2. What did we leave out because "it cannot be that"?
 3. Divide in halves: does the request reach the first system? The second?
-4. Get somebody fresh, and explain it in two minutes.
+4. Get someone fresh, and explain it in two minutes.
 
 Time limit: if there is no progress after 30 minutes, call more help. Calling too early costs a little sleep.
 
 ## Nobody knows if it is real
 
-One customer reports it, all curves are green. Believe the customer until the opposite is proven. Try it with the same kind of account, country and device. Curves only show what somebody thought of.
+One customer reports it, all curves are green. Believe the customer until the opposite is proven. Try it with the same kind of account, country and device. Curves only show what someone thought of.
 
 ## It comes and goes
 
@@ -21,11 +21,11 @@ Do not close it when it is calm. Write down the times. Look for something that h
 
 ## You are alone
 
-Order: limit, one message, then call somebody. Set a clock for the messages. Say in the place what you are doing, also if nobody is reading. Do not do anything that deletes until a second person looks at it, even by phone.
+Order: limit, one message, then call someone. Set a clock for the messages. Say in the place what you are doing, also if nobody is reading. Do not do anything that deletes until a second person looks at it, even by phone.
 
-## Everybody wants to help
+## Everyone wants to help
 
-Ten people ask for the state. The lead sends them to one place and says: "I need one for the database and one for the messages. Everybody else please read along." Questions go to the speaker, and not to the technician.
+Ten people ask for the state. The lead sends them to one place and says: "I need one for the database and one for the messages. Everyone else please read along." Questions go to the speaker, and not to the technician.
 
 ## The boss wants to decide
 
