@@ -40,7 +40,7 @@ A controller whose roles were seized must never be switched on again.
 
 ## The forest
 
-When? Nobody can log in anywhere, the schema is damaged, or an attacker had the highest rights. This decision is made by the management together with the people for security. In the last case, first find out **since when** he was inside. A backup from yesterday brings him back.
+When? Nobody can log in anywhere, the schema is damaged, or an attacker had the highest rights. This decision is made by the management together with the people for security. In the last case, first find out **since when** they were inside. A backup from yesterday brings them back.
 
 The way, in short. The guide of Microsoft has all details:
 
@@ -50,7 +50,7 @@ The way, in short. The guide of Microsoft has all details:
 4. Seize the special roles. Remove all other controllers from the directory. Raise the pool of RIDs, so that no number is given twice.
 5. Change: password of the computer account twice, `krbtgt` twice, passwords of trusts, and of all powerful accounts.
 6. Check health. Only then connect it, and build **new** controllers from it.
-7. All other passwords. Services. Certificates, if the authority was reachable for him.
+7. All other passwords. Services. Certificates, if the authority was reachable for them.
 8. Connect the cloud again at the end, after a look at who was synchronized.
 
 ## Practise
