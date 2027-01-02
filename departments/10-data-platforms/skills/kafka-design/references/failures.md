@@ -6,12 +6,12 @@ First two measurements, some minutes apart (`scripts/lag_compare.py`). Then find
 
 | What moves? | Cause | Repair |
 |---|---|---|
-| The committed position stands still on **one** partition, and the others run | One event that always fails, and is tried again forever | Look at the log for this offset. Send it to the dead letter topic, and continue |
-| It stands still on **all** partitions, and there are members | The consumer waits for a slow system, or it starts a rebalance again and again (part B) | Look at the slowest step: database, API |
+| The committed position stops on **one** partition, and the others run | One event that always fails, and is tried again forever | Look at the log for this offset. Send it to the dead letter topic, and continue |
+| It stops on **all** partitions, and there are members | The consumer waits for a slow system, or it starts a rebalance again and again (part B) | Look at the slowest step: database, API |
 | No members in the list | The program is down, or uses another group name | Start it. Check the name in the configuration |
 | All partitions move, and the lag still grows | It is too slow for this load | Measure the seconds for one event. Work in packages, or in parallel **inside** the consumer, and then more members, up to the number of partitions |
 | One partition has most of the lag | One busy key | More partitions do not help. Split this key, or handle it separately |
-| The lag jumps up each night, and goes down again | A batch job sends all at once | Fine, if it is gone before somebody needs the data |
+| The lag jumps up each night, and goes down again | A batch job sends all at once | Fine, if it is gone before someone needs the data |
 
 **Time counts, not the number.** 100,000 events can be 10 seconds or 3 hours of work. Calculate lag / events per second.
 
@@ -33,7 +33,7 @@ First two measurements, some minutes apart (`scripts/lag_compare.py`). Then find
 |---|---|---|
 | The consumer died after the work, and before the commit | Doubles around the time of a restart or a rebalance | Normal. The target must accept repeats: a unique id, or a write that replaces |
 | The producing program sent twice | Different offsets, same business id | The app tried again. Give each event an id when it is **born**, and not when it is sent |
-| Somebody set the position back | Doubles in one large block | Ask who ran `--reset-offsets` |
+| Someone set the position back | Doubles in one large block | Ask who ran `--reset-offsets` |
 
 ## D. Events are missing
 
@@ -62,7 +62,7 @@ First two measurements, some minutes apart (`scripts/lag_compare.py`). Then find
 | `TimeoutException` while sending | The buffer is full, or no broker answers | Network, or a broker with too much work |
 | `UnknownTopicOrPartition` | Typing error, or no right to see it | Create topics on purpose. Switch off automatic creation |
 | `TopicAuthorizationFailed` | No right for this topic | Add exactly this right, and not `*` |
-| `SerializationException` at the consumer | Somebody changed the shape of the events | Part G |
+| `SerializationException` at the consumer | Someone changed the shape of the events | Part G |
 
 ## G. A change of shape breaks the readers
 
