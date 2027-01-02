@@ -9,7 +9,7 @@ metadata:
 
 # Cloud identity
 
-In the cloud, the login **is** the wall. Who has the right identity needs no hole in a program. Two thoughts carry everything here: a key that lives for one hour can hardly be stolen, and a right that nobody uses is only good for attackers.
+In the cloud, the login **is** the wall. Whoever has the right identity needs no hole in a program. Two thoughts carry everything here: a key that lives for one hour can hardly be stolen, and a right that nobody uses is only good for attackers.
 
 ## When to use
 
@@ -58,7 +58,7 @@ The error names four things: who, what action, on what, and mostly **which kind 
 
 ### 4. The dangerous rights
 
-Some harmless-looking actions make somebody an administrator: passing a role (`iam:PassRole`) together with starting something, changing policies, acting as a service account (`iam.serviceAccounts.actAs`, token creator), writing role assignments in Azure, changing code of a function with a strong role. List in [decisions](references/decisions.md).
+Some harmless-looking actions make someone an administrator: passing a role (`iam:PassRole`) together with starting something, changing policies, acting as a service account (`iam.serviceAccounts.actAs`, token creator), writing role assignments in Azure, changing code of a function with a strong role. List in [decisions](references/decisions.md).
 
 ### 5. People get rights for hours
 
