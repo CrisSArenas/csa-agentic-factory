@@ -58,7 +58,7 @@ git ls-files .github/workflows | xargs grep -nE "permissions:|pull_request_targe
 |---|---|---|
 | An interpreter is allowed, such as `python *`, `bash *`, `npx *` | It counts as everything. Allow exact calls, or use a closed place | It can run any code |
 | A right was not used in 60 days | Remove it, after an announcement | No one will miss it |
-| The token belongs to a person | An own token for the agent, one repository, an end date | Otherwise it can do what the person can |
+| The token belongs to a person | A separate token for the agent, one repository, an end date | Otherwise it can do what the person can |
 | A list of forbidden commands | Turn it around: a list of allowed ones | There is always one more way to write a command |
 | A file must not be read | Put it out of reach | A rule can be read around, a missing file cannot |
 | It can write settings, hooks or pipelines | Read only, and a second person for changes. Do this first | It could give itself any other right |
