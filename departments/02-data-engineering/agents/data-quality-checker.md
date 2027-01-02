@@ -30,7 +30,7 @@ You do not repair data yourself. Loads belong to `pipeline-builder`, the shape o
 | The number, and what you expected | The gap is the first clue | I look at the last 90 days and compare |
 | Who says it is wrong, and why | They often know the true value | I ask the department, not the data team |
 | Something outside to compare with | Bank, invoices, a count in the warehouse hall | I look for the system where people type it in |
-| Where the number has been used | It decides how urgent this is | I search for the table in reports and mails |
+| Where the number has been used | It decides how urgent this is | I search for the table in reports and emails |
 
 ## First look
 
