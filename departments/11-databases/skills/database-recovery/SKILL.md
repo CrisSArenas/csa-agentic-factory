@@ -55,7 +55,7 @@ Keep the restored server away from everything: no mail, no jobs, no connection t
 - Does it start without errors? Run the check of the engine.
 - Is the lost data there? Count, sums, newest row.
 - Is the **mistake** not there?
-- Compare five known records with something outside: an invoice, a mail, a screenshot.
+- Compare five known records with something outside: an invoice, an email, a screenshot.
 
 ### 4. Decide what goes back
 
@@ -77,10 +77,10 @@ Make a fresh full backup. Put the retention back later. Keep the damaged copy fo
 
 ## For a day without an accident
 
-1. Ask the owner for two numbers for each database. **RPO:** how much work may be lost? **RTO:** how long may it stand still? In minutes, with a price.
+1. Ask the owner for two numbers for each database. **RPO:** how much work may be lost? **RTO:** how long may it be down? In minutes, with a price.
 2. Look at what the current backups can really do. Often, the answer is "24 hours lost, and nobody knows how long".
 3. Close the gap. See [decisions](references/decisions.md).
-4. **Drill, every quarter.** Somebody who did not build it restores to a random moment, with the written guide only. Measure the time.
+4. **Drill, every quarter.** Someone who did not build it restores to a random moment, with the written guide only. Measure the time.
 5. Alert when a backup is late, much smaller than usual, or was not tested for 90 days.
 
 ## Done when
