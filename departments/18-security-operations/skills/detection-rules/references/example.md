@@ -8,7 +8,7 @@ An attacker had given consent to an app, "Backup Pro", that read all mailboxes f
 
 ## 2. The sentence
 
-> Somebody gives consent to an app that may read mail, files or the directory of **others**.
+> Someone gives consent to an app that may read mail, files or the directory of **others**.
 
 ## 3. Is it in the log?
 
@@ -16,13 +16,13 @@ Yes: audit log of the login service, `Consent to application`. Arrives after 2 t
 
 ## 4. How often?
 
-30 days: 214 consents. 7 a day. Too many for waking somebody. By right:
+30 days: 214 consents. 7 a day. Too many for waking someone. By right:
 
 | Right | Number |
 |---|---|
-| Only the own profile (`User.Read`, `openid`) | 171 |
-| Own mails or files | 38 |
-| **All** mails, files, directory | 5 |
+| Only their own profile (`User.Read`, `openid`) | 171 |
+| Own emails or files | 38 |
+| **All** emails, files, directory | 5 |
 
 The 5: three by the IT team, known. One: a tool of sales, 2 years ago forbidden. One: "Backup Pro".
 
@@ -39,7 +39,7 @@ AuditLogs
 
 Trial, in the **test tenant**: own app, consent to `Mail.Read` for all. Rings after 9 minutes. Good.
 
-Two similar harmless ones: consent to `User.Read`: silent. Consent to own mails (`Mail.Read`, delegated): **rings**. Not good: 38 a month.
+Two similar harmless ones: consent to `User.Read`: silent. Consent to their own emails (`Mail.Read`, delegated): **rings**. Not good: 38 a month.
 
 Difference: kind of consent. `Delegated` for one person, or `Application`, or for all (`AllPrincipals`).
 
