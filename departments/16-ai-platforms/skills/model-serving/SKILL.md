@@ -31,7 +31,7 @@ The servers have **no** real protection of their own. Never directly on the inte
 
 ### 1. Write the goal
 
-Users at the same time, usual and longest input, length of the answer, time until the first word (p95), words each second. Is somebody waiting, or is it batch?
+Users at the same time, usual and longest input, length of the answer, time until the first word (p95), words each second. Is someone waiting, or is it batch?
 
 ### 2. Which server?
 
