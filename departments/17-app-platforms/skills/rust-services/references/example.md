@@ -1,4 +1,4 @@
-# Example: a quick service that stood still
+# Example: a quick service that stopped answering
 
 *Made up. The arithmetic is real.*
 
@@ -78,7 +78,7 @@ Making Argon2 weaker was proposed too. No: it protects the passwords, and it is 
 
 ## 6. One more find
 
-`clippy` with `-W clippy::unwrap_used` in the ways of visitors: 23. One of them: `form.mail.split('@').nth(1).unwrap()`. A mail without `@`: panic, connection cut, no line in the log. In the log of the load balancer: 30 a day. Nobody had known what they were.
+`clippy` with `-W clippy::unwrap_used` in the ways of visitors: 23. One of them: `form.mail.split('@').nth(1).unwrap()`. An email without `@`: panic, connection cut, no line in the log. In the log of the load balancer: 30 a day. Nobody had known what they were.
 
 ## 7. What stays
 
