@@ -1,7 +1,7 @@
 {
   "name": "csa-security-operations",
   "displayName": "Security operations",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Detection, threat hunting, forensics, identity, cloud and network security, and compliance.",
   "author": {
     "name": "Cristian Arenas",
