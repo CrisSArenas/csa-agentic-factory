@@ -12,7 +12,7 @@ Who looks on Saturday? Silence in the room.
 
 ## 2. Another question
 
-What shall be found, and how quickly?
+What should be found, and how quickly?
 
 | What has happened to similar companies | Found within |
 |---|---|
@@ -55,7 +55,7 @@ Each GB was asked for: 180 had been the firewall and the logs of the machines in
 
 61: sales people travel. The rule became points. Only together with a new second factor or a new mailbox rule it rings. Afterwards: 9 a week.
 
-The one real one: somebody tried the account `svc-sqladmin-old`. The bait! It was an employee of a supplier, who found it in an old document and "wanted to see whether it works". Harmless, and a good talk about old documents.
+The one real one: someone tried the account `svc-sqladmin-old`. The bait! It was an employee of a supplier, who found it in an old document and "wanted to see whether it works". Harmless, and a good talk about old documents.
 
 ## 6. Day 84, unannounced
 
