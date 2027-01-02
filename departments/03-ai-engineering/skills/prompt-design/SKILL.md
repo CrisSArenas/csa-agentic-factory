@@ -9,7 +9,7 @@ metadata:
 
 # Prompt design
 
-A prompt is a briefing for somebody clever who knows nothing about your company and will never ask back. Most bad prompts are not formulated badly. Their author has not decided what shall happen: what is right in the difficult case? Whoever can show ten inputs with the right output has the prompt almost done. And then: **every line must earn its place.** Long prompts with forty rules are mostly a diary of old problems.
+A prompt is a briefing for someone clever who knows nothing about your company and will never ask back. Most bad prompts are not formulated badly. Their author has not decided what should happen: what is right in the difficult case? Whoever can show ten inputs with the right output has the prompt almost done. And then: **every line must earn its place.** Long prompts with forty rules are mostly a diary of old problems.
 
 ## When to use
 
@@ -22,13 +22,13 @@ Measuring: `evals`. Checking the output: `output-guardrails`. Instructions for a
 
 ## Safety first
 
-Trying is cheap. Needs a yes: real data of persons, changing a prompt that is live. Passwords and secrets never belong into a prompt: whoever talks to the model long enough gets it out.
+Trying is cheap. Needs a yes: real data of persons, changing a prompt that is live. Passwords and secrets never belong in a prompt: whoever talks to the model long enough gets it out.
 
 ## Steps
 
 ### 1. Ten inputs with the right output
 
-Real ones. Two strange, two hostile, one without an answer. Written by somebody who knows the work. Do two people disagree? Decide first.
+Real ones. Two strange, two hostile, one without an answer. Written by someone who knows the work. Do two people disagree? Decide first.
 
 ### 2. What does code do?
 
@@ -38,7 +38,7 @@ Calculating, sorting, looking up, checking rules: code. The model gets what need
 
 | Part | |
 |---|---|
-| Who and what for | "You read mails to a bicycle shop. Your answer is shown to a seller, who sends it" |
+| Who and what for | "You read emails to a bicycle shop. Your answer is shown to a seller, who sends it" |
 | What | The job in one or two sentences |
 | What it must know | Rules of the business, terms, with the **reason** |
 | Input | Clearly marked: `<mail>...</mail>` |
@@ -78,7 +78,7 @@ In the repository, with version, model, result, and for each strange rule the ca
 ## Done when
 
 - All cases run, result is above the limit, failures were read
-- Somebody else reads the prompt and could do the job with it
+- Someone else reads the prompt and could do the job with it
 - No rule without a case, no contradiction
 - The output is checked by code
 
