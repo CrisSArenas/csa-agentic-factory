@@ -2,7 +2,7 @@
 
 ## A. It hangs, the processor is quiet
 
-`dotnet-counters monitor -p PID`: `dotnet.thread_pool.queue.length` rises, number of threads rises by one or two each second: **thread pool starvation**. Somebody waits with a thread.
+`dotnet-counters monitor -p PID`: `dotnet.thread_pool.queue.length` rises, number of threads rises by one or two each second: **thread pool starvation**. Someone waits with a thread.
 
 ```
 dotnet-stack report -p PID
@@ -17,15 +17,15 @@ Real deadlock: old ASP.NET or a window program, `.Result` on the one thread that
 | Message | Cause | Repair |
 |---|---|---|
 | `A second operation was started on this context instance` | Two things at once with one `DbContext`. Or an `await` was forgotten | One after the other, or `IDbContextFactory` |
-| `Cannot access a disposed object ... DbContext` | Work goes on after the request: `Task.Run` without waiting | Queue and background service with an own scope |
+| `Cannot access a disposed object ... DbContext` | Work goes on after the request: `Task.Run` without waiting | Queue and background service with a separate scope |
 | `Cannot consume scoped service ... from singleton` | Lifetimes | `IServiceScopeFactory` |
 | `The LINQ expression could not be translated` | EF cannot make SQL from it | Rewrite, or `AsEnumerable()` **after** the filter |
 | `Possible object cycle was detected` | An entity was given out | A record for the answer |
 | `SocketException: Only one usage of each socket address` | Ports used up: `new HttpClient()` each time | Factory |
 | `The SSL connection could not be established` | Certificate, missing root in the container | Repair it. Not: accept everything |
 | `DbUpdateConcurrencyException` | Two changed the same | Good. Load again, ask the user |
-| `NullReferenceException` | Nullable is off, or `!` | |
-| 400 without a reason | Binding. Look at the body of the answer, `ProblemDetails` | |
+| `NullReferenceException` | Nullable is off, or `!` | Switch `<Nullable>enable</Nullable>` on, and treat its warnings as errors |
+| 400 without a reason | Binding. Look at the body of the answer, `ProblemDetails` | Correct the name or type of the field. In development, log the details |
 
 ## C. EF is slow
 
