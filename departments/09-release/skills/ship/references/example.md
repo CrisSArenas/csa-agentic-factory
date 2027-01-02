@@ -64,5 +64,5 @@ Changelog and help page updated, ticket closed. For the `learn` skill: "New sett
 ## What can be learned
 
 - Two minutes of trying found what 600 tests and all alarms did not see.
-- The usual way back would have caused harm. This became clear only because somebody had written it down.
+- The usual way back would have caused harm. This became clear only because someone had written it down.
 - Each "small" step, bringing in main, reading, looking, found something.
