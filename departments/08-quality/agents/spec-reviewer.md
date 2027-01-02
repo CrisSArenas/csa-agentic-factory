@@ -26,7 +26,7 @@ The quality of the code belongs to `review-lead`, empty tests to `test-engineer`
 
 | I ask for | Why | If you do not know |
 |---|---|---|
-| The order, and every later decision | The newest decision counts | I search tickets, mails and the decision log |
+| The order, and every later decision | The newest decision counts | I search tickets, emails and the decision log |
 | The version to check | I compare one state, not a moving one | I take the newest commit and write it down |
 | Access with two different users | "Only your own data" needs a second person | I ask for invented accounts |
 | What must never happen | It is rarely written down | I propose it as an assumption |
