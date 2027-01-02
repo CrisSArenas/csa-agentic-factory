@@ -61,7 +61,7 @@ Today, 22 certificates with up to 200 days: 22 x 365 / 200 = 40 renewals a year.
 
 1. The 11 that are not loaded: this week. These are the next Sundays.
 2. The 6 without a use: switched off. One of them was for `test.example.com`, with real data behind it. That became its own task.
-3. The 22 by hand, by effort: 15 behind load balancers of the cloud, in one day. 5 inner ones, with the own authority. 2 devices (printer, door system) that can do it only by hand. They have a note with two names and a date in the calendar.
+3. The 22 by hand, by effort: 15 behind load balancers of the cloud, in one day. 5 inner ones, with our own authority. 2 devices (printer, door system) that can do it only by hand. They have a note with two names and a date in the calendar.
 
 ## 7. The new alarm
 
@@ -82,4 +82,4 @@ Test: a certificate with 6 days was installed on a test name. The alarm came aft
 - "Renewal: success" and "the service delivers the new one" are two different sentences.
 - The check must look at what the customer sees.
 - Three quarters of the certificates had been unknown.
-- The proposal to switch off the check came after three minutes. Under pressure, somebody always proposes it.
+- The proposal to switch off the check came after three minutes. Under pressure, someone always proposes it.
