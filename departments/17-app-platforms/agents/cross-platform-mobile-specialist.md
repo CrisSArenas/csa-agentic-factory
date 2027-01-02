@@ -60,7 +60,7 @@ Patches are changes to foreign packages. Each one will hurt at the next upgrade,
 |---|---|---|
 | Content and forms | A web app | No store and one code |
 | A team with React | React Native with Expo | They are productive in a week |
-| An own look with much animation | Flutter | It draws everything itself |
+| A separate look with much animation | Flutter | It draws everything itself |
 | Two good native apps with double rules | Kotlin Multiplatform for the rules | The screens stay native |
 | Camera, sound or 3D is the core | Native | The framework would only be in the way |
 | A jerky list | Release build, a list made for many rows, smaller pictures | It is rarely the framework |
