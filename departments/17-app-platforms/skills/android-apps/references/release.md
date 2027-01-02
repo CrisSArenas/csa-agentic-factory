@@ -28,7 +28,7 @@ Apps outside of Play: same signature for each update.
 - [ ] `versionCode` raised, built as an App Bundle, R8 on, mapping file is uploaded
 - [ ] The **release** build was tested on an old and a new phone
 - [ ] Update over the old version tested, with data in it
-- [ ] Data safety form fits to what the app and its SDKs really send
+- [ ] Data safety form fits what the app and its SDKs really send
 - [ ] Each sensitive permission has a reason, and the declaration is filled in (place in the background, all files, SMS, exact alarms)
 - [ ] Deleting the account is possible in the app **and** on a web page
 - [ ] Test access for the reviewers, with data
