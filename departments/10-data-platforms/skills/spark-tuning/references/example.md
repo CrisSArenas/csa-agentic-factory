@@ -93,7 +93,7 @@ The cluster goes back to 10 machines. The owner said yes to the change of the co
 ## 8. So that it does not come back
 
 - The job counts the share of null keys in each run, and warns above 70%.
-- An alert when the job needs more than twice its usual time. Two weeks of slow runs had not disturbed anybody.
+- An alert when the job needs more than twice its usual time. Two weeks of slow runs had not disturbed anyone.
 - A note to the shop team: new kinds of orders change the reports behind them.
 
 ## The report
