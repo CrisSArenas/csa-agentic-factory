@@ -32,7 +32,7 @@ Write down what you expect, before it runs: "Sum for all days equal, since rows 
 
 "All others zero" is the strongest check. Changes where nothing should change: stop at once.
 
-## Against somebody else
+## Against someone else
 
 The source, accounting, the bank, last year's report. Your own before and after can both be wrong.
 
