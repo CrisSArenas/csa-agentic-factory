@@ -53,7 +53,7 @@ Check at the entrance once (`TryFrom`, `FromStr`), and carry the **checked** typ
 - Functions take `&str`, `&[T]`, `&T`. Structs own: `String`, `Vec<T>`
 - A `clone()` of small things is fine. First let it work, then measure
 - Lifetimes in structs only for short-lived views
-- Somebody shares for long: `Arc<T>`. Changes: `Arc<Mutex<T>>`, or one task that owns it, and a channel
+- Someone shares for long: `Arc<T>`. Changes: `Arc<Mutex<T>>`, or one task that owns it, and a channel
 
 ### 4. Errors
 
@@ -107,4 +107,4 @@ Beside the code, plus `tests/` from outside. `proptest` for rules, `cargo-fuzz` 
 |---|---|
 | [references/failures.md](references/failures.md) | Messages of the compiler, async, panics, build |
 | [references/decisions.md](references/decisions.md) | Rust or not, crates, async or threads, size and speed |
-| [references/example.md](references/example.md) | A quick service that stood still |
+| [references/example.md](references/example.md) | A quick service that stopped answering |
