@@ -30,7 +30,7 @@ Spread of three repeats: plus or minus 3 points. Differences searched for: 1 poi
 
 ## Nothing helps
 
-After ten runs +1. Perhaps the limit is reached: do people agree more than that? Is the knowledge in the data at all? Is the task decided? Look at 20 mistakes with somebody who knows the work, instead of run 11.
+After ten runs +1. Perhaps the limit is reached: do people agree more than that? Is the knowledge in the data at all? Is the task decided? Look at 20 mistakes with someone who knows the work, instead of run 11.
 
 ## It takes too long
 
@@ -40,7 +40,7 @@ One run 9 hours. Then only two a day, and people do five changes at once out of 
 
 Loss falls, accuracy stays. Or: the metric rises, and the outputs are longer, and nobody wants to read them. Look at ten outputs at each run.
 
-## Everybody has an own list
+## Everyone has a separate list
 
 Three notebooks, two tables, one head. One place. The program writes, and not the person.
 
