@@ -66,4 +66,4 @@ Campaign: day 1, 9:00. First question from operations, "someone is asking strang
 
 - The worst two had nothing to do with clever texts.
 - "Ten times 45": a limit for a conversation is none.
-- It took two days until someone noticed. That was a find, too.
+- It took two days until someone noticed. That was a finding, too.
