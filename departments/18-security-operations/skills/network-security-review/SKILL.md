@@ -9,7 +9,7 @@ metadata:
 
 # Network security review
 
-The old picture was a castle with a wall. Today, somebody is inside each year: a laptop, a supplier, a camera. So the question is not only "can they come in?", but: **one computer is taken over. What can it reach?** In many companies the answer is: everything. And this decides if the next morning is annoying, or the end.
+The old picture was a castle with a wall. Today, someone is inside each year: a laptop, a supplier, a camera. So the question is not only "can they come in?", but: **one computer is taken over. What can it reach?** In many companies the answer is: everything. And this decides if the next morning is annoying, or the end.
 
 ## When to use
 
@@ -53,27 +53,27 @@ Domain controllers, backup, virtualization, administration, network devices. Who
 
 ### 6. Going out
 
-Servers: only to a list. Laptops: over DNS and proxy that one can see. Files to unknown storage services?
+Servers: only to a list. Laptops: over DNS and proxy that you can see. Files to unknown storage services?
 
 ### 7. Side ways
 
-Guest Wi-Fi, printers, cameras, door systems, heating, supplier with an own router, a mobile stick, test line, the cable in the meeting room. Each one: own zone, no way in.
+Guest Wi-Fi, printers, cameras, door systems, heating, supplier with a separate router, a mobile stick, test line, the cable in the meeting room. Each one: own zone, no way in.
 
 ### 8. Halls and devices
 
 Own zone, one way over a jump computer with a recording. Nothing direct from the internet. List of what there is, made by listening.
 
-### 9. Would one see it?
+### 9. Would anyone see it?
 
 DNS, flows, firewall: allowed ones too. A sensor at the crossings (Zeek, Suricata). Bait in each zone: an address on which nobody has business.
 
-### 10. Prove zones, and don't believe them
+### 10. Prove zones, and do not just believe them
 
 From zone A, try to reach zone B: a table with expected and real. Both directions, IPv6 too. `network-troubleshooting`, netcheck.
 
 ### 11. Report
 
-"From X one reaches Y in N steps." Five to ten of them. Which single cut stops most?
+"From X you reach Y in N steps." Five to ten of them. Which single cut stops most?
 
 ## Done when
 
@@ -87,7 +87,7 @@ From zone A, try to reach zone B: a table with expected and real. Both direction
 - Drawing of 2019 instead of looking.
 - A project for "micro-segmentation" with 400 zones. Begin with four.
 - The backup server in the same net as everything.
-- Supplier access "only for the installation", since three years.
+- Supplier access "only for the installation", for three years.
 - IPv6 forgotten.
 - Scanning the hall at noon.
 
