@@ -15,7 +15,7 @@ It is 14 September. Ended two hours ago.
 
 ## 2. But it was renewed!
 
-The log of the renewal: "success", on 15 August. On the disk lies a certificate until 13 November. So the service delivers something else than the disk.
+The log of the renewal: "success", on 15 August. On the disk there is a certificate until 13 November. So the service delivers something else than the disk.
 
 | Check | Result |
 |---|---|
