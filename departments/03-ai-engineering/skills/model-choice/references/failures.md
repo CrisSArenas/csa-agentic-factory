@@ -12,7 +12,7 @@
 | Limit of requests reached | Nobody looked at the level of the account | Ask for it, batch, spread it |
 | Strong one and still wrong | Knowledge is missing, or the task is undecided | `rag`, or two people and a decision |
 
-## "Everybody says X is the best"
+## "Everyone says X is the best"
 
 In which task? Which length, which language? Ask for their cases. If they have none, yours decide.
 
@@ -30,7 +30,7 @@ Also expensive. Look twice a year: one afternoon, same cases, three new ones. Pr
 
 ## "Own model, then it is free"
 
-Card, electricity, somebody at night, updates. Rough comparison:
+Card, electricity, someone at night, updates. Rough comparison:
 
 ```
 machine 2.50 an hour x 730 = 1,825 a month + 2 days of work
@@ -44,8 +44,8 @@ Calculating, sorting, comparing dates, "is it valid JSON?". Take it out. Cheaper
 
 ## One model for all features, one budget
 
-And then a batch job at night eats the limit of requests, and the chat stands still in the morning. Own keys or projects for each feature, own limits. `ai-gateway`.
+And then a batch job at night eats the limit of requests, and the chat stops in the morning. Own keys or projects for each feature, own limits. `ai-gateway`.
 
 ## Nobody knows why this one
 
-No note. Somebody has left. Then do the choice anew, one afternoon, and **write it down** this time.
+No note. Someone has left. Then do the choice again, one afternoon, and **write it down** this time.
