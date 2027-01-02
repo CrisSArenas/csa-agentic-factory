@@ -42,7 +42,7 @@ Get-SmbSession | Sort-Object NumOpens -Descending | Select-Object -First 3 Clien
 
 190,000 files of 2.1 MB each are 399 GB. For each one it changes the first block. Since the shadow copy of 7:00, each first change of a block means: read the old one, write it away, write the new one. So three operations instead of one.
 
-The disk can do about 2,500 operations each second, by contract of the provider. 190,000 x 3 = 570,000, and the program does about 5 such steps for each file: 2,850,000 / 2,500 = 1,140 seconds, if it had the disk alone. With everybody else on it, it was two hours.
+The disk can do about 2,500 operations each second, by contract of the provider. 190,000 x 3 = 570,000, and the program does about 5 such steps for each file: 2,850,000 / 2,500 = 1,140 seconds, if it had the disk alone. With everyone else on it, it was two hours.
 
 ## 5. The options
 
