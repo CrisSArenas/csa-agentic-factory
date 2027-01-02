@@ -109,3 +109,4 @@ One source of truth: a tool such as NetBox, or a file in git with a check in the
 | [references/failures.md](references/failures.md) | Overlap, full subnet, strange routes |
 | [references/example.md](references/example.md) | A complete plan, with the arithmetic |
 | `scripts/ip_plan.py` | Check a plan, find free blocks |
+| [assets/plan.csv](assets/plan.csv) | The form that `ip_plan.py` reads |
