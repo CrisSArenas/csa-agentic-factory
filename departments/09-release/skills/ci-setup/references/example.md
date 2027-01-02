@@ -59,7 +59,7 @@ Three pull requests made to fail:
 | Type error | `quick` red | yes |
 | Import of a missing file | `slow` red | **green** |
 
-The third one surprised everybody. The build script ended with `|| true`, added two years ago "for the moment". Taken out, tried again, red. Without this trial, builds would have gone on breaking in silence.
+The third one surprised everyone. The build script ended with `|| true`, added two years ago "for the moment". Taken out, tried again, red. Without this trial, builds would have gone on breaking in silence.
 
 ## Required
 
