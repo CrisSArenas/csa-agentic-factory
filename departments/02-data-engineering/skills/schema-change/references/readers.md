@@ -10,7 +10,7 @@ In **all** repositories of the company, not only in yours:
 gh search code "customer_address" --owner your-company
 ```
 
-Also in other forms: `customerAddress`, `CustomerAddress`, `customer-address`, in settings, templates of mails, tests, notebooks, dashboards, files of the reporting tool. Put together from pieces (`prefix + "_address"`) is not found by any search.
+Also in other forms: `customerAddress`, `CustomerAddress`, `customer-address`, in settings, templates of emails, tests, notebooks, dashboards, files of the reporting tool. Put together from pieces (`prefix + "_address"`) is not found by any search.
 
 ## 2. The database itself
 
@@ -26,7 +26,7 @@ Look at **which users**: each tool should have its own. "app" for everything tel
 
 ## 3. People
 
-Ask in the channel where everybody is: "On 1 June, `customers.address` goes away. New: `addresses`. Who uses it?" With a date. Two weeks. Then once more.
+Ask in the channel where everyone is: "On 1 June, `customers.address` goes away. New: `addresses`. Who uses it?" With a date. Two weeks. Then once more.
 
 ## Then the gentle test
 
@@ -37,9 +37,9 @@ Before deleting, make it unusable in a way that can be taken back in a second:
 | Rename | `address` -> `address_to_delete_2026_07` |
 | Take away rights | For one user after the other |
 | View in between | Readers use a view. Below it you can change what you like |
-| Switch off for an hour | Announced, at a good time of day, when everybody is there |
+| Switch off for an hour | Announced, at a good time of day, when everyone is there |
 
-Somebody shouts? Back within a second, and you have found a reader.
+Someone shouts? Back within a second, and you have found a reader.
 
 ## Often forgotten
 
