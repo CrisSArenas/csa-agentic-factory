@@ -7,7 +7,7 @@
 | SMS, call | No | SIM can be taken over. Better than nothing |
 | Code from an app | No | Typed into the false page |
 | Push with a number | Hardly | Better than without the number. Still can be tricked |
-| **Passkey on the phone or laptop** | **Yes** | The normal case for everybody |
+| **Passkey on the phone or laptop** | **Yes** | The normal case for everyone |
 | **Security key (FIDO2)** | **Yes** | For administrators. Two for each person |
 | Certificate on the device | Yes | Companies with managed devices |
 
@@ -31,7 +31,7 @@ Count only: people who **can only** log in strongly.
 | | Entra ID | Okta | Google |
 |---|---|---|---|
 | Access rules | Conditional Access | Authentication policies | Context-aware access |
-| Rights for hours | PIM | Privileged Access | |
+| Rights for hours | PIM | Privileged Access | no function of this name found. Use separate admin accounts |
 | End sessions | Revoke sessions, continuous access evaluation | Clear sessions, Universal Logout | Reset sign-in cookies |
 | Report mode | Yes | Preview | Monitor |
 
