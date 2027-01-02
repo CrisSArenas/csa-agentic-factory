@@ -108,7 +108,7 @@ The first line shows the busiest minutes. Then calculate with one rule: requests
 | Errors begin only after the load is gone | It does not recover by itself |
 | The test is wonderful | It waited for answers before sending more, or all came from the cache |
 | The middle is good and the slowest 1% terrible | A line in front of something |
-| Autoscaling stands at its top | Someone set this limit, for a reason |
+| Autoscaling is at its top | Someone set this limit, for a reason |
 | "We simply double everything" | No one knows the first limit |
 
 ## Proof
@@ -142,7 +142,7 @@ Friday:    back to 4 machines
 
 - Test without an emergency stop.
 - Report the average of an hour.
-- Raise a pool or a limit without looking at what stands behind.
+- Raise a pool or a limit without looking at what is behind.
 - Say "it will hold" without a number and a date.
 
 ## Examples
