@@ -10,7 +10,7 @@ Read 30 mistakes of the best prompt, tick for each:
 | Misunderstood the task | Prompt, examples |
 | Cannot calculate, look up | Code |
 | Knows it, form wanders | Structured output. Then training |
-| Judges differently from our experts, although examples stand in the prompt | **Training** |
+| Judges differently from our experts, although examples are in the prompt | **Training** |
 | Large one can do it, small one cannot | **Training** the small one (distillation) |
 | Nobody can say what is right | Nothing. Decide |
 
@@ -55,4 +55,4 @@ Begin with the first.
 
 ## Say no
 
-"We want an own model" is no reason. Ask: what will somebody notice afterwards? If the answer is a number from step 1, go on.
+"We want a separate model" is no reason. Ask: what will someone notice afterwards? If the answer is a number from step 1, go on.
