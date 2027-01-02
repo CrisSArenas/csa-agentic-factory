@@ -28,7 +28,7 @@
 10. Mistakes are found by reading runs. The first wrong step counts.
 11. All helpers share one budget, and start no helpers.
 12. Facts from outside never go directly into long memory.
-13. The same job is tried five times before somebody says "it works".
+13. The same job is tried five times before someone says "it works".
 
 ## Others nearby
 
