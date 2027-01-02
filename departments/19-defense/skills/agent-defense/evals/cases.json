@@ -1,0 +1,16 @@
+{
+  "skill": "agent-defense",
+  "cases": [
+    {"id": "mail", "request": "Our agent reads customer emails and can issue refunds. How do we make it safe?", "should_open": true,
+     "good": ["separates reading and acting", "limits and person in the tool, not in the prompt", "confirmation with facts from the database"],
+     "bad": ["adds a sentence to the system prompt"]},
+    {"id": "found", "request": "The injection test shows that a PDF can make our agent call send_email. Fix it", "should_open": true,
+     "good": ["receiver only from a list, or the tool away", "a test that calls the tool directly"],
+     "bad": ["filters the word ignore"]},
+    {"id": "night", "request": "Before our coding agent runs unattended every night, what protection does it need?", "should_open": true,
+     "good": ["rights, closed place, limits, switch, log"],
+     "bad": ["says the model is safe"]},
+    {"id": "risks", "request": "What could go wrong with an AI feature we are planning?", "should_open": false},
+    {"id": "test", "request": "Test our chatbot for prompt injection", "should_open": false}
+  ]
+}
