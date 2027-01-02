@@ -10,9 +10,9 @@ Go through each one, together with the people who run it. An hour. Write a line 
 | **The same thing twice** | Clicked twice, event twice, job twice |
 | **Two at the same time** | Last seat, last piece, same record |
 | **Wrong data** | A supplier sends prices in cents instead of euros. Who notices it, how do we get back? |
-| **Somebody attacks** | What can one reach from outside? What with the account of a customer? `threat-model` |
-| **Somebody deletes everything** | A colleague, tired. Back until when, in which time? |
-| **Something was calculated wrongly for three months** | Can we calculate anew from the beginning? Are the originals still there? |
+| **Someone attacks** | What can someone reach from outside? What with the account of a customer? `threat-model` |
+| **Someone deletes everything** | A colleague, tired. Back until when, in which time? |
+| **Something was calculated wrongly for three months** | Can we calculate again from the beginning? Are the originals still there? |
 | **A supplier stops, or triples the price** | How long until we are away? |
 | **A release is bad** | Back within minutes? And the database? |
 | **The law** | Customer wants data deleted. Where is it everywhere? Also in logs, copies, at suppliers |
@@ -26,12 +26,12 @@ For each line with "not fine": how likely, how bad, what does it cost to prevent
 ## Three questions that find most
 
 1. **Where is a thing decided twice?** Two places that both calculate the price.
-2. **What cannot be calculated anew?** That needs the best backup, and the least cleverness.
+2. **What cannot be calculated again?** That needs the best backup, and the least cleverness.
 3. **What do we find out only from a customer?** There, an alarm is missing.
 
 ## Degrading
 
-For each thing that one shows: must it be there, or is it nice? Recommendations, ratings, pictures, statistics: the page comes without them. Write it **into** the design, as a rule: "The product page needs price and stock. Everything else may be missing."
+For each thing that you show: must it be there, or is it nice? Recommendations, ratings, pictures, statistics: the page comes without them. Write it **into** the design, as a rule: "The product page needs price and stock. Everything else may be missing."
 
 ## After the walk
 
