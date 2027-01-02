@@ -66,11 +66,11 @@ Line by line. Also the ugly ones: not allowed, empty, other side is down.
 
 ### 8. Try it like a user
 
-Start it, and do it. Green tests say that the parts fit to the tests. `browser-check`.
+Start it, and do it. Green tests say that the parts match the tests. `browser-check`.
 
 ### 9. Read the complete change
 
-As if somebody else had written it. Delete: outputs, comments that repeat the code, options that nobody uses, things "for later". Mostly 10 to 30% goes away.
+As if someone else had written it. Delete: outputs, comments that repeat the code, options that nobody uses, things "for later". Mostly 10 to 30% goes away.
 
 ### 10. Hand over
 
@@ -81,7 +81,7 @@ What, why, how tried, what not. Everything else that you have noticed: onto the 
 - Each check of the spec is green, and you saw the output
 - You have done it once by hand
 - The difference contains only this task
-- Somebody new understands it without asking
+- Someone new understands it without asking
 
 ## Common mistakes
 
