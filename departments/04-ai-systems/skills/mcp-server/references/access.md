@@ -43,7 +43,7 @@ Small to begin: `stock:read`. More only if needed: `stock:move`. Do not offer al
 
 ## Local servers
 
-They run with all rights of the user. The command to start it, in a settings file of a stranger, can contain anything. So: fixed version, known origin, closed box if it touches files. If it listens by HTTP on the own computer: only `127.0.0.1`, check `Host` and `Origin`, and a token. Otherwise each web page can talk to it.
+They run with all rights of the user. The command to start it, in a settings file of a stranger, can contain anything. So: fixed version, known origin, closed box if it touches files. If it listens by HTTP on your own computer: only `127.0.0.1`, check `Host` and `Origin`, and a token. Otherwise each web page can talk to it.
 
 ## Requests into your own network
 
@@ -51,7 +51,7 @@ A tool takes an address (`fetch(url)`)? Then it can be sent to `169.254.169.254`
 
 ## What comes back
 
-Notes of customers, mails, pages: text from strangers goes into the window of somebody else's agent. Mark it, limit it. And do not offer reading foreign text and sending to outside in the same server without a person.
+Notes of customers, emails, pages: text from strangers goes into the window of someone else's agent. Mark it, limit it. And do not offer reading foreign text and sending to outside in the same server without a person.
 
 ## Log
 
