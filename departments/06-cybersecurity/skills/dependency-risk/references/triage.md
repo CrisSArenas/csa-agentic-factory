@@ -7,7 +7,7 @@
 ## Ask, in this order
 
 1. **Does it get to the customer?** Only for tests and building? Then different: danger for your pipeline, not for the product
-2. **Which version really lies there?** `npm ls NAME`, `pip show`
+2. **Which version really is there?** `npm ls NAME`, `pip show`
 3. **Do we use the broken function?** Read the report: "only if `parse(..., {custom: true})`"
 4. **Can strangers put data there?** From outside to this call: follow the way
 5. **What happens then?** Crash of one request, or running code?
@@ -20,8 +20,8 @@
 
 | Entry | Gets out | Used | Reachable | Harm | Decision | Until |
 |---|---|---|---|---|---|---|
-| GHSA-... in `ws` 7.x | Yes | Yes | Yes, without login | Server stands still | Update to 7.5.10 today | |
-| GHSA-... in `tar` | No, building | Yes | Only own files | | With the next round | |
+| GHSA-... in `ws` 7.x | Yes | Yes | Yes, without login | Server stops | Update to 7.5.10 today | today |
+| GHSA-... in `tar` | No, building | Yes | Only own files | None for users | With the next round | 31 March |
 | CVE-... in `xml-lib` | Yes | No, we only write | No | | Accepted, Ana | 1 Sep |
 
 Format for machines: VEX. Customers ask for it more and more: list of parts (SBOM) plus "affected or not, because".
