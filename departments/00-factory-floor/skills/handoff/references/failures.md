@@ -58,7 +58,7 @@ To be allowed to stop, one writes "done". The next one builds on it. Better an h
 | From one specialist to the next | What was agreed (forms, names), what may not be touched |
 | In the middle of an outage | What was changed in production, when, and how it goes back |
 | Before holidays | What comes in these weeks by itself: certificates, dates, people who will call |
-| Somebody leaves the company | Accesses, accounts in their name, things that only they do, each month and each year |
+| Someone leaves the company | Accesses, accounts in their name, things that only they do, each month and each year |
 | A project rests for months | How one starts it again. Try it once on an empty computer |
 | To a customer or other team | What they can do by themselves, and whom they ask |
 
