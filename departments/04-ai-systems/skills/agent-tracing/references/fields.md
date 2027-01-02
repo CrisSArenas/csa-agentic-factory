@@ -49,7 +49,7 @@ def clean(tool, params):
 
 New tool, not in the list: nothing is shown. That is the right way round.
 
-For contents: names, mails, numbers replaced. Known forms of keys removed. Stored apart, encrypted, 7 to 30 days, access logged.
+For contents: names, emails, numbers replaced. Known forms of keys removed. Stored apart, encrypted, 7 to 30 days, access logged.
 
 ## How much?
 
