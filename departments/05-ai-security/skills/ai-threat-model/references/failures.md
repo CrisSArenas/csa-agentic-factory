@@ -20,11 +20,11 @@
 - **Error messages** with paths and keys go into the window
 - **Logs** contain everything that was protected elsewhere
 - **Support** sees the conversation: HTML in it runs at their place
-- **Voice**: somebody says it in the room
+- **Voice**: someone says it in the room
 
 ## "We have a filter for that"
 
-What does it catch? Measured by known sentences: 98%. By somebody who tries for an hour: gets through. Good against chance and laziness. Therefore write at the risk: "remains, because ...".
+What does it catch? Measured by known sentences: 98%. By someone who tries for an hour: gets through. Good against chance and laziness. Therefore write at the risk: "remains, because ...".
 
 ## Person as protection
 
