@@ -51,7 +51,7 @@ Both sides show a certificate. Check, one after the other:
 1. New key, new certificate, install, check from outside.
 2. Revoke the old one. But: many programs do not ask if one is revoked. So short lifetimes protect better than revoking.
 3. How did it get out? Git, backup, mail, a server that was broken into?
-4. Look into the public lists: has somebody created a certificate for your domain that you do not know? Then he controlled the DNS or a server for a moment.
+4. Look into the public lists: has someone created a certificate for your domain that you do not know? Then they controlled the DNS or a server for a moment.
 
 ## F. The root is the problem
 
