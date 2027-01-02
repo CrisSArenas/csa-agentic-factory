@@ -8,7 +8,7 @@
 | Picture is out of date | | Look at it with each new border. Question in the template of the plan |
 | Builders are not there | Security has drawn alone | Again, with them. Otherwise it is wrong |
 | Only technology | | One from support, one from business for 30 minutes |
-| "We are too small" | | Criminals without a target take anybody. Backups, updates, second factor: that is then the list |
+| "We are too small" | | Criminals without a target take anyone. Backups, updates, second factor: that is then the list |
 
 ## Too large
 
@@ -20,11 +20,11 @@ Do not argue about probabilities. Ask: "What would it cost to find out?" Look in
 
 ## "We accept the risk"
 
-Who? With name, date, until when, in writing, somebody who may decide about such an amount. Often it is then repaired.
+Who? With name, date, until when, in writing, someone who may decide about such an amount. Often it is then repaired.
 
 ## Protection found nowhere
 
-Everybody was sure that it exists. This is the best find of all. First thing.
+Everyone was sure that it exists. This is the best find of all. First thing.
 
 ## What did it bring?
 
