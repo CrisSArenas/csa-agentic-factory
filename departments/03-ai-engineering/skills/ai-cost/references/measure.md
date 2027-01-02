@@ -42,7 +42,7 @@ b = 10,000, d = 2,000:
 | 20 | 580,000 |
 | 40 | 1,960,000 |
 
-Twice as many steps = more than three times the price. So: fewer steps, smaller results, start anew with a summary.
+Twice as many steps = more than three times the price. So: fewer steps, smaller results, start again with a summary.
 
 ## Who uses it?
 
