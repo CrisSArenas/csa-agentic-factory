@@ -9,12 +9,12 @@ metadata:
 
 # Backup and restore
 
-Nobody wants a backup. Everybody wants a **restore**. So plan from the end: what must work again first, how quickly, and how much may be lost? And think of two enemies who are not a broken disk: a colleague with a tired finger, and a stranger with administrator rights, who deletes the backups **first**.
+Nobody wants a backup. Everyone wants a **restore**. So plan from the end: what must work again first, how quickly, and how much may be lost? And think of two enemies who are not a broken disk: a colleague with a tired finger, and a stranger with administrator rights, who deletes the backups **first**.
 
 ## When to use
 
 - New servers, files, clusters, cloud services
-- Somebody asks "do we have a backup?", and there is silence
+- Someone asks "do we have a backup?", and there is silence
 - Protection against ransomware
 - Something was deleted
 - The yearly test
@@ -51,7 +51,7 @@ Do not forget: the code and its settings, keys and secrets, DNS, the directory, 
 
 The system that is protected must not be able to delete its backups. So:
 
-- An own account, in the cloud an own account for it alone
+- A separate account, in the cloud a separate account for it alone
 - Servers may **add**, and not delete. Or the backup system fetches
 - The backup system is not a member of the domain
 - A lock on the storage (object lock in compliance mode, or a tape in a cupboard)
@@ -59,7 +59,7 @@ The system that is protected must not be able to delete its backups. So:
 
 ### 4. Consistent
 
-A copy of a file while somebody writes into it is worth nothing. Databases with their own way. Virtual machines with a snapshot that tells the programs before. Files from a snapshot of the file system.
+A copy of a file while someone writes into it is worth nothing. Databases with their own way. Virtual machines with a snapshot that tells the programs before. Files from a snapshot of the file system.
 
 ### 5. Encrypt, and keep the key
 
@@ -91,7 +91,7 @@ Order, who decides, where keys are, telephone numbers, the first five commands. 
 
 - For each system: level, last good backup, last restore with its time
 - An account of a server tried to delete a backup, and **could not**
-- Somebody else restored it with the page only
+- Someone else restored it with the page only
 - The alert for silence was tried
 
 ## Common mistakes
@@ -99,7 +99,7 @@ Order, who decides, where keys are, telephone numbers, the first five commands. 
 - "We have RAID, replication, snapshots." All three copy a deletion at once, or live in the same house.
 - "It is in the cloud, so it is safe." The provider protects its disks, and not your deletion.
 - The backup disk is always connected, as drive `Z:`.
-- 400 green mails each night, and nobody sees that one is missing.
+- 400 green emails each night, and nobody sees that one is missing.
 - Testing one file, and being surprised that 40 TB need nine days.
 
 ## Files
@@ -109,3 +109,4 @@ Order, who decides, where keys are, telephone numbers, the first five commands. 
 | [references/decisions.md](references/decisions.md) | Levels, tools, places, locks, cost, cloud services |
 | [references/failures.md](references/failures.md) | Backup or restore does not work, after an attack |
 | [references/example.md](references/example.md) | The test in which 9 hours became 4 days |
+| [assets/BACKUP-LIST.csv](assets/BACKUP-LIST.csv) | The list of all systems: the table |
