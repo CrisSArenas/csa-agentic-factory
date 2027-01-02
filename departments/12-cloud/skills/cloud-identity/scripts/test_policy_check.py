@@ -39,6 +39,13 @@ class PolicyCheck(unittest.TestCase):
     def test_strong_action_by_pattern(self):
         self.assertTrue(any("writes its own rights" in f[2] for f in found(allow("iam:Put*"))))
 
+    def test_strong_action_on_all_roles_of_the_account(self):
+        self.assertEqual(found(allow("iam:PutRolePolicy", "arn:aws:iam::111122223333:role/*"))[0][0], "HIGH")
+        self.assertEqual(found(allow("iam:PutRolePolicy", "arn:aws:iam::111122223333:role/shop")), [])
+
+    def test_a_condition_makes_it_smaller_but_not_silent(self):
+        self.assertEqual(found(allow("iam:PutRolePolicy", Condition={"StringEquals": {"aws:RequestedRegion": "us-east-1"}}))[0][0], "MEDIUM")
+
     def test_open_resource(self):
         everybody = {"Effect": "Allow", "Principal": "*", "Action": "s3:GetObject", "Resource": "arn:aws:s3:::b/*"}
         self.assertEqual(found(everybody)[0][0], "CRITICAL")
