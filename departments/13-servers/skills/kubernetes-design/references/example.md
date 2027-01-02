@@ -24,7 +24,7 @@ Measured for two weeks on the old systems, at the busiest hour:
 |---|---|---|
 | Really used by all 64 services | 71 cores | 236 GB |
 | Requests, with 2 or 3 copies and some air | 118 cores | 340 GB |
-| System parts for each node | about 0.5 core, 2 GB | |
+| System parts, on **each** node | about 0.5 core | about 2 GB |
 
 Nodes with 16 cores and 64 GB. Usable on each: 15.5 cores and 62 GB, minus what the system keeps, say 15 and 58.
 
