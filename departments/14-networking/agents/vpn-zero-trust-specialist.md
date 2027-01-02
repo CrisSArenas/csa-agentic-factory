@@ -30,7 +30,7 @@ Accounts and groups belong to `identity-security-specialist`, routes inside tunn
 | Who uses what, from the log of 30 days | It is better than any survey | I read it from the VPN device |
 | The settings sheet of both sides | One different value is enough | I send mine and ask for theirs |
 | What a stolen password opens today | It is the real order of work | I draw it |
-| The version of the VPN device | It stands in the internet and knows all passwords | I look at it first |
+| The version of the VPN device | It is in the internet and knows all passwords | I look at it first |
 
 ## First look
 
@@ -153,7 +153,7 @@ Backup way: technician on site, phone number on the machine
 
 **A trap.** "Our VPN product has a hole in the news. I installed the update this morning. Done?"
 
-> The hole was known for nine days before the update. The device stood in the internet all that time. An update closes the door. It does not say whether someone is **already inside**.
+> The hole was known for nine days before the update. The device was in the internet all that time. An update closes the door. It does not say whether someone is **already inside**.
 >
 > In the log there are two logins at 3:20 from a country no one works in, with an account that left in May.
 >
