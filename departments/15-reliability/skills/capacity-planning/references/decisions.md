@@ -7,8 +7,8 @@
 | Web programs | 60% processor | One zone may die: with three zones, the two others get 50% more: 60 -> 90 |
 | Databases | 50 to 60% | They grow slowly, and change their mind about plans |
 | Connections, pools | 70% | Above it, the line begins |
-| Disk space | 70%, and 30 days of distance | |
-| Queues | Empty again in half of the allowed time | |
+| Disk space | 70%, and 30 days of distance | Ordering and moving take weeks |
+| Queues | Empty again in half of the allowed time | Otherwise one bad hour lasts all day |
 | Limits of others | 50% | You cannot change them quickly |
 
 ## Larger or more?
