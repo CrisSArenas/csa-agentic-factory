@@ -10,7 +10,7 @@ Written for defenders. To prove one, settings are enough. Active trials need a y
 | Small role -> may pass on roles and start a function -> administrator | Names of the roles that may be passed on |
 | Test account -> trust or common network -> production | No trust from test to production |
 | Supplier broken into -> their role in your account | External id, reading only, end date, rule for strange use |
-| Public snapshot of a database | Block for the account, encryption with an own key |
+| Public snapshot of a database | Block for the account, encryption with a separate key |
 | Pod -> token of the node -> all secrets of the cluster | Identity for pods, close the metadata address |
 | Person with the right to reset -> administrator | The group counts as administrator |
 | Old name -> takeover -> login page that looks real | Clean names |
@@ -24,7 +24,7 @@ Draw three columns:
 reachable from outside | identity on it | what this identity may do (also over others)
 ```
 
-Draw lines. Who comes from left to right? Tools that do it: PMapper, CloudFox (only reading, on your own accounts), the graph of your security product. But by hand over the 20 most important identities, one learns more.
+Draw lines. Who comes from left to right? Tools that do it: PMapper, CloudFox (only reading, on your own accounts), the graph of your security product. But by hand over the 20 most important identities, you learn more.
 
 ## The best cut
 
@@ -40,6 +40,6 @@ Count for each change how many ways disappear.
 
 Five changes, and most of the ways are gone. This is the sentence for management.
 
-## Would somebody notice?
+## Would someone notice?
 
 For each way: at which step would which alarm come? "At none" makes a small way large. Often a rule is ready quicker than the repair: `detection-rules`, starter set.
