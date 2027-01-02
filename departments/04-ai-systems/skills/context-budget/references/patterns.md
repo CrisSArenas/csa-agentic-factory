@@ -36,7 +36,7 @@ Learned: icons need `slot="start"`. 3 files use the old one on purpose: ...
 Open: question to Ana about the red one
 ```
 
-With it, somebody new goes on. **Try it**: throw the window away in the middle, begin with this file. What is missing?
+With it, someone new goes on. **Try it**: throw the window away in the middle, begin with this file. What is missing?
 
 ## Compressing
 
