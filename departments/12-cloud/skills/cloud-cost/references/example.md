@@ -53,9 +53,9 @@ The two repairs bring April back to the level of March. But the question was: 20
 | 31 disks without a machine. Snapshots first | 640 | 3 h | Low |
 | Database of reports: two sizes down | 1,500 | 1 day | Middle: measured at month end |
 | Storage: old versions after 30 days | 780 | 1 h | Low |
-| **Sum** | 6,720 | | |
+| **Sum** | 6,720 | about 4 days | small |
 | Commitment for a year, on 65% of the lowest hour **after** all this | 1,450 | Signature | Bound |
-| **All** | 8,170 | | |
+| **All** | 8,170 | 4 days and a signature | see above |
 
 20.8%. The order matters. Before the cleaning, the supplier of a tool had offered a commitment for three years. It was calculated from the use in April, and a third of this use no longer exists.
 
