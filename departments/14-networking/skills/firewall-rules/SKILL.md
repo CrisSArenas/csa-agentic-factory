@@ -9,7 +9,7 @@ metadata:
 
 # Firewall rules
 
-A rule base is a list of promises: this may talk to that, because somebody needs it. After some years, nobody knows who needed it. Then there are 800 rules, one of them opens everything, and no one dares to delete anything. The way out is not courage. It is the log.
+A rule base is a list of promises: this may talk to that, because someone needs it. After some years, nobody knows who needed it. Then there are 800 rules, one of them opens everything, and no one dares to delete anything. The way out is not courage. It is the log.
 
 ## When to use
 
@@ -74,7 +74,7 @@ The safe way for each any rule:
 2. Group the log: who, where to, which service. Mostly, it is ten flows.
 3. Ask an owner for each. Write exact rules **above** the wide one.
 4. Watch what still reaches the wide one. Repeat until it is only noise.
-5. Change it from allow to deny **with log**. Keep it for 30 days. Somebody calls? You see the exact line.
+5. Change it from allow to deny **with log**. Keep it for 30 days. Someone calls? You see the exact line.
 6. Delete it.
 
 ### 5. Delete unused rules in two steps
@@ -97,7 +97,7 @@ Names instead of addresses, groups instead of lists, one file in git, a review b
 - Each rule has an owner, a reason and a date
 - The last rule denies and logs. Incoming **and** outgoing
 - The script finds nothing of the first three groups
-- Somebody has a date for the next review
+- Someone has a date for the next review
 
 ## Common mistakes
 
@@ -116,3 +116,5 @@ Names instead of addresses, groups instead of lists, one file in git, a review b
 | [references/failures.md](references/failures.md) | It should work and does not, or the other way round |
 | [references/example.md](references/example.md) | Cleaning a rule base with 312 rules |
 | `scripts/rules_check.py` | Reads a CSV with rules |
+| [assets/REQUEST.md](assets/REQUEST.md) | Someone wants a port opened: the form |
+| [assets/rules.csv](assets/rules.csv) | The form that `rules_check.py` reads |
