@@ -9,14 +9,14 @@ metadata:
 
 # Context budget
 
-The window is the desk, and not the archive. A large desk does not help if 200 sheets lie on it: the important one is in there, and nobody finds it. Models become worse long **before** the window is full, because everything in it asks for attention. So the question is not: does it fit? It is: what does the next step need, and what only disturbs?
+The window is the desk, and not the archive. A large desk does not help if 200 sheets are on it: the important one is in there, and nobody finds it. Models become worse long **before** the window is full, because everything in it asks for attention. So the question is not: does it fit? It is: what does the next step need, and what only disturbs?
 
 ## When to use
 
 - Forgets rules, mixes things up, repeats itself
 - Good at the beginning, bad after an hour
 - Each step costs more than the one before
-- 15,000 tokens before anybody has said a word
+- 15,000 tokens before anyone has said a word
 - Work that takes longer than a window
 
 Between people or sessions: `handoff`. Lasting facts: `agent-memory`. Price: `ai-cost`.
@@ -45,7 +45,7 @@ The largest part, nearly always. Shorter at the source (`tool-design`), long one
 
 ### 5. Load when needed
 
-Index instead of content. A line says when one opens it. Skills, wiki, files. [Loading](references/patterns.md).
+Index instead of content. A line says when you open it. Skills, wiki, files. [Loading](references/patterns.md).
 
 ### 6. Side work apart
 
@@ -57,7 +57,7 @@ Fixed at the top, changing at the bottom. What counts now, right at the end: the
 
 ### 8. Full?
 
-Before it is full, at about 60 to 70%: write notes, begin anew with them. [Notes](references/patterns.md).
+Before it is full, at about 60 to 70%: write notes, start again with them. [Notes](references/patterns.md).
 
 ### 9. Does it still work?
 
