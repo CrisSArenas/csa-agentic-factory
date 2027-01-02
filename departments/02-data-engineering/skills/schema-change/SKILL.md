@@ -64,11 +64,11 @@ Same size, with load beside it. Time it. Also the way back.
 
 ### 6. The program first, or the table?
 
-Adding: table first, then the program. Removing: program first, then the table. Otherwise somebody stands there without a column.
+Adding: table first, then the program. Removing: program first, then the table. Otherwise someone is written there without a column.
 
 ### 7. Run it
 
-Quiet hour, somebody watches: locks, response times, errors. Written down: when do we stop?
+Quiet hour, someone watches: locks, response times, errors. Written down: when do we stop?
 
 ### 8. Is it really not used?
 
