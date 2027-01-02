@@ -41,7 +41,7 @@ Instead: a decision. One strong thing for each page: a really large number, a re
 
 ## Tables and numbers
 
-Numbers right, same width for digits (`tabular-nums`), unit in the head. Only horizontal lines, thin. The most important column at the left. On the phone: a list with the two most important values, and not a table that one pushes.
+Numbers right, same width for digits (`tabular-nums`), unit in the head. Only horizontal lines, thin. The most important column at the left. On the phone: a list with the two most important values, and not a table that you push.
 
 ## Pictures
 
