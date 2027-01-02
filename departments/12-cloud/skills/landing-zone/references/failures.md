@@ -44,14 +44,14 @@ Moving resources between accounts is another thing, and mostly means: build new,
 
 ## F. Accounts
 
-- An account without an owner. The person left. So the owner is a **group** with a mail address of its own.
+- An account without an owner. The person left. So the owner is a **group** with an email address of its own.
 - The mail address of an old account belongs to a private person. Change it first.
 - A closed account still costs: reserved capacity, marketplace.
 - Limit for the number of accounts. Ask for more in time.
 
 ## G. Code and truth are different
 
-Somebody clicked in the console of the base. In the base, this is worse than elsewhere, because it is valid for all. Check each night. And take away the right to click: only the pipeline may change, and people only read.
+Someone clicked in the console of the base. In the base, this is worse than elsewhere, because it is valid for all. Check each night. And take away the right to click: only the pipeline may change, and people only read.
 
 ## H. It grew by itself
 
