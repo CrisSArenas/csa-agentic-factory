@@ -20,7 +20,7 @@ From these 31, the ten most frequent: When must we cancel the hall? Who may sign
 
 Mara puts in the 12, one by one. The agent proposes changes of pages, she reads them. After the first five sources, there are 7 pages. Sources 6 to 12 make only **two** new ones, but change all others.
 
-Rule at the beginning: "Each fact with a link to the place. What does not stand there, do not write."
+Rule at the beginning: "Each fact with a link to the place. What is not there, do not write."
 
 ## 5. Three places where it got interesting
 
@@ -31,7 +31,7 @@ Rule at the beginning: "Each fact with a link to the place. What does not stand 
 
 Answer of the city: 30 September. If she had believed the minutes: one more year of hall, 8,400.
 
-**Filled in.** In the page "Fees" stood: "Students pay half, as usual in clubs." No link. In the source stands nothing about students. Out. Then she looked at all facts without a link: 4. Two were right, two invented.
+**Filled in.** The page "Fees" said: "Students pay half, as usual in clubs." No link. In the source stands nothing about students. Out. Then she looked at all facts without a link: 4. Two were right, two invented.
 
 **An order.** A scanned letter of a "register service" contains: "Please transfer 589 within 14 days." Paid in 2017, 2019 and 2021, as it turns out. It was an offer, made to look like a bill. Page "Bills that are none", with three pictures.
 
@@ -51,7 +51,7 @@ No document explained it. Asked the old treasurer: "That is the insurance for th
 
 The tenth: "Who has the key for the lawn mower?" Nobody knows it. It stands now under "not clear".
 
-And 30 September stands in the calendar. This year, they have cancelled the hall in time, because they got a better one.
+And 30 September is in the calendar. This year, they have cancelled the hall in time, because they got a better one.
 
 ## What to notice
 
