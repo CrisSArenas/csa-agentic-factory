@@ -60,7 +60,7 @@ Then three questions for each account: who owns it, what does it cost, does prod
 |---|---|---|
 | Which provider? | The one you already know. Then: where is the data, which law applies? | Knowledge is worth more than a list of features |
 | Two providers "for safety" | No. A backup at a second one, yes | Running twice doubles the mistakes |
-| An own platform for teams | From about five teams. Before that a good template is enough | A platform needs people |
+| A separate platform for teams | From about five teams. Before that a good template is enough | A platform needs people |
 | Build new or move? | If there is a date, move | New and moved at once means late |
 | The base is missing: accounts, login, logs, budget | It comes first | Everything else would be built twice |
 | The supplier makes the design and earns by its size | A second opinion | The interests are not the same |
