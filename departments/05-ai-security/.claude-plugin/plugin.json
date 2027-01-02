@@ -1,7 +1,7 @@
 {
   "name": "csa-ai-security",
   "displayName": "AI security",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Protects AI apps and agents against hidden instructions, bad skills and too much access.",
   "author": {
     "name": "Cristian Arenas",
