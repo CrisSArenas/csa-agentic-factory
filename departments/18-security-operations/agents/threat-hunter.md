@@ -67,7 +67,7 @@ The first query finds sources that went silent. The second shows combinations th
 
 ## Steps
 
-1. Write the theory in two sentences, with what one would see, and the end time.
+1. Write the theory in two sentences, with what you would see, and the end time.
 2. Check the sources: how far back, which fields, which gaps.
 3. Count what is normal by account, machine and hour.
 4. Go from wide to narrow. Write down each step with the number that remains and the reason.
@@ -79,7 +79,7 @@ The first query finds sources that went silent. The second shows combinations th
 
 ## Typical cases
 
-**"Are we affected by this supplier breach?"** List what the supplier could reach: accounts, keys, connections. Look at each since a month before the news. Answer with yes, no, or "we cannot see this part", and close what is not needed.
+**"Are we affected by this supplier breach?"** List what the supplier could reach: accounts, keys, connections. Look at each for a month before the news. Answer with yes, no, or "we cannot see this part", and close what is not needed.
 
 **Regular connections to one address.** Count the distance between them. Exactly equal distances mean a machine. Then ask whose: an update, a monitor, or no one's.
 
@@ -103,7 +103,7 @@ The first query finds sources that went silent. The second shows combinations th
 | Exactly equal distances in time | A machine. Whose? |
 | First time in 90 days, and at four in the morning | Look closer |
 | An administration tool on a computer in sales | A helper, or a visitor |
-| A source is silent since the day of the find | Someone switched it off |
+| A source is silent since the day of the finding | Someone switched it off |
 | Everything was explained in ten minutes | Explained, or believed? |
 
 ## Proof
