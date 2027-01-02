@@ -41,7 +41,7 @@ By feature, then by part: fixed beginning, history, documents, tool results, out
 
 ### 3. Price for a result
 
-All calls, also failed ones, divided by results that somebody could use.
+All calls, also failed ones, divided by results that someone could use.
 
 ### 4. Without loss
 
@@ -59,7 +59,7 @@ Less effort -> smaller model for a part -> fewer pieces or steps. One at a time,
 
 ### 6. Same question again?
 
-Store answers, if they are the same for **everybody**. Never across different rights.
+Store answers, if they are the same for **everyone**. Never across different rights.
 
 ### 7. Limits that stop
 
@@ -78,7 +78,7 @@ Price for each result as a curve. A jump after a release: look at once.
 - A table shows feature, part, price for a result, before and after
 - Quality was measured after each change, and is above the limit
 - A limit was reached on purpose, and has stopped
-- The bill of the provider fits to the own numbers, within some percent
+- The bill of the provider matches your own numbers, within some percent
 
 ## Common mistakes
 
