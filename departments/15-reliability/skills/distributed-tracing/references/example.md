@@ -14,7 +14,7 @@
 | Stock | 35 ms |
 | Customer | 60 ms |
 
-Everybody is right, and nobody is guilty.
+Everyone is right, and nobody is guilty.
 
 ## 2. One complete trace
 
