@@ -11,7 +11,7 @@ CREATE TABLE backfill_runs (
 );
 ```
 
-Fill it with **all** pieces first. Then the program always takes the next waiting one. Stop: after the present one. Continue: simply start again. And everybody can see how far it is.
+Fill it with **all** pieces first. Then the program always takes the next waiting one. Stop: after the present one. Continue: simply start again. And everyone can see how far it is.
 
 ```
 while piece := next_waiting(job):
@@ -60,6 +60,6 @@ For much, or for important things, do not change in place: write into `orders_v2
 
 Trial: 1 day = 4 minutes. 99 days = 6.6 hours, one after the other. Four at the same time: 1.7 hours, if they do not touch each other. In a warehouse: estimate bytes for a piece before, times number.
 
-## Somebody must be there
+## Someone must be there
 
 At the beginning, and for the first tenth. Then it runs by itself, stops by itself at the first unexplained thing, and says so.
