@@ -47,8 +47,8 @@ The 14 that fail:
 | 1. Create `products_v2` with mapping, without copies, refresh off | Delete it |
 | 2. The worker writes each change to both indexes, and notes each delete | Setting off |
 | 3. `_reindex` with `op_type: create` and `conflicts: proceed`, at 4,000 per second: 800 seconds, or 13 minutes and 20 seconds | Delete `products_v2` |
-| 4. Refresh and one copy on, wait for green | |
-| 5. Compare | |
+| 4. Refresh and one copy on, wait for green | Delete the new index. The old one still serves |
+| 5. Compare | The same |
 | 6. Switch the alias `products` in one call | The same call, reversed |
 | 7. Delete `products_v1` after 14 days | Snapshot |
 
