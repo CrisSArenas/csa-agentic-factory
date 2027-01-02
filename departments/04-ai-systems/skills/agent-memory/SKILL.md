@@ -9,7 +9,7 @@ metadata:
 
 # Agent memory
 
-Everybody wants an agent that remembers everything. But each remembered thing is read along in the future, costs room, and can be **wrong**. An agent that believes a note from March more than the code of today is worse than one without a memory. So: remember little, short, with date and source, and treat it as a hint and not as truth. The hard part is not storing. It is forgetting.
+Everyone wants an agent that remembers everything. But each remembered thing is read along in the future, costs room, and can be **wrong**. An agent that believes a note from March more than the code of today is worse than one without a memory. So: remember little, short, with date and source, and treat it as a hint and not as truth. The hard part is not storing. It is forgetting.
 
 ## When to use
 
@@ -42,7 +42,7 @@ Collect ten cases in which a missing fact did harm. No cases: no memory. The lis
 |---|---|---|
 | Work in progress | Until the job is finished | File of the run |
 | State of things | Until it changes | The system itself. **Ask**, do not remember |
-| Rules, decisions | Until somebody changes them | `AGENTS.md`, decision log |
+| Rules, decisions | Until someone changes them | `AGENTS.md`, decision log |
 | Wishes of a person | Until they change them | Own memory, visible for them |
 | Experience: "X fails because of Y" | Until Y is repaired | Short notes |
 
@@ -54,7 +54,7 @@ Short, understandable alone, with date, source, and **why**. "Invoices to Ana by
 
 ### 4. Before writing
 
-Is there one like it already? Change it, do not add. Is it still true next month? Can one look it up? Then no. [Writing](references/writing.md).
+Is there one like it already? Change it, do not add. Is it still true next month? Can it be looked up? Then no. [Writing](references/writing.md).
 
 ### 5. Reading
 
@@ -74,7 +74,7 @@ Own space for each user, guaranteed by the store and not by the prompt. They can
 
 ### 9. Protect
 
-Who can write a fact that later **acts**? Facts from mails and pages: marked as foreign, never as an order.
+Who can write a fact that later **acts**? Facts from emails and pages: marked as foreign, never as an order.
 
 ### 10. Does it help?
 
