@@ -40,7 +40,7 @@ The default of the consumer is `read_uncommitted`. Without the change, it reads 
 | | Classic | Consumer protocol (`group.protocol=consumer`) | Share group |
 |---|---|---|---|
 | Who assigns | One of the clients | The broker | The broker, event by event |
-| A new member | Often stops everybody for a moment | Moves only what must move | Nothing to move |
+| A new member | Often stops everyone for a moment | Moves only what must move | Nothing to move |
 | Order for a key | Yes | Yes | **No** |
 | More members than partitions | The rest is idle | The rest is idle | All work |
 | One event can be confirmed alone | No | No | Yes, with a count of tries (5 by default) |
