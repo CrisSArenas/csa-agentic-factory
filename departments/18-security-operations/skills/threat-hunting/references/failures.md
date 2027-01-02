@@ -26,7 +26,7 @@ And **each** of these is also a good hiding place. So: from which machine, with 
 
 ## E. Wrong conclusions
 
-- An address from a list was seen. It belonged to somebody else last month. Cloud addresses change owners by the hour.
+- An address from a list was seen. It belonged to someone else last month. Cloud addresses change owners by the hour.
 - "First time" means: first time in **your** logs, and they go back 30 days.
 - Time in two zones.
 - You only find what is logged. An empty result for PowerShell on machines without this log says nothing.
@@ -37,7 +37,7 @@ Logged in to the machine "to look". The attacker saw it, and deleted. Or the acc
 
 ## G. Always the same person
 
-Hunts live from knowledge of the house. Pair: somebody who knows attacks, and somebody who knows the system. Both learn. The best theory often comes from the person who has run the mail server for twelve years.
+Hunts live from knowledge of the house. Pair: someone who knows attacks, and someone who knows the system. Both learn. The best theory often comes from the person who has run the mail server for twelve years.
 
 ## H. Nothing changes afterwards
 
