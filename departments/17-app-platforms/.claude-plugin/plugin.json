@@ -1,7 +1,7 @@
 {
   "name": "csa-app-platforms",
   "displayName": "App platforms",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Specialists for TypeScript, React, Python, Java, .NET, Go, Rust, iOS, Android and cross-platform apps.",
   "author": {
     "name": "Cristian Arenas",
