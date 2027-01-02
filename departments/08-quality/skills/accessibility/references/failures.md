@@ -49,7 +49,7 @@ In many countries there are duties, for authorities and also for many companies.
 
 ## "For whom are we doing this?"
 
-For people with a disability, and also with a broken arm, in bright sun, with a baby on the arm, with a slow connection, or at the age of 75. But you do not need the last argument. That somebody can order something is enough.
+For people with a disability, and also with a broken arm, in bright sun, with a baby on the arm, with a slow connection, or at the age of 75. But you do not need the last argument. That someone can order something is enough.
 
 ## Nobody has experience with screen readers
 
@@ -57,4 +57,4 @@ An hour of practice is enough for the main tasks. For more, invite people who us
 
 ## It gets worse again
 
-Then it depends on one person. Put the automatic check into CI, use tested components, and add one line to the review: "Did somebody do this with the keyboard?"
+Then it depends on one person. Put the automatic check into CI, use tested components, and add one line to the review: "Did someone do this with the keyboard?"
