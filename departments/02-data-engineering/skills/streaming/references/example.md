@@ -4,13 +4,13 @@
 
 ## 1. Wish
 
-Customers shall see their van live. 300 vans, each sends its position every 5 seconds: 60 events a second. 9 hours: 1.94 million a day.
+Customers should see their van live. 300 vans, each sends its position every 5 seconds: 60 events a second. 9 hours: 1.94 million a day.
 
-Does somebody act within seconds? The customer goes to the door. Yes, but: 10 seconds is enough.
+Does someone act within seconds? The customer goes to the door. Yes, but: 10 seconds is enough.
 
 ## 2. First build
 
-Van -> queue -> consumer writes the position -> page asks. Ready in two days. On the third day: "The van jumps back!" And: "It stood still in the tunnel, and then drove through the river."
+Van -> queue -> consumer writes the position -> page asks. Ready in two days. On the third day: "The van jumps back!" And: "It stopped in the tunnel, and then drove through the river."
 
 ## 3. Look at the real events
 
@@ -21,7 +21,7 @@ A day, distance between `occurred_at` and arrival:
 | 50% | 0.6 s |
 | 95% | 4 s |
 | 99% | 3 min |
-| max | 2 h 10 (garage in the cellar) |
+| max | 2 h 10 (garage in the basement) |
 
 After a tunnel, the device sends **everything it has saved at once**, and the newest first. Consumer writes them one after the other: van jumps back.
 
@@ -64,7 +64,7 @@ Late, double, wrong order: solved by one condition. 1970: is never newer. +7 min
 
 Proposed: a cluster for stream processing, with windows and state. For 60 events a second. Instead: a queue, two small programs, a database that was there. Costs a month: 70 instead of about 1,100.
 
-Look again if: more than 2,000 events a second, or somebody wants to calculate across vans live.
+Look again if: more than 2,000 events a second, or someone wants to calculate across vans live.
 
 ## 8. After a month
 
