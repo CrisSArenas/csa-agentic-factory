@@ -70,7 +70,7 @@ So our check lets that through. Case added, check wants: a date, or the sentence
 | Tool: notice in the answer, or empty for a parcel younger than 30 days | Is an error, goes into the log |
 | Alarm by **carrier**, and not only together | Would have rung at 9:55 instead of 11:20 |
 | Same call twice with the same result | Loop says: "Same as in step 4. Something else, or hand over" |
-| Mails of C about v2 | Went to somebody who left in 2024. Address changed |
+| Emails of C about v2 | Went to someone who left in 2024. Address changed |
 
 ## 8. Count
 
