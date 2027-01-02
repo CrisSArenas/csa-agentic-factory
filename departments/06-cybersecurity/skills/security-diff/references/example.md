@@ -23,7 +23,7 @@ And in `routes.ts`: `"/offers/:id"` added to the list "without login".
 
 ## 2. What may now happen?
 
-"Now everybody can load each offer, if they add `?share=1`." Is the value of `share` checked? Nowhere.
+"Now everyone can load each offer, if they add `?share=1`." Is the value of `share` checked? Nowhere.
 
 Proof, harmless: without login, `GET /offers/1002?share=x` -> offer of test customer B.
 
@@ -57,7 +57,7 @@ Verdict: BLOCK. 2 files of 2 read, plus 4 around it.
 
 ## 7. Proposal
 
-Not "add a check". But: an own address for sharing.
+Not "add a check". But: a separate address for sharing.
 
 ```ts
 router.get("/shared/:token", async (req, res) => {
@@ -80,4 +80,4 @@ They were green: "with `?share=1` the offer appears". The fault was the expectat
 
 - Six lines, five finds. The worst one did not stand in them.
 - "What is gone?" found the log.
-- The better repair was not a check more, but an own way.
+- The better repair was not a check more, but a separate way.
