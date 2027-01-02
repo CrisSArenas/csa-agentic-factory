@@ -13,8 +13,8 @@ State of 2027-01-01. All of them change quickly. Look at the page, and at the da
 | Managed agents of the makers and clouds | They run loop and closed room | Bound to them. Where are data and history? |
 | Google ADK | Several languages, flows and agents, evaluation | Nearest to Google Cloud |
 | Microsoft Agent Framework | .NET and Python, graph flows. Follows AutoGen and Semantic Kernel | New things here, and not in the two older ones |
-| Pydantic AI | Types everywhere, easy to test, many makers. Python | |
-| Mastra, Vercel AI SDK | TypeScript, near to the web | |
+| Pydantic AI | Types everywhere, easy to test, many makers. Python | For long runs with pauses you choose a further tool |
+| Mastra, Vercel AI SDK | TypeScript, near to the web | Changes quickly. Fix the version |
 | Temporal and similar | No agent framework: **lasting flows**. Very reliable | More to run. Good with own code for the loop |
 
 ## Questions before you say yes
@@ -23,7 +23,7 @@ State of 2027-01-01. All of them change quickly. Look at the page, and at the da
 2. Can I do without one part of it?
 3. What happens when the process dies in step 7 of 12?
 4. Where is the state, and can I look at it?
-5. Who stands behind it, and what was broken in the last three releases?
+5. Who is behind it, and what was broken in the last three releases?
 6. How do I get out again?
 
 ## One agent, or several?
@@ -32,10 +32,10 @@ One, as long as possible. Several only if:
 
 | Reason | Example |
 |---|---|
-| Different **rights** | Who reads foreign mails may not send anything |
+| Different **rights** | Who reads foreign emails may not send anything |
 | Work at the same time on separate things | 40 documents |
-| The room for text gets too full | Somebody searches, and brings back ten lines |
-| Somebody must check without having built | Reviewer |
+| The room for text gets too full | Someone searches, and brings back ten lines |
+| Someone must check without having built | Reviewer |
 
 Not because of: "like in a company, with a boss and a designer". Each handing over loses information, and costs tokens: several times more than one agent.
 
