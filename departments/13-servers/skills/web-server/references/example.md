@@ -24,7 +24,7 @@ $ wc -l < access.log                        1,068,400
 
 Only POST! And POST is the checkout. Every 123rd one.
 
-Why only POST? nginx tries a failed GET a second time by itself, and nobody notices it. It does not repeat a POST, because then somebody could pay twice. So GET has the same problem, **hidden**.
+Why only POST? nginx tries a failed GET a second time by itself, and nobody notices it. It does not repeat a POST, because then someone could pay twice. So GET has the same problem, **hidden**.
 
 ## 3. The error log
 
@@ -89,7 +89,7 @@ With 0.81% before, we would have expected 184,000 x 0.0081 = 1,490. Zero is no l
 ## 7. What stays
 
 - A table in the README of the platform: each layer, and how long it waits for a next request. Load balancer 60, nginx 60 to the program, program 75. From outside to inside, **longer**. For answer times it is the other way round: from outside to inside, shorter
-- An alert for the **share of failed POST**, and not for all requests. 0.02% did not wake up anybody. 0.81% would have
+- An alert for the **share of failed POST**, and not for all requests. 0.02% did not wake up anyone. 0.81% would have
 
 ## What to notice
 
