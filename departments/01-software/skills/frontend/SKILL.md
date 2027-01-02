@@ -9,20 +9,20 @@ metadata:
 
 # Frontend
 
-Nobody comes to look at a page. They come to get something done, mostly in a hurry, and with a thumb. A good screen answers three questions in a few seconds: where am I, what can I do here, what happens if I press this? Looks are in the service of that. And the half of the work that one sees least is the **states**: loading, empty, wrong, forbidden, too long.
+Nobody comes to look at a page. They come to get something done, mostly in a hurry, and with a thumb. A good screen answers three questions in a few seconds: where am I, what can I do here, what happens if I press this? Looks are in the service of that. And the half of the work that you see least is the **states**: loading, empty, wrong, forbidden, too long.
 
 ## When to use
 
 - Anything that people see or click
 - People stop in the middle, call support, click wrongly
 - It looks as if nobody had designed it
-- A design shall become real
+- A design should become real
 
-Code of React: `react-apps`. Testing in the browser: `browser-check`. In depth for everybody: `accessibility`. Speed: `performance`.
+Code of React: `react-apps`. Testing in the browser: `browser-check`. In depth for everyone: `accessibility`. Speed: `performance`.
 
 ## Safety first
 
-Building and trying is free. Needs a yes: new packages for the surface, changes at login and payment pages, anything that counts visitors. No dark tricks: hidden costs, hidden "no", fake hurry.
+Building and trying is free. Needs a yes: new packages for the surface, changes to login and payment pages, anything that counts visitors. No dark tricks: hidden costs, hidden "no", fake hurry.
 
 ## Steps
 
@@ -60,15 +60,15 @@ Few fields. Label above, always visible. Right kind (`inputmode`, `autocomplete`
 
 ### 9. Answer to everything
 
-Within 0.1 s one sees that it was pressed. Above 1 s: progress. Dangerous things: say what exactly will happen, better still: "Undo" for some seconds.
+Within 0.1 s people see that it was pressed. Above 1 s: progress. Dangerous things: say what exactly will happen, better still: "Undo" for some seconds.
 
 ### 10. Look at it
 
-In the browser, with real data, with the keyboard, in the dark. `browser-check`. And let somebody use it who does not know it. Say nothing. Where do they hesitate?
+In the browser, with real data, with the keyboard, in the dark. `browser-check`. And let someone use it who does not know it. Say nothing. Where do they hesitate?
 
 ## Done when
 
-- Somebody new does the one thing without help
+- Someone new does the one thing without help
 - Each state was **seen**
 - It works with the keyboard alone, at 360 pixels, and at 200%
 - No text says something that only insiders understand
@@ -77,9 +77,9 @@ In the browser, with real data, with the keyboard, in the dark. `browser-check`.
 
 - Designed with "John Smith" and three articles.
 - Error only in red color.
-- A text in the field as the only label: gone when one types.
+- A text in the field as the only label: gone when you type.
 - Five font sizes, four blues, shadows on everything.
-- A question "Are you sure?" for everything. Then everybody clicks yes.
+- A question "Are you sure?" for everything. Then everyone clicks yes.
 
 ## Files
 
