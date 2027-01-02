@@ -44,7 +44,7 @@ api.your-model-provider.example
 
 Variables such as `HTTPS_PROXY` are only for comfort. The wall is that there is no other way.
 
-Proxy sees the name, and not the content. So no addresses at which anybody can put down something: large git sites, pastes, file storage, chat. If the git server is such a one: through a helper that only allows **your** repository.
+Proxy sees the name, and not the content. So no addresses at which anyone can put down something: large git sites, pastes, file storage, chat. If the git server is such a one: through a helper that only allows **your** repository.
 
 Names are resolved by the proxy, not inside. Otherwise data leave by DNS questions.
 
