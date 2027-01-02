@@ -49,7 +49,7 @@ If you try 20 prompts, the best one looks good by luck. Test the winner again on
 | Refund (30) | 90% | 77% |
 | All (180) | 88% | 91% |
 
-"Better", and the group with money is worse. For important groups an own limit: may not become worse.
+"Better", and the group with money is worse. For important groups a separate limit: may not become worse.
 
 ## Also measure
 
