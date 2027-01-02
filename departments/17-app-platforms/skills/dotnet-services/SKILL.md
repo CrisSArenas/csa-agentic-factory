@@ -9,7 +9,7 @@ metadata:
 
 # .NET services
 
-.NET gives you a quick and complete box of tools, and a compiler that warns well, if you let it. Three things cause most faults: somebody waits in the wrong way (`.Result`), something lives longer than it should (a scoped thing in a singleton), and EF Core asks more than one believes.
+.NET gives you a quick and complete box of tools, and a compiler that warns well, if you let it. Three things cause most faults: someone waits in the wrong way (`.Result`), something lives longer than it should (a scoped thing in a singleton), and EF Core asks more than people think.
 
 ## When to use
 
@@ -61,7 +61,7 @@ One project for the service, folders by **subject**. Minimal APIs or controllers
 | Scoped | One request: `DbContext`, unit of work |
 | Transient | Small, cheap |
 
-A scoped thing in a singleton lives forever. Turn on the check: `ValidateScopes` and `ValidateOnBuild`. In background services: an own scope for each round.
+A scoped thing in a singleton lives forever. Turn on the check: `ValidateScopes` and `ValidateOnBuild`. In background services: a separate scope for each round.
 
 ### 5. Async until the end
 
@@ -74,7 +74,7 @@ A scoped thing in a singleton lives forever. Turn on the check: `ValidateScopes`
 - Several lists with `Include`: `AsSplitQuery()`
 - Writing many: `ExecuteUpdateAsync`, `ExecuteDeleteAsync`
 - One `DbContext` is for **one** thing at a time
-- Migrations as a script, read, as an own step. Not at the start of the program
+- Migrations as a script, read, as a separate step. Not at the start of the program
 
 ### 7. HTTP to others
 
@@ -103,7 +103,7 @@ A scoped thing in a singleton lives forever. Turn on the check: `ValidateScopes`
 
 - `catch (Exception ex) { throw ex; }`. The place is lost: `throw;`.
 - `DateTime.Now`. `DateTimeOffset.UtcNow`, or `TimeProvider`, which can be tested.
-- `IQueryable` given out of the service. Somebody hangs a `.ToList()` on it before the filter.
+- `IQueryable` given out of the service. Someone hangs a `.ToList()` on it before the filter.
 - A repository around EF around a repository.
 - `Task.Run` in a controller "to be quicker".
 - `double` for money.
