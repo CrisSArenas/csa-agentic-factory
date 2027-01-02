@@ -150,7 +150,7 @@ Needed from others: the timer with --xml must be switched off
 
 > Two sentences: it builds a text from an order and sends it. Inside are a class for providers with one provider, a retry that the library already has, and a cache that is never read.
 >
-> Recorded: ten mails with invented orders. Three steps, three commits: 240, 150, 96, 61 lines. The ten mails are identical, letter by letter.
+> Recorded: ten emails with invented orders. Three steps, three commits: 240, 150, 96, 61 lines. The ten emails are identical, letter by letter.
 
 **A trap.** "`report.py` has 380 lines. 90 of them write XML, and nothing in our code calls that. Delete it."
 
