@@ -8,7 +8,7 @@
 | Of the cloud (Bedrock, Foundry, Google Cloud, with the API gateway of the cloud) | All models come from there | Mostly only its models |
 | LiteLLM, by yourself | Several makers, full control, in your house | You run it: updates, database. It was the target of attacks: fix the version, read the notices |
 | As a service (Cloudflare AI Gateway, Portkey, Vercel AI Gateway, OpenRouter and others) | Quick start | One more who sees all texts. Contract |
-| Kong, Envoy AI Gateway and similar | The team already has it | |
+| Kong, Envoy AI Gateway and similar | The team already has it | Limits by tokens often need an addition |
 | Own small one | Only keys, limits, log for two makers. 300 lines | It grows. Stop in time |
 
 Questions: streaming? Original forms without translating? Limits in **money** that stop? OpenTelemetry? What does it do if its database is down?
