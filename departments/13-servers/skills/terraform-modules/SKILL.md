@@ -9,7 +9,7 @@ metadata:
 
 # Terraform and OpenTofu
 
-Terraform compares three things: what you wrote, what it remembers (the state), and what really exists. Almost every accident happens because two of them do not fit, and somebody typed `yes` without reading. So the most important skill is not writing. It is **reading a plan**.
+Terraform compares three things: what you wrote, what it remembers (the state), and what really exists. Almost every accident happens because two of them do not fit, and someone typed `yes` without reading. So the most important skill is not writing. It is **reading a plan**.
 
 ## When to use
 
@@ -54,7 +54,7 @@ Versions of Terraform and the providers are written down, and `.terraform.lock.h
 ### 4. Write
 
 - `for_each` with names, and not `count` with numbers. With `count`, removing the first one moves **all** others.
-- Variables have a type, a description and a check (`validation`). No default for things that one must think about.
+- Variables have a type, a description and a check (`validation`). No default for things that you must think about.
 - `prevent_destroy` on databases, buckets with data, keys. And protection against deletion at the cloud itself too.
 - Tags for owner, purpose, cost, and "made by code" through the provider, for everything.
 - Secrets not as a variable. Let the cloud make them, or use `ephemeral` values and write-only arguments, so that they do not get into the state.
@@ -73,7 +73,7 @@ terraform show -json tf.plan > plan.json && python3 scripts/plan_check.py plan.j
 Then with your eyes:
 
 1. The last line. Are these the numbers that you expected?
-2. Each `-` and `-/+`. Is data on it? Does anybody reach it by this address?
+2. Each `-` and `-/+`. Is data on it? Does anyone reach it by this address?
 3. Each `~` at rights, network and encryption
 4. Things that you did **not** touch: drift, or a new provider
 
