@@ -12,15 +12,15 @@ Do not answer all of them for every change. Choose by what the change touches, a
 | Safe | Who may do this? Where does the outside value end up? | From the entrance to the query, page, file or command |
 | Data | Can old data still be read? Can the old version read the new data? | Look at migrations and saved formats |
 | Tests | Would a test fail if I took this line away? | Take it away and run them |
-| Simple | Which part could go without anybody noticing? | Search for users of each new option |
+| Simple | Which part could go without anyone noticing? | Search for users of each new option |
 
 ## By kind of code
 
 **Changes with money or stock.** Is the amount a whole number of cents? Who rounds, and how often? What happens when the same request arrives twice? Is the check in the same transaction as the change?
 
-**Several things at once.** Between "look" and "act", can somebody else change it? Is there a unique rule in the database, or only an `if`? Are locks always taken in the same order?
+**Several things at once.** Between "look" and "act", can someone else change it? Is there a unique rule in the database, or only an `if`? Are locks always taken in the same order?
 
-**Lists and queries.** Is there a query inside a loop? Is there a limit for the number of rows? Is the order fixed when pages are used? Does the filter for the customer stand on every query?
+**Lists and queries.** Is there a query inside a loop? Is there a limit for the number of rows? Is the order fixed when pages are used? Does the filter for the customer on every query?
 
 **Time.** Which time zone is saved? What happens on the day with 23 or 25 hours, on 29 February, at the end of a month? Does the test use the real clock?
 
