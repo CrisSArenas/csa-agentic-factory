@@ -4,7 +4,7 @@
 
 ## 1. The wish
 
-Three dentists, one reception. 140 calls a day, 45 of them nobody answers. "The robot shall do everything."
+Three dentists, one reception. 140 calls a day, 45 of them nobody answers. "The robot should do everything."
 
 ## 2. What are the calls about?
 
@@ -49,14 +49,14 @@ p95: 1,350.
 
 ## 4. 100 calls by 25 people
 
-Employees, parents, somebody with a strong dialect, one from the car.
+Employees, parents, someone with a strong dialect, one from the car.
 
 | Field | Right | |
 |---|---|---|
 | Date of birth | 88 | Repeated by the robot: 98 |
 | Name | 79 | **Not needed:** date of birth and telephone number of the call find 94% |
 | Which appointment | 97 | Mostly there is only one |
-| New one | 95 | |
+| New one | 95 | Good enough, a person confirms the last ones |
 
 With people over 70: date of birth 74. They say "the third of the fourth forty-nine". Examples in the prompt, and a list of test sentences: 90.
 
@@ -64,7 +64,7 @@ Nothing is cancelled without this sentence: "So I cancel Tuesday, the 12th, at t
 
 ## 5. Notice and law
 
-"This is the digital assistant of the practice. The call is written down to handle your wish, and deleted after 7 days. Say 'person' at any time." Nobody is recorded as sound, only text. Text with health data: contract with each supplier, in the EU, checked by somebody who may do that. Two suppliers fell out, because they wanted to keep the sound for 30 days.
+"This is the digital assistant of the practice. The call is written down to handle your wish, and deleted after 7 days. Say 'person' at any time." Nobody is recorded as sound, only text. Text with health data: contract with each supplier, in the EU, checked by someone who may do that. Two suppliers fell out, because they wanted to keep the sound for 30 days.
 
 ## 6. After two months
 
