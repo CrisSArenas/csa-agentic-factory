@@ -31,7 +31,7 @@ Fabric changes every month. Names and limits were read on the date at the end. L
 |---|---|---|
 | OneLake to OneLake, default | The person who asks | They need rights on **both** sides |
 | OneLake to OneLake, delegated | One fixed identity | Rights are managed at the shortcut. To change the kind, delete it and create it again |
-| To another cloud, tenant or system | Always one fixed identity | Everybody sees what this identity may see, until you set OneLake roles on it |
+| To another cloud, tenant or system | Always one fixed identity | Everyone sees what this identity may see, until you set OneLake roles on it |
 | Through Direct Lake on SQL, or a SQL endpoint in delegated mode | The **owner** of the item | The rights of the real user at the target are not checked |
 
 A capacity that reads through a shortcut pays for the reading. The one that stores pays for the storage. So a producer can even pause its capacity.
@@ -61,7 +61,7 @@ Rules that surprise people:
 
 1. Roles only **give** access. There is no "deny". Two roles are added together.
 2. Keep row and column rules that belong together in one role. Across two roles this is not supported.
-3. New items have a role `DefaultReader`. As long as it exists, everybody with `ReadAll` sees everything.
+3. New items have a role `DefaultReader`. As long as it exists, everyone with `ReadAll` sees everything.
 4. A Viewer reads through SQL, but not through Spark or OneLake, until a role or `ReadAll` is given.
 
 ## How many workspaces?
