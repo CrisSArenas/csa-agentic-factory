@@ -9,11 +9,11 @@ metadata:
 
 # Rollout
 
-No test system shows everything. The question is only who finds out first: five colleagues, or all customers. A rollout in steps makes mistakes **small**. It works only if the stop signal was decided **before**. During the release everybody hopes, and hope finds a reason for going on.
+No test system shows everything. The question is only who finds out first: five colleagues, or all customers. A rollout in steps makes mistakes **small**. It works only if the stop signal was decided **before**. During the release everyone hopes, and hope finds a reason for going on.
 
 ## When to use
 
-- Money, data, sign-in, or a part that everybody uses
+- Money, data, sign-in, or a part that everyone uses
 - A rebuild that should not change anything
 - A new provider, a new model, a new database
 - Nobody can say how it behaves under real load
@@ -22,7 +22,7 @@ Small and easy to undo: `ship` is enough. Changes to tables: `schema-change`. Da
 
 ## Safety first
 
-The steps and each enlargement need the yes of the owner, or a rule that the owner has approved before. Never choose test persons whom it could harm. If people are treated differently (prices, loans, health), this is a question of law and ethics, and not only of technology. Ask.
+The steps and each enlargement need the yes from the owner, or a rule that the owner has approved before. Never choose test persons whom it could harm. If people are treated differently (prices, loans, health), this is a question of law and ethics, and not only of technology. Ask.
 
 ## Steps
 
@@ -55,9 +55,9 @@ Two to four: errors, speed, the main thing users do, and one for the worst thing
 | 2 | 1 percent | 1 day | Errors as with the old one | Twice the errors, any lost data |
 | 3 | 10 percent | 2 days | The same | The same |
 | 4 | 50 percent | 2 days | The same, and load | Speed 20 percent worse |
-| 5 | All | 1 week | | |
+| 5 | All | 1 week | The numbers are as before, also at a busy hour | The same signs as in step 2 to 4 |
 
-Your values, not these. At each step, somebody is there who can stop.
+Your values, not these. At each step, someone is there who can stop.
 
 ### 7. Go
 
@@ -90,3 +90,4 @@ All users, one week calm. Then take out the switch and the old way, with a date 
 | [references/numbers.md](references/numbers.md) | Choosing values, how long to wait |
 | [references/failures.md](references/failures.md) | Few users, unclear numbers, stuck, pressure |
 | [references/example.md](references/example.md) | New payment provider, stopped at 10 percent |
+| [assets/ROLLOUT-PLAN.md](assets/ROLLOUT-PLAN.md) | Writing the plan: the form |
