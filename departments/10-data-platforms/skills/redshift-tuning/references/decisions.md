@@ -88,7 +88,7 @@ A cluster that is busy all day and night has no quiet time. Then the automation 
 | Short queries wait behind long ones | Short query acceleration. On by default in new parameter groups |
 | The load is more important at night, the dashboards by day | Automatic workload management with priorities |
 | Peaks with many users, one hour a day | Concurrency scaling for that queue, with a usage limit |
-| One query kills everybody | A monitoring rule: first `log`, after a week `abort` |
+| One query kills everyone | A monitoring rule: first `log`, after a week `abort` |
 | Two teams disturb each other each day | Separate warehouses with data sharing |
 
 Manual workload management with slots and memory shares is for teams that measure it every month. Rules do not stop `copy`, `vacuum`, `analyze` or `alter`.
