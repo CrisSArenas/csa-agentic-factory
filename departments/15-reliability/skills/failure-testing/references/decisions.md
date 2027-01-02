@@ -49,14 +49,14 @@ Invite: support, product, a new colleague. The new one asks the best questions.
 
 ## By itself?
 
-What passed twice belongs into the normal run: in the pipeline for each release (a copy dies under load), each week in test, each month in production in working hours. It is like a test: if it is red, it is repaired.
+What passed twice belongs in the normal run: in the pipeline for each release (a copy dies under load), each week in test, each month in production in working hours. It is like a test: if it is red, it is repaired.
 
 ## When is a system ready for it?
 
 | Needed | If not |
 |---|---|
 | The number of the users is measured | First `slo-design` and `monitoring-stack` |
-| Somebody can go back quickly | First this |
+| Someone can go back quickly | First this |
 | Known weaknesses are repaired | You don't need an experiment to see what you know |
 | A backup was restored | `disaster-recovery` first |
 
