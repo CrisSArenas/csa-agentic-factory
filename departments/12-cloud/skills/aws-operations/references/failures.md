@@ -4,13 +4,13 @@
 
 | `stoppedReason` | Cause | Repair |
 |---|---|---|
-| `Essential container in task exited` | The program. Code 1: its log. 137: memory | |
+| `Essential container in task exited` | The program. Code 1: its log. 137: memory | Repair the program, or give it more memory |
 | `OutOfMemoryError: Container killed` | Limit too small, or a leak | Measure first |
 | `Task failed ELB health checks` | Too slow at the start, wrong path, security group between balancer and task | Grace period. Ask the path by hand |
-| `CannotPullContainerError` | No way to the registry (NAT or endpoints: `ecr.api`, `ecr.dkr`, **and S3**), rights of the **execution** role, tag is missing | |
-| `ResourceInitializationError: unable to pull secrets` | Execution role, endpoint for Secrets Manager, wrong name | |
+| `CannotPullContainerError` | No way to the registry (NAT or endpoints: `ecr.api`, `ecr.dkr`, **and S3**), rights of the **execution** role, tag is missing | Open the way, or correct role and tag |
+| `ResourceInitializationError: unable to pull secrets` | Execution role, endpoint for Secrets Manager, wrong name | Role gets the right for this one secret, and the way is opened |
 | `service ... is unable to consistently start tasks` | See the lines above | The circuit breaker goes back by itself, if it is on |
-| No room: `RESOURCE:MEMORY` | EC2: no machine with room. Fargate: no capacity, or no address free | |
+| No room: `RESOURCE:MEMORY` | EC2: no machine with room. Fargate: no capacity, or no address free | Smaller request, more machines, or another zone |
 
 Two roles: the **execution** role starts it, the **task** role is for the program. They are confused every day.
 
@@ -23,7 +23,7 @@ Two roles: the **execution** role starts it, the **task** role is for the progra
 | `Rate Exceeded`, 429 | Concurrency of the account or of the function | Who uses the others? Reserve for the important ones |
 | First call slow | Cold start: large package, much at the beginning | Smaller, SnapStart, or some kept warm |
 | Was called, and nothing happened | Asynchronous: repeated twice, then thrown away | Destination or queue for failures |
-| Behind API Gateway: 502 | Answer in a wrong form, or larger than 6 MB | |
+| Behind API Gateway: 502 | Answer in a wrong form, or larger than 6 MB | Answer with `statusCode`, `headers`, `body` as text. Large files by a signed link |
 
 ## C. Load balancer
 
@@ -69,7 +69,7 @@ Are they all ill at the same moment? Then the health check asks something common
 
 ## G. The certificate
 
-ACM renews by itself only if: it is **used**, and the DNS record for the check still exists. Somebody has cleaned the zone? Then it ends after months, without a sound. For CloudFront, it must be in `us-east-1`.
+ACM renews by itself only if: it is **used**, and the DNS record for the check still exists. Someone has cleaned the zone? Then it ends after months, without a sound. For CloudFront, it must be in `us-east-1`.
 
 ## H. Money, today
 
