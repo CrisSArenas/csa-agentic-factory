@@ -17,7 +17,7 @@ Row policies, policy tags and masking are missing in the **Standard** edition. C
 
 ## Row policies without a leak
 
-Creating the first policy on a table changes the rule for everybody: whoever is not named sees **zero** rows. Removing the last one turns it around: whoever can read the table sees **all** rows. Both happen at once, and without a message.
+Creating the first policy on a table changes the rule for everyone: whoever is not named sees **zero** rows. Removing the last one turns it around: whoever can read the table sees **all** rows. Both happen at once, and without a message.
 
 ```sql
 -- 1. Full access first, for loads and support. Otherwise the pipelines see nothing.
@@ -60,7 +60,7 @@ These statements **change access**. Show them to the owner first.
 |---|---|
 | People | Groups only. `roles/bigquery.dataViewer` on the dataset, `roles/bigquery.jobUser` on the project that pays |
 | Pipelines | One service account for each pipeline, with write access to its target dataset only. No key files where a managed identity works |
-| BI tools | Their own account. If everybody shares it, row policies see one user, and protect nothing |
+| BI tools | Their own account. If everyone shares it, row policies see one user, and protect nothing |
 
 The two roles for people are separate on purpose: reading data, and spending money on queries.
 
