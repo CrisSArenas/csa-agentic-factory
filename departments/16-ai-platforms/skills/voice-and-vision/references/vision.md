@@ -56,7 +56,7 @@ The most difficult part. Ask line by line, with number of the line. Check: numbe
 
 ## Faces and people
 
-Describing what somebody wears: fine. Who is it, which mood, origin, health: no. Blur faces and number plates **before** storing, if they are not needed.
+Describing what someone wears: fine. Who is it, which mood, origin, health: no. Blur faces and number plates **before** storing, if they are not needed.
 
 ## Checked
 
