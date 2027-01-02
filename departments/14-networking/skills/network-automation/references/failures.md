@@ -50,7 +50,7 @@ Some devices have the new state, and others the old one.
 
 - **A password is in git.** It is used up. Change it on all devices first. Then clean the history.
 - The same SNMP word since 2014 on all devices, and it is `public`. Change it today. It is a good first task for the automation.
-- The automation account can do everything, and its key lies on a laptop. Secret store, an end date, and only from one machine.
+- The automation account can do everything, and its key is on a laptop. Secret store, an end date, and only from one machine.
 
 ## H. Versions and makers
 
@@ -60,4 +60,4 @@ Some devices have the new state, and others the old one.
 
 ## I. Nobody uses it
 
-The most common failure of all. Signs: one person, 4,000 lines, no one else dares. Begin again with the smallest thing that takes work away from a **colleague**. Ask him which one.
+The most common failure of all. Signs: one person, 4,000 lines, no one else dares. Begin again with the smallest thing that takes work away from a **colleague**. Ask them which one.
