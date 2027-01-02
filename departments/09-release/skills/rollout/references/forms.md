@@ -7,7 +7,7 @@
 | Two environments (blue and green) | New one beside the old one, then turn over | Quick way back | Double resources, one database for both |
 | One after another (rolling) | Server by server | Usual updates | Old and new run at the same time |
 | Shadow | New one calculates too, and only the old one answers | Rebuilds, calculations, models | Must have no effect outside |
-| By groups | Team, friends, one country, all | Products with people who talk to you | Groups are not like everybody |
+| By groups | Team, friends, one country, all | Products with people who talk to you | Groups are not like everyone |
 
 ## A switch
 
@@ -66,4 +66,4 @@ After each step, the previous version still works. More in `schema-change`.
 
 ## What cannot be released in steps
 
-Mails to all, prices on paper, deletion, an app that users have installed. Here only the trial beforehand helps: a small group first, a second person reads it, and a delay during which you can still stop it.
+Emails to all, prices on paper, deletion, an app that users have installed. Here only the trial beforehand helps: a small group first, a second person reads it, and a delay during which you can still stop it.
