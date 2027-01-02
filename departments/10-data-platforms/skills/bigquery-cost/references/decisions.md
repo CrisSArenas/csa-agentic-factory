@@ -54,7 +54,7 @@ Buy a commitment for the **lowest** constant level you can see, not for the aver
 | Active, for each GiB a month | About $0.023 | About $0.040 |
 | Long-term, after 90 days without changes | About $0.016 | About $0.020 |
 | Time travel (2 to 7 days) and fail-safe (7 days) | Included | **Paid extra, at the active price** |
-| Query cost | No difference. On-demand always counts logical bytes | |
+| Query cost | No difference. On-demand always counts logical bytes | The same, so look only at storage |
 
 With these prices, physical wins when active data shrinks by more than about **1.7** times, old versions included, and long-term data by more than about **1.25** times.
 
@@ -67,7 +67,7 @@ With these prices, physical wins when active data shrinks by more than about **1
 | Limit | Works for | Stops? | Trap |
 |---|---|---|---|
 | `maximum_bytes_billed` in a query | On-demand, one query | Yes, before it runs, without cost | It compares the estimate. On clustered tables that is too high |
-| Project quota `QueryUsagePerDay` | On-demand | Yes, for **everybody** in the project | Resets at midnight Pacific Time. It is approximate |
+| Project quota `QueryUsagePerDay` | On-demand | Yes, for **everyone** in the project | Resets at midnight Pacific Time. It is approximate |
 | User quota `QueryUsagePerUserPerDay` | On-demand | Yes | One number for all users and service accounts |
 | Maximum of a reservation | Editions | It caps the money, and queries wait | Users call it "slow" |
 | Project caps in a reservation | Editions, one project against others | Slows down or queues | At least 100 slots, and approximate |
