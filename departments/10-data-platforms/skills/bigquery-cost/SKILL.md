@@ -55,7 +55,7 @@ For each of the top ten, ask in this order:
 1. Does anyone need the result? Ask the owner.
 2. Does it have to run this often?
 3. Does it read columns and days that it does not use?
-4. Could one prepared table answer it for everybody?
+4. Could one prepared table answer it for everyone?
 
 Only then tune the SQL.
 
@@ -104,7 +104,7 @@ Compare full weeks with the same work: cost, number of queries, and waiting time
 
 - Each box that grew has a cause, a day and an owner
 - Every change has a measured result, or was undone
-- The daily limit was tested once: somebody saw the message, and knew whom to ask
+- The daily limit was tested once: someone saw the message, and knew whom to ask
 - It is written down what was not looked at, and which jobs hide their bytes
 
 ## Common mistakes
