@@ -9,7 +9,7 @@ metadata:
 
 # Azure operations
 
-Azure writes down very much, but in different places: what somebody **did** is in the activity log, what the program said is in Log Analytics, who logged in is in Entra. If you know which question belongs to which place, most faults are found in ten minutes.
+Azure writes down very much, but in different places: what someone **did** is in the activity log, what the program said is in Log Analytics, who logged in is in Entra. If you know which question belongs to which place, most faults are found in ten minutes.
 
 ## When to use
 
@@ -73,7 +73,7 @@ Swap the slot back. Previous revision. More copies. One size up (at a database: 
 
 ### 8. Into the code
 
-Bicep or Terraform overwrites by-hand changes. Is there a lock on the resource? Somebody had a reason. Ask.
+Bicep or Terraform overwrites by-hand changes. Is there a lock on the resource? Someone had a reason. Ask.
 
 ### 9. Prove it, and learn
 
@@ -91,8 +91,8 @@ The same number, a real request, an alarm that would have been earlier.
 - The wrong subscription, because of a second login in another window.
 - "Restart" as the first answer. It also deletes the files with the dump.
 - Looking only into the log of the program. The gateway before it has refused.
-- Searching in Log Analytics over 30 days, for a fault since an hour.
-- A secret of an app registration that ends in the night of a holiday, and nobody was told.
+- Searching in Log Analytics over 30 days, for a fault for an hour.
+- A secret of an app registration that ends at night of a holiday, and nobody was told.
 
 ## Files
 
@@ -100,4 +100,4 @@ The same number, a real request, an alarm that would have been earlier.
 |---|---|
 | [references/queries.md](references/queries.md) | KQL, Resource Graph and CLI for reading |
 | [references/failures.md](references/failures.md) | App Service, containers, Functions, SQL, network, login |
-| [references/example.md](references/example.md) | Every day at 10:04, the app stands still |
+| [references/example.md](references/example.md) | Every day at 10:04, the app stops |
