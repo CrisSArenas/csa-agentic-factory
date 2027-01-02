@@ -1,6 +1,6 @@
 # Harmless tests
 
-Each one through the real entrance, with two invented users. Expect what **shall** be, and not only "no error".
+Each one through the real entrance, with two invented users. Expect what **should** be, and not only "no error".
 
 | Hole | Test | Right is |
 |---|---|---|
@@ -10,7 +10,7 @@ Each one through the real entrance, with two invented users. Expect what **shall
 | Script in a page | Name `<b id=bluebird>` | Appears as text, `querySelector('#bluebird')` is empty |
 | Command | File name `a;touch bluebird.txt` | File `bluebird.txt` does not exist |
 | Path | `../../marker.txt` (own mark outside) | 400, content does not appear |
-| Request into the own network | Address of an own test server on `127.0.0.1` | Server got no call. Also after a redirect |
+| Request into your own network | Address of a separate test server on `127.0.0.1` | Server got no call. Also after a redirect |
 | Upload | Small file that grows large when unpacked (limit +1) | Refused, memory stays |
 | Two at once | 20 redeem the same voucher | Exactly one wins |
 | Login | 30 wrong attempts | Slowed down, real user can still get in |
