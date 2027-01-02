@@ -17,7 +17,7 @@
 
 ## Normal order
 
-Look, read-only -> settle "one row is one ..." -> build in development -> run it twice -> test the rights with somebody who must be refused -> set limits for cost -> show it -> owner says yes -> production
+Look, read-only -> settle "one row is one ..." -> build in development -> run it twice -> test the rights with someone who must be refused -> set limits for cost -> show it -> owner says yes -> production
 
 ## Rules
 
