@@ -1,0 +1,3 @@
+id,action,src,dst,service,hits,owner,comment
+10,allow,10.20.10.0/24,10.32.40.10/32,tcp/5432,18234,shop team,shop reads orders. Until 2027-12-31
+999,deny,any,any,any,90211,network team,last rule with log
