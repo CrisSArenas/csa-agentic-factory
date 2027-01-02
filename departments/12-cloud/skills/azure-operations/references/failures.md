@@ -10,7 +10,7 @@
 | The swap brought wrong settings | The setting was not marked as belonging to the slot | Mark it |
 | Timeouts to the outside at load | SNAT ports | Reuse connections, NAT gateway |
 | Slow, the processor is quiet | Another app in the same plan | Look at the **plan**, and not at the app |
-| Key Vault reference stays empty | Identity, role, or firewall of the vault. The page of the setting shows the reason | |
+| Key Vault reference stays empty | Identity, role, or firewall of the vault. The page of the setting shows the reason | Give the identity the role for secrets, and open the way |
 
 ## B. Container Apps
 
@@ -38,7 +38,7 @@
 | Serverless, first call fails | It was asleep | Longer patience, or no sleeping in production |
 | `log_write_percent` 100 | Limit of this size | Smaller portions, other tier |
 | `Login failed for user '<token-identified principal>'` | The identity has no user in **this** database | `CREATE USER [name] FROM EXTERNAL PROVIDER`, with a yes |
-| "Client with IP ... is not allowed" | Firewall. Or: it goes the public way, although a private endpoint exists. DNS! | |
+| "Client with IP ... is not allowed" | Firewall. Or: it goes the public way, although a private endpoint exists. DNS! | Repair the DNS for the private endpoint. Do not open the firewall for everyone |
 
 ## E. Private endpoint
 
@@ -67,7 +67,7 @@ From the program (console): `nameresolver shopdb.database.windows.net`. Must sho
 
 ## H. It cannot be changed or deleted
 
-`ScopeLocked`: somebody put a lock on it. Ask why. `RequestDisallowedByPolicy`: the text names the policy. `SkuNotAvailable`: this size is not available in this region or zone at the moment. Another size, another zone, or ask for capacity.
+`ScopeLocked`: someone put a lock on it. Ask why. `RequestDisallowedByPolicy`: the text names the policy. `SkuNotAvailable`: this size is not available in this region or zone at the moment. Another size, another zone, or ask for capacity.
 
 ## I. Deleted by mistake
 
