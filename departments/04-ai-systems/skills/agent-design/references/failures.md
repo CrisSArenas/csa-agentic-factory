@@ -15,7 +15,7 @@ First read the trace. Find the **first** step that a good colleague would not ha
 | Changes the check until it passes | It can | Cannot be written by it. Compare after the run |
 | Forgets the order | Window full of results | Shorter results, order again at the end, `context-budget` |
 | Good in the morning, bad at 3 pm | Foreign service slow, limits | Look at errors by time |
-| Obeys a text in a mail | Attack | Fewer rights, `injection-test` |
+| Obeys a text in an email | Attack | Fewer rights, `injection-test` |
 
 ## Tool, job, or model?
 
