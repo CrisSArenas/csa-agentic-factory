@@ -105,7 +105,7 @@ Compare the last list with the official page of retirements **today**. That is t
 | You see | It often means |
 |---|---|
 | A name ending in `-latest` in production | It changes by itself |
-| 90% of the output is thinking, for sorting mails | The effort is too high |
+| 90% of the output is thinking, for sorting emails | The effort is too high |
 | `output_text` is empty | Refused or cut off |
 | Cached tokens are always 0 | Something changes at the front, or the input is too short for the cache |
 | Instructions are forgotten after the first turn | With `previous_response_id` they are not taken over |
