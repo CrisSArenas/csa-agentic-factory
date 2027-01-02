@@ -150,11 +150,11 @@ Next look: 1 July
 
 ## Examples
 
-**A normal job.** "We want to sort 2,000 mails a day. Which model?"
+**A normal job.** "We want to sort 2,000 emails a day. Which model?"
 
-> Six groups, 300 letters on average, no answer to the customer. 100 real mails, sorted by two people who agree on 94.
+> Six groups, 300 letters on average, no answer to the customer. 100 real emails, sorted by two people who agree on 94.
 >
-> The smallest model of two providers: 91 and 92. The strongest: 95. At this task three more mails are worth less than the price. The small one, through the contract that exists. About 9 a month.
+> The smallest model of two providers: 91 and 92. The strongest: 95. At this task three more emails are worth less than the price. The small one, through the contract that exists. About 9 a month.
 
 **A trap.** "We want our own AI with our manuals. The budget for training is 200,000."
 
