@@ -4,11 +4,11 @@
 |---|---|---|
 | Every command | | The five that were used: `npm test`, `npm run lint`, `git status`, `git diff *`, `git log *` |
 | `git *` | `git config`, `git push --force`, and aliases run anything | Subcommands one by one |
-| `npm run *` | Runs what stands in `package.json` | Name of the script, and `package.json` with a question |
+| `npm run *` | Runs what is in `package.json` | Name of the script, and `package.json` with a question |
 | `python *`, `node *`, `bash *` | Is the same as every command | Exact file, or a box |
 | `curl *` | Sends data anywhere | Away. Reading tool with list of addresses |
 | Reading everything | Keys in the home folder | Project, and `deny` for `.env`, `secrets/**`, `~/.ssh/**` |
-| Writing in the project | Settings, pipelines, hooks lie there too | With a question: `.claude/**`, `.github/**`, `*.lock`, `skills.lock.json` |
+| Writing in the project | Settings, pipelines, hooks are there too | With a question: `.claude/**`, `.github/**`, `*.lock`, `skills.lock.json` |
 | Token of a person | Everything that they may | Token for one repository, reading, 30 days |
 | Database as owner | | Own user, only views, rows by user |
 | All tools of a server | | Only those needed |
@@ -25,7 +25,7 @@
 }
 ```
 
-What this does **not** do: a `deny` for reading holds for the reading tools. A program that is started by an allowed command (a test!) can still open the file. Who wants to be sure, takes the file out of reach: `sandbox-setup`.
+What this does **not** do: a `deny` for reading holds for the reading tools. A program that is started by an allowed command (a test!) can still open the file. Whoever wants to be sure takes the file out of reach: `sandbox-setup`.
 
 ## Rules, box, both
 
