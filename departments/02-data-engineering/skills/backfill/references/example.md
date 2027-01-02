@@ -4,7 +4,7 @@
 
 ## 1. The find
 
-Chain of cafes with 61 shops. Somebody plans staff by "sales by hour", and notices: "In the four shops on the Canary Islands, breakfast is always at nine. I am there at eight, and it is full."
+Chain of cafes with 61 shops. Someone plans staff by "sales by hour", and notices: "In the four shops on the Canary Islands, breakfast is always at nine. I am there at eight, and it is full."
 
 Cause: since a change on 3 February, the time of these four is stored as if they were in Madrid. One hour wrong. Found on 12 May.
 
