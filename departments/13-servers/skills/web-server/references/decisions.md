@@ -4,7 +4,7 @@
 
 | | Strong | Weak |
 |---|---|---|
-| Caddy | Certificates by itself, short configuration, safe defaults | Fewer people know it, modules need an own build |
+| Caddy | Certificates by itself, short configuration, safe defaults | Fewer people know it, modules need a separate build |
 | nginx | Very widespread, quick, little memory | Some traps in the configuration. Changing backends by API only in the paid version |
 | Apache | `.htaccess`, many modules, old programs | More memory with the old model of processes |
 | Traefik | Finds containers by itself | Many layers of settings |
@@ -23,7 +23,7 @@ Do not change a working one because of a benchmark. The program behind it is nea
 | Anything with a login | `private, no-store` | Nowhere |
 | Errors | Some seconds | So that a storm does not reach the program |
 
-**Before** you switch on a cache for everybody: what is in the key? If the language, the currency or the login is missing there, somebody sees the page of somebody else. Test with two users.
+**Before** you switch on a cache for everyone: what is in the key? If the language, the currency or the login is missing there, someone sees the page of someone else. Test with two users.
 
 `proxy_cache_lock on`: when something has expired, only **one** request goes to the program, and not 800.
 
@@ -62,7 +62,7 @@ One place. At the edge, if all sites have the same. In the program, if the CSP n
 
 ## Maintenance and failure
 
-- An own page for 502, 503, 504: static, small, without things from the program, with a number for support.
+- A separate page for 502, 503, 504: static, small, without things from the program, with a number for support.
 - For planned work: 503 with `Retry-After`, so that search engines wait.
 - `proxy_next_upstream`: try another one for GET, and **not** for orders and payments.
 
