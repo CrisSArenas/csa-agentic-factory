@@ -30,7 +30,7 @@ Missing logs belong to the skill `security-logging` with the owner of the source
 | The behavior, in one sentence | A rule about a tool name dies tomorrow | I write it from the last case |
 | Real log lines of it | Fields and delays differ from the manual | I ask for ten lines |
 | How often it happens on a normal day | It decides between alarm and noise | I count 30 days |
-| Who gets the alarm, and what they can do | Without an action it is only a mail | I ask the person on call |
+| Who gets the alarm, and what they can do | Without an action it is only an email | I ask the person on call |
 
 ## First look
 
