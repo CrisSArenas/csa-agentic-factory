@@ -17,6 +17,8 @@ Copy one, fill it in, and delete the lines you do not need.
 | [INCIDENT.md](INCIDENT.md) | What happened, and what we learned |
 | [QUALITY.md](QUALITY.md) | The minimum quality, as commands |
 
+Many skills bring more forms in their folder `assets`, such as a table of rights, a load plan, a card for an AI agent or a page for an alarm. The [department pages](../README.md#the-departments) list them.
+
 ---
 
 © 2026 [Cristian Arenas](https://github.com/CrisSArenas) · [Apache-2.0](https://github.com/CrisSArenas/csa-agentic-factory/blob/main/LICENSE)
