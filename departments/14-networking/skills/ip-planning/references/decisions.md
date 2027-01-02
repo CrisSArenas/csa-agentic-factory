@@ -4,7 +4,7 @@
 
 | Range | For | Careful |
 |---|---|---|
-| `10.0.0.0/8` | The company. 16.7 million addresses | Everybody begins with 10.0 and 10.1. Start somewhere else, such as 10.32 |
+| `10.0.0.0/8` | The company. 16.7 million addresses | Everyone begins with 10.0 and 10.1. Start somewhere else, such as 10.32 |
 | `172.16.0.0/12` | Second choice: labs, a partner network | Docker uses 172.17 and the following ones |
 | `192.168.0.0/16` | Homes. Small things that are never connected | Overlaps with every home office |
 | `100.64.0.0/10` | Shared space of internet providers | Some clouds and VPN products use it. Possible for pods, if no provider behind you uses it |
@@ -13,7 +13,7 @@
 | `fd00::/8` | Private IPv6 | Take a **random** one. Then a merger causes no overlap |
 | Your own public IPv6 block | The normal case for IPv6 | From your provider, or your own |
 
-If somebody uses other public addresses inside, plan to leave them. It works until it does not.
+If someone uses other public addresses inside, plan to leave them. It works until it does not.
 
 ## How large, in the cloud?
 
