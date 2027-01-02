@@ -75,7 +75,7 @@ Commitments cover the part that **always** runs. See [decisions](references/deci
 
 - Each line has an owner. Labels are demanded when something is made
 - Budget and alarm for each account, plus an alarm for strange days
-- The price of a change stands in the pull request (Infracost or similar)
+- The price of a change is in the pull request (Infracost or similar)
 - Ten minutes each week with each team: the largest difference, and why
 
 ### 9. Prove it
@@ -105,3 +105,4 @@ The same numbers, a complete month later. And: answer times and errors as before
 | [references/failures.md](references/failures.md) | Hidden costs, line by line |
 | [references/example.md](references/example.md) | 23% more, explained in an hour |
 | `scripts/cost_diff.py` | Compares two months from CSV files. Nothing is sent |
+| [assets/SAVINGS.md](assets/SAVINGS.md) | Asking for a yes: the form |
