@@ -32,7 +32,7 @@ These are common starting points. Swap: a small one (1 to 4 GB) as a cushion, an
 |---|---|
 | ext4 | Always fine |
 | XFS | Large files, many parallel writers. It can grow, and **not** shrink |
-| ZFS, Btrfs | Snapshots and checksums are needed, and somebody knows them |
+| ZFS, Btrfs | Snapshots and checksums are needed, and someone knows them |
 
 RAID protects against a broken disk. It is not a backup. In the cloud, the provider already does it.
 
@@ -42,9 +42,9 @@ RAID protects against a broken disk. It is not a backup. In the cloud, the provi
 |---|---|---|
 | Security | By itself, each day, at different hours on redundant servers | Window each month |
 | All others | Each month, test first, then production after 3 to 7 days | The same |
-| Kernel | Live patching, if the price fits. But also then a restart each quarter | |
+| Kernel | Live patching, if the price fits. But also then a restart each quarter | In a window, one after the other |
 | A hole that is being used right now | Within 24 hours, also without the window | At once |
-| Programs of your own | Not by the system. With your releases | |
+| Programs of your own | Not by the system. With your releases | With each release |
 
 Does it need a restart? On Debian and Ubuntu, the file `/var/run/reboot-required` exists. On Red Hat, `needs-restarting -r`. Services that still use old libraries: `needrestart`, or `needs-restarting -s`.
 
