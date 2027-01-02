@@ -49,4 +49,4 @@ The page could be about anything. What is special about this product, in one pic
 
 ## Argued about taste
 
-"I don't like the blue." Lead it back: which one thing shall the person do here, and who has tried it? Two versions, five people, fifteen minutes.
+"I don't like the blue." Lead it back: which one thing should the person do here, and who has tried it? Two versions, five people, fifteen minutes.
