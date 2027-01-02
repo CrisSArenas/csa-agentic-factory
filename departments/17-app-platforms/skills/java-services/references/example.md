@@ -1,4 +1,4 @@
-# Example: 30 connections, and everybody waits
+# Example: 30 connections, and everyone waits
 
 *Made up. The arithmetic is real.*
 
@@ -86,4 +86,4 @@ Virtual threads on again, now with a limit of 60 at the payment client (`Semapho
 
 - Virtual threads did not make the fault. They took away the queue that had hidden it.
 - A larger pool would have moved the pain to the database.
-- Behind the speed stood a question of money: 7 customers had paid for nothing.
+- Behind the speed was a question of money: 7 customers had paid for nothing.
