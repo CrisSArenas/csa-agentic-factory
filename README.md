@@ -6,7 +6,7 @@
 
 Created by **[Cristian Arenas](https://github.com/CrisSArenas)**
 
-[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-123-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-179-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-19-1f2937)](#the-departments)
+[![License](https://img.shields.io/badge/license-Apache_2.0-0b7285)](LICENSE) [![Agents](https://img.shields.io/badge/agents-128-1f2937)](TEAM.md) [![Skills](https://img.shields.io/badge/skills-187-1f2937)](SKILLS.md) [![Departments](https://img.shields.io/badge/departments-20-1f2937)](#the-departments)
 
 ---
 
@@ -27,11 +27,11 @@ cd csa-agentic-factory
 python tools/factory.py install --to PATH/TO/YOUR/PROJECT
 ```
 
-Add `--detect`, and it installs only the specialists that fit your project. For Codex, add `--agent codex`. Then tell your agent:
+It installs the base and only the specialists that fit your project. For Codex, add `--agent codex`. Then tell your agent:
 
 > Use the start skill. I want to ...
 
-More in [Getting started](docs/getting-started.md).
+New here? [Your first day](docs/first-day.md) has six small jobs. More in [Getting started](docs/getting-started.md), and when something does not work, in [Solving problems](docs/problem-solving.md).
 
 ---
 
@@ -102,6 +102,7 @@ Install all of them, or only what you need. They all look the same inside.
 | 16 | [AI platforms](departments/16-ai-platforms/README.md) | Claude, OpenAI, cloud AI, open models, serving, GPUs, agent frameworks, MLOps, voice and vision |
 | 17 | [App platforms](departments/17-app-platforms/README.md) | TypeScript, React, Python, Java, .NET, Go, Rust, iOS, Android, cross-platform |
 | 18 | [Security operations](departments/18-security-operations/README.md) | Incidents, evidence, detection, hunting, logging, SIEM, identity, cloud and network reviews, vulnerabilities, compliance |
+| 19 | [Defense](departments/19-defense/README.md) | Builds protection into apps, logins, interfaces and AI agents, proves it, and practices for attacks |
 
 Not sure which one? [Find a specialist](docs/find-a-specialist.md). All agents: [TEAM.md](TEAM.md). All skills: [SKILLS.md](SKILLS.md).
 
@@ -109,11 +110,11 @@ Not sure which one? [Find a specialist](docs/find-a-specialist.md). All agents: 
 
 | | What you get |
 |---|---|
-| **A skill** | A method with steps and a clear end, reference pages for decisions and failures, one complete example, and sometimes a small script. It says what needs your yes |
-| **An agent** | A role with questions it asks first, a table of decisions, warning signs, what counts as proof, a fixed form for handing over, and things it never does |
+| **A skill** | A method with steps and a clear end, reference pages for decisions and failures, one complete example, and where it helps a small script or a form to fill in. It says what needs your yes |
+| **An agent** | A role with what it needs first, how it thinks, a table of decisions with reasons, typical cases, the skills it opens, warning signs, what counts as proof, a filled-in sample of its result, and things it never does |
 | **A department** | A lead, specialists, shared words and rules that are never skipped |
 
-Good places to look first: [review-code](departments/08-quality/skills/review-code/SKILL.md), [snowflake-cost](departments/10-data-platforms/skills/snowflake-cost/SKILL.md), [kubernetes-troubleshooting](departments/13-servers/skills/kubernetes-troubleshooting/SKILL.md), [injection-test](departments/05-ai-security/skills/injection-test/SKILL.md), [factory-manager](departments/00-factory-floor/agents/factory-manager.md).
+Good places to look first: [review-code](departments/08-quality/skills/review-code/SKILL.md), [snowflake-cost](departments/10-data-platforms/skills/snowflake-cost/SKILL.md), [kubernetes-troubleshooting](departments/13-servers/skills/kubernetes-troubleshooting/SKILL.md), [agent-defense](departments/19-defense/skills/agent-defense/SKILL.md), [factory-manager](departments/00-factory-floor/agents/factory-manager.md).
 
 ---
 
@@ -134,6 +135,7 @@ Every loop has a limit on rounds and time, and stops when it is stuck. Read [ORC
 
 ## Security in every step
 
+- **Protection first.** The [Defense](departments/19-defense/README.md) department builds it, and proves that it holds.
 - **Every change:** checks, a secret scan and a review.
 - **Logins, payments, personal data, uploads, agents:** also a separate security review.
 - **Findings** are `confirmed`, `needs proof` or `rejected`. What nobody looked at is called `not reviewed`, never safe.
@@ -151,7 +153,7 @@ These are guard rails, not a wall. [Safe use](docs/safe-use.md) says what is pro
 
 ## Recipes
 
-[New app](playbooks/new-app.md) | [New feature](playbooks/new-feature.md) | [Fix a bug](playbooks/fix-bug.md) | [Improve old code](playbooks/improve-old-code.md) | [Data pipeline](playbooks/data-pipeline.md) | [Answers from documents](playbooks/rag-app.md) | [Agent system](playbooks/agent-system.md) | [Security audit](playbooks/security-audit.md) | [Pentest your app](playbooks/pentest-own-app.md) | [Release](playbooks/release.md) | [Ready for production](playbooks/production-ready.md) | [Something is down](playbooks/outage.md) | [Start in the cloud](playbooks/cloud-start.md) | [Move a data platform](playbooks/move-data-platform.md) | [Build a network](playbooks/new-network.md) | [Cut the bill](playbooks/cut-costs.md) | [Ready for an audit](playbooks/ready-for-audit.md)
+[New app](playbooks/new-app.md) | [New feature](playbooks/new-feature.md) | [Fix a bug](playbooks/fix-bug.md) | [Improve old code](playbooks/improve-old-code.md) | [Data pipeline](playbooks/data-pipeline.md) | [Answers from documents](playbooks/rag-app.md) | [Agent system](playbooks/agent-system.md) | [Protect your app](playbooks/protect-your-app.md) | [Security audit](playbooks/security-audit.md) | [Pentest your app](playbooks/pentest-own-app.md) | [Release](playbooks/release.md) | [Ready for production](playbooks/production-ready.md) | [Something is down](playbooks/outage.md) | [Start in the cloud](playbooks/cloud-start.md) | [Move a data platform](playbooks/move-data-platform.md) | [Build a network](playbooks/new-network.md) | [Cut the bill](playbooks/cut-costs.md) | [Ready for an audit](playbooks/ready-for-audit.md)
 
 Also: [templates](templates/README.md), [examples](examples/README.md) and [docs](docs/README.md).
 
