@@ -14,7 +14,7 @@ Three to five look at the same thing, without knowing of each other: safety, spe
 
 - **Good** for reviews, and decisions that are hard to undo.
 - Each one has an **own** question. Three times "review this" brings three times the same.
-- Then somebody puts it together: what do several say, what contradicts, what is proven? A find without proof is a guess, also if three have it.
+- Then someone puts it together: what do several say, what contradicts, what is proven? A find without proof is a guess, also if three have it.
 
 ## Arena
 
@@ -22,7 +22,7 @@ Two to four build the same thing in different ways. A measure decides.
 
 - **Good** if the way is really open, and the result can be measured: speed, size, share of right answers.
 - The measure and the test data are fixed **before**. The competitors do not know the last part of the data.
-- Dear: N times the price. Only for the heart of something.
+- Expensive: N times the price. Only for the heart of something.
 - Take the best, and look into the others: often one has one good idea.
 
 ## Swarm
@@ -37,8 +37,8 @@ Many equal tasks: 200 files, 60 pages, 900 tickets to sort.
 
 A lead and specialists, over hours or days. The lead plans, gives out, checks. This is the normal form of this factory.
 
-- Board as the only truth. Somebody new could take over at any time.
-- Short rounds: two or three tasks, join, look, plan anew.
+- Board as the only truth. Someone new could take over at any time.
+- Short rounds: two or three tasks, join, look, plan again.
 
 ## Factory line
 
@@ -67,4 +67,4 @@ Mixtures are normal: a crew whose reviews are a panel. But not three forms in on
 
 ## What does it cost?
 
-Roughly, in tokens, against one agent alone: pipeline 1.5 to 3 times, panel + 1 for each voice, arena N times, swarm like the sum of the tasks, crew 3 to 6 times. What it must bring: time, or safety, or quality that one can see. If you cannot say which of the three: one agent.
+Roughly, in tokens, against one agent alone: pipeline 1.5 to 3 times, panel + 1 for each voice, arena N times, swarm like the sum of the tasks, crew 3 to 6 times. What it must bring: time, or safety, or quality that you can see. If you cannot say which of the three: one agent.
