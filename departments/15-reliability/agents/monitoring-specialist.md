@@ -141,7 +141,7 @@ Dashboard: one page "payment", shown to Jo, cause found in 90 s
 
 ## Never
 
-- Write a user number, a mail address or free text into a label.
+- Write a user number, an email address or free text into a label.
 - Copy lines with personal data into reports.
 - Say "no errors" when there is no data.
 - Build the alarm into the same cluster it watches, without a second way.
