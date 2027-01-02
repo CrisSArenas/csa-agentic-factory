@@ -23,7 +23,7 @@ Number 2 or 3 is missing in most cases. Number 5 is the one that costs hours: gr
 
 The job runs as another identity. Ask with the name of the service principal (its application id), and not with yours.
 
-### A table is suddenly empty for everybody
+### A table is suddenly empty for everyone
 
 - **Causes:** a row filter that returns false for an empty value. A filter that compares a group name after the group was renamed. A very old runtime, which gets no rows from a protected table instead of an error.
 - **Prove:** `SHOW EFFECTIVE POLICIES ON TABLE cat.sch.tab`, then ask with an exempt identity. If that one sees rows, it is the filter.
@@ -32,7 +32,7 @@ The job runs as another identity. Ask with the name of the service principal (it
 
 | Message | Cause | Repair (**changes**) |
 |---|---|---|
-| `UC_ABAC_UNKNOWN_TAG_POLICY` | Somebody deleted a governed tag that a policy uses. It hits **all** tables under the policy, also those without the tag | Create the tag again, or change the policy |
+| `UC_ABAC_UNKNOWN_TAG_POLICY` | Someone deleted a governed tag that a policy uses. It hits **all** tables under the policy, also those without the tag | Create the tag again, or change the policy |
 | `UC_DEPENDENCY_DOES_NOT_EXIST` | The function of a policy was deleted | Bring the function back |
 | An error about several filters or masks | Two different rules apply to the same user and table | Change `TO` and `EXCEPT` so that only one applies, or use the same function in both |
 
@@ -78,7 +78,7 @@ Clones work only for an identity that is exempt from every policy on the table. 
 
 ## Lineage and audit
 
-### Lineage shows no reader, but somebody complains after the drop
+### Lineage shows no reader, but someone complains after the drop
 
 Lineage is a **subset** of what really happens. It misses, among others: objects that were renamed, access by path, some functions, and RDD code. For runs sent by `runs/submit`, the table is there, but the link to the job is not.
 
