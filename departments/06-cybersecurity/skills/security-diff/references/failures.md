@@ -6,7 +6,7 @@ Do not read it superficially. Ask to divide it: moving apart from changing. Not 
 
 ## "It is urgent"
 
-The gate costs an hour. Under pressure: read red lines, new entrances, rights, packages. 20 minutes. Verdict: "Read: these. Not: those." Then somebody decides who may do that, with a name. A quiet yes is no help.
+The gate costs an hour. Under pressure: read red lines, new entrances, rights, packages. 20 minutes. Verdict: "Read: these. Not: those." Then someone decides who may do that, with a name. A quiet yes is no help.
 
 ## Builder disagrees
 
@@ -39,10 +39,10 @@ Code looks tidy, with comments and tests. Look especially at: packages that do n
 
 Odd line, well hidden, strange commit time. No accusation. Keep it, do not merge, speak with one person responsible, by telephone. Account taken over is more frequent than bad intent.
 
-## After the merge somebody finds it
+## After the merge someone finds it
 
 Do not ask "who has looked at it?". But: which question on our list would have found it? One line more there. And `variant-hunt`.
 
 ## Three commits later
 
-The verdict was for `4f1c9ab`. Since then, three "small fixes". Only look at the difference between both commits, with the same questions, and write the new number. Set up the repository so that a new commit takes back the approval. Otherwise somebody will use exactly this gap one day, on purpose or not.
+The verdict was for `4f1c9ab`. Since then, three "small fixes". Only look at the difference between both commits, with the same questions, and write the new number. Set up the repository so that a new commit takes back the approval. Otherwise someone will use exactly this gap one day, on purpose or not.
