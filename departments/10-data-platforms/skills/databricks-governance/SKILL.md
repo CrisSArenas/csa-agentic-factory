@@ -45,7 +45,7 @@ Run the three scripts. They show objects owned by people, wide grants, and who r
 
 ### 2. Put owners in order first
 
-Owners can give rights to others, so a wrong owner breaks every other rule. Production catalogs, schemas and tables belong to a **group**. Who creates an object owns it, so this comes back. Repeat the check each month.
+Owners can give rights to others, so a wrong owner breaks every other rule. Production catalogs, schemas and tables belong to a **group**. Whoever creates an object owns it, so this comes back. Repeat the check each month.
 
 ### 3. Give rights high up, and only what is needed
 
@@ -53,7 +53,7 @@ To read one table a user needs **three** things: `USE CATALOG`, `USE SCHEMA` and
 
 | Group | Gets |
 |---|---|
-| Everybody | `BROWSE` on the catalog: find and ask, but see no data |
+| Everyone | `BROWSE` on the catalog: find and ask, but see no data |
 | Readers of a domain | `USE CATALOG`, and on the schema `USE SCHEMA` and `SELECT` |
 | Builders | Rights in the development catalog only |
 | The job's service principal | `MODIFY` in production. Nobody else |
