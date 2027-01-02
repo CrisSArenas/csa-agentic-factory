@@ -21,7 +21,7 @@ Only the database: `sql-tuning`, `postgres-tuning`. Cost of AI calls: `ai-cost`.
 
 ## Safety first
 
-Never put load on a production system without permission, a time window and a stop button. Load on foreign services (payment, mail) is forbidden: use stand-ins. Profiles and traces can contain personal data and keys. Saving answers (cache) for signed-in users is a classic way to show somebody the data of others.
+Never put load on a production system without permission, a time window and a stop button. Load on foreign services (payment, mail) is forbidden: use stand-ins. Profiles and traces can contain personal data and keys. Saving answers (cache) for signed-in users is a classic way to show someone the data of others.
 
 ## Steps
 
@@ -31,7 +31,7 @@ Never put load on a production system without permission, a time window and a st
 
 ### 2. Who waits, and how often?
 
-Saving 2 seconds on something that is used 10,000 times a day is worth more than 30 seconds in the night. Write both numbers down.
+Saving 2 seconds on something that is used 10,000 times a day is worth more than 30 seconds at night. Write both numbers down.
 
 ### 3. Measure repeatably
 
