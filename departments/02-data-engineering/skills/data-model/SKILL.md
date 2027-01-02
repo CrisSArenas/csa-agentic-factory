@@ -9,7 +9,7 @@ metadata:
 
 # Data model
 
-Most wrong numbers in companies come not from wrong data, but from a table about which nobody can say what **one row** is. Then somebody joins it, rows multiply, and the sum is 8% too high. Nobody notices it for months. So each table begins with one sentence: "One row is one ...". If you need the word "or", it is two tables.
+Most wrong numbers in companies come not from wrong data, but from a table about which nobody can say what **one row** is. Then someone joins it, rows multiply, and the sum is 8% too high. Nobody notices it for months. So each table begins with one sentence: "One row is one ...". If you need the word "or", it is two tables.
 
 ## When to use
 
@@ -17,7 +17,7 @@ Most wrong numbers in companies come not from wrong data, but from a table about
 - Two reports, one word, two numbers
 - After a join there are more rows than before
 - What about the past: old address, old price?
-- A source system shall simply be copied
+- A source system should simply be copied
 
 For a platform in depth: `snowflake-design`, `bigquery-design`, `databricks-lakehouse`, `mongodb-design`. Changing a used table: `schema-change`.
 
@@ -55,11 +55,11 @@ Own technical keys, if the natural one can change or comes from several systems.
 
 ### 5. What about the past?
 
-For each column of a thing: does somebody ask for the **value of back then**? Three ways in [history](references/history.md).
+For each column of a thing: does someone ask for the **value of back then**? Three ways in [history](references/history.md).
 
 ### 6. Shared numbers
 
-"Revenue", "active", "new": defined once, in one place, with a name for who decides. Everybody takes it from there.
+"Revenue", "active", "new": defined once, in one place, with a name for who decides. Everyone takes it from there.
 
 ### 7. Names
 
@@ -100,3 +100,4 @@ Customer without an order. Refund. Two addresses. Order changed afterwards. Same
 | [references/history.md](references/history.md) | Values of today, of back then, of all times |
 | [references/failures.md](references/failures.md) | Numbers that do not fit, and why |
 | [references/example.md](references/example.md) | "Revenue in May": three reports, three numbers |
+| [assets/TABLES.md](assets/TABLES.md) | Writing down each table: the form |
