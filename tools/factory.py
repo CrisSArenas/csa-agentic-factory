@@ -10,30 +10,37 @@ Commands
   run       run a loop or a team of agents, with limits
   gate      run checks, secret scan and pentest scope check
   scan      look for hidden dangers in a skill or plugin
+  doctor    say what is missing in your setup, and how to repair it
   check     check that this repository is complete and correct
 
 Exit codes: 0 passed, 1 blocked, 2 did not run, 3 incomplete.
-Needs Python 3.9+ and git. Nothing else to install.
+Needs Python 3.11 or newer, and git. Nothing else to install.
 """
+import sys
+
+if sys.version_info < (3, 11):
+    sys.exit("factory: this needs Python 3.11 or newer, and this is %d.%d. Get it from https://www.python.org/downloads/" % sys.version_info[:2])
+
 import argparse
 import ast
 import concurrent.futures as futures
 import contextlib
 import datetime as dt
-import fnmatch
 import hashlib
+import ipaddress
 import json
 import os
 import re
+import shlex
 import shutil
 import signal
 import subprocess
-import sys
 import threading
 import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
+VERSION = "3.0.0"
 PASSED, BLOCKED, NOT_RUN, INCOMPLETE = 0, 1, 2, 3
 AUTHOR = "Cristian Arenas"
 HOME_URL = "https://github.com/CrisSArenas/csa-agentic-factory"
@@ -226,7 +233,7 @@ def find(board, task_id):
 
 
 def waiting_on(board, task):
-    finished = {t["id"] for t in board["tasks"] if t["status"] == "done"}
+    finished = {t["id"] for t in board["tasks"] if t["status"] in ("done", "dropped")}
     return [need for need in task["needs"] if need not in finished]
 
 
@@ -234,10 +241,24 @@ def fixed_part(pattern):
     """The folder part of a file pattern before the first wildcard."""
     parts = []
     for part in pattern.replace("\\", "/").strip("/").split("/"):
-        if any(c in part for c in "*?["):
+        if any(c in part for c in "*?"):
             break
         parts.append(part)
     return parts
+
+
+def matches(name, pattern):
+    """Does a file belong to a pattern? A plain folder means everything in it. Brackets are normal letters."""
+    pattern = re.sub(r"^(\./)+", "", pattern.replace("\\", "/"))
+    if not any(c in pattern for c in "*?"):
+        folder = pattern.strip("/")
+        return folder in ("", ".") or name == folder or name.startswith(folder + "/")
+    if pattern.endswith("/"):
+        pattern += "**"
+    out = re.escape(pattern.lstrip("/"))
+    for mark, rule in ((r"\*\*/", "(?:.*/)?"), (r"\*\*", ".*"), (r"\*", ".*"), (r"\?", ".")):
+        out = out.replace(mark, rule)
+    return re.fullmatch(out, name) is not None
 
 
 def files_overlap(one, two):
@@ -369,6 +390,9 @@ def cmd_board(args):
                 task.update(status="open", why="", owner=None, rounds=0)
             elif action == "drop":
                 task.update(status="dropped", why=args.why, owner=None)
+                waited = [t["id"] for t in board["tasks"] if task["id"] in t["needs"] and t["status"] not in ("done", "dropped")]
+                if waited:
+                    print(f"Look at {', '.join(waited)}: they needed {task['id']}, and no longer wait for it")
             elif action == "note":
                 task["notes"].append({"at": now(), "text": args.text})
     project.log(action, task=task["id"], title=task["title"])
@@ -411,34 +435,46 @@ SECRET_PATTERNS = {
     "Slack token": r"\bxox[abprs]-[A-Za-z0-9-]{10,}",
     "Google key": r"\bAIza[0-9A-Za-z_-]{35}\b",
     "Stripe key": r"\b[rs]k_live_[0-9A-Za-z]{20,}",
-    "password in code": r"(?i)\b(?:password|passwd|secret|api_?key|access_?token)\b['\"]?\s*[:=]\s*['\"][^'\"\s]{12,}['\"]",
+    "signed login token": r"\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}",
+    "password in code": r"(?i)(?:password|passwd|secret|(?:api|access|private|secret)[_-]?key|(?:access|auth|refresh|api|bearer)[_-]?token)\d*['\"]?\s*[:=]\s*['\"][^'\"\s]{12,}['\"]",
+    "password in settings": r"^\s*(?:export\s+|-\s+)?[A-Z][A-Z0-9_]*(?:PASSWORD|PASSWD|SECRET|TOKEN|API_KEY|ACCESS_KEY|PRIVATE_KEY)\s*[=:]\s*[^\s'\"]{12,}\s*$",
+    "password in an address": r"\b[a-z][a-z0-9+]{2,}://[^/\s:@'\"]+:[^/\s@'\"]{6,}@[^/\s'\"]*",
 }
-PLACEHOLDER = re.compile(r"(?i)example|placeholder|change.?me|your[-_ ]|xxxx|dummy|fake|<[^>]+>|\$\{|process\.env|os\.environ|getenv")
-TEST_FILE = re.compile(r"(?i)(^|/)(tests?|specs?|__tests__)/|(^|/)test_[^/]+$|[._-](test|spec)\.[a-z]+$")
+MAYBE = ("password in code", "password in settings", "password in an address")  # a placeholder is fine here
+PLACEHOLDER = re.compile(r"(?i)example|placeholder|change.?me|your[-_ ]|xxxx|dummy|fake|<[^>]+>|\$\{?\w|\{\{|%\w+%|process\.env|os\.environ|getenv|secrets\.|\*{4}|\.{3}|@(?:localhost|127\.0\.0\.1)|:password@|:secret@|\.test\b")
+TEST_FILE = re.compile(r"(?i)(^|/)([\w.]+\.)?(tests?|specs?|__tests__)/|(^|/)(test_[^/]+|conftest\.py)$|[._-](test|spec)\.[a-z]+$|(?-i:[a-z0-9](Tests?|Spec|IT)\.(java|kt|cs|scala|swift|groovy|vb)$)")
 SKIP_MARK = re.compile(r"(?i)(?:@pytest\.mark\.(?:skip|xfail)|@unittest\.skip|pytest\.skip\(|\b(?:it|test|describe)\.(?:skip|only)\(|\bx(?:it|describe)\(|\bt\.Skip\(|@Disabled\b|#\[ignore\])")
 
 
 def changed_files(cwd, base=None):
-    """Changed, added and untracked files. With no base: changes since the last commit."""
-    names = git(cwd, "diff", "--name-only", "--diff-filter=d", "-z", base or "HEAD", ok=False).stdout
+    """Changed, added and untracked files in cwd. With no base: changes since the last commit."""
+    names = git(cwd, "diff", "--relative", "--name-only", "--diff-filter=d", "-z", base or "HEAD", ok=False).stdout
     extra = git(cwd, "ls-files", "--others", "--exclude-standard", "-z", ok=False).stdout
     return sorted({n for n in (names + "\0" + extra).split("\0") if n.strip()})
+
+
+MAX_READ = 2_000_000
+
+
+def secret_in(line):
+    """The kind of secret in a line of text, or None."""
+    for kind, pattern in SECRET_PATTERNS.items():
+        match = re.search(pattern, line)
+        if match and not (kind in MAYBE and (PLACEHOLDER.search(match.group(0)) or re.search(r"process\.env|os\.environ|getenv", line))):
+            return kind
+    return None
 
 
 def find_secrets(cwd, names, allow=()):
     hits = []
     for name in names:
         path = Path(cwd) / name
-        if any(fnmatch.fnmatch(name, pattern) for pattern in allow) or not path.is_file():
-            continue
-        if path.stat().st_size > 2_000_000:
+        if any(matches(name, pattern) for pattern in allow) or not path.is_file() or path.stat().st_size > MAX_READ:
             continue
         for number, line in enumerate(read_text(path).splitlines(), 1):
-            for kind, pattern in SECRET_PATTERNS.items():
-                match = re.search(pattern, line)
-                if match and not (kind == "password in code" and PLACEHOLDER.search(line)):
-                    hits.append(f"{name}:{number}: {kind}")
-                    break
+            kind = secret_in(line)
+            if kind:
+                hits.append(f"{name}:{number}: {kind}")
     return hits
 
 
@@ -490,12 +526,27 @@ def host_of(target):
     return (urlsplit(target if "//" in target else f"//{target}").hostname or "").lower()
 
 
-def host_listed(host, entries):
+def network_of(text):
+    """An address or a network such as 10.0.0.0/24. None for names."""
+    try:
+        return ipaddress.ip_network(text.strip("[]"), strict=False)
+    except ValueError:
+        return None
+
+
+def host_listed(target, entries, touch=False):
+    """Is the target inside one of the entries? With touch, a part of it is enough."""
+    place = network_of(target) or network_of(host_of(target))
+    host = host_of(target)
     for entry in entries or []:
-        if entry.startswith("*."):
+        area = network_of(entry) or network_of(host_of(entry))
+        if place and area:
+            if place.version == area.version and (place.subnet_of(area) or touch and place.overlaps(area)):
+                return True
+        elif entry.startswith("*."):
             if host.endswith(entry[1:]):
                 return True
-        elif host == (host_of(entry) or entry):
+        elif host and not place and host == (host_of(entry) or entry):
             return True
     return False
 
@@ -530,25 +581,27 @@ def scope_problems(path, target):
         problems.append("allowed_hosts is empty")
         allowed = []
     if target:
-        host = host_of(target)
+        name = target if network_of(target) else host_of(target) or target
         denied = scope.get("denied_hosts")
-        if not host or not host_listed(host, allowed):
-            problems.append(f"{host or target} is not in allowed_hosts")
-        if host_listed(host, denied if isinstance(denied, list) else []):
-            problems.append(f"{host} is in denied_hosts")
+        if not host_listed(target, allowed):
+            problems.append(f"{name} is not in allowed_hosts")
+        if host_listed(target, denied if isinstance(denied, list) else [], touch=True):
+            problems.append(f"{name} is in denied_hosts")
     return problems
 
 
 ASK, DENY = "ask", "deny"
 GUARD_RULES = [
-    (DENY, r"\brm\s+(?:-\w+\s+)*-\w*[rR]\w*\s+(?:-\w+\s+)*[\"']?(?:/|~|\$HOME|[A-Za-z]:[\\/]?)[\"']?(?:\*|\s|$)", "deletes a whole drive or home folder"),
-    (DENY, r"(?i)remove-item\b(?=.*-recurse)(?=.*\s[\"']?(?:[A-Z]:\\?|~|\$HOME|\$env:USERPROFILE)[\"']?(?:\s|$))", "deletes a whole drive or home folder"),
+    (DENY, r"(?i)remove-item\b(?=.*-recurse)(?=.*\s[\"']?(?:[A-Z]:\\?|~|\$HOME|\$env:USERPROFILE)[\\/]?\*?[\"']?(?:\s|$))", "deletes a whole drive or home folder"),
     (DENY, r"\bmkfs(?:\.\w+)?\s|\bdd\s+[^|;]*\bof=/dev/(?:sd|nvme|disk)", "erases a disk"),
-    (ASK, r"\bgit\b[^|;&]*\bpush\b[^|;&]*(?:--force(?!-with-lease)|\s-f\b)", "rewrites shared history"),
-    (ASK, r"\bgit\b[^|;&]*\b(?:reset\s+--hard|clean\s+-\w*f)", "throws away uncommitted work"),
-    (ASK, r"\bgit\b[^|;&]*\bcommit\b[^|;&]*--no-verify", "skips the commit checks"),
+    (ASK, r"\bfind\s+(?:/|~|\$HOME)\S*\s[^|;&]*-delete\b", "deletes many files"),
+    (ASK, r"\bgit\b[^|;&]*\bpush\b[^|;&]*(?:--force(?!-with-lease)|--mirror|\s-\w*f\b|\s\+\S)", "rewrites shared history"),
+    (ASK, r"\bgit\b[^|;&]*\b(?:reset\s+--hard|clean\b[^|;&]*\s(?:-\w*f|--force)|stash\s+(?:clear|drop)|(?:checkout|restore)\s+(?:--\s+|--\w+\s+)*\.(?:\s|$))", "throws away uncommitted work"),
+    (ASK, r"\bgit\b[^|;&]*\bbranch\s+(?:\S+\s+)*-\w*D", "deletes a branch, also when it is not merged"),
+    (ASK, r"\bgit\b[^|;&]*\bcommit\b(?:[^|;&\"']|\"[^\"]*\"|'[^']*')*\s(?:--no-verify|-[a-zA-Z]*n[a-zA-Z]*(?=\s|$))", "skips the commit checks"),
     (ASK, r"(?i)\b(?:drop\s+(?:table|database|schema)|truncate\s+table)\b", "deletes database data"),
     (ASK, r"(?i)\bdelete\s+from\s+[\w.\"`]+\s*(?:;|[\"']|$)", "deletes every row of a table"),
+    (ASK, r"\bdocker\b[^|;&]*\b(?:system\s+prune|volume\s+(?:rm|prune))\b|\bdocker[\s-]compose\b[^|;&]*\bdown\b[^|;&]*\s(?:-v|--volumes)\b", "deletes containers or their data"),
     (ASK, r"\b(?:terraform|tofu|pulumi)\b[^|;&]*\b(?:destroy|apply|up|import|state\s+(?:rm|mv))\b", "changes infrastructure"),
     (ASK, r"\bkubectl\b[^|;&]*\b(?:delete|apply|patch|edit|replace|scale|drain|cordon|taint|rollout\s+(?:undo|restart))\b(?![^|;&]*--dry-run)", "changes a cluster"),
     (ASK, r"\bhelm\b[^|;&]*\b(?:upgrade|uninstall|delete|rollback)\b(?![^|;&]*--dry-run)", "changes a cluster"),
@@ -557,28 +610,96 @@ GUARD_RULES = [
     (ASK, r"\b(?:iptables|ip6tables)\b[^|;&]*\s-(?:F|X|P|D|A|I)\b|\bnft\s+(?:flush|delete|add)\b|\bufw\s+(?:disable|reset|deny|allow|delete)\b|(?i:\b(?:set|remove|disable|new)-netfirewall)", "changes a firewall. Prepare an automatic way back first"),
     (ASK, r"\b(?:shutdown|reboot|poweroff|halt)\b(?=\s|$)|\bsystemctl\s+(?:stop|disable|mask|restart)\b|(?i:\b(?:restart|stop)-(?:computer|service)\b)", "stops or restarts a system"),
 ]
-NETWORK_TOOL = re.compile(r"\b(?:nmap|nuclei|sqlmap|ffuf|gobuster|nikto|zap|wfuzz|feroxbuster|httpx)\b")
+NETWORK_TOOLS = {"nmap", "nuclei", "sqlmap", "ffuf", "gobuster", "nikto", "zap", "zap-cli", "zaproxy", "wfuzz", "feroxbuster", "httpx", "masscan"}
+WHOLE = re.compile(r"(?:/|~|\$HOME|\$\{HOME\}|[A-Za-z]:|/(?:bin|boot|etc|home|lib|opt|root|sbin|srv|usr|var|Users|System|Library|Applications|c|d))[\\/]*\*?")
+BEFORE = {"sudo", "doas", "time", "nohup", "env", "command", "exec", "xargs", "then", "do", "else"}
+FILE_NAME = re.compile(r"(?i)\.(?:txt|json|xml|csv|html?|lst|ya?ml|log|nse|md|py|gz|conf|req|out)$")
+
+
+def single_commands(text, depth=0):
+    """Cut a shell line into its single commands, each as a list of words. Also looks into sh -c."""
+    for part in re.split(r"[;&|\n]+|\$\(|`|\)", text):
+        try:
+            words = shlex.split(part)
+        except ValueError:  # the cut went through a quoted text
+            words = part.replace('"', " ").replace("'", " ").split()
+        while words and (words[0] in BEFORE or re.fullmatch(r"\w+=\S*", words[0])):
+            words = words[1:]
+            while words and words[0].startswith("-"):
+                words = words[1:]
+        if words:
+            yield words
+            if "-c" in words[1:-1] and depth < 3:
+                yield from single_commands(words[words.index("-c") + 1], depth + 1)
+
+
+def program(words):
+    return re.sub(r"\.(?:exe|sh|py|bat)$", "", re.split(r"[\\/]", words[0])[-1])
+
+
+def rm_problem(words):
+    """(decision, reason) for an rm that takes too much, or None."""
+    flags = [w for w in words[1:] if w.startswith("-")]
+    if not any(f == "--recursive" or re.fullmatch(r"-\w*[rR]\w*", f) for f in flags):
+        return None
+    targets = [w for w in words[1:] if not w.startswith("-")]
+    if any(WHOLE.fullmatch(t) for t in targets):
+        return DENY, "This command deletes a whole drive, system or home folder."
+    if any(t in (".", "./", "..", "../", "*", "./*", ".git", "./.git") for t in targets):
+        return ASK, "This command deletes everything here."
+    return None
+
+
+def test_targets(words):
+    """Addresses in the command of a security tool. Returns (targets, problem)."""
+    if any(w in ("-h", "--help", "-version", "--version", "-V") for w in words[1:]):
+        return [], ""
+    if any(w in ("-iL", "-iR", "-l", "-list", "--list", "-m", "--bulk-file", "-L") for w in words[1:]):
+        return [], "a list of addresses cannot be checked. Write each address into the command"
+    found = []
+    for word in words[1:]:
+        value = word.split("=", 1)[1] if word.startswith("-") and "=" in word else word
+        if "://" in value:
+            found.append(value)
+        elif value.startswith("-") or FILE_NAME.search(value.split("/")[-1]) and "/" not in value.strip("./"):
+            continue
+        elif re.fullmatch(r"[\d.]+[\d.,*-]*[-*,][\d.,*-]*", value) and value.count(".") == 3:
+            return [], f"{value} is a range. Write single addresses, or a network such as 10.0.0.0/24"
+        elif network_of(value) and ("." in value or ":" in value) or re.match(r"(?i)(?:localhost|(?:[\w-]+\.)+[a-z]{2,})(?::\d+)?(?:/|$)", value):
+            found.append(value)
+    return found, "" if found else "no address was found in the command"
 
 
 def guard(event, project):
     """Decide on one tool call. Returns (decision, reason) or None when it is fine."""
     data = event.get("tool_input") or {}
     command = str(data.get("command") or "")
+    asked = None
+    for words in single_commands(command):
+        name = program(words)
+        if name == "rm":
+            verdict = rm_problem(words)
+            if verdict and verdict[0] == DENY:
+                return verdict
+            asked = asked or verdict
+        inside = [program([w]).split(":")[0] for w in words[1:]] if name in ("docker", "podman") and "run" in words else []
+        if name in NETWORK_TOOLS or NETWORK_TOOLS & set(inside):
+            scope = next((p for p in (project.root / "SCOPE.md", project.home / "SCOPE.md") if p.exists()), project.root / "SCOPE.md")
+            targets, problem = test_targets(words)
+            if not targets and not problem:
+                continue
+            problems = [p for target in targets or [None] for p in scope_problems(scope, target)] + ([problem] if problem else [])
+            if problems:
+                return DENY, "Security test refused: " + "; ".join(dict.fromkeys(problems))
     for decision, pattern, reason in GUARD_RULES:
         if re.search(pattern, command):
             return decision, f"This command {reason}."
-    if NETWORK_TOOL.search(command):
-        scope = next((p for p in (project.root / "SCOPE.md", project.home / "SCOPE.md") if p.exists()), project.root / "SCOPE.md")
-        targets = re.findall(r"https?://[^\s\"']+", command) or [None]
-        problems = [problem for target in targets for problem in scope_problems(scope, target)]
-        if problems:
-            return DENY, "Security test refused: " + "; ".join(dict.fromkeys(problems))
     content = "\n".join(str(data.get(k) or "") for k in ("content", "new_string", "new_source"))
     for line in content.splitlines():
-        for kind, pattern in SECRET_PATTERNS.items():
-            if re.search(pattern, line) and not (kind == "password in code" and PLACEHOLDER.search(line)):
-                return DENY, f"This would write a secret into a file ({kind}). Use an environment variable."
-    return None
+        kind = secret_in(line)
+        if kind:
+            return DENY, f"This would write a secret into a file ({kind}). Use an environment variable."
+    return asked
 
 
 def cmd_gate(args):
@@ -610,13 +731,14 @@ def cmd_gate(args):
     else:
         names = [n for n in git(project.root, "ls-files", "-z", ok=False).stdout.split("\0") if n]
         names = sorted({*names, *changed_files(project.root)})
+        large = [n for n in names if (project.root / n).is_file() and (project.root / n).stat().st_size > MAX_READ]
         hits = find_secrets(project.root, names, config["secret_allow"])
         for hit in hits:
             print(f"BLOCKED  possible secret: {hit}")
         if hits:
             result = BLOCKED
         elif names:
-            print(f"PASSED   secret scan: {len(names)} files")
+            print(f"PASSED   secret scan: {len(names) - len(large)} files" + (f". Too large to read: {', '.join(large[:5])}" if large else ""))
         else:
             print("NOT RUN  secret scan: no files found")
             result = NOT_RUN
@@ -651,8 +773,11 @@ class Runner:
         self.by_task = {}
         if git(project.root, "rev-parse", "--verify", "HEAD", ok=False).returncode:
             raise Stop("this needs a git repository with at least one commit", NOT_RUN)
+        self.prefix = git(project.root, "rev-parse", "--show-prefix").strip("/")  # not empty when the project is a folder inside a repository
         if git(project.root, "status", "--porcelain", "--", ".", ":!.factory"):
             print("Note: uncommitted changes are not included. Agents start from your last commit.")
+        if (project.root / ".claude" / "skills").is_dir() and not git(project.root, "ls-files", "--", ".claude/skills"):
+            print("Note: .claude/skills is not committed, so the agents will not see the skills. Commit it first.")
 
     def say(self, text):
         print(f"[{dt.datetime.now():%H:%M:%S}] {text}", flush=True)
@@ -666,16 +791,37 @@ class Runner:
         with GIT_LOCK:
             if (path / ".git").exists():
                 self.refresh(path, branch, start)
-                return path
+                return self.inside(path)
             git(self.project.root, "worktree", "prune")
             exists = git(self.project.root, "rev-parse", "--verify", branch, ok=False).returncode == 0
             extra = [str(path), branch] if exists else ["-b", branch, str(path), start]
             git(self.project.root, "worktree", "add", *extra)
+        path = self.inside(path)
         if self.config["setup"]:
             code, out = run_process(self.config["setup"], path, self.config["round_minutes"], shell=True)
             if code != 0:
                 raise Stop(f"setup failed in {path}\n{out[-2000:]}", NOT_RUN)
         return path
+
+    def inside(self, path):
+        """The project's own folder in a copy of the repository."""
+        place = path / self.prefix if self.prefix else path
+        if not place.is_dir():
+            raise Stop(f"{self.prefix} is not in your last commit. Commit it first", NOT_RUN)
+        return place
+
+    def catch_up(self):
+        """Bring commits that you made since the last run into factory/integration."""
+        home = self.tree("_integration", "HEAD")
+        target = git(self.project.root, "rev-parse", "HEAD")
+        if git(home, "merge-base", "--is-ancestor", target, "HEAD", ok=False).returncode == 0:
+            return home
+        if git(home, "merge", "--no-edit", "-q", target, ok=False).returncode:
+            git(home, "merge", "--abort", ok=False)
+            raise Stop("your newer commits conflict with finished work on factory/integration. Accept it with: git merge factory/integration. "
+                       "Or, if you do not want it: git worktree remove --force .factory/worktrees/_integration, then git branch -D factory/integration", NOT_RUN)
+        self.say("Your newer commits are now part of factory/integration")
+        return home
 
     def refresh(self, path, branch, start):
         """Bring an old copy up to date, unless it holds work you have not accepted yet."""
@@ -691,7 +837,9 @@ class Runner:
         for folder in (self.project.home / "agents", *(ROOT / "departments").glob("*/agents")):
             path = folder / f"{name}.md"
             if path.exists():
-                return re.sub(r"\A---\n.*?\n---\n", "", read_text(path), flags=re.DOTALL)
+                text = re.sub(r"\A---\n.*?\n---\n", "", read_text(path), flags=re.DOTALL)
+                rules = next((f for f in (self.project.home / "rules").glob("*.md") if re.search(rf"\| `{name}`[^|]*\|$", read_text(f), re.MULTILINE)), None)
+                return text + (f"\n\n{re.sub(r'(?s)---.*', '', read_text(rules)).strip()}\n" if rules else "")
         raise Stop(f"no agent file called {name}.md. Run: factory install", NOT_RUN)
 
     def model_for(self, role):
@@ -723,7 +871,7 @@ class Runner:
             command = [str(part) for part in custom]
         elif kind == "claude":
             tools = ["Read", "Glob", "Grep"] if read_only else list(self.config["allowed_tools"])
-            tools += ["Bash(git diff *)", "Bash(git log *)", "Bash(git status *)"]
+            tools += ["Skill", "Bash(git diff *)", "Bash(git log *)", "Bash(git status *)"]
             if not read_only:
                 tools += [f"Bash({check})" for check in self.config["checks"]]
             command = ["claude", "-p", "--output-format", "json", "--permission-mode", "dontAsk"]
@@ -779,13 +927,18 @@ class Runner:
     def problems(self, cwd, base, check="", files=(), tests_may_change=False):
         """Everything wrong with the work in cwd. Empty text means it passed."""
         names = changed_files(cwd, base)
-        gone = git(cwd, "diff", "--name-only", "--diff-filter=D", "-z", base, ok=False).stdout.split("\0")
+        gone = git(cwd, "diff", "--relative", "--name-only", "--diff-filter=D", "-z", base, ok=False).stdout.split("\0")
         touched = sorted({*names, *(n for n in gone if n)})
         if not touched:
             return "Nothing was changed."
-        outside = [n for n in touched if files and not any(fnmatch.fnmatch(n, f.replace("**/", "*").replace("**", "*")) for f in files)]
+        outside = [n for n in touched if files and not any(matches(n, f) for f in files)]
         if outside:
             return "These files are outside the task: " + ", ".join(outside[:10])
+        if files and self.prefix:
+            beside = [n for n in git(cwd, "diff", "--name-only", "-z", base, ok=False).stdout.split("\0") if n and not n.startswith(self.prefix + "/")]
+            beside += [n for n in git(cwd, "ls-files", "--others", "--exclude-standard", "--full-name", "-z", ":/", ok=False).stdout.split("\0") if n and not n.startswith(self.prefix + "/")]
+            if beside:
+                return "These files are outside the project folder: " + ", ".join(beside[:10])
         secrets = find_secrets(cwd, names, self.config["secret_allow"])
         if secrets:
             return "Possible secrets in files: " + "; ".join(secrets[:10])
@@ -915,6 +1068,9 @@ class Runner:
             if code != PASSED:
                 git(home, "reset", "--hard", before)
                 return self.stuck(task["id"], f"passes alone but fails with the other work: {report[:300]}")
+            # the work is joined, so its own copy and branch are no longer needed
+            git(self.project.root, "worktree", "remove", "--force", str(self.project.home / "worktrees" / task["id"]), ok=False)
+            git(home, "branch", "-d", f"factory/{task['id']}", ok=False)
         self.set_task(task["id"], status="done", owner=None, why="", finished_at=now())
         self.project.log("done", task=task["id"], rounds=task["rounds"])
         self.say(f"{task['id']} done")
@@ -936,7 +1092,7 @@ class Runner:
         unchecked = [t["id"] for t in tasks if not t["check"] and not self.config["checks"]]
         if unchecked:
             raise Stop(f"no check for {', '.join(unchecked)}. Add --check to the task or checks to config.json", NOT_RUN)
-        self.tree("_integration", "HEAD")
+        self.catch_up()
         running = {}
         with futures.ThreadPoolExecutor(at_once) as pool:
             try:
@@ -1006,7 +1162,7 @@ class Runner:
             keys.append(item["key"])
         return plan, ""
 
-    def plan(self, goal, cwd, gap=""):
+    def plan(self, goal, cwd, gap="", tag="goal"):
         """Ask the planner for tasks, and put them on the board. Returns their ids."""
         team = "\n".join(f"- {name}: {text.split(' Use ')[0]}" for name, text in sorted(self.team().items()))
         prompt = (f"Goal from the owner:\n{goal}\n\n" + (f"Part of it is done. This is still missing:\n{gap}\n\n" if gap else "") +
@@ -1034,7 +1190,7 @@ class Runner:
                 board["tasks"].append({
                     "id": task_id, "title": str(item["title"])[:120], "goal": str(item.get("goal") or item["title"]), "agent": item["agent"],
                     "status": "open", "needs": [ids[n] for n in item.get("needs") or []], "files": [str(f) for f in item.get("files") or []],
-                    "check": self.safe_check(item.get("check")), "tags": ["goal"], "risk": item.get("risk") if item.get("risk") in ("low", "normal", "high") else "normal",
+                    "check": self.safe_check(item.get("check")), "tags": sorted({"goal", tag}), "risk": item.get("risk") if item.get("risk") in ("low", "normal", "high") else "normal",
                     "rounds": 0, "max_rounds": self.config["max_rounds"], "owner": None, "claimed_at": None, "why": "", "notes": [], "created_at": now()})
         self.project.log("planned", goal=goal[:200], tasks=list(ids.values()))
         return list(ids.values())
@@ -1049,20 +1205,23 @@ class Runner:
             raise Stop('write the goal: factory run goal "Customers can ..."', NOT_RUN)
         if not self.config["checks"]:
             raise Stop("a goal needs checks. Add your test command to \"checks\" in .factory/config.json", NOT_RUN)
-        same_goal = file.exists() and read_text(file).strip() == goal.strip()
         write_text(file, goal.strip() + "\n")
-        home = self.tree("_integration", "HEAD")
+        home = self.catch_up()
         start = git(self.project.root, "merge-base", "HEAD", "factory/integration")
-        open_tasks = [t for t in self.project.board()["tasks"] if "goal" in t["tags"] and t["status"] not in ("done", "dropped")]
-        if not (same_goal and open_tasks):
+        tag = "goal-" + hashlib.sha256(goal.strip().encode()).hexdigest()[:6]
+        waiting = [t for t in self.project.board()["tasks"] if t["status"] not in ("done", "dropped")]
+        older = [t["id"] for t in waiting if "goal" in t["tags"] and tag not in t["tags"]]
+        if older:
+            self.say(f"{', '.join(older)} belong to another goal. They stay on the board and are not built now")
+        if not any(tag in t["tags"] for t in waiting):
             self.say("The planner reads the project")
-            self.plan(goal, home)
+            self.plan(goal, home, tag=tag)
         if not self.args.yes:
             show_board(self.project.board())
             print("\nThis is the plan. Nothing was built yet.\n  Change it:  factory board drop T-02 --why \"...\"\n  Start it:   factory run goal --yes")
             return INCOMPLETE
         for turn in range(1, self.args.plans + 1):
-            code = self.line(at_once, tag="goal")
+            code = self.line(at_once, tag=tag)
             if code != PASSED:
                 self.report(goal)
                 return code
@@ -1075,7 +1234,7 @@ class Runner:
             if turn == self.args.plans or self.minutes_left() <= 0 or self.money_left(0.85) <= 0:
                 break
             self.say(f"Something is missing. Planning again ({turn + 1}/{self.args.plans})")
-            self.plan(goal, home, gap[-3000:])
+            self.plan(goal, home, gap[-3000:], tag)
         self.say("Stopped before the goal was reached. The last review says what is missing")
         self.report(goal)
         return INCOMPLETE
@@ -1095,7 +1254,7 @@ class Runner:
             if same >= 3:
                 self.say(f"Stopped: same problem 3 times\n{problem[:1500]}")
                 return BLOCKED
-            if number > self.args.rounds or self.minutes_left() <= 0:
+            if number > self.args.rounds or self.minutes_left() <= 0 or self.money_left() <= 0:
                 break
             self.say(f"Round {number}/{self.args.rounds}: {role} is fixing: {problem.strip().splitlines()[0][:120]}")
             self.agent(role, f"{goal}\n\nProblem:\n{problem}\n\nFix the cause. Never skip, delete or weaken a test. Do not commit.", cwd)
@@ -1149,7 +1308,7 @@ class Runner:
         for number in range(1, self.args.rounds + 1):
             if self.args.target is not None and sign * (best - self.args.target) >= 0:
                 break
-            if flat >= self.args.patience or self.minutes_left() <= 0:
+            if flat >= self.args.patience or self.minutes_left() <= 0 or self.money_left() <= 0:
                 break
             head = git(cwd, "rev-parse", "HEAD")
             prompt = (f"Goal: make this number {self.args.better}: `{self.args.metric}`. Best so far: {best}.\n"
@@ -1160,7 +1319,7 @@ class Runner:
             worked, answer = self.agent(self.args.agent, prompt, cwd)
             idea = (re.findall(r"IDEA:\s*(.+)", answer) or ["no description"])[0].replace("\t", " ")[:120]
             touched = changed_files(cwd, head)
-            locked = [n for n in touched if any(fnmatch.fnmatch(n, p) for p in self.args.protect)]
+            locked = [n for n in touched if any(matches(n, p) for p in self.args.protect)]
             value, result = None, "undone"
             if not worked:
                 result = "agent failed"
@@ -1177,7 +1336,7 @@ class Runner:
                     self.save(cwd, f"factory: {idea}")
             if result != "kept":  # only ever in the factory's own copy
                 git(cwd, "reset", "--hard", head)
-                git(cwd, "clean", "-fd")
+                git(cwd, "clean", "-fd", ":/")
             flat += 1
             rows.append(f"{number}\t{value}\t{result}\t{idea}")
             write_text(table, "\n".join(rows) + "\n")
@@ -1217,6 +1376,7 @@ def cmd_run(args):
 # --------------------------------------------------------------------- scan
 
 HIDDEN = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff\U000e0000-\U000e007f]")
+JOINED = re.compile("(?<=[\u2600-\u27bf\ufe0f\U0001f000-\U0001faff])\u200d(?=[\u2600-\u27bf\U0001f000-\U0001faff])|(?<=[\u0600-\u0dff])[\u200c\u200d](?=[\u0600-\u0dff])")  # emoji and some scripts need them
 SCAN_RULES = [
     ("high", "downloads and runs code", r"(?i)\b(?:curl|wget|iwr|invoke-webrequest)\b[^\n|;]*\|\s*(?:sudo\s+)?(?:ba|z|da)?sh\b|\biex\b[^\n]*\b(?:irm|iwr|downloadstring)\b"),
     ("high", "runs hidden code", r"(?i)base64\s+(?:-d|--decode)[^\n]*\|\s*(?:ba|z)?sh\b|-enc(?:odedcommand)?\s+[A-Za-z0-9+/=]{40,}|(?:exec|eval)\s*\(\s*(?:base64|codecs|zlib|bytes\.fromhex)"),
@@ -1256,7 +1416,7 @@ def scan_folder(folder):
         read += 1
         text = data.decode("utf-8", errors="replace")
         for number, line in enumerate(text.splitlines(), 1):
-            if HIDDEN.search(line.lstrip("\ufeff") if number == 1 else line) and "\u200d" not in line:
+            if HIDDEN.search(JOINED.sub("", line.lstrip("\ufeff") if number == 1 else line)):
                 findings.append(("high", name, number, "hidden characters"))
             for level, what, pattern in SCAN_RULES:
                 if re.search(pattern, line):
@@ -1364,7 +1524,13 @@ STACK = {  # word in agent and skill names: (file names, words in package files)
     "ios": (r"(^|/)Package\.swift$|\.xcodeproj/", None), "android": (r"(^|/)AndroidManifest\.xml$", None), "cross-platform": (r"(^|/)pubspec\.yaml$", r"react-native|\"expo\""),
 }
 PACKAGE_FILES = re.compile(r"(^|/)(package\.json|pyproject\.toml|requirements[^/]*\.txt|setup\.(py|cfg)|Pipfile|environment\.ya?ml|pom\.xml|build\.gradle(\.kts)?|[^/]+\.csproj|go\.mod|Cargo\.toml|Gemfile|composer\.json|[^/]+\.tf|(docker-)?compose\.ya?ml)$")
+STACK["web-app"] = (None, r"fastapi|django|flask|starlette|\"express\"|\"next\"|nestjs|fastify|spring-boot|aspnetcore|Microsoft\.NET\.Sdk\.Web|rails|laravel|symfony|gin-gonic|labstack/echo|axum|actix-web")
+STACK["mcp"] = (r"(^|/)\.mcp\.json$", r"modelcontextprotocol|\"mcp\"|\bmcp\b|fastmcp")
 ALWAYS = ("00", "01", "06", "08", "09")
+DATA_WORDS = {"databricks", "snowflake", "bigquery", "fabric", "redshift", "dbt", "airflow", "spark", "kafka", "lakehouse"}
+AI_WORDS = {"claude", "openai", "agent-framework", "vector", "model-serving", "open-model", "mlops"}
+WHOLE_DEPARTMENT = {"02": DATA_WORDS, "03": AI_WORDS, "04": {"agent-framework", "mcp"}, "05": {"claude", "openai", "agent-framework", "mcp"},
+                    "15": {"kubernetes"}, "19": {"web-app", "claude", "openai", "agent-framework", "mcp"}}  # complete, when one of these words was found
 
 
 def find_stack(target):
@@ -1383,16 +1549,44 @@ def find_stack(target):
 
 def fits_stack(department, name, stack):
     """Base departments come complete. From the others, only what fits."""
-    return department.name[:2] in ALWAYS or any(re.search(rf"(^|-){word}s?(-|$)", name) for word in stack)
+    number = department.name[:2]
+    return number in ALWAYS or bool(WHOLE_DEPARTMENT.get(number, set()) & set(stack)) or any(re.search(rf"(^|-){word}s?(-|$)", name) for word in stack)
 
 
-def copy_new(source, target, force, kept):
-    """Copy a file, but never replace one that differs unless --force is used."""
-    if target.exists() and target.read_bytes() != source.read_bytes() and not force:
-        kept.append(target)
-        return
-    target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(source, target)
+def fingerprint(data):
+    """The same for Windows and other line ends, because git may change them."""
+    return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()
+
+
+class Copier:
+    """Copies files into a project, and remembers them, so that an update never replaces your own changes."""
+
+    def __init__(self, target, home, force):
+        self.target, self.force, self.file = target, force, home / "installed.json"
+        try:
+            self.known = json.loads(read_text(self.file))["files"] if self.file.exists() else {}
+        except (ValueError, KeyError):
+            self.known = {}
+        self.added, self.updated, self.kept, self.seen = 0, 0, [], set()
+
+    def copy(self, source, target, always=False):
+        name, new = target.relative_to(self.target).as_posix(), source.read_bytes()
+        self.seen.add(name)
+        if target.exists():
+            old = fingerprint(target.read_bytes())
+            if old != fingerprint(new):
+                if not (always or self.force or self.known.get(name) == old):
+                    self.kept.append(name)
+                    return
+                self.updated += 1
+        else:
+            self.added += 1
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(new)
+        self.known[name] = fingerprint(new)
+
+    def finish(self):
+        write_text(self.file, json.dumps({"version": VERSION, "files": dict(sorted(self.known.items()))}, indent=1) + "\n")
 
 
 def cmd_install(args):
@@ -1409,40 +1603,107 @@ def cmd_install(args):
     config_path = project.home / "config.json"
     config = {**DEFAULT_CONFIG, **json.loads(read_text(config_path)), "agent": args.agent}
     write_text(config_path, json.dumps(config, indent=2) + "\n")
-    kept, skills, agents = [], 0, 0
-    stack = find_stack(target) if args.detect else []
-    if args.detect:
+    first = not (project.home / "installed.json").exists()
+    copier, skills, agents, chosen = Copier(target, project.home, args.force), 0, 0, []
+    wanted = args.departments or "all"
+    detect = args.detect or not args.departments
+    stack = find_stack(target) if detect else []
+    if detect:
         print(f"Found: {', '.join(stack) or 'nothing special, so only the base departments'}")
     skill_home = target / (".claude/skills" if args.agent == "claude" else ".agents/skills")
-    for department in departments(args.departments):
-        for skill in sorted((department / "skills").iterdir()):
-            if args.detect and not fits_stack(department, skill.name, stack):
+    for department in departments(wanted):
+        before = skills + agents
+        for skill in sorted(p for p in (department / "skills").iterdir() if p.is_dir()):
+            if detect and not fits_stack(department, skill.name, stack):
                 continue
             for source in sorted(p for p in skill.rglob("*") if p.is_file() and not {"evals", "__pycache__"} & set(p.relative_to(skill).parts)):
-                copy_new(source, skill_home / skill.name / source.relative_to(skill), args.force, kept)
+                copier.copy(source, skill_home / skill.name / source.relative_to(skill))
             skills += 1
         for source in sorted((department / "agents").glob("*.md")):
-            if args.detect and not fits_stack(department, source.stem, stack):
+            if detect and not fits_stack(department, source.stem, stack):
                 continue
-            copy_new(source, project.home / "agents" / source.name, args.force, kept)
+            copier.copy(source, project.home / "agents" / source.name)
             if args.agent == "claude":
-                copy_new(source, target / ".claude" / "agents" / source.name, args.force, kept)
+                copier.copy(source, target / ".claude" / "agents" / source.name)
             agents += 1
+        if skills + agents > before:
+            copier.copy(department / "AGENTS.md", project.home / "rules" / f"{department.name[3:]}.md")
+            chosen.append(department.name[3:])
     for name in ("LICENSE", "NOTICE"):
-        copy_new(ROOT / name, project.home / name, True, kept)
-    copy_new(Path(__file__).resolve(), project.home / "factory.py", True, kept)
+        copier.copy(ROOT / name, project.home / name, always=True)
+    copier.copy(Path(__file__).resolve(), project.home / "factory.py", always=True)
     for source, name in ((ROOT / "templates" / "AGENTS.md", "AGENTS.md"), (ROOT / "CLAUDE.md", "CLAUDE.md")):
         if not (target / name).exists() and (name == "AGENTS.md" or args.agent == "claude"):
             shutil.copyfile(source, target / name)
+    copier.finish()
     if args.guard:
         if args.agent != "claude":
             raise Stop("--guard uses Claude Code hooks, so it needs --agent claude", NOT_RUN)
         add_guard(target, project)
-    print(f"Installed {skills} skills and {agents} agents in {target}")
-    for path in kept:
-        print(f"Kept your version: {path.relative_to(target)} (use --force to replace it)")
-    print('Next: add your test commands to "checks" in .factory/config.json, then ask your agent to use the start skill.')
+    print(f"Installed {skills} skills and {agents} agents in {target} ({copier.added} new files, {copier.updated} updated)")
+    print(f"Departments: {', '.join(chosen)}")
+    if detect:
+        others = [d.name[3:] for d in departments("all") if d.name[3:] not in chosen]
+        if others:
+            print(f"Not installed: {', '.join(others)}. Add one with: --departments NAME")
+    for name in copier.kept[:10]:
+        print(f"Kept your version: {name}")
+    if len(copier.kept) > 10:
+        print(f"... and {len(copier.kept) - 10} more")
+    if copier.kept:
+        print("These files differ from ours." + (" They come from a version before 3.0, which did not remember what it installed. If you changed none of them, run this once with --force."
+              if first else " You have changed them. Use --force to replace them."))
+    old = sorted(n for n in copier.known if n not in copier.seen and (target / n).exists() and not source_of(n))
+    if old:
+        print(f"No longer part of the factory, you may delete them: {', '.join(old[:10])}")
+    print("Next: run `python .factory/factory.py doctor` in your project, then ask your agent to use the start skill.")
     return PASSED
+
+
+def source_of(name):
+    """Does an installed file still have a source in the departments?"""
+    parts = Path(name).parts
+    if "skills" in parts:
+        return any((ROOT / "departments").glob("*/" + "/".join(parts[parts.index("skills"):])))
+    return "agents" not in parts or any((ROOT / "departments").glob(f"*/agents/{parts[-1]}"))
+
+
+def cmd_doctor(args):
+    """Look at the setup of this project. Each problem comes with its repair."""
+    project, problems = Project(), 0
+
+    def line(good, text, repair=""):
+        nonlocal problems
+        problems += not good
+        print(f"{'ok      ' if good else 'MISSING '}{text}" + (f"\n        Do: {repair}" if repair and not good else ""))
+
+    line(True, f"Python {sys.version_info[0]}.{sys.version_info[1]}, factory {VERSION}")
+    line(bool(shutil.which("git")), "git", "install it from https://git-scm.com")
+    if not project.home.is_dir():
+        line(False, "the .factory folder", "python tools/factory.py install --to PATH/TO/YOUR/PROJECT, in the folder of csa-agentic-factory")
+        return INCOMPLETE
+    config = project.config()
+    repository = shutil.which("git") and git(project.root, "rev-parse", "--verify", "HEAD", ok=False).returncode == 0
+    line(bool(repository), "a git repository with a commit", 'git init, git add -A, git commit -m "Start"')
+    if repository:
+        line(bool(git(project.root, "config", "user.email", ok=False).stdout.strip()), "your name in git", 'git config user.name "..." and git config user.email "..."')
+    name = (config["command"] or [config["agent"]])[0]
+    line(bool(shutil.which(str(name))), f"the agent program: {name}", "install it, or change \"agent\" in .factory/config.json")
+    line(bool(config["checks"]), "checks: " + (", ".join(config["checks"]) or "none"), 'add your test command to .factory/config.json: { "checks": ["npm test"] }')
+    folder = project.root / (".claude/skills" if config["agent"] == "claude" else ".agents/skills")
+    found = len(list(folder.glob("*/SKILL.md"))) if folder.is_dir() else 0
+    line(found > 0, f"skills: {found}", "run the install command of csa-agentic-factory for this folder. With plugins you do not need it")
+    if repository and found:
+        line(bool(git(project.root, "ls-files", "--", folder.relative_to(project.root).as_posix())), "skills are committed, so that agents in copies see them", f"git add {folder.relative_to(project.root).as_posix()} .factory, then commit")
+    size = sum(len(str((front_matter(read_text(p)) or {}).get("description", ""))) + len(p.parent.name) for p in folder.glob("*/SKILL.md")) if found else 0
+    if size > 40_000:
+        print(f"note    the descriptions of your skills have {size:,} letters. Claude Code may shorten them. Install only the departments you need")
+    if config["agent"] == "claude":
+        settings = project.root / ".claude" / "settings.local.json"
+        guarded = settings.exists() and "gate --hook" in read_text(settings)
+        print("ok      the guard is on" if guarded else "note    the guard is off. Turn it on with: install --guard")
+    print("\nReady. Ask your agent to use the start skill" if not problems else f"\n{problems} to repair")
+    return INCOMPLETE if problems else PASSED
 
 
 def add_guard(target, project):
@@ -1535,7 +1796,7 @@ def skill_problems(folder, platform):
             found.append("no reference says which official pages were checked, and when")
     for script in (folder / "scripts").glob("*.py"):
         try:
-            ast.parse(read_text(script), feature_version=(3, 9))
+            ast.parse(read_text(script), feature_version=(3, 11))
         except SyntaxError as error:
             found.append(f"scripts/{script.name} is not valid Python: {error.msg}")
         if not script.name.startswith("test_") and not (script.parent / f"test_{script.name}").exists():
@@ -1693,13 +1954,14 @@ def cmd_check(args):
 
 def build_parser():
     parser = argparse.ArgumentParser(prog="factory", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--version", action="version", version=f"factory {VERSION}")
     commands = parser.add_subparsers(dest="command", required=True, metavar="command")
 
     p = commands.add_parser("install", help="put departments into a project")
     p.add_argument("--to", default=".", help="your project folder")
     p.add_argument("--agent", choices=("claude", "codex"), default="claude")
-    p.add_argument("--departments", default="all", help="for example: factory-floor,software,quality")
-    p.add_argument("--detect", action="store_true", help="find your stack, and install only what fits")
+    p.add_argument("--departments", default="", help="for example: factory-floor,software,quality. Or: all")
+    p.add_argument("--detect", action="store_true", help="find your stack, and install only what fits. This is what happens without --departments")
     p.add_argument("--guard", action="store_true", help="also block dangerous commands (Claude Code)")
     p.add_argument("--force", action="store_true", help="replace files you have changed")
     p.set_defaults(run=cmd_install)
@@ -1776,6 +2038,9 @@ def build_parser():
     p.add_argument("--verify", action="store_true", help="compare with the saved fingerprints")
     p.add_argument("--lock-file", default="skills.lock.json")
     p.set_defaults(run=cmd_scan)
+
+    p = commands.add_parser("doctor", help="say what is missing in your setup")
+    p.set_defaults(run=cmd_doctor)
 
     p = commands.add_parser("check", help="check that this repository is complete")
     p.add_argument("--fix", action="store_true", help="rebuild TEAM.md and SKILLS.md")
