@@ -2,7 +2,7 @@
 
 ## A. Too many points
 
-1,184 finds, nobody begins. Put together by **cause**: 340 times "no tag", 210 times "log of storage off" are two lines. Then ways first. Then what can be solved by one rule at the top.
+1,184 findings, nobody begins. Put together by **cause**: 340 times "no tag", 210 times "log of storage off" are two lines. Then ways first. Then what can be solved by one rule at the top.
 
 ## B. Wrong finds
 
@@ -22,11 +22,11 @@ Find the owner from: label, bill, who made it (audit log), who changed it last. 
 
 ## D. Repaired by hand, back with the next release
 
-The truth lies in Terraform. Repair there. And a rule: in the pipeline, and at the top.
+The truth is in Terraform. Repair there. And a rule: in the pipeline, and at the top.
 
 ## E. Only a picture of one day
 
-Next week, somebody opens a storage. So: five to ten hard rules that refuse, and the same tool each night, only **new** finds as a message.
+Next week, someone opens a storage. So: five to ten hard rules that refuse, and the same tool each night, only **new** finds as a message.
 
 ## F. Not looked at
 
@@ -36,10 +36,10 @@ Write it: accounts without access, regions, contents of storage, programs themse
 
 The reviewer made a key for a trial, and forgot it. A tool asked so often that the limits of the account were reached, and the pipeline stopped. So: reading role, in quiet hours, slowly, and a list of everything that you have made, with the time of deletion.
 
-## H. The report lies open
+## H. The report is open to everyone
 
-It says exactly how to get in. Encrypted, by name, with an end date. Not as an attachment to 14 people. Not in the ticket system that everybody reads.
+It says exactly how to get in. Encrypted, by name, with an end date. Not as an attachment to 14 people. Not in the ticket system that everyone reads.
 
-## I. Everybody is offended
+## I. Everyone is offended
 
-"Your cloud is insecure." Better: tell before whom you will speak with. Show each find to its owner **before** the report. Mostly they repair half of it on the same day, and it stands there as "repaired".
+"Your cloud is insecure." Better: tell before whom you will speak with. Show each finding to its owner **before** the report. Mostly they repair half of it on the same day, and it is written there as "repaired".
