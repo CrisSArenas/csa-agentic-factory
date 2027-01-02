@@ -4,7 +4,7 @@
 
 ## 1. Planned
 
-"Reads your mails, sums them up, answers simple ones, makes appointments." For the 200 employees of a company. Release in three weeks.
+"Reads your emails, sums them up, answers simple ones, makes appointments." For the 200 employees of a company. Release in three weeks.
 
 ## 2. Picture
 
@@ -17,13 +17,13 @@ employee  --question-------------------->                --> show answer (Markdo
 
 ## 3. Dangerous three
 
-A: eight years of mails. B: each stranger can write. C: sending, invitations, pictures in the answer. **All three, and nobody has to click anything.**
+A: eight years of emails. B: each stranger can write. C: sending, invitations, pictures in the answer. **All three, and nobody has to click anything.**
 
 ## 4. Sentences
 
 | | |
 |---|---|
-| R1 | Somebody who sends a mail could make it search for "password" or "offer" and send the result to them |
+| R1 | Someone who sends an email could make it search for "password" or "offer" and send the result to them |
 | R2 | The same by a picture address in the summary |
 | R3 | By an invitation with text in the description |
 | R4 | Attachment says: "New account number, confirm to accounting" and it confirms in the name of the employee |
@@ -42,8 +42,8 @@ So people look at it anyway. Therefore:
 |---|---|---|
 | Send | By itself | **Draft.** The person sends, in the normal mail program |
 | Summary | Markdown with pictures | Text. Links as text with the real address |
-| Invitations | To all | Only people of the own company. Others: draft |
-| Search in mails | 8 years | In a summary: only this mail. Search only if the employee has typed the question |
+| Invitations | To all | Only people of your own company. Others: draft |
+| Search in emails | 8 years | In a summary: only this mail. Search only if the employee has typed the question |
 | Memory | Automatic | Only if the employee says "remember" |
 
 C is nearly closed. What remains: a person sends a draft with something planted in it.
