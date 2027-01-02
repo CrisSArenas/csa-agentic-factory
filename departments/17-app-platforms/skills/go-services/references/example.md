@@ -16,7 +16,7 @@ goroutine profile: total 41012
 40931 @ ... chan send ... offers.fetchAll.func1  offers.go:38
 ```
 
-40,931 stand at **one** line.
+40,931 are at **one** line.
 
 ## 3. The line
 
