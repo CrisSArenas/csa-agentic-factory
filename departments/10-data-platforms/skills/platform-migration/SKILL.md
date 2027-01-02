@@ -9,7 +9,7 @@ metadata:
 
 # Platform migration
 
-Copying the tables is the easy tenth of a migration. The rest is: what nobody uses anymore, SQL that means something else on the other side, people who must trust new numbers, and the courage to switch off the old system. Most migrations do not fail. They just never end, and you pay for two platforms.
+Copying the tables is the easy tenth of a migration. The rest is: what nobody uses any more, SQL that means something else on the other side, people who must trust new numbers, and the courage to switch off the old system. Most migrations do not fail. They just never end, and you pay for two platforms.
 
 ## When to use
 
@@ -110,3 +110,4 @@ With a checklist, a time, a person who decides, and a way back that was **tried*
 | [references/failures.md](references/failures.md) | Numbers differ, or the project is stuck |
 | [references/example.md](references/example.md) | You want to see one wave from start to end |
 | `scripts/compare_results.py` | Compare two summaries. Reads files, no connection |
+| [assets/INVENTORY.csv](assets/INVENTORY.csv) | The inventory: the table |
