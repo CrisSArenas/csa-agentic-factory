@@ -9,7 +9,7 @@ metadata:
 
 # Data quality
 
-Wrong data does not crash. It looks just like right data, and people decide with it. Mostly a customer or the boss finds it, weeks later. The aim is not perfect data. The aim is: **we know it before they do**, and we can say which numbers are touched. Ten checks that somebody believes in are better than 400 that send mails.
+Wrong data does not crash. It looks just like right data, and people decide with it. Mostly a customer or the boss finds it, weeks later. The aim is not perfect data. The aim is: **we know it before they do**, and we can say which numbers are touched. Ten checks that someone believes in are better than 400 that send emails.
 
 ## When to use
 
@@ -17,13 +17,13 @@ Wrong data does not crash. It looks just like right data, and people decide with
 - A number was wrong for weeks
 - Alerts that nobody reads
 - The source changes things silently
-- Somebody asks: "Can I trust this?"
+- Someone asks: "Can I trust this?"
 
 Repairing the past: `backfill`. Two reports with two numbers: `data-model`, failures. Security alarms: `detection-rules`.
 
 ## Safety first
 
-Checks only read. Large checks cost money in a warehouse: only ask the new piece. Examples of bad rows in messages: without names, mails or numbers of persons.
+Checks only read. Large checks cost money in a warehouse: only ask the new piece. Examples of bad rows in messages: without names, emails or numbers of persons.
 
 ## Steps
 
@@ -37,14 +37,14 @@ Measure 60 to 90 days: rows for each weekday, share of empty values, smallest, l
 
 ### 3. Six questions for each table
 
-Has it come? All of it? Each only once? Do the connections fit? Are the values possible? Does the sum fit to the source?
+Has it come? All of it? Each only once? Do the connections fit? Are the values possible? Does the sum match the source?
 
 ### 4. Stop or warn?
 
 | | |
 |---|---|
 | **Stop** | Wrong is worse than late: keys double, zero rows, sum is off. Yesterday's table stays |
-| **Warn** | Strange, but possible. Somebody looks today |
+| **Warn** | Strange, but possible. Someone looks today |
 | **Note** | Only in the table of results |
 
 ### 5. Limits from the weekday
@@ -57,7 +57,7 @@ At each check: who, and the first thing to look at. Without it, do not switch it
 
 ### 7. In the right place
 
-At the entrance (is it what was agreed?), before publishing (may they see it?), at the end (does it still fit to the source?).
+At the entrance (is it what was agreed?), before publishing (may they see it?), at the end (does it still match the source?).
 
 ### 8. Break it
 
@@ -94,3 +94,4 @@ Which ones were red, and what was done? Three times red and nothing done: change
 | [references/contracts.md](references/contracts.md) | Agreements with those who deliver |
 | [references/failures.md](references/failures.md) | Too many alerts, or the wrong ones |
 | [references/example.md](references/example.md) | A price list with one zero too few |
+| [assets/CONTRACT.yaml](assets/CONTRACT.yaml) | Agreeing with the source: the form |
