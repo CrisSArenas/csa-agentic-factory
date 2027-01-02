@@ -1,7 +1,7 @@
 {
   "name": "csa-factory-floor",
   "displayName": "Factory floor",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Understands a goal, plans it, divides it between agents and tracks the work.",
   "author": {
     "name": "Cristian Arenas",
