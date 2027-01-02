@@ -37,4 +37,4 @@ After three months still open. Who has accepted that? Write name and date beside
 
 ## It becomes a fight
 
-Builders feel attacked. Show what held, first. Find the cause together, they know the better repair. Never present a find to the boss that the builder has not seen before.
+Builders feel attacked. Show what held, first. Find the cause together, they know the better repair. Never present a finding to the boss that the builder has not seen before.
