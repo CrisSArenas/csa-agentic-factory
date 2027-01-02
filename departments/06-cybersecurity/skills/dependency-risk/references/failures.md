@@ -18,7 +18,7 @@ Do not update, do not install, until it is clear.
 | | Stop pipelines that install |
 | Hour | Did the bad version run? When, where? Installing is enough |
 | | Everything that was within reach there counts as taken: keys of the pipeline, tokens for publishing, `~/.npmrc`, cloud. Exchange, from a clean machine |
-| Day | Fix the good version, empty caches, build images anew. What did it change? `security-incident` |
+| Day | Fix the good version, empty caches, build images again. What did it change? `security-incident` |
 
 Removing the package alone does not help: the keys are gone.
 
@@ -32,7 +32,7 @@ No maker any more. Is it small? Take over the code, with license. Is it at a dan
 
 ## Update breaks it
 
-Back to the lock file of yesterday. Read changes for the versions **in between**. Was it a patch version? That also happens. One at a time, then one knows which.
+Back to the lock file of yesterday. Read changes for the versions **in between**. Was it a patch version? That also happens. One at a time, then you know which.
 
 ## Everything automatically?
 
