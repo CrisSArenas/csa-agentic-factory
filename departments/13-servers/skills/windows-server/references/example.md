@@ -36,7 +36,7 @@ On Tuesday at the same time: 0.006 for writing. The same disk, 50 times faster.
 Get-SmbSession | Sort-Object NumOpens -Descending | Select-Object -First 3 ClientComputerName, ClientUserName, NumOpens
 ```
 
-`PC-0417`, 212 open files, on a Monday. A computer in the archive. On the share lies a folder `Scans`. Each Monday at 8:00, a scanning program reads **all** 190,000 files, and writes a new property into each one. It was installed in February. The complaints began in February.
+`PC-0417`, 212 open files, on a Monday. A computer in the archive. On the share there is a folder `Scans`. Each Monday at 8:00, a scanning program reads **all** 190,000 files, and writes a new property into each one. It was installed in February. The complaints began in February.
 
 ## 4. Why does it hurt so much?
 
