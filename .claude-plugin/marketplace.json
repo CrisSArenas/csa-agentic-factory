@@ -214,6 +214,17 @@
       },
       "license": "Apache-2.0",
       "category": "development"
+    },
+    {
+      "name": "csa-defense",
+      "source": "./departments/19-defense",
+      "description": "Builds protection into apps, logins, interfaces and AI agents, proves it, and practices for attacks.",
+      "version": "2.0.1",
+      "author": {
+        "name": "Cristian Arenas"
+      },
+      "license": "Apache-2.0",
+      "category": "development"
     }
   ]
 }
