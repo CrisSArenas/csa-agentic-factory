@@ -4,7 +4,8 @@ Does the small jobs that nobody has time for.
 
 ## Use it when
 
-- Old docs, unused code, outdated packages and small warnings are collecting.
+- Old docs, unused code, outdated packages and small warnings are collecting
+- You have a fixed time each week in which an agent may work
 
 ## Run it
 
@@ -18,21 +19,43 @@ Only tasks with the tag `upkeep` are touched.
 
 ## Ideas for the list
 
-| Job | Agent |
-|---|---|
-| Docs that no longer match | `docs-writer` |
-| Code that nobody uses | `simplifier` |
-| Packages with known problems | `dependency-auditor` to find, `backend-builder` to update |
-| Slow or random tests | `test-engineer` |
+| Job | Agent | Check |
+|---|---|---|
+| Docs that no longer match | `docs-writer` | The commands in them run |
+| Code that nobody uses | `simplifier` | All tests, and a search by name |
+| Packages with known problems | `dependency-auditor` to find, `backend-builder` to update | Tests, and a clean installation |
+| Slow or random tests | `test-engineer` | Ten runs in a row are green |
+| Warnings in the build | `backend-builder` | The number is smaller than before |
+| Security promises whose proof is old | `defense-lead` | `acceptance_check.py` is green |
 
 ## It stops when
 
 The list is empty, the time is up, or a task is stuck.
 
+## A rhythm that works
+
+| When | What | Minutes for you |
+|---|---|---|
+| Monday | Add what annoyed you last week, one line each | 5 |
+| At night, once a week | The loop runs, with a limit | 0 |
+| The next morning | Read the changes, merge or throw away | 15 |
+| Once a month | Drop tasks that nobody misses | 5 |
+
+Start it with the scheduler you already have, in a closed environment: see `sandbox-setup`.
+
+## When it goes wrong
+
+| Sign | Usual reason | Do |
+|---|---|---|
+| Twenty branches wait for you | More is made than you can read | Fewer tasks. Your reading time is the limit |
+| Something "unused" was needed | Used by name, or from outside | Ask the owner for anything that others can call |
+| An update breaks the app on Friday | No test for this part | Updates at the beginning of the week, one at a time |
+| Changes nobody wanted | The list came from a tool, not from people | Only what annoys someone gets onto the list |
+
 ## Good to know
 
 - One job for each task, so that every change is easy to review.
-- Start it at a fixed time each week with the scheduler you already use, in a closed environment.
+- Nothing here may touch login, payment or data without a person.
 
 ---
 
