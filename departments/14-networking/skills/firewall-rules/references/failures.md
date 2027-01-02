@@ -8,7 +8,7 @@ Ask the firewall itself: most have a test ("which rule would this packet take?")
 |---|---|---|
 | An earlier rule fits first | The log names the number of the rule | Move the exact rule up, or correct the earlier one |
 | The firewall sees another address than you think | Translation (NAT) before or after the check? The log shows the real one | Write the rule with the address that it sees |
-| The traffic does not pass this firewall at all | No line in the log, and the counter stands still | Look at the way: `routing` |
+| The traffic does not pass this firewall at all | No line in the log, and the counter stops | Look at the way: `routing` |
 | The answer takes another way | Half-open connections, "no state" in the log | Same way in both directions |
 | A second firewall: on the machine, in the cloud, at the provider | Capture at the target. Nothing arrives? Then it is before it | Find it, and open it there |
 | The service listens only on `127.0.0.1`, or not at all | Connection refused, at once | Not a firewall problem |
@@ -42,7 +42,7 @@ Ask the firewall itself: most have a test ("which rule would this packet take?")
 2. Second way in: console, management card, the page of the cloud provider, a person at the place.
 3. Many cloud providers can run a command on the machine without the network.
 4. A restart helps only if the new rules were not saved.
-5. Afterwards: add the timer to the checklist. It happens to everybody once.
+5. Afterwards: add the timer to the checklist. It happens to everyone once.
 
 ## E. Special cases that cost hours
 
@@ -59,6 +59,6 @@ Ask the firewall itself: most have a test ("which rule would this packet take?")
 |---|---|
 | Nobody dares to delete anything | Switch off instead of deleting, with a date. Most calls never come |
 | The same object has five names | One name for each thing. Clean it up while you touch the rule anyway |
-| Groups inside groups inside groups | Look at the **complete** list of addresses. Somebody has put a whole network into it |
+| Groups inside groups inside groups | Look at the **complete** list of addresses. Someone has put a whole network into it |
 | 40 rules for one application | One group for the application, two rules |
 | Rules were changed by hand, and git knows nothing | Compare each night, and report |
