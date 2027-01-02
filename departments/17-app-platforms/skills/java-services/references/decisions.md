@@ -9,7 +9,7 @@ State of 2027-01-01.
 | Java, long support | 25 (since September 2025), before it 21 and 17 | New: 25. The one after it is planned for September 2027 |
 | Java, newest | A new one each March and September, with half a year of support | For trying out |
 | Spring Boot | 4.1 and 4.2. Free support for 4.0 ended on 31 December 2026, for 3.5 on 30 June 2026 | Needs Java 17 or newer. Since 4.0 without Undertow, with Jackson 3, and smaller starters |
-| Kotlin | 2.5, 2.4 | |
+| Kotlin | 2.5, 2.4 | The plugin version and the compiler must fit your Gradle |
 
 Which Java? All builds are nearly the same: Temurin, Corretto, Zulu, Liberica, Microsoft, Red Hat. Oracle has its own terms. One for all in the company.
 
@@ -31,7 +31,7 @@ Kotlin: shorter, no `null` by accident, good with Spring. Needs people who know 
 | | Effect | Price |
 |---|---|---|
 | AOT cache (Java 25, and Spring supports it), before it CDS | 30 to 60% | One more step in the build |
-| Fewer starters, lazy things | 10 to 30% | |
+| Fewer starters, lazy things | 10 to 30% | You must know what you left out |
 | Native with GraalVM | Below 0.1 s, little memory | Build for minutes, reflection must be announced, less top speed |
 
 First ask if it matters. A service that starts once a day may need ten seconds.
