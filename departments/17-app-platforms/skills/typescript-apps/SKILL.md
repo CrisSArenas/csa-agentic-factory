@@ -84,7 +84,7 @@ Not: one type with five optional fields. And at the end of a `switch`: `payment 
 
 ### 5. Async
 
-Each promise is awaited, returned, or given to somebody who handles errors. Lint rule `no-floating-promises`. Several at once with `Promise.all`, many with a limit. Each call to the outside has an end: `AbortSignal.timeout(3000)`.
+Each promise is awaited, returned, or given to someone who handles errors. Lint rule `no-floating-promises`. Several at once with `Promise.all`, many with a limit. Each call to the outside has an end: `AbortSignal.timeout(3000)`.
 
 ### 6. Errors
 
