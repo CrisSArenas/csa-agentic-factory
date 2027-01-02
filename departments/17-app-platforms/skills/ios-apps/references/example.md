@@ -23,7 +23,7 @@ Between the first letter and the button, it exists **only in the memory of this 
 | Kill by the system, because the camera needs memory | With many photos. "Always the long ones" |
 | Call, other app for 20 minutes | Each day |
 | Battery empty | Winter |
-| No network in the cellar: "Send" shows an error, and "back" throws it away | Cellar! |
+| No network in the basement: "Send" shows an error, and "back" throws it away | Cellar! |
 
 Measured: on a phone that is four years old, 11 photos, camera opened: killed in 3 of 5 tries. In the office with the newest phone: never.
 
