@@ -1,7 +1,7 @@
 {
   "name": "csa-cloud",
   "displayName": "Cloud",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Specialists for AWS, Azure, Google Cloud, edge platforms, cloud cost and cloud identity.",
   "author": {
     "name": "Cristian Arenas",
