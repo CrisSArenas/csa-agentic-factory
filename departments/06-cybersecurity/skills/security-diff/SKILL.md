@@ -9,7 +9,7 @@ metadata:
 
 # Security diff
 
-Most holes come in by a **change**, and not by the original. And often not by what was added: a line that has disappeared, a check that was moved, a function that is suddenly called from outside. In the coloured difference this looks harmless, because the colours only show what is different, and not what it means. So read the change as a question: **what can somebody do now that they could not do yesterday?**
+Most holes come in by a **change**, and not by the original. And often not by what was added: a line that has disappeared, a check that was moved, a function that is suddenly called from outside. In the coloured difference this looks harmless, because the colours only show what is different, and not what it means. So read the change as a question: **what can someone do now that they could not do yesterday?**
 
 ## When to use
 
@@ -43,7 +43,7 @@ New address, new parameter, new role, new receiver, new file, new right. One sen
 
 ### 4. What is gone?
 
-Read only the **red** lines once. Check, limit, escaping, log, test. Moved? Does it stand on the same way at the new place? [Looking](references/look.md).
+Read only the **red** lines once. Check, limit, escaping, log, test. Moved? Is it on the same way at the new place? [Looking](references/look.md).
 
 ### 5. Outside data
 
@@ -67,7 +67,7 @@ Who, by which way, what missing, what harm, where (`file:line`), how to repair. 
 
 ### 10. Second look
 
-Everything that shall block: somebody tries to disprove it, without your reasoning.
+Everything that should block: someone tries to disprove it, without your reasoning.
 
 ### 11. Verdict
 
