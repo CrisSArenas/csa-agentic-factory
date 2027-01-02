@@ -85,7 +85,7 @@ The task was handed over, and no worker took it. After **600 seconds** (`task_qu
 | Zero rows since the upgrade to Airflow 3 | A cron string has an interval without length. "From start to end" is empty | `CronDataIntervalTimetable`, or calculate the day from `logical_date` |
 | Always one day wrong | Two people mean two things with "the run of Tuesday" | Write the sentence of step 2, then choose the schedule |
 | A retry gives other numbers | `now()`, "the newest file", or a plain `insert` | The date of the run. Replace instead of add |
-| `xcom_pull` returns `None` | Airflow 3 reads only the own task if `task_ids` is missing | Name the task |
+| `xcom_pull` returns `None` | Airflow 3 reads only its own task if `task_ids` is missing | Name the task |
 | A job in the other system ran twice | The worker died after starting it, and the retry started a second one | An operator with durable execution, or look for a running job by name first |
 | A run started by hand loads the wrong day | The interval of manual runs is not what you typed | Use `logical_date` |
 
