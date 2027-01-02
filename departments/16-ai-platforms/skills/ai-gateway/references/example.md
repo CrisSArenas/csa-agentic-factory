@@ -28,7 +28,7 @@ Three. Not eleven.
 
 ## 3. Built in eight days
 
-LiteLLM, two copies, in the own cluster, version fixed, own database. Nobody from outside can reach it.
+LiteLLM, two copies, in our own cluster, version fixed, own database. Nobody from outside can reach it.
 
 - 23 keys become 14 programs, and 6 belong to nobody
 - Names: `fast`, `standard`, `strong`, `private`
@@ -68,10 +68,10 @@ And the real repair was in the agent: after three times the same error, it puts 
 
 | Program | Week | For each task | Cached | |
 |---|---|---|---|---|
-| Support answers | 410 | 0.021 | 84% | |
+| Support answers | 410 | 0.021 | 84% | good |
 | Documents | 190 | 0.38 | 12% | **Why so little?** |
 | Search | 95 | 0.002 | 0% | fine, short |
-| 11 others | 130 | | | |
+| 11 others | 130 | mixed | mixed | each below 30 |
 | **Sum** | 825 | | | Bill of the makers: 841, difference 1.9% |
 
 The line with the question: date in the first line of the prompt. Repaired in ten minutes. 190 became 70.
