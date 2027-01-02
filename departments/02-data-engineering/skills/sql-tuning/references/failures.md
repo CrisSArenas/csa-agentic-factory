@@ -7,7 +7,7 @@
 | Has the plan changed? | Estimate has passed a border. Statistics after a large load |
 | Much more data? | A customer has imported 2 million rows |
 | New release, other values? | Last year's filter was `status = 'open'`, now `<> 'done'` |
-| Somebody blocks? | It does not calculate, it **waits**. `wait_event`, locks |
+| Someone blocks? | It does not calculate, it **waits**. `wait_event`, locks |
 | Something else on the machine? | Backup, backfill, report |
 | Index gone or invalid? | Migration broken off |
 
