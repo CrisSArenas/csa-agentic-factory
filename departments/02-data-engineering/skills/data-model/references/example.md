@@ -50,7 +50,7 @@ So one is a **fault**, and the two others are different **definitions**.
 | `shipments_fees` | one shipping fee of an order |
 | `payments` | one payment |
 | `returns` | one returned line |
-| `customers`, `articles`, `calendar` | |
+| `customers`, `articles`, `calendar` | one customer, one article, one day |
 
 Key of `order_lines`: (order, line). Proven? 11 doubles in 2.1 million. From a night in March when the load ran twice. Removed, and a check for it.
 
@@ -62,7 +62,7 @@ Tax rate and net stand **at the line**, as they were on this day. In 2020, rates
 |---|---|---|
 | `gross_sales` | Lines + shipping, with tax, by day of order | 1,284,300 |
 | `net_revenue` | Lines + shipping - returns, without tax, by day of order | 1,061,900 |
-| `cash_in` | Payments, by day of payment | |
+| `cash_in` | Payments, by day of payment | Only with other payment numbers |
 
 Accounting had 1,061,900. Ours gave at first 1,058,400. Why? Returns in June of orders in May: belong to May or June? Accounting books them in June. Then it fits: 1,061,900.
 
@@ -74,7 +74,7 @@ Written into the description of the number: "Return counts on the day on which i
 SELECT SUM(net_cents) / 100.0 FROM revenue_daily WHERE day BETWEEN '2026-05-01' AND '2026-05-31';
 ```
 
-One line. And "first bought in May" too, because `first_ordered_on` stands at the customer.
+One line. And "first bought in May" too, because `first_ordered_on` is at the customer.
 
 ## 7. After
 
