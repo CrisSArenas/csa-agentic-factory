@@ -37,6 +37,11 @@ def allows(actions, wanted):
     return any(fnmatchcase(wanted, pattern.lower()) for pattern in actions)
 
 
+def wide(resource):
+    """True for everything, and for all roles, users, groups or policies of an account."""
+    return resource == "*" or resource.startswith("arn:") and resource.split(":", 5)[-1] in ("*", "role/*", "user/*", "group/*", "policy/*", "secret:*", "key/*")
+
+
 def principals(value):
     """Return every principal as text."""
     if isinstance(value, dict):
@@ -73,10 +78,10 @@ def check(policy):
             for action in actions:
                 if action.endswith(":*"):
                     say("HIGH" if action.split(":")[0].lower() in {"s3", "iam", "lambda", "ec2", "kms", "secretsmanager", "sts", "organizations", "dynamodb", "rds", "ssm"} else "MEDIUM", f"{action} on every resource")
-        if everywhere and "*" not in actions:
+        if any(wide(r) for r in resources) and "*" not in actions:
             for name, why in STRONG.items():
-                if allows(actions, name) and not limits:
-                    say("HIGH", f"{name}: {why}")
+                if allows(actions, name):
+                    say("MEDIUM" if limits else "HIGH", f"{name}: {why}" + (". Limited only by the condition. Read it" if limits else ""))
         if allows(actions, "iam:passrole") and "*" not in actions and any(r == "*" or r.endswith(":role/*") for r in resources) and "iam:passedtoservice" not in limits:
             passes_any = number
         actions_everywhere += actions
