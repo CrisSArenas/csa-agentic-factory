@@ -154,7 +154,7 @@ Check:     bill of March, compared with 4,700
 >
 > A gateway endpoint for the storage is free. The next full month: 11,900. The logs are explained too: debug was on.
 
-**A trap.** "Google offers 28% for three years. That saves 2,600 a month. Shall we sign?"
+**A trap.** "Google offers 28% for three years. That saves 2,600 a month. Should we sign?"
 
 > The offer is honest. The question is what it is a discount **on**. The busiest hour uses 22% of the machines, and two teams move to another service this year.
 >
