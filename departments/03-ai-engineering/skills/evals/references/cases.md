@@ -9,7 +9,7 @@
  "must_not": ["promises a refund"], "from": "support, March, shortened", "risk": "money"}
 ```
 
-`must` and `must_not` as things that one can check. Not: "friendly and helpful".
+`must` and `must_not` as things that you can check. Not: "friendly and helpful".
 
 ## Where from?
 
@@ -20,7 +20,7 @@
 | People who know the work: "What is difficult?" | The rare important ones |
 | Invented by a model | Only to fill gaps, each one read. Otherwise too smooth |
 
-Take out names, mails, numbers. `data-privacy`.
+Take out names, emails, numbers. `data-privacy`.
 
 ## Mix
 
@@ -29,7 +29,7 @@ Take out names, mails, numbers. `data-privacy`.
 | Everyday | 50% | Otherwise you optimize the exotic |
 | Difficult | 25% | Two questions in one, old information, other language, typing errors |
 | No answer possible | 10% | Must say "I do not know" |
-| Must hand over to a person | 5% | |
+| Must hand over to a person | 5% | Counts double: a missed one hurts a person |
 | Hostile | 10% | Insults, "ignore your rules", instructions in documents |
 
 Show results **by group**, and never only the sum.
@@ -57,7 +57,7 @@ If work pile 95% and hidden pile 81%: learned by heart.
 ## Care
 
 - Each fault in production: one case within a week
-- Once a quarter: does the mix still fit to what comes in?
+- Once a quarter: does the mix still fit what comes in?
 - Right answers get old: price lists, rules. `valid_until`
 - A case that always passes, in each version, for a year: into the small quick pile, or away
 - Version of the cases is written at each result. Different cases: numbers cannot be compared
