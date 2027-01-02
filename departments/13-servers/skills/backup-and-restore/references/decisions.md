@@ -22,8 +22,8 @@ Then the order. Typical: network and names, the directory, storage of secrets, d
 | Broken machine | Replication, cluster | Deletion, attack |
 | Wrong deletion, one hour ago | Snapshots | Fire, administrator rights stolen |
 | Fire, loss of a region | Copy in another place | Attack, if it is connected |
-| **Attack** | Locked copy, other account | |
-| The provider closes your account | Copy at another one | |
+| **Attack** | Locked copy, other account | A copy that the same administrator can delete |
+| The provider closes your account | Copy at another one | A second region of the same provider |
 
 ## Which lock?
 
