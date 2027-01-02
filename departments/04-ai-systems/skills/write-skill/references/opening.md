@@ -24,13 +24,13 @@ If the description contains all steps, the model often works by it, and does not
 
 ## Name
 
-Small letters, digits, hyphens, at most 64, the same as the folder. Verb or thing that one recognizes: `schema-change`, not `db-helper-2`.
+Small letters, digits, hyphens, at most 64, the same as the folder. Verb or thing that you recognize: `schema-change`, not `db-helper-2`.
 
 ## Test
 
 20 sentences. Ten should open, ten should not, and these should be **near**:
 
-```json
+```jsonl
 {"request": "Rename column cust_nm in production", "should_open": true}
 {"request": "Which tables do I need for a library app?", "should_open": false}
 ```
@@ -48,4 +48,4 @@ Each one in a fresh session, three times, with all other skills installed. Writt
 
 ## Many skills
 
-Each costs its description, always. With 200, some are shortened or not seen. Group into packages, install only what fits to the work. Not opened in three months: away.
+Each costs its description, always. With 200, some are shortened or not seen. Group into packages, install only what fits the work. Not opened in three months: away.
