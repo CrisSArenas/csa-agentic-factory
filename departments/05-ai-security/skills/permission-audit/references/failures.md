@@ -23,9 +23,9 @@ Therefore change in steps, by day, with the old state kept. And not on Friday.
 
 ## Nobody knows if it is used
 
-Take it away for a day, announced, in the morning. Somebody shouts: write down the reason. Nobody: for good.
+Take it away for a day, announced, in the morning. Someone shouts: write down the reason. Nobody: for good.
 
-## Everybody uses one token
+## Everyone uses one token
 
 Cannot be withdrawn without stopping ten things. New ones, one after the other, the old one watched: who still uses it? Then off.
 
@@ -35,7 +35,7 @@ Questions every minute, so people choose the mode without questions. Your audit 
 
 ## The owner says "just leave it"
 
-Show the sentence with "could": "This token could delete all 41 repositories, and it lies in the environment of an agent that reads mails from strangers." Then propose the narrow one, finished, with the test that the work still runs.
+Show the sentence with "could": "This token could delete all 41 repositories, and it is in the environment of an agent that reads emails from strangers." Then propose the narrow one, finished, with the test that the work still runs.
 
 ## After an incident
 
@@ -43,4 +43,4 @@ First withdraw, then analyze. Everything that was within reach counts as taken, 
 
 ## Again after three months
 
-It has grown again. Normal. Look at what came **new**, and why. If it is always the same: it belongs into the standard, narrow.
+It has grown again. Normal. Look at what came **new**, and why. If it is always the same: it belongs in the standard, narrow.
