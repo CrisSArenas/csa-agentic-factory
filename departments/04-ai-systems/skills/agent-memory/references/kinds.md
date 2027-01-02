@@ -2,7 +2,7 @@
 
 ## Ask first: can it be looked up?
 
-If yes, it does not belong into memory. Stock, state of a ticket, content of a file, calendar: each of these is right in its system, and wrong in a copy. Remember the **way**: "Stock stands in the tool `stock`, and not in the Excel file."
+If yes, it does not belong in memory. Stock, state of a ticket, content of a file, calendar: each of these is right in its system, and wrong in a copy. Remember the **way**: "Stock is in the tool `stock`, and not in the Excel file."
 
 ## Kinds
 
@@ -11,7 +11,7 @@ If yes, it does not belong into memory. Stock, state of a ticket, content of a f
 | Rule | "Releases only until Thursday" | The responsible person | On change |
 | Decision | "PostgreSQL instead of Mongo, because ..." | Decision log | New decision |
 | Wish | "Window seat, no early flights" | The person | On change |
-| Fact about a thing | "Hotel X has no lift" | Anybody with a source | Check on ... |
+| Fact about a thing | "Hotel X has no lift" | Anyone with a source | Check on ... |
 | Experience | "`build` fails without `NODE_OPTIONS`" | Agent, after it has happened | When repaired |
 | Story | "On 4 May we rebooked Ana" | The system | Better: in the system |
 
@@ -21,7 +21,7 @@ Treat them apart. A wish overrides a rule of the house? Say which wins.
 
 | | Good | Limit |
 |---|---|---|
-| Text files with an index | Everybody can read, change, compare. Git | Some hundred |
+| Text files with an index | Everyone can read, change, compare. Git | Some hundred |
 | Table | Filter by user, kind, date. Rights | Meaning is not found |
 | Table plus vectors | Finds by meaning | Finds similar, and not right. Needs care |
 | Graph | Connections between things | Much work. Seldom needed |
