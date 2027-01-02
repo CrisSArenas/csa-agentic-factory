@@ -44,7 +44,7 @@ Run `scripts/1_overview.sql`. Write down the version, whether this is the primar
 
 Result: one line with version, role, size, and the age of the oldest transaction ID.
 
-### 2. Is somebody hurt right now?
+### 2. Is someone hurt right now?
 
 Choose by the sign:
 
@@ -81,7 +81,7 @@ Read the table "What locks what" in [decisions](references/decisions.md) before 
 > A DDL statement that waits for its lock makes **every later query on that table wait behind it**. So the danger is not the length of the change. It is the wait before it.
 
 ```sql
-set lock_timeout = '3s';          -- give up instead of blocking everybody
+set lock_timeout = '3s';          -- give up instead of blocking everyone
 alter table orders add column note text;
 ```
 
@@ -91,7 +91,7 @@ If it fails with `canceling statement due to lock timeout`, nothing happened. Wa
 
 - Every slot has an owner, and `max_slot_wal_keep_size` has a limit. The default has none.
 - The archive does not fail (`fails_now`), and its last success is minutes old.
-- Somebody restored a backup lately, on another machine, and knows how long it took. If not, hand it to `database-recovery` and say so in the report. A standby is **not** a backup: it copies a `DROP TABLE` within a second.
+- Someone restored a backup lately, on another machine, and knows how long it took. If not, hand it to `database-recovery` and say so in the report. A standby is **not** a backup: it copies a `DROP TABLE` within a second.
 
 ### 7. Upgrade in two separate ways
 
