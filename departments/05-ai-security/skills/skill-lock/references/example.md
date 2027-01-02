@@ -4,9 +4,9 @@
 
 ## 1. State
 
-Team of 12. Common skills in an own repository, copied to all projects each night by a job. Nightly agent looks at all changes of the day by the skill `review-code`, and writes finds.
+Team of 12. Common skills in a separate repository, copied to all projects each night by a job. Nightly agent looks at all changes of the day by the skill `review-code`, and writes finds.
 
-Fingerprints: only in one of nine projects. Somebody had tried it there once.
+Fingerprints: only in one of nine projects. Someone had tried it there once.
 
 ## 2. Tuesday, 6:10
 
@@ -47,9 +47,9 @@ Merged, not released. Release would have been on Wednesday.
 | | |
 |---|---|
 | Skills were treated as texts | They are instructions with rights |
-| Copied each night, without anybody looking | |
-| "No finds" from the agent counted as half a yes | |
-| One project had fingerprints, by chance | |
+| Copied each night, without anyone looking | So a change arrives overnight |
+| "No finds" from the agent counted as half a yes | A reading by an agent is no yes of a person |
+| One project had fingerprints, by chance | That one showed the change |
 
 ## 6. Changed
 
@@ -76,4 +76,4 @@ Effort: two hours for nine projects. Since then, 31 red days in half a year: 27 
 - One of nine projects compared. That was enough, by luck.
 - Lock and review belong together. Each one alone has a hole.
 
-- The attack had already reached the code. It was stopped one day before the release, by a job that somebody had once set up "only to try it".
+- The attack had already reached the code. It was stopped one day before the release, by a job that someone had once set up "only to try it".
