@@ -23,7 +23,7 @@ Once, and without harm? Write nothing. For large outages: `on-call`, reviews.
 
 ## Safety first
 
-Looking and proposing is free. Changes at rules, checks and the pipeline concern everybody: with a yes, as a pull request. No names, no blame: it is about what made it possible.
+Looking and proposing is free. Changes to rules, checks and the pipeline concern everyone: with a yes, as a pull request. No names, no blame: it is about what made it possible.
 
 ## Steps
 
@@ -39,12 +39,12 @@ Not who, but: what made this step sensible? Ask on, until you reach something th
 
 | Strength | | Example |
 |---|---|---|
-| 1 | Impossible by design | Deleted customers lie in another table |
-| 2 | The types do not allow it | `ActiveCustomer` is an own type |
+| 1 | Impossible by design | Deleted customers are in another table |
+| 2 | The types do not allow it | `ActiveCustomer` is a separate type |
 | 3 | A machine finds it, always | Lint rule, check in the pipeline |
 | 4 | A test finds it | Test for the export with a deleted one |
 | 5 | The tool tells it at the right moment | Error text, template, default |
-| 6 | A rule that somebody must read | Line in `AGENTS.md` |
+| 6 | A rule that someone must read | Line in `AGENTS.md` |
 
 Begin at the top. Most people begin at 6, because it costs nothing. It also brings almost nothing.
 
@@ -66,7 +66,7 @@ Before you add one: find one that you can change or remove. Form: what to do, an
 
 ### 8. Write it where it is needed
 
-At the place where one makes the mistake. Not in a document "Lessons learned" that nobody opens.
+At the place where you make the mistake. Not in a document "Lessons learned" that nobody opens.
 
 ### 9. Keep the good things too
 
@@ -76,7 +76,7 @@ What went surprisingly well? Why? Can we make it a habit, or a template?
 
 - The old mistake, made on purpose, is stopped
 - The list of rules is not longer, or there is a reason
-- Somebody new would fall into the good way by themselves
+- Someone new would fall into the good way by themselves
 
 ## Common mistakes
 
