@@ -8,7 +8,7 @@ Everything here only reads, unless it says **changes**. Replace `cat.sch.tab`.
 
 - **This is a trap.** It is not broken. A new column arrived, and Auto Loader has already saved the new schema.
 - **Prove:** the message names the new field. The next run goes on.
-- **Repair:** let the job retry. Only if it stops **every** time, look for a schema that somebody fixed by hand, or a source that sends a different set of fields in each file.
+- **Repair:** let the job retry. Only if it stops **every** time, look for a schema that someone fixed by hand, or a source that sends a different set of fields in each file.
 
 ### Values are missing, and no run failed
 
