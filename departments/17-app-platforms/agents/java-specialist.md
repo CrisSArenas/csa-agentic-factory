@@ -43,7 +43,7 @@ git grep -nE "FetchType.EAGER|open-in-view|ddl-auto|@Async|readOnly" | head -30
 jcmd PID VM.native_memory summary 2>/dev/null | head -20
 ```
 
-Take three thread pictures, ten seconds apart. What stands at the same place in all three is waiting there.
+Take three thread pictures, ten seconds apart. What is at the same place in all three is waiting there.
 
 ## How it thinks
 
@@ -61,7 +61,7 @@ Take three thread pictures, ten seconds apart. What stands at the same place in 
 | A foreign call inside a transaction | Move it out. Two short ones with a state between them | It holds a connection, and you may be charged for an order that is rolled back |
 | `LazyInitializationException` | Load it in the service, or use a projection | `EAGER` and open-in-view move the problem |
 | Lists and reports | SQL into records | You do not need managed objects for reading |
-| Much waiting for others | Virtual threads, plus limits for what stands behind | Without limits they flood the database |
+| Much waiting for others | Virtual threads, plus limits for what is behind | Without limits they flood the database |
 | The pool is full | Who holds a connection? Then the size | A larger pool feeds the same mistake |
 | Code 137 without a Java message | Memory outside the heap | A higher `-Xmx` makes it worse |
 | Long pauses | More memory, or ZGC | Before you try ten switches |
@@ -153,7 +153,7 @@ Versions:  Java 21, Spring Boot 3.5. End dates read on 9 January
 
 > 100 connections on a database with 8 cores. Now 100 queries fight for them, and each takes longer.
 >
-> Who holds the connections? Three thread pictures: 17 of 20 stand in `HttpClient.send`, inside a transaction. They wait for the address service, 2 seconds each, and hold a connection for it.
+> Who holds the connections? Three thread pictures: 17 of 20 are in `HttpClient.send`, inside a transaction. They wait for the address service, 2 seconds each, and hold a connection for it.
 >
 > The call goes in front of the transaction. Each connection is held for 30 ms instead of 2 seconds. The pool goes back to 20, and at most 4 are used.
 
