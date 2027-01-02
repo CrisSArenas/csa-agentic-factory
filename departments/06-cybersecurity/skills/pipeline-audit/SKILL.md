@@ -9,14 +9,14 @@ metadata:
 
 # Pipeline audit
 
-The pipeline can do everything: read the code, change it, publish packages, reach production. And it starts by itself, often because of something that a **stranger** has done: opened a pull request, written a comment. Who controls the pipeline needs no hole in the product. Nevertheless workflows are copied from examples, and nobody looks at them in a review. Three questions find most of it: who can start it, what does it run, what does it hold in its hands?
+The pipeline can do everything: read the code, change it, publish packages, reach production. And it starts by itself, often because of something that a **stranger** has done: opened a pull request, written a comment. Whoever controls the pipeline needs no hole in the product. Nevertheless workflows are copied from examples, and nobody looks at them in a review. Three questions find most of it: who can start it, what does it run, what does it hold in its hands?
 
 ## When to use
 
 - Repository has automatic builds, and becomes public or gets strangers' proposals
 - New workflow, new action, new runner
 - An AI agent works in the pipeline
-- Keys for production lie in it
+- Keys for production are in it
 
 Building a good one: `ci-setup`. Packages: `dependency-risk`. Rights of agents: `permission-audit`.
 
@@ -25,7 +25,7 @@ Building a good one: `ci-setup`. Packages: `dependency-risk`. Rights of agents: 
 | Free to do | Needs a yes |
 |---|---|
 | Reading files and settings | Changing rights, secrets, protections |
-| Trial in an own test repository | Trials in the real one. Never with the real secrets |
+| Trial in a separate test repository | Trials in the real one. Never with the real secrets |
 
 Do not write down values of secrets. Report holes confidentially.
 
@@ -73,7 +73,7 @@ It reads strangers' texts. So: no secrets, reading only, result as data that ano
 
 ### 11. Protect the files
 
-Changes to workflows need a second person. Who may change them has all their rights.
+Changes to workflows need a second person. Whoever may change them has all their rights.
 
 ## Done when
 
