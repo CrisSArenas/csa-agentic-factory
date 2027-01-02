@@ -9,7 +9,7 @@
 | "We decided not to use X" | "No X: license forbids resale (legal, 2 Feb 2026). Look again if the license changes" |
 | "Tests take long" | (can be measured. Not a note) |
 
-Test: does somebody who was not there understand it in half a year, and know if it still holds?
+Test: does someone who was not there understand it in half a year, and know if it still holds?
 
 ## When?
 
@@ -20,7 +20,7 @@ Test: does somebody who was not there understand it in half a year, and know if 
 | The same surprise twice | Experience |
 | End of a job | "Would I have been quicker with one sentence?" Mostly no |
 
-Not: after each sentence, in the background, without anybody noticing.
+Not: after each sentence, in the background, without anyone noticing.
 
 ## Before writing
 
