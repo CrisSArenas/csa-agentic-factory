@@ -9,7 +9,7 @@ metadata:
 
 # Landing zone
 
-A landing zone is the ground before the house. It answers five questions once, so that not every team answers them again: who may come in, what is forbidden, where are the logs, how do things talk to each other, and who pays. Later, it is ten times more work, because then somebody already lives there.
+A landing zone is the ground before the house. It answers five questions once, so that not every team answers them again: who may come in, what is forbidden, where are the logs, how do things talk to each other, and who pays. Later, it is ten times more work, because then someone already lives there.
 
 ## When to use
 
@@ -51,7 +51,7 @@ One directory of the company, second factor that cannot be tricked (passkey), ri
 
 ### 4. Guardrails: few and hard
 
-Ten rules that stop, and not two hundred that send mails:
+Ten rules that stop, and not two hundred that send emails:
 
 1. Only the allowed regions
 2. Nobody switches off the logs
@@ -82,7 +82,7 @@ A request as a file in git: name, owner, stage, data class, budget. Then a pipel
 
 ### 9. Prove it
 
-As a normal developer, try: switch on a server in a forbidden region, make storage public, delete logs, make a user with a key. Four refusals. As an attacker with a stolen key of a test account: does he reach production?
+As a normal developer, try: switch on a server in a forbidden region, make storage public, delete logs, make a user with a key. Four refusals. As an attacker with a stolen key of a test account: do they reach production?
 
 ## Done when
 
@@ -108,3 +108,4 @@ As a normal developer, try: switch on a server in a forbidden region, make stora
 | [references/providers.md](references/providers.md) | The same thing in AWS, Azure, Google |
 | [references/failures.md](references/failures.md) | A rule blocks too much, moving old things in |
 | [references/example.md](references/example.md) | From one account with 340 things to order |
+| [assets/ACCOUNT-REQUEST.yaml](assets/ACCOUNT-REQUEST.yaml) | A team needs an account: the form |
