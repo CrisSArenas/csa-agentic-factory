@@ -4,7 +4,7 @@
 |---|---|---|
 | At most once | Mark first, then work | Loss |
 | At least once | Work first, then mark | Double. **The normal case** |
-| Exactly once | Within one system, with transactions (Kafka to Kafka, Flink with matching sinks) | Ends where a mail, a payment, another database begins |
+| Exactly once | Within one system, with transactions (Kafka to Kafka, Flink with matching sinks) | Ends where an email, a payment, another database begins |
 
 So: at least once, plus a target that does not mind repeats.
 
@@ -56,7 +56,7 @@ A small job, or change data capture, reads `outbox` in order, and sends. Can sen
 
 ## Change data capture
 
-Reads the log of the database: also deletions, without load by queries. But: it shows **rows**, and not meaning ("status 3 -> 4"). Use the outbox for what others shall understand. At the beginning a complete picture, then the changes: both must fit together without a gap. And the log grows if the reader stands still: PostgreSQL keeps it **until the disk is full**. Alarm.
+Reads the log of the database: also deletions, without load by queries. But: it shows **rows**, and not meaning ("status 3 -> 4"). Use the outbox for what others should understand. At the beginning a complete picture, then the changes: both must fit together without a gap. And the log grows if the reader stops: PostgreSQL keeps it **until the disk is full**. Alarm.
 
 ## Where do doubles come from?
 
