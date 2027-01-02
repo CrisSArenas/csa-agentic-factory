@@ -11,7 +11,7 @@ All of them only read. Those marked with **root** show more as root.
 | Memory | `free -m` | `available` |
 | Space | `df -h -x tmpfs -x overlay`, `df -i` | Above 90% |
 | The kernel speaks | `dmesg -T --level=err,warn | tail -30` **root** | `killed`, `I/O error`, `blocked for more than 120 seconds`, `link is down` |
-| Which services are ill? | `systemctl --failed` | |
+| Which services are ill? | `systemctl --failed` | Names in red, then `journalctl -u NAME -b` |
 
 ## Processor
 
@@ -25,7 +25,7 @@ vmstat 1 5
 | `b` | Hang, mostly on the disk |
 | `si`, `so` | Swapping. Should be 0 |
 | `us`, `sy` | Programs, kernel |
-| `wa` | The processor is idle, and somebody waits for the disk |
+| `wa` | The processor is idle, and someone waits for the disk |
 | `st` | Taken away by the host |
 
 The **first** line is the average since the start. Ignore it.
@@ -39,7 +39,7 @@ The **first** line is the average since the start. Ignore it.
 | Who uses it, honestly shared? | `smem -tk -s pss | tail` |
 | One process | `grep -E 'Pss|Swap' /proc/PID/smaps_rollup` |
 | Limit and use of a service | `systemctl show NAME -p MemoryCurrent -p MemoryMax` |
-| Was somebody killed? | `journalctl -k --grep='killed process' --since '-7d'` |
+| Was someone killed? | `journalctl -k --grep='killed process' --since '-7d'` |
 | The cache of the kernel | `slabtop -o | head -15` **root** |
 
 ## Disk
