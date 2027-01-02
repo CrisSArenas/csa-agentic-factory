@@ -66,7 +66,7 @@ If truth and memory differ, the remaining time in the second answer says how lon
 | A new sender for mail | DKIM with your domain, not only SPF | Forwarding breaks SPF |
 | A domain that sends no mail | `v=spf1 -all` and DMARC `reject` | No one can send in its name |
 | Certificates for the public | ACME, with reloading and a check from outside | Lifetimes go down to 47 days |
-| Certificates between your services | An own authority with hours or days | No revoking is needed |
+| Certificates between your services | A separate authority with hours or days | No revoking is needed |
 | A service is given up | First the name, then the service | Otherwise a stranger can take it over |
 
 ## Steps
