@@ -6,7 +6,7 @@
 
 A company with 25 developers has one AWS account since 2019. Production, test, trials, everything. 340 machines, databases and buckets. The bill: 41,000 each month. And then a student starts a machine for a trial in the same network as the database with customers, with a password that was `test1234`.
 
-Nothing happened. But everybody asked the same question: what if?
+Nothing happened. But everyone asked the same question: what if?
 
 ## 2. Looking, two days
 
@@ -30,9 +30,9 @@ The first idea: Control Tower, a network center, 14 accounts. We made a list of 
 | log-archive | Logs |
 | security | Alarms, reading everything |
 | shared | Images, pipelines, names |
-| shop-prod, shop-test | |
-| data-prod, data-test | |
-| sandbox | |
+| shop-prod, shop-test | The shop, separated by stage |
+| data-prod, data-test | Reports and pipelines |
+| sandbox | Trying things, with a small budget |
 
 Nine. No center: there is no data center, and the two applications speak through an API. Saved: about 900 each month, and a month of work.
 
