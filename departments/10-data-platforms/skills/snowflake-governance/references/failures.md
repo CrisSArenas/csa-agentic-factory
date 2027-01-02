@@ -25,7 +25,7 @@ show grants to user JANE_DOE;
 
 **Trap:** granting the next larger role because it "works then". Write down which single right was missing.
 
-## B. Somebody cannot log in
+## B. Someone cannot log in
 
 ```sql
 select event_timestamp, client_ip, reported_client_type, first_authentication_factor, error_code, error_message
@@ -67,7 +67,7 @@ The view `account_usage.login_history` has one year, but is up to 2 hours late.
 
 Results can be read again for 24 hours by the same **user**, also after changing the role. Files in a stage have no masks. An error table holds the original row, also of masked columns.
 
-## D. Somebody sees too little
+## D. Someone sees too little
 
 | Sign | Cause |
 |---|---|
@@ -91,7 +91,7 @@ Results can be read again for 24 hours by the same **user**, also after changing
 - **Sign:** `1_admins.sql` shows people who reach `ACCOUNTADMIN` over three roles.
 - **Cause:** an admin role was granted to a job role "for one day".
 - **Repair:** cut the grant between the **roles**, not the user. Check first what the job role really used: `query_history` by role and type of query for 90 days.
-- **Know:** `SECURITYADMIN` can grant anything to anybody. Count it as an administrator.
+- **Know:** `SECURITYADMIN` can grant anything to anyone. Count it as an administrator.
 
 ## G. Mistakes in an audit
 
