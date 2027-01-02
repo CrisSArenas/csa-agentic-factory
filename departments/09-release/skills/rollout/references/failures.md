@@ -27,13 +27,13 @@ That is why you try "off" before "on".
 
 Something has been written since that the old version does not understand. Then you have three ways: teach the old version to read it **before** the start; keep both for a time; or only stop new cases and finish the started ones with the new way. The third is often the best. What is not possible: finding out during the failure.
 
-## Somebody wants to go faster
+## Someone wants to go faster
 
-"1 percent looks good, let's go to 100." Show which question is still open, and when it will be answered: "The night job has not run yet." If the owner still wants it, the owner decides, and it is written down. Somebody who can stop stays at the screen.
+"1 percent looks good, let's go to 100." Show which question is still open, and when it will be answered: "The night job has not run yet." If the owner still wants it, the owner decides, and it is written down. Someone who can stop stays at the screen.
 
 ## It stays at 50 percent
 
-Nobody feels responsible for the end. Each switch has an owner and a date. Every two weeks, look at the list: finish it, take it back, or a new date with a reason. Old switches have caused large failures: somebody reuses a name or turns on code which is five years old.
+Nobody feels responsible for the end. Each switch has an owner and a date. Every two weeks, look at the list: finish it, take it back, or a new date with a reason. Old switches have caused large failures: someone reuses a name or turns on code which is five years old.
 
 ## Several rollouts at the same time
 
