@@ -66,7 +66,7 @@ kubectl top nodes; kubectl describe nodes | grep -A6 "Allocated resources"
 | Secrets | From a store, with an identity for the pod | Base64 is no protection |
 | Databases | A managed service | A restore at night is another job |
 | New entrances from outside | Gateway API | Ingress gets no new functions |
-| Foreign code from customers | An own cluster, or virtual machines around pods | Pods share one kernel |
+| Foreign code from customers | A separate cluster, or virtual machines around pods | Pods share one kernel |
 
 ## Steps
 
