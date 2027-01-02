@@ -20,7 +20,7 @@ The comparison of the lists did not exist. It was built **first**, and tried wit
 
 ## The way back
 
-Switch `new_payments`, off means: old provider for new payments. Payments already started are finished with the new one. Refunds go to the provider which received the money, this stands at the order. Tried in the test system: on, pay, off, refund. The refund went to the **wrong** provider. Repaired, before one customer was affected.
+Switch `new_payments`, off means: old provider for new payments. Payments already started are finished with the new one. Refunds go to the provider which received the money, this is at the order. Tried in the test system: on, pay, off, refund. The refund went to the **wrong** provider. Repaired, before one customer was affected.
 
 ## The plan
 
@@ -30,7 +30,7 @@ Switch `new_payments`, off means: old provider for new payments. Payments alread
 | 2 | 1 % | 2 days | Success at most 1 point below the old one | 3 points below, or 1 case without an order |
 | 3 | 10 % | 3 days | the same, also by country | the same |
 | 4 | 50 % | 4 days, with a weekend | the same | the same |
-| 5 | 100 % | 30 days | Accounting confirms the end of the month | |
+| 5 | 100 % | 30 days | Accounting confirms the end of the month | Any difference in the sums |
 
 Approved by the owner, together with the accounting office.
 
