@@ -4,7 +4,7 @@
 
 ## 1. The problem
 
-60 small shops order fresh things each evening. Too much: thrown away. Too little: empty shelf. A data scientist has a notebook: "93% right!" Nobody uses it since five months.
+60 small shops order fresh things each evening. Too much: thrown away. Too little: empty shelf. A data scientist has a notebook: "93% right!" Nobody uses it for five months.
 
 ## 2. What is decided?
 
@@ -41,13 +41,13 @@ LightGBM, for shop, product, day. Inputs that are there at 17:00: sales of the l
 
 Weather brings 0.2 and costs a contract. Left out.
 
-The goal is not the middle: too much costs more than too little. Best share: 0.35 / (0.35 + 0.60) = 0.37. So not the middle value, but the 37% point is ordered. That are 2 to 6 litres less than "expected".
+The goal is not the middle: too much costs more than too little. Best share: 0.35 / (0.35 + 0.60) = 0.37. So not the middle value, but the 37% point is ordered. That is 2 to 6 litres less than "expected".
 
 ## 5. The pipeline, two weeks
 
 - 16:00: sales are loaded. Check: all 60 shops there, no negative numbers
 - 16:20: forecast, 9,000 rows, 40 seconds. Into a table with date, version of model and data
-- 16:30: proposal stands in the order program. The boss may **change** it
+- 16:30: proposal is in the order program. The boss may **change** it
 - Monday: training of the last 24 months, gate: better than last week's on the last 4 weeks, no shop worse by more than 15%
 
 No feature store, no live service, no cluster. One container, and the scheduler that was there.
