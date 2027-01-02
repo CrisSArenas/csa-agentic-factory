@@ -8,7 +8,7 @@ A customer got an invoice without the discount for the year. All 1,140 tests wer
 
 ## What would hurt?
 
-With the owner, 20 minutes: 1. wrong amount, 2. invoice to the wrong customer, 3. invoice twice, 4. invoice missing, 5. somebody sees invoices of others.
+With the owner, 20 minutes: 1. wrong amount, 2. invoice to the wrong customer, 3. invoice twice, 4. invoice missing, 5. someone sees invoices of others.
 
 ## Overview
 
@@ -70,6 +70,6 @@ Each new test was seen red. The table of the accounting office was red at two of
 ## What can be learned
 
 - 87 percent coverage was true and said nothing about the discount.
-- Expected values belong to somebody who can calculate without the program.
+- Expected values belong to someone who can calculate without the program.
 - A randomly red test had reported the real bug for months. It was simply started again each time.
 - One of the holes did not need a test, but an alarm.
