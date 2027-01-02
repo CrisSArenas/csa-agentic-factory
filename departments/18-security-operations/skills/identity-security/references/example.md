@@ -28,14 +28,14 @@
 |---|---|
 | Login with device code | Works |
 | Old mail protocol | Refused |
-| Consent to an app, mails | Works |
+| Consent to an app, emails | Works |
 | Register a second factor from a foreign computer, with password and push | Works |
 | Session copied to a second computer (test) | Works, for 90 days |
 | Call to the help desk | see below |
 
 The call, 15:40. A colleague whose voice is unknown there:
 
-> "Hello, Tim Keller, sales. I stand at the customer, my new phone does not get the code, and in ten minutes I must present. Can you reset it?"
+> "Hello, Tim Keller, sales. I am at the customer, my new phone does not get the code, and in ten minutes I must present. Can you reset it?"
 > "No problem. What's your employee number?"
 > "I don't have it here, sorry. My boss is Mrs. Brandt, and I'm in the Lyon office."
 > "All right. Done. You can register it now."
