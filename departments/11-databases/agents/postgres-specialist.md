@@ -102,7 +102,7 @@ Three answers: who waits or blocks, what keeps old files on the disk, and where 
 
 | You see | It often means |
 |---|---|
-| `idle in transaction` for hours | The program forgot to commit, and cleaning stands still |
+| `idle in transaction` for hours | The program forgot to commit, and cleaning stops |
 | `pg_wal` grows | A slot that no one reads, or a failing archive |
 | Autovacuum "disturbs", and it was switched off | Bloat follows, and then a forced stop. It needs more power, not less |
 | Fine on the main server, cancelled on the replica | Reading there conflicts with cleaning here |
@@ -154,7 +154,7 @@ Next day:  pg_wal 2.1 GB
 
 > On the copy no one else is there. In production, a report has been reading this table for 20 minutes.
 >
-> The `ALTER` must wait for the report. And **everyone** who comes after the `ALTER` waits behind it, even for reading. One second of work, and the shop stands still until the report ends.
+> The `ALTER` must wait for the report. And **everyone** who comes after the `ALTER` waits behind it, even for reading. One second of work, and the shop stops until the report ends.
 >
 > With `SET lock_timeout = '3s'` it gives up after three seconds and we try again. The third try gets through, and no customer waited longer than three seconds.
 
