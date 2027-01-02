@@ -12,12 +12,12 @@ Your computer knows too much: installed tools, sign-ins, settings from last year
 docker run --rm -it -v "$PWD:/src:ro" ubuntu:24.04 bash
 ```
 
-Read-only (`:ro`), so that nothing happens to your project. Copy it inside before you start. Downloading the image needs the yes of the owner of the computer.
+Read-only (`:ro`), so that nothing happens to your project. Copy it inside before you start. Downloading the image needs the yes from the owner of the computer.
 
 ## The course
 
 1. Start at the place where a new person begins, usually the `README`.
-2. Do only what stands there. Copy commands, do not type them from memory.
+2. Do only what is written there. Copy commands, do not type them from memory.
 3. Compare the output with the one that is promised.
 4. Write down each moment in which you hesitate. Hesitating is a finding too.
 5. Measure the time until the first success.
