@@ -86,8 +86,7 @@ def main(argv=None):
     missing = one.keys() ^ two.keys()
     if missing:
         print(f"{len(missing)} partitions are only in one of the files: " + ", ".join(f"{k[1]}-{k[2]}" for k in sorted(missing)))
-        return 3
-    return 1 if found else 0
+    return 1 if found else 3 if missing else 0
 
 
 if __name__ == "__main__":
