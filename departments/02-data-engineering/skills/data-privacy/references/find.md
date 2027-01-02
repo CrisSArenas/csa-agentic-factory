@@ -35,8 +35,8 @@ Likewise telephone numbers, IBAN, numbers of cards (with check digit). Tools: Pr
 | Queues | Side queue with originals |
 | Search, caches, vectors | Text of documents |
 | Prompts and answers | Kept for improving, at you and at the provider |
-| Backups | |
-| Mails | Table as an attachment |
+| Backups | For how long are they kept, and what happens to deleted people after a restore? |
+| Emails | Table as an attachment |
 
 ## Special kinds
 
