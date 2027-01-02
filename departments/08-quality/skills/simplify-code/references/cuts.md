@@ -44,7 +44,7 @@ def price(user, item):
     return item.price
 ```
 
-The order of the checks stayed the same. This matters: otherwise somebody gets another error than before.
+The order of the checks stayed the same. This matters: otherwise someone gets another error than before.
 
 **Layer with one user**
 
@@ -70,7 +70,7 @@ Check first that the installed version and the supported browsers know it.
 - Checks where data from outside comes in
 - Checks of rights, even if "the page does that already"
 - Time limits, repeats, locks. They are for the day when something fails
-- Handling of old data that still lies in the database
+- Handling of old data that still is in the database
 - Messages for the log that the people on duty use
 - Accessibility attributes
 
