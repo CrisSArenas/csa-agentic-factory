@@ -40,7 +40,7 @@ Exactly 10% each day. And the tests are right in their way: the 33,435 rows are 
 | A filter in staging | The rows are missing in `stg_shop__orders` too | No, 12,400 are there |
 | Rows arrive late | Missing rows were loaded later than newer ones | **Yes** |
 
-The release was the favorite idea of everybody, because of the date. Step one cost ten minutes and ended that discussion. If we had gone back to the old version, nothing would have changed.
+The release was the favorite idea of everyone, because of the date. Step one cost ten minutes and ended that discussion. If we had gone back to the old version, nothing would have changed.
 
 The third question, asked of the data:
 
@@ -74,7 +74,7 @@ where loaded_at >= (
 {% endif %}
 ```
 
-Three days, because the loader stood still for two days in the past year. The unique key makes sure that rows we read again replace themselves. The price: each run reads about 37,000 rows instead of a few hundred. In this warehouse that is 4 seconds more.
+Three days, because the loader had stopped for two days in the past year. The unique key makes sure that rows we read again replace themselves. The price: each run reads about 37,000 rows instead of a few hundred. In this warehouse that is 4 seconds more.
 
 ## 5. The repair of the past
 
