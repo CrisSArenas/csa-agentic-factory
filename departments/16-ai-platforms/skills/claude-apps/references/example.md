@@ -1,10 +1,10 @@
-# Example: "600,000 mails a month"
+# Example: "600,000 emails a month"
 
 *Made up. Prices are those of 2027-01-01. The arithmetic is real.*
 
 ## 1. Do the numbers fit?
 
-A company sorts its mails into 14 topics. "600,000 a month", says sales. Opus 5.6, one call each, effort not set. Bill: 2,900 dollars. "AI is too expensive."
+A company sorts its emails into 14 topics. "600,000 a month", says sales. Opus 5.6, one call each, effort not set. Bill: 2,900 dollars. "AI is too expensive."
 
 Each call: 2,100 tokens of rules, 400 of mail, 102 of answer.
 
@@ -24,7 +24,7 @@ Only now we go on. Saving on a wrong number is guessing.
 
 ## 2. First a test
 
-300 mails, sorted by two people from support. They agree in 281. About the other 19 they had to talk. This is the top of what one can expect: 94%.
+300 emails, sorted by two people from support. They agree in 281. About the other 19 they had to talk. This is the top of what you can expect: 94%.
 
 | | Right |
 |---|---|
@@ -45,7 +45,7 @@ Reading for Opus 5.6: 0.20 for a million.
 
 From 2,902 to 979, and not one answer is different.
 
-**Batch.** Must a mail be sorted within a second? No: 30 minutes are fine for 80% of them. Half price for those. We write this down for later.
+**Batch.** Must an email be sorted within a second? No: 30 minutes are fine for 80% of them. Half price for those. We write this down for later.
 
 ## 4. Smaller model
 
@@ -57,13 +57,13 @@ From 2,902 to 979, and not one answer is different.
 | Haiku 5.5, medium | 88.3% | 26 |
 | Haiku 5.5, medium, better examples | 90.7% | 27 |
 
-300 examples: a difference of one percent is 3 mails. That is chance. Between 92.0 and 90.7 there is no proven difference. Between 92.0 and 88.3 probably.
+300 examples: a difference of one percent is 3 emails. That is chance. Between 92.0 and 90.7 there is no proven difference. Between 92.0 and 88.3 probably.
 
 What goes wrong at Haiku? 28 of 300. 11 of them are "termination", sorted as "question". That is expensive: a termination has a deadline.
 
 ## 5. The mixture
 
-Haiku says how sure it is? Not reliable. Better a **rule**: everything in which Haiku finds "termination", "lawyer", or nothing that fits, goes to Opus. In the test: 14% of the mails.
+Haiku says how sure it is? Not reliable. Better a **rule**: everything in which Haiku finds "termination", "lawyer", or nothing that fits, goes to Opus. In the test: 14% of the emails.
 
 | | |
 |---|---|
@@ -77,7 +77,7 @@ Right: 92.3%. Terminations: 41 of 41.
 
 Two weeks beside the old one. 3.1% different answers. Looked at 200 of them: new one right 104, old one right 71, both strange 25.
 
-Then switched over. First bill: **171**, and not 133. Why? 19% go to Opus, and not 14: real mails are wilder than the 300. Accepted.
+Then switched over. First bill: **171**, and not 133. Why? 19% go to Opus, and not 14: real emails are wilder than the 300. Accepted.
 
 2,902 -> 171.
 
@@ -85,7 +85,7 @@ Then switched over. First bill: **171**, and not 133. Why? 19% go to Opus, and n
 
 - Each call: version of the prompt, model, tokens, cache, `stop_reason`
 - Alarm: share to Opus above 25%, or cache below 80%
-- Each month, 50 random mails are looked at by support
+- Each month, 50 random emails are looked at by support
 - A new model: run the 300, an hour of work
 
 ## What to notice
