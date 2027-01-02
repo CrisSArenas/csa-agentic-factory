@@ -4,7 +4,7 @@
 
 | Message or sign | Cause | Repair |
 |---|---|---|
-| `LazyInitializationException` | The transaction is over, and now somebody wants the list | Load it in the service (`JOIN FETCH`, projection). Not `EAGER`, not open-in-view |
+| `LazyInitializationException` | The transaction is over, and now someone wants the list | Load it in the service (`JOIN FETCH`, projection). Not `EAGER`, not open-in-view |
 | `@Transactional` has no effect | Called from the same class, `private`, or exception was caught inside | Other class. Or `TransactionTemplate` |
 | It did not go back, although an exception came | Checked exception | `rollbackFor = Exception.class` |
 | `UnexpectedRollbackException` | Inside something failed, was caught, and the outer one wants to write | Let it go through, or `REQUIRES_NEW` on purpose |
@@ -22,7 +22,7 @@ jcmd PID Thread.print > t1.txt      three times, 10 seconds apart
 jcmd PID Thread.dump_to_file -format=json t.json      with virtual threads
 ```
 
-What stands three times at the same place? `BLOCKED` at a lock: who holds it? `socketRead`: waits for somebody, without an end. All `http-nio` threads in `getConnection`: pool.
+What stands three times at the same place? `BLOCKED` at a lock: who holds it? `socketRead`: waits for someone, without an end. All `http-nio` threads in `getConnection`: pool.
 
 ## C. Memory
 
