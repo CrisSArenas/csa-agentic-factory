@@ -13,7 +13,7 @@ Most of the code in your product was not written by you. Each package brings its
 
 ## When to use
 
-- Somebody wants to add a package
+- Someone wants to add a package
 - Audit shows 140 entries
 - News: "Package X was taken over"
 - Updates lie around for a year, or come in blindly
@@ -37,7 +37,7 @@ What do we use of it? 20 lines of our own, or something that the language can do
 
 ### 2. Is it the real one?
 
-Name letter by letter, from the page of the maker, and not from memory or from a model: models invent names, and somebody registers them. [Checking](references/check.md).
+Name letter by letter, from the page of the maker, and not from memory or from a model: models invent names, and someone registers them. [Checking](references/check.md).
 
 ### 3. Health
 
@@ -49,7 +49,7 @@ Install scripts, loaded files. Allow only known ones.
 
 ### 5. Decide, and add exactly this version
 
-Lock file with check sums. Reason in the commit. A package without a reason is the first one to go when somebody tidies up.
+Lock file with check sums. Reason in the commit. A package without a reason is the first one to go when someone tidies up.
 
 ### 6. Sort
 
