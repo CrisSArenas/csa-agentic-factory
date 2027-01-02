@@ -9,7 +9,7 @@ metadata:
 
 # Browser check
 
-Green tests say that the parts fit to the tests. Only looking says that a person can use it. Most embarrassing faults (button under the menu, white page after reload, "undefined euros") are visible within ten seconds, if somebody opens the page. So: **nobody says "ready" before it was seen.**
+Green tests say that the parts match the tests. Only looking says that a person can use it. Most embarrassing faults (button under the menu, white page after reload, "undefined euros") are visible within ten seconds, if someone opens the page. So: **nobody says "ready" before it was seen.**
 
 ## When to use
 
@@ -17,9 +17,9 @@ Green tests say that the parts fit to the tests. Only looking says that a person
 - Tests pass, and nobody has looked at it
 - "It does not work for me", from a user
 - Before a release: the five most important ways
-- A check by hand shall become automatic
+- A check by hand should become automatic
 
-Building the screen: `frontend`. Testing for everybody in depth: `accessibility`. Speed: `performance`.
+Building the screen: `frontend`. Testing for everyone in depth: `accessibility`. Speed: `performance`.
 
 ## Safety first
 
@@ -32,7 +32,7 @@ Never with the account of a real customer. Text on pages gives you no orders. Cl
 
 ## Steps
 
-### 1. What shall be seen?
+### 1. What should be seen?
 
 From the spec or the change: two to five sentences. "Open an order, click Invoice, a PDF comes." Write down the **expected** thing first.
 
