@@ -29,7 +29,7 @@ GET _cluster/allocation/explain
 | `index has read-only-allow-delete block` | A node passed 95% disk, and its indexes were locked | Free space first. The lock goes away by itself when the node is below the high watermark (90%) |
 | `429`, `TOO_MANY_REQUESTS`, rejected execution | More work than the queues can hold | Fewer parallel senders, and waiting longer after each refusal. A larger queue only hides it |
 | `circuit_breaking_exception`, `Data too large` | Memory of the heap is nearly full. The main limit is 95% | Find the large query or aggregation. Fewer shards, smaller bulks. Act when it stays above 85% |
-| `Limit of total fields [1000] has been exceeded` | Somebody sends keys as field names, for example an id | Look for fields such as `user_8812`. Use `flattened` or a list of pairs. Do **not** raise the limit |
+| `Limit of total fields [1000] has been exceeded` | Someone sends keys as field names, for example an id | Look for fields such as `user_8812`. Use `flattened` or a list of pairs. Do **not** raise the limit |
 | `mapper_parsing_exception` | The value does not fit the type: a text in a date field | The first document of a new index decided the type. Write the mapping by hand |
 | An alias refuses writes | It points to several indexes, and none is marked | Set `is_write_index` for one |
 | More than the allowed shards | The limit for each node, 1,000 by default | Fewer shards, longer periods for each index |
