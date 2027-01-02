@@ -51,7 +51,7 @@ free space on the WAL disk at the normal peak
 = max_slot_wal_keep_size
 ```
 
-Divide it by your WAL per hour. That is how long a consumer may be away. If this is less than a weekend, get a larger disk, or an alert that wakes somebody.
+Divide it by your WAL per hour. That is how long a consumer may be away. If this is less than a weekend, get a larger disk, or an alert that wakes someone.
 
 - No limit (the default): a dead consumer takes the primary down.
 - With a limit: a dead consumer loses its place, and needs a new copy. **Prefer this.** The primary matters more.
@@ -74,7 +74,7 @@ Divide it by your WAL per hour. That is how long a consumer may be away. If this
 | Stop | Minutes | Copy: depends on the size. Clone: minutes, if the file system can | Seconds to a few minutes |
 | Way back | After the new server has started: only the backup | The old cluster is untouched | The old server, and writing back if you prepared it |
 | Work | Small | Small | Large: schema by hand, sequences, large objects, a key on every table |
-| Take it for | Large databases and a window | Most cases | When minutes matter and somebody has time to practice |
+| Take it for | Large databases and a window | Most cases | When minutes matter and someone has time to practice |
 
 For every way:
 
