@@ -46,7 +46,7 @@ If an attack is possible: do not switch off and do not clean up, before `securit
 |---|---|
 | Delete the logs because the disk is full | The traces are gone. Better compress, move, enlarge |
 | Empty the queue | These were orders |
-| Kill all connections | Everybody comes back at the same time |
+| Kill all connections | Everyone comes back at the same time |
 | Empty the cache | The database gets everything at once |
 | Restore the backup | All since then is gone. Only when nothing else works, and first into a copy |
 | Switch off checks or rights | Stays like this for months |
