@@ -59,9 +59,9 @@ Five answers, and for each a different improvement. "The colleague forgot it" wo
 |---|---|---|
 | Strong | Is no longer possible | Program refuses to start without the setting |
 | Medium | Gets noticed early | Check in the pipeline, alarm after one minute |
-| Weak | Somebody has to think of it | Checklist, training, "be more careful" |
+| Weak | Someone has to think of it | Checklist, training, "be more careful" |
 
-Three to five, at least one of them strong. Each has a person, a date, and stands in the usual task list. After a month, check: done? Otherwise the review was only theater.
+Three to five, at least one of them strong. Each has a person, a date, and is in the usual task list. After a month, check: done? Otherwise the review was only theater.
 
 ## Where we were lucky
 
