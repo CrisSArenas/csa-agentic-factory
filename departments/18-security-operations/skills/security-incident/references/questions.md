@@ -1,6 +1,6 @@
 # How far does it reach?
 
-Begin with what you know for sure. Each answer gives new things to ask for. Write each find with time, source, and how sure.
+Begin with what you know for sure. Each answer gives new things to ask for. Write each finding with time, source, and how sure.
 
 ## Six things to ask for, everywhere
 
@@ -36,7 +36,7 @@ Look for: large amounts going out compared with the normal day, archives (`.zip`
 
 ## Since when?
 
-The first find is almost never the first time. Go back until nothing strange is there for two weeks. Are the logs shorter than that? Then say it: "at least since ...".
+The first finding is almost never the first time. Go back until nothing strange is there for two weeks. Are the logs shorter than that? Then say it: "at least since ...".
 
 ## The table for the lead
 
