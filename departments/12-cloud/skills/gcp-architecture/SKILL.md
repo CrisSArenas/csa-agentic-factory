@@ -23,7 +23,7 @@ Google Cloud has fewer services than the others, and a few of them are especiall
 | Free to do | Needs a yes |
 |---|---|
 | Drawing, calculating, Terraform `plan` | Creating anything |
-| | Switching on APIs with costs, changes at Shared VPC or organization |
+| | Switching on APIs with costs, changes to Shared VPC or organization |
 
 ## Steps
 
@@ -39,14 +39,14 @@ Requests in the busiest second, size, data and growth, answer time, RPO and RTO,
 |---|---|---|
 | Web program, API | Cloud Run service | Many teams, special networking: GKE Autopilot |
 | A job that ends | Cloud Run job | Very large: Batch, Dataflow |
-| Work from a queue, without HTTP | Cloud Run worker pool | |
+| Work from a queue, without HTTP | Cloud Run worker pool | It can be called by HTTP: a service with push |
 | Relations | Cloud SQL for PostgreSQL | Heavy load, many readers: AlloyDB. Worldwide writing: Spanner |
-| Documents for an app, live on the phone | Firestore | |
-| Enormous amounts by one key | Bigtable | |
-| Files | Cloud Storage | |
-| Events to many | Pub/Sub | |
-| Do it later, with a speed and a time | Cloud Tasks | |
-| Reports | BigQuery | |
+| Documents for an app, live on the phone | Firestore | Much reporting: a database with SQL |
+| Enormous amounts by one key | Bigtable | Below about a terabyte: something simpler |
+| Files | Cloud Storage | Programs need a real file system: Filestore |
+| Events to many | Pub/Sub | Order and replay over long times: Kafka |
+| Do it later, with a speed and a time | Cloud Tasks | Only on a clock: Cloud Scheduler |
+| Reports | BigQuery | Answers in milliseconds for an app: a database |
 | Entrance | Global external load balancer, with CDN and Cloud Armor | One region, small: the address of Cloud Run itself |
 
 Reasons: [decisions](references/decisions.md).
