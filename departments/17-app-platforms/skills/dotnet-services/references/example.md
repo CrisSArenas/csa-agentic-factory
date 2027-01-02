@@ -4,7 +4,7 @@
 
 ## 1. The complaint
 
-> "At 9:00 each day, the program stands still for five minutes. Then it goes by itself. Processor 8%, memory fine, database bored. We have already bought a larger server."
+> "At 9:00 each day, the program stops for five minutes. Then it goes by itself. Processor 8%, memory fine, database bored. We have already bought a larger server."
 
 ASP.NET Core, 8 cores, .NET 8 (without support since November).
 
@@ -80,7 +80,7 @@ Test environment: cache emptied, 640 requests at once.
 ## 7. And
 
 - Larger server: given back
-- .NET 10: an own pull request, one day. Nothing broke
+- .NET 10: a separate pull request, one day. Nothing broke
 - In the pipeline: blocking calls are errors now
 - Alarm: queue of the pool above 100 for 30 seconds. And **why** is there a restart each night? Nobody knew. Since 2021. Taken out, and watched for two weeks: nothing happened
 
