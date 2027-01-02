@@ -9,7 +9,7 @@
 | **Stop** it? | One large file, expensive search, all logins locked by wrong attempts | Limits, queue, more than one |
 | **Get more rights**? | Normal user calls the administrator's address, `role` in the form, service with root | Check at the server, few rights, separate |
 
-Not each question fits to each border. 20 good answers are enough.
+Not each question fits each border. 20 good answers are enough.
 
 ## In addition, two that often help
 
@@ -18,7 +18,7 @@ Not each question fits to each border. 20 good answers are enough.
 
 ## Protection: does it really hold?
 
-| Somebody says | Look up |
+| Someone says | Look up |
 |---|---|
 | "That is encrypted" | Against whom? The program can read everything, so can whoever takes over the program |
 | "There is a firewall" | For this way? From inside too? |
@@ -35,9 +35,9 @@ R3  A former employee can log in to the admin page (shared password, unchanged s
     Harm: very high. Easy: very. Protected today: nothing
     -> own accounts + second factor, until 20 May (Ben)
     -> export only with a second person, until 1 June (Ana)
-    Test: account of somebody who left: refused. Export alone: refused. Both in the collection
+    Test: account of someone who left: refused. Export alone: refused. Both in the collection
 ```
 
 ## Sorting
 
-Three steps each are enough. Harm: bad, very bad, end of the company. Easy: anybody, somebody with knowledge, with much effort. No multiplying with decimals. If you argue for long between two: both are on the list, done.
+Three steps each are enough. Harm: bad, very bad, end of the company. Easy: anyone, someone with knowledge, with much effort. No multiplying with decimals. If you argue for long between two: both are on the list, done.
