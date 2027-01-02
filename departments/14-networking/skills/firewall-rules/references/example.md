@@ -22,7 +22,7 @@ $ python scripts/rules_check.py rules.csv
 | No hits since the counters started (400 days) | 96 |
 | No owner | 261 |
 
-74 rules lie behind number 207, or behind other wide ones. They can never fit. They **look** like protection.
+74 rules are behind number 207, or behind other wide ones. They can never fit. They **look** like protection.
 
 ## 3. Day 1: the two dangerous ones
 
@@ -84,6 +84,6 @@ And for the future: the rules are in git. The build refuses a rule without an ow
 ## What to notice
 
 - The log answered in 30 days what people had not answered in two years.
-- 74 rules did nothing, and everybody had believed in them.
+- 74 rules did nothing, and everyone had believed in them.
 - "No hits" does not mean "not needed". Two of 96 would have been dangerous to lose.
 - Deny with log, and then wait for the end of the month.
