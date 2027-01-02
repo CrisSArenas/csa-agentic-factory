@@ -36,7 +36,7 @@ Twice in development: on purpose. It shows a missing clean-up.
 - Wrong line keeps the typed text after sorting: `key={index}`.
 - After saving, the old thing is shown: cache. `updateTag`, or `invalidateQueries`.
 - State was changed and not replaced: `list.push(x)`. Nothing happens. `[...list, x]`.
-- Somebody else's data: `"use cache"` around something with a login. At once: off. `security-incident`.
+- Someone else's data: `"use cache"` around something with a login. At once: off. `security-incident`.
 
 ## D. Slow
 
