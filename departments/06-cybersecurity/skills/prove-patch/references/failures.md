@@ -24,7 +24,7 @@ Make it smaller: function off, limit, rule in front, only for logged in ones. Sa
 
 ## Third attempt
 
-Two repairs were passed. Stop. Somebody with fresh eyes, who only gets the cause and the code, and not your attempts. Mostly the rule does not belong where you are repairing.
+Two repairs were passed. Stop. Someone with fresh eyes, who only gets the cause and the code, and not your attempts. Mostly the rule does not belong where you are repairing.
 
 ## The reporter disagrees
 
@@ -32,7 +32,7 @@ They say: still there. Ask for the exact steps, try **before** you answer. They 
 
 ## Test reveals the hole
 
-It lies in the public collection, and the version is not out. Keep it in the closed branch. Commit it after the notice.
+It is in the public collection, and the version is not out. Keep it in the closed branch. Commit it after the notice.
 
 ## Who confirms?
 
