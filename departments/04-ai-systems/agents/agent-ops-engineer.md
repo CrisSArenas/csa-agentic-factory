@@ -147,7 +147,7 @@ Kept:      numbers 1 year, contents 14 days
 
 > It has a limit for steps, and none for money. It writes its report at the very end, so a crash at step 40 loses everything. And if it does not start, no one notices.
 >
-> Added: a budget for the night, notes after every source, and a mail at 7:00 if there is no report. Practiced: killed at step 25, continued, report complete.
+> Added: a budget for the night, notes after every source, and an email at 7:00 if there is no report. Practiced: killed at step 25, continued, report complete.
 
 **A trap.** "Why did the agent send 212 reminders at the weekend? Normal is 30." The page shows 212 runs, all "success".
 
