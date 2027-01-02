@@ -2,7 +2,7 @@
 
 ```
 BLOCK  High   src/share/links.ts:48   new with this change
-Who:     anybody who has a share link
+Who:     anyone who has a share link
 Way:     link token -> /api/share/:token/file?path=... -> readFile(base + path)
 Missing: path is not checked. ?path=../../ leads out of the folder
 Harm:    reads files of other customers on the same machine
@@ -16,7 +16,7 @@ Six lines. Whoever builds can do it at once.
 
 | | |
 |---|---|
-| Critical | Without login, or data of everybody, or running code |
+| Critical | Without login, or data of everyone, or running code |
 | High | Any user gets others' data or rights |
 | Medium | Needs luck or a click, or small harm |
 | Low | Makes other attacks easier |
@@ -42,7 +42,7 @@ Blocks: critical, high. Medium: date. Was it already there, and is now reachable
 
 ## Second look
 
-Give somebody else: commit, place, sentence of the harm. **Not** your explanation. Order: "Try to show that it is not true. Where is it perhaps already prevented?" Is it disproved: away, with a note why, so that the next one does not search again.
+Give someone else: commit, place, sentence of the harm. **Not** your explanation. Order: "Try to show that it is not true. Where is it perhaps already prevented?" Is it disproved: away, with a note why, so that the next one does not search again.
 
 ## Verdict
 
