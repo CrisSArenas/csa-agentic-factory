@@ -6,10 +6,10 @@
 |---|---|
 | Policy: "passwords are changed each 90 days". Login service: no | Either do it, or take it out. Here: take it out, the advice has changed |
 | 64 documents, last opened: audit of last year | Ten, one page each |
-| Everybody knows what to say to the auditor | Ask the newest employee |
-| Approved by somebody who left in 2023 | |
+| Everyone knows what to say to the auditor | Ask the newest employee |
+| Approved by someone who left in 2023 | A new owner by name, and a date each year |
 
-A deviation from your own rule is a find. So write only what you do.
+A deviation from your own rule is a finding. So write only what you do.
 
 ## B. Evidence on the last day
 
@@ -41,7 +41,7 @@ With reason, risk, owner, end. 30 exceptions for one measure: the measure is wro
 
 ## G. The tool will do it
 
-It connects to the cloud, and shows green checks. Good for evidence. It does not know if somebody really looks at the alarms. And it has wide reading rights: an important supplier itself.
+It connects to the cloud, and shows green checks. Good for evidence. It does not know if someone really looks at the alarms. And it has wide reading rights: an important supplier itself.
 
 ## H. A deviation in the audit
 
