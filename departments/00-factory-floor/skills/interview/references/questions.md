@@ -11,7 +11,7 @@ Take two or three, not all. Each with your suggestion.
 | "It must be faster" | "Which moment annoys you? Show it to me" |
 | "We want AI in it" | "What should be done at the end that is not done today?" |
 | "Like in the other program" | "What exactly do you like there? And what not?" |
-| "Everybody wants this" | "Who was the last one who asked? What did they say?" |
+| "Everyone wants this" | "Who was the last one who asked? What did they say?" |
 
 ## Edges
 
