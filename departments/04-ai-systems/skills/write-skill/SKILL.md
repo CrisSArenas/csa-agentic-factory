@@ -9,14 +9,14 @@ metadata:
 
 # Write skill
 
-A skill is a method that is read exactly when it is needed. It is worth it only where an agent without it does something **differently from what you want**. Most skills explain things that the model knows anyway, and thereby take room. So do not begin with writing. Begin with watching: where does it go wrong? These five places are your skill. And its most important line is the description, because without it nobody opens the rest.
+A skill is a method that is read exactly when it is needed. It is worth it only where an agent without it does something **differently from what you want**. Most skills explain things that the model knows anyway, and so take room. So do not begin with writing. Begin with watching: where does it go wrong? These five places are your skill. And its most important line is the description, because without it nobody opens the rest.
 
 Checked on 2027-01-01: [format of skills](https://agentskills.io/specification).
 
 ## When to use
 
 - You explain the same thing for the third time
-- A method of your team shall be followed by all
+- A method of your team should be followed by all
 - A skill does not open, opens wrongly, changes nothing
 - Too many skills, nobody knows which ones help
 
@@ -51,7 +51,7 @@ What it does, then "Use when ..." with the words that people really say. Up to 1
 
 ### 5. Steps
 
-Actions in order. Where several ways are right: say by what one decides. Where only one is right: say exactly which. An end that can be checked.
+Actions in order. Where several ways are right: say by what you decide. Where only one is right: say exactly which. An end that can be checked.
 
 ### 6. Details into files
 
@@ -77,7 +77,7 @@ Each time it did not help: a line changed, and not ten added. Date at things tha
 
 - Opens for 9 of 10, stays closed for 9 of 10
 - With it clearly better than without, on jobs that were not used for writing
-- Somebody else has used it without asking
+- Someone else has used it without asking
 - No secrets, scripts tested, `factory scan` clean
 
 ## Common mistakes
