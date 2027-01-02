@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: "Decides the shape of a system from needs with numbers: parts, owners of data, borders, what happens on bad days, and which choice can wait. Use when starting something new, before splitting a service, changing the main database or framework, when a system can no longer be changed without fear, for a design review, or when somebody proposes microservices, events or a rewrite."
+description: "Decides the shape of a system from needs with numbers: parts, owners of data, borders, what happens on bad days, and which choice can wait. Use when starting something new, before splitting a service, changing the main database or framework, when a system can no longer be changed without fear, for a design review, or when someone proposes microservices, events or a rewrite."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,27 +9,27 @@ metadata:
 
 # Architecture
 
-Architecture is the sum of the decisions that are **hard to change later**. There are fewer of them than one thinks: who owns which data, where the borders are, what must never be lost. Everything else may be wrong today and better tomorrow. So decide these few with care, and leave the rest open on purpose.
+Architecture is the sum of the decisions that are **hard to change later**. There are fewer of them than you think: who owns which data, where the borders are, what must never be lost. Everything else may be wrong today and better tomorrow. So decide these few with care, and leave the rest open on purpose.
 
 ## When to use
 
 - Something new, before the first code
 - A choice that is hard to take back: data store, splitting, main framework, form of events
 - "Nobody dares to touch this part anymore"
-- Somebody proposes services, events, or to write everything new
+- Someone proposes services, events, or to write everything new
 - A look at the design of others
 
 For one cloud: `aws-architecture` and its sisters. Form of an interface: `api-design`. Only tidying up: `refactor`.
 
 ## Safety first
 
-Thinking, drawing and trying is free. A decision that others must live with for years gets a yes of the owner, and stands in the `decision-log`.
+Thinking, drawing and trying is free. A decision that others must live with for years gets a yes from the owner, and is in the `decision-log`.
 
 ## Steps
 
 ### 1. Needs, with numbers
 
-Users, requests in the busiest minute, data now and growth, answer time, how much may be lost, how long may it be away, budget, **how many people will care for it**, laws. Guesses are fine, marked as such. Most systems are smaller than one believes.
+Users, requests in the busiest minute, data now and growth, answer time, how much may be lost, how long may it be away, budget, **how many people will care for it**, laws. Guesses are fine, marked as such. Most systems are smaller than people think.
 
 ### 2. What may never happen?
 
@@ -53,7 +53,7 @@ At most ten boxes. At each arrow: what goes over, how often, what if the other o
 
 ### 7. Walk through bad days
 
-One part is gone. Ten times the load. Wrong data come in. Somebody attacks. Somebody deletes everything. A supplier stops. For each: what does the user see, what happens by itself, who does what? Details: [bad days](references/bad-days.md).
+One part is gone. Ten times the load. Wrong data come in. Someone attacks. Someone deletes everything. A supplier stops. For each: what does the user see, what happens by itself, who does what? Details: [bad days](references/bad-days.md).
 
 ### 8. What can wait?
 
@@ -69,7 +69,7 @@ One picture, the three to five decisions with reason and price, what was not cho
 
 ## Done when
 
-- Somebody new understands the picture in five minutes
+- Someone new understands the picture in five minutes
 - Each box has a reason that a user would notice
 - The bad days were walked through with the people who run it
 - The thin path runs
@@ -90,3 +90,4 @@ One picture, the three to five decisions with reason and price, what was not cho
 | [references/bad-days.md](references/bad-days.md) | Going through failures |
 | [references/failures.md](references/failures.md) | Designs that hurt, and the way out |
 | [references/example.md](references/example.md) | Booking for 30 sports halls |
+| [assets/SYSTEM-PAGE.md](assets/SYSTEM-PAGE.md) | Writing it down: the form |
