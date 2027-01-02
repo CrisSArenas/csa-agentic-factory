@@ -23,7 +23,7 @@ The limit counts for a minute, but is watched in shorter pieces. 60 calls each m
 |---|---|
 | `AccessDeniedException: ... not authorized to perform: bedrock:InvokeModel` | Role. For profiles: also the models in the other regions |
 | `... with an explicit deny in a service control policy` | The rule for regions. The profile sends to a region that is forbidden. Use a profile that fits |
-| Model "is not available" or terms not accepted | Somebody with rights must accept the terms once |
+| Model "is not available" or terms not accepted | Someone with rights must accept the terms once |
 | `on-demand throughput isn't supported` | Use the inference profile instead of the model |
 | Foundry 401 | Keys are off, or wrong scope of the token |
 | Foundry `DeploymentNotFound` | Name of the **deployment**, and not of the model. New ones need some minutes |
@@ -57,4 +57,4 @@ Region on the other side of the world. Global endpoint, this time far away. Cach
 
 ## G. Retirement overlooked
 
-The model answers with an error, on a day that was in a mail to somebody who left. So: address of a group, list of models with dates each Monday, and never the last possible day.
+The model answers with an error, on a day that was in an email to someone who left. So: address of a group, list of models with dates each Monday, and never the last possible day.
