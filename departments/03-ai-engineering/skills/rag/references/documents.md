@@ -47,13 +47,13 @@ Search with small pieces (exact), and give the model the **section around it**. 
 
 `document_id`, `piece_no`, title, path, source with link, `valid_from`, `valid_until`, language, **rights**, check sum of the text, version of the embedding model.
 
-With the check sum: only calculate anew what has changed.
+With the check sum: only calculate again what has changed.
 
 ## Updating
 
 - Changed: delete all pieces of the document, write the new ones, in one step
 - Deleted: compare each night the list of the source with that of the index. What is missing there goes
-- Other embedding model: **everything** anew, in a new index beside it, then exchange. Never mix
+- Other embedding model: **everything** again, in a new index beside it, then exchange. Never mix
 
 ## Contradictions
 
