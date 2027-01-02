@@ -16,7 +16,7 @@ metadata:
 - Each repair of a security hole
 - Report of a pentest says "please check again"
 - Repair looks like "if the text contains `../`, refuse"
-- Before closing a find
+- Before closing a finding
 
 Searching for more of the same: `variant-hunt`. Judging a change in general: `security-diff`. Confirming that it was a hole at all: `verify-finding`.
 
