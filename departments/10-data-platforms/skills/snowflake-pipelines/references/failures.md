@@ -12,7 +12,7 @@ select system$pipe_status('DB.SCH.ORDERS_PIPE');
 
 | You see | Cause | Do |
 |---|---|---|
-| `PAUSED` | Somebody paused the pipe, its schema or the account | `show parameters like 'PIPE_EXECUTION_PAUSED' in pipe ...` shows the level. Resume there |
+| `PAUSED` | Someone paused the pipe, its schema or the account | `show parameters like 'PIPE_EXECUTION_PAUSED' in pipe ...` shows the level. Resume there |
 | Paused for more than 14 days | The pipe is stale. Files waiting longer are dropped | `system$pipe_force_resume` with the staleness option (**changes**), then load the gap with part D |
 | `STOPPED_STAGE_ALTERED` | The address of the stage was changed | The pipe must be replaced, part C |
 | `RUNNING`, and `lastReceivedMessageTimestamp` is old or missing | Events of the storage do not reach Snowflake | Check the event rule of the bucket, its prefix and the queue |
