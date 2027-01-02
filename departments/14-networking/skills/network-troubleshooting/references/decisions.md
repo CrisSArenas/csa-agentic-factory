@@ -44,7 +44,7 @@ Order: save the old settings, set the timer, change, test **with a new connectio
 - Keep the old address working for at least twice as long as the old TTL. Some clients ignore it.
 - Write down what must work and what must **not** work after the change. Test both lists.
 
-## When to stop and call somebody
+## When to stop and call someone
 
 - The way goes through a provider or partner: send them the time in UTC, both addresses, the port, and the captures of both ends
 - You would have to weaken a protection to go on
