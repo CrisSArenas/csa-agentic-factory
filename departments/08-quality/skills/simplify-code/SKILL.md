@@ -59,7 +59,7 @@ Small steps, each one green. After something red: take the step back, do not rep
 
 ### 8. Compare
 
-The same outputs as before for the same inputs, including errors. Let somebody who does not know the code read it: faster?
+The same outputs as before for the same inputs, including errors. Let someone who does not know the code read it: faster?
 
 ### 9. Stop
 
