@@ -65,7 +65,7 @@ Price: 380 x 0.38 x 1.6 = 231.
 
 ## 7. Lawyers
 
-Read the 31, the 6, all 148 with finds, and 40 of the 226 **without** a find. In these 40: 0 missed. So the real rate could still be up to about 7.5%, that is up to 17 contracts. Too much? They read the 60 largest of them too. 0.
+Read the 31, the 6, all 148 with finds, and 40 of the 226 **without** a finding. In these 40: 0 missed. So the real rate could still be up to about 7.5%, that is up to 17 contracts. Too much? They read the 60 largest of them too. 0.
 
 Time of the lawyers: 4 days instead of 15.
 
