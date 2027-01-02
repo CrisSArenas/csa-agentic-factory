@@ -21,7 +21,7 @@ Commands for each system are in [commands.md](commands.md).
 ### The signature is wrong (DNSSEC)
 
 - **Sign:** `SERVFAIL`, but with checking switched off the answer comes.
-- **Repair:** at the owner of the zone: an old key or a missing step after a change of provider. Do not switch off checking for everybody.
+- **Repair:** at the owner of the zone: an old key or a missing step after a change of provider. Do not switch off checking for everyone.
 
 ### Only large answers fail
 
@@ -29,7 +29,7 @@ Commands for each system are in [commands.md](commands.md).
 
 ## B. The connection is refused
 
-Somebody said no, so the way to the host works.
+Someone said no, so the way to the host works.
 
 1. Does the service run? `ss -ltnp` on the server.
 2. On which address does it listen? `127.0.0.1:5432` accepts only the machine itself. `0.0.0.0` or `[::]` accepts from outside.
