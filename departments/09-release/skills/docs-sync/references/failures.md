@@ -41,7 +41,7 @@ It described a setting which does not exist. Ask for a source for each statement
 
 ## Something secret was in the docs
 
-A real key, a name of a customer, an internal address. Replace the key first, then clean the page, and then look for copies: archive, search engine, downloads, history. See `secret-sweep`. Afterwards: fixed sample values in one list, which everybody uses.
+A real key, a name of a customer, an internal address. Replace the key first, then clean the page, and then look for copies: archive, search engine, downloads, history. See `secret-sweep`. Afterwards: fixed sample values in one list, which everyone uses.
 
 ## Generated docs that nobody understands
 
