@@ -5,7 +5,7 @@
 | | Good | Know |
 |---|---|---|
 | Cloud Run service | Any container, to zero, several requests at once in one copy | A request may last 60 minutes at most, 5 by default. Nothing stays on the disk |
-| Cloud Run job | Runs once, in parallel parts, for hours or days | |
+| Cloud Run job | Runs once, in parallel parts, for hours or days | It is not called by HTTP. Start it by time or by hand |
 | Worker pool | Takes work from a queue, always on | No automatic scaling by HTTP. Plan the number, or control it |
 | GKE Autopilot | Kubernetes without caring for nodes. You pay for what pods ask for | Requests must be right |
 | GKE Standard | Own nodes, special things | `kubernetes-design` |
@@ -62,7 +62,7 @@ Eventarc brings events of Google services (a file has arrived) to Cloud Run.
 | | RTO | Know |
 |---|---|---|
 | One region, high availability | A zone: about a minute for Cloud SQL | The normal case |
-| Plus reading copy of the database elsewhere | An hour | Somebody must make it the main one. Practise |
+| Plus reading copy of the database elsewhere | An hour | Someone must make it the main one. Practise |
 | Two, Cloud Run in both | Minutes for reading | Writing still goes to one |
 | Spanner, in several regions | Seconds | Price |
 
