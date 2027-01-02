@@ -9,7 +9,7 @@ Article numbers always have the form AA-1234. If a sign cannot be read, write th
 as it stands into "unreadable". Do not complete it: a wrong number orders the wrong part.
 ```
 
-Plus schema. Let it give the **place** too ("line 7"), then code can check whether the number really stands there. This finds inventions for almost no money.
+Plus schema. Let it give the **place** too ("line 7"), then code can check whether the number really is written there. This finds inventions for almost no money.
 
 ## Sort (classify)
 
@@ -24,7 +24,7 @@ One question, yes or no, reason before the verdict. See `evals`, graders.
 
 ## Write
 
-Give: for whom, what they shall do afterwards, facts, length, a real good example, and what must **not** be in it. Facts only from the list: "If something is missing, write [MISSING: price]." Code searches for `[MISSING`.
+Give: for whom, what they should do afterwards, facts, length, a real good example, and what must **not** be in it. Facts only from the list: "If something is missing, write [MISSING: price]." Code searches for `[MISSING`.
 
 ## Summarize
 
