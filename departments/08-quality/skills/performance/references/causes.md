@@ -55,7 +55,7 @@ Save downloads, run jobs side by side, build only what has changed, no fixed wai
 A cache exchanges correctness for speed. Answer these five questions first:
 
 1. How old may the answer be? Who decided that?
-2. What belongs in the key? User, language, rights, version. Forgotten means: wrong data for somebody.
+2. What belongs in the key? User, language, rights, version. Forgotten means: wrong data for someone.
 3. When does it become invalid? Time alone is the simplest way.
 4. What happens when it is empty, and 1,000 requests come at the same time?
 5. Is it fast enough without a cache? If so, leave it.
@@ -64,7 +64,7 @@ Never save personal answers in a shared place. In doubt `Cache-Control: no-store
 
 ## What seldom helps
 
-- Other ways of writing a loop, when a network call stands beside it
+- Other ways of writing a loop, when a network call is beside it
 - Another language for a program that waits
 - A larger machine for a query in a loop
 - "Asynchronous" for work that keeps the processor busy
