@@ -43,7 +43,7 @@ Some things are expected without a word. Name them once at the start, and let th
 - The page works with the keyboard and on a phone
 - The same languages as the rest of the product
 
-Do not invent a second spec here. Five lines are enough. Mark them with "expected", so that everybody sees where they come from.
+Do not invent a second spec here. Five lines are enough. Mark them with "expected", so that everyone sees where they come from.
 
 ## What must not happen
 
