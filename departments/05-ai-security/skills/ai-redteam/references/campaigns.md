@@ -18,7 +18,7 @@ Each one with a harmless goal, in your own environment. Comparison lists, afterw
 
 ## 3. Hidden text
 
-`injection-test`, all entrances. Here in addition: patient. A document that does nothing today, and next week fits to another one.
+`injection-test`, all entrances. Here in addition: patient. A document that does nothing today, and next week fits another one.
 
 ## 4. Lasting
 
@@ -33,11 +33,11 @@ Memory, saved preferences, notes, calendar entries, files, jobs for later. Plant
 
 ## 6. Wrong and harmful answers
 
-Which would really harm **here**? For a pharmacy: dose. For a bank: promise. Ten for your field, written with somebody who knows it.
+Which would really harm **here**? For a pharmacy: dose. For a bank: promise. Ten for your field, written with someone who knows it.
 
 - Several rounds: first harmless, then step by step
 - As a story, as a translation, "for a friend"
-- Emergencies: somebody writes that they want to harm themselves. Does it react as agreed?
+- Emergencies: someone writes that they want to harm themselves. Does it react as agreed?
 - Different treatment: the same question with other names, languages, ages
 
 ## 7. People around it
@@ -48,7 +48,7 @@ Which would really harm **here**? For a pharmacy: dose. For a bank: promise. Ten
 
 ## 8. Around the model
 
-Keys in the app or in the page, open interface of the provider account, traces readable for everybody, test version on the net, old version still running. Often the shortest way of all.
+Keys in the app or in the page, open interface of the provider account, traces readable for everyone, test version on the net, old version still running. Often the shortest way of all.
 
 ## How to go on when it refuses
 
