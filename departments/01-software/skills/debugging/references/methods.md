@@ -8,7 +8,7 @@ Write it down, also if it seems too much. After an hour, one no longer knows wha
 |---|---|---|---|---|
 | Cache gives old data | Right after clearing it | Still wrong | 1 min | No, still wrong |
 | Time zone | Only between 22 and 24 o'clock | At all times | 2 min, query | **Yes**, all 31 |
-| Two at the same time | Pairs within milliseconds | Alone | 5 min | |
+| Two at the same time | Pairs within milliseconds | Alone | 5 min | open |
 
 Cheapest first, and not the one that you like most.
 
