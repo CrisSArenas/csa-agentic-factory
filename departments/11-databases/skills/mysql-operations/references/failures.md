@@ -24,7 +24,7 @@
 
 ### `Waiting for table metadata lock`
 
-- **Meaning:** an `ALTER` waits for somebody who uses the table, and **everybody else** waits behind the `ALTER`, even for a simple `SELECT`.
+- **Meaning:** an `ALTER` waits for someone who uses the table, and **everyone else** waits behind the `ALTER`, even for a simple `SELECT`.
 - **Prove:** script 2, part B. The blocker may be a transaction that only read, and never ended.
 - **Repair now:** stop the `ALTER`, not the readers. Traffic flows at once. Then end or wait for the old transaction, and try again with a short `lock_wait_timeout`.
 
@@ -53,7 +53,7 @@
 
 ### It stopped with an error
 
-Typical: 1062 (the row exists already) or 1032 (the row is not there). Both mean: **the data is already different.** Somebody wrote on the replica, or an old crash lost something.
+Typical: 1062 (the row exists already) or 1032 (the row is not there). Both mean: **the data is already different.** Someone wrote on the replica, or an old crash lost something.
 
 1. Save the message, the transaction id and the state of both sides.
 2. Find the difference for this table.
