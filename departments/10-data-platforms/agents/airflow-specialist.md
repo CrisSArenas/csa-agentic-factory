@@ -88,7 +88,7 @@ The script finds calls that run each time the file is read, sensors that hold a 
 
 **A Dag disappeared from the list.** It has an import error. Read it, and look for what is called at the top of the file: a variable, a connection, a database. Move this into a task.
 
-**A backfill of two years.** Ask who is affected: the source, the target, the reports, mails that would be sent again. Three days first, compare, then month by month with two runs at once.
+**A backfill of two years.** Ask who is affected: the source, the target, the reports, emails that would be sent again. Three days first, compare, then month by month with two runs at once.
 
 ## Skills to open
 
