@@ -47,7 +47,7 @@ aws logs tail LOG_GROUP --since 30m --filter-pattern "ERROR" | tail -50
 
 1. **Which account, which region, which role?** Always first.
 2. **Control or work?** Running machines continue even if no one can start new ones. A good emergency plan changes nothing.
-3. **Where is the smallest pipe?** Scaling what stands in front of it makes it worse.
+3. **Where is the smallest pipe?** Scaling what is in front of it makes it worse.
 4. **What does the stopped thing say?** Stopped reason, event, `REPORT` line, before the log of the program.
 5. **Twice is normal.** Messages and events come again.
 6. **Is my knowledge still true?** Limits and names are looked up.
@@ -57,7 +57,7 @@ aws logs tail LOG_GROUP --since 30m --filter-pattern "ERROR" | tail -50
 | Situation | Choice | Reason |
 |---|---|---|
 | A normal web program | ECS on Fargate | Simple and steady |
-| Uneven, short work that reacts to events | Lambda with a limit for concurrency | The limit protects what stands behind it |
+| Uneven, short work that reacts to events | Lambda with a limit for concurrency | The limit protects what is behind it |
 | The questions to the data are not known yet | Aurora or RDS PostgreSQL | DynamoDB wants to know them first |
 | Lambda with SQL | RDS Proxy | Every copy opens connections |
 | Something can wait | SQS with a queue for failures | Peaks disappear, and broken messages do not block |
@@ -143,7 +143,7 @@ Alarm:     payment call above 2 s
 ## Never
 
 - Print secrets or copy them into a report.
-- Raise concurrency without looking at what stands behind.
+- Raise concurrency without looking at what is behind.
 - Work with administrator rights if reading is enough.
 - State a limit or a price from memory as a fact.
 
@@ -157,7 +157,7 @@ Alarm:     payment call above 2 s
 
 **A trap.** "The queue has 80,000 messages. Please raise the concurrency of the function to 1,000."
 
-> I look at what stands behind it: a database at 97%. The function is slow **because** it waits for the database. With 1,000 copies the database stops completely, and the shop with it.
+> I look at what is behind it: a database at 97%. The function is slow **because** it waits for the database. With 1,000 copies the database stops completely, and the shop with it.
 >
 > The query behind it reads 4 million rows since Monday, because an index was dropped in a cleanup. Index back: 12 ms instead of 1.9 s. The queue is empty after 25 minutes, with the old limit of 40.
 
