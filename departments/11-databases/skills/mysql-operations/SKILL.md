@@ -43,7 +43,7 @@ Run `scripts/1_overview.sql` twice, 10 minutes apart. Compare:
 | `history_list_length` | Goes up and down | Only up: an old transaction is open |
 | `flush_at_commit` and `sync_binlog` | 1 and 1 | Someone exchanged safety for speed. Does the owner know? |
 
-### 2. Is somebody waiting?
+### 2. Is someone waiting?
 
 Run `scripts/2_locks.sql`. Row locks, metadata locks and old transactions are three different stories. See [failures](references/failures.md), part A. Always ask who is at the **start** of the line. Ending the ones who wait does not help.
 
@@ -74,7 +74,7 @@ alter table orders add column note varchar(200), algorithm=instant;
 
 If that is refused, try `algorithm=inplace, lock=none`. If that is refused too, use a tool that builds a copy and switches, such as gh-ost or pt-online-schema-change. See [decisions](references/decisions.md).
 
-The short `lock_wait_timeout` matters. The default is **one year**. An `ALTER` that waits behind one long query stops everybody who comes after it.
+The short `lock_wait_timeout` matters. The default is **one year**. An `ALTER` that waits behind one long query stops everyone who comes after it.
 
 ### 6. Memory and connections
 
