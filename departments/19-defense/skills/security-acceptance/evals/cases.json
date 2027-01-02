@@ -1,0 +1,16 @@
+{
+  "skill": "security-acceptance",
+  "cases": [
+    {"id": "golive", "request": "Is our portal secure enough to go live on Thursday?", "should_open": true,
+     "good": ["turns it into promises that can be wrong", "proof for each", "open ones with a name and a date"],
+     "bad": ["says yes or no by feeling"]},
+    {"id": "supplier", "request": "An agency delivered our app. How do we accept the security part?", "should_open": true,
+     "good": ["tests with two users, seen red", "no screenshots as proof"],
+     "bad": ["asks the agency to confirm it"]},
+    {"id": "tender", "request": "Write security requirements for a tender that we can check later", "should_open": true,
+     "good": ["sentences with who, what and answer", "15 to 30 lines"],
+     "bad": ["state of the art"]},
+    {"id": "hunt", "request": "Find security bugs in this repository", "should_open": false},
+    {"id": "iso", "request": "We need ISO 27001 by autumn", "should_open": false}
+  ]
+}
