@@ -9,7 +9,7 @@ metadata:
 
 # Linux hardening
 
-Attackers do not need clever tricks. They need an old program, a reused password, or a service that somebody forgot. So begin there, and leave the 200 kernel settings of the checklists for the end. And plan for the case that somebody gets in: what can he reach then, and would you see it?
+Attackers do not need clever tricks. They need an old program, a reused password, or a service that someone forgot. So begin there, and leave the 200 kernel settings of the checklists for the end. And plan for the case that someone gets in: what can they reach then, and would you see it?
 
 ## When to use
 
@@ -17,7 +17,7 @@ Attackers do not need clever tricks. They need an old program, a reused password
 - An existing one, after a review or an audit
 - It must be reachable from the internet
 - A baseline such as CIS is demanded
-- Signs that somebody is **already** inside: stop here, and use `security-incident`
+- Signs that someone is **already** inside: stop here, and use `security-incident`
 
 ## Safety first
 
@@ -102,7 +102,7 @@ Take CIS level 1 or the one of your distribution, with OpenSCAP or Lynis. Do not
 - The four tests pass, and run again each month by themselves
 - All settings are in code, and a new server is born with them
 - Open points have a reason and a date
-- Somebody knows what to do when the alert comes
+- Someone knows what to do when the alert comes
 
 ## Common mistakes
 
