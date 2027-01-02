@@ -33,16 +33,16 @@ Spanner, Bigtable, and also names in Cloud Storage: keys with a date or a rising
 
 - Counting everything: costs one reading for each group of index entries, and time. Keep the sum beside it.
 - One document that many change at once: about one change a second is good, more gets slow. Split the counter.
-- Rules that are open "for the test". The database stands on the internet. Rules with tests, before the first user.
+- Rules that are open "for the test". The database is on the internet. Rules with tests, before the first user.
 
 ## F. High availability that is none
 
 | | |
 |---|---|
 | Cloud SQL without the switch "regional" | A zone dies, and the database with it |
-| Managed group of machines in **one** zone | |
+| Managed group of machines in **one** zone | One zone fails, and all are gone |
 | The standby is not a reading copy. You pay for it, and it waits | That is right, and nobody has told the finance department |
-| Login: everything needs one service in one region | |
+| Login: everything needs one service in one region | This region fails, and nobody gets in |
 
 Switching over in Cloud SQL cuts all connections. Does the program try again? Most faults after a switch are **there**.
 
