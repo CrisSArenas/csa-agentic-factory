@@ -4,7 +4,7 @@
 
 | Sign | Cause | Repair |
 |---|---|---|
-| Cache at the maker is always 0 | The gateway adds something at the front (time, id), sorts anew, or changes between keys | Compare the request that **leaves** with the one that came |
+| Cache at the maker is always 0 | The gateway adds something at the front (time, id), sorts again, or changes between keys | Compare the request that **leaves** with the one that came |
 | Streaming comes in one piece | It collects. Or a proxy in front does | Switch off buffering |
 | `thinking`, `cache_control`, unknown field refused or swallowed | Translation into another form | Original way without translating |
 | Error of the maker becomes 500 | The text is lost | Pass on code, text and request id |
