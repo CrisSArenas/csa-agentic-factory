@@ -17,11 +17,11 @@ Does not get it: gives up, nobody was hurt, try again in a minute.
 
 | Wish | Hard way | Gentle way |
 |---|---|---|
-| New column | With a changing default (`random()`, `clock_timestamp()`): writes the table anew | Without, or with a fixed default: immediate |
+| New column | With a changing default (`random()`, `clock_timestamp()`): writes the table again | Without, or with a fixed default: immediate |
 | Must not be empty | `SET NOT NULL` reads everything under a lock | `ADD CONSTRAINT c CHECK (x IS NOT NULL) NOT VALID`, then `VALIDATE CONSTRAINT c`, then `SET NOT NULL` (uses the check), drop the check |
 | Index | `CREATE INDEX` blocks writing | `CREATE INDEX CONCURRENTLY`, not inside a transaction. Broken off? An invalid index remains: drop it, again |
 | Foreign key | Reads both tables | `NOT VALID`, later `VALIDATE` |
-| Other type | Mostly writes everything anew | New column, phases. Fine: `varchar(50)` to `varchar(100)` or `text` |
+| Other type | Mostly writes everything again | New column, phases. Fine: `varchar(50)` to `varchar(100)` or `text` |
 | Rename | Immediate, but breaks each reader | New beside old |
 | Drop a column | Immediate | The danger is the reader, and not the lock |
 
@@ -42,7 +42,7 @@ Online index needs the right edition. `sp_rename` breaks readers, also in views.
 
 ## Warehouses
 
-Hardly locks, but: a new type often means writing everything anew, and that costs. Changing clustering moves data for days. Views with `SELECT *` do not see new columns, or break. See the skills of the platform.
+Hardly locks, but: a new type often means writing everything again, and that costs. Changing clustering moves data for days. Views with `SELECT *` do not see new columns, or break. See the skills of the platform.
 
 ## Look while it runs
 
