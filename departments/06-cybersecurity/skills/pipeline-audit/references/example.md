@@ -20,7 +20,7 @@ Program is to become open source on Friday. "Look over the code again." Code was
 
 ## 3. The three
 
-**A, `preview.yml`.** `pull_request_target`, fetches the proposal, `npm ci && npm run build`, puts a preview on the net. Secret: cloud key. So: each stranger writes a `postinstall`, opens a proposal, has the key. In the private repository it was fine. On Friday it would have been open to everybody.
+**A, `preview.yml`.** `pull_request_target`, fetches the proposal, `npm ci && npm run build`, puts a preview on the net. Secret: cloud key. So: each stranger writes a `postinstall`, opens a proposal, has the key. In the private repository it was fine. On Friday it would have been open to everyone.
 
 **B, `triage.yml`.** Started by new issues. An agent reads the issue, sets labels, comments. Token: `contents: write`, "was easier". Title is put in with `${{ }}`.
 
@@ -34,7 +34,7 @@ Tried in a test repository, title: `"; echo BLUEBIRD; "`. Log: `BLUEBIRD`. Direc
 |---|---|
 | A | Two workflows. Building without secrets. Second one puts up finished files, only after a person has set an approval, in an environment with a key only for the preview |
 | B | Title as a variable. Agent: reading only, gives back `{"labels": [...], "area": "..."}`. Second job: only labels from a list |
-| C | Only people with writing rights, checked by code. Machine new each time, in an own network |
+| C | Only people with writing rights, checked by code. Machine new each time, in a separate network |
 | Rights | `permissions: {}` everywhere, then singly. 2 workflows failed on the first day, 1 right each |
 | Actions | All 31 on commits, tool proposes updates after 7 days |
 | Secrets | 6 unused deleted **and** made invalid. 8 into environments. Cloud by OIDC: 3 long keys away |
@@ -43,7 +43,7 @@ Tried in a test repository, title: `"; echo BLUEBIRD; "`. Log: `BLUEBIRD`. Direc
 
 ## 5. OIDC, tried
 
-First version: `repo:firm/prog:*`. Trial from an own branch without approval: got the key for production. Changed to `environment:production`. Trial: refused.
+First version: `repo:firm/prog:*`. Trial from a separate branch without approval: got the key for production. Changed to `environment:production`. Trial: refused.
 
 ## 6. After opening
 
