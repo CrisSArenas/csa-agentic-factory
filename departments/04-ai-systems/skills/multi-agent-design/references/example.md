@@ -44,7 +44,7 @@ No manager. A loop.
 
 Cheaper, because each window is small.
 
-The missing one: clause in an attachment in Portuguese, scanned. Order of A added: "attachments too, all languages". Scans: read anew with OCR.
+The missing one: clause in an attachment in Portuguese, scanned. Order of A added: "attachments too, all languages". Scans: read again with OCR.
 
 ## 5. Second view for finding
 
