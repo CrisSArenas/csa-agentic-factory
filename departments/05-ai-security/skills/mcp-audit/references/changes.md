@@ -44,17 +44,17 @@ In larger companies: a gate in front, through which all go: list of allowed serv
 
 ## Publishing your own
 
-What you would like to see from others: fixed versions, short list of what it reads, sends and changes, small scopes, changes announced, an address for reporting holes, signed packages. And an own test: has a description changed without the version having changed? Red.
+What you would like to see from others: fixed versions, short list of what it reads, sends and changes, small scopes, changes announced, an address for reporting holes, signed packages. And a separate test: has a description changed without the version having changed? Red.
 
 ## When is a change bad?
 
 | Change | Look |
 |---|---|
 | Typing error, clearer sentence | Take it over, store the new list |
-| New tool | Off, until somebody needs it. Then check as new |
+| New tool | Off, until someone needs it. Then check as new |
 | New free text parameter | What for? Where does it go? |
 | Description speaks about other tools, or about the user | Off, ask |
 | A tool has become "reading" by hint | Hints prove nothing. Try it with the test account |
 | Tool is gone | Who used it? |
 
-The new list only becomes `approved.json` after somebody has read the difference. Never let a program store it by itself.
+The new list only becomes `approved.json` after someone has read the difference. Never let a program store it by itself.
