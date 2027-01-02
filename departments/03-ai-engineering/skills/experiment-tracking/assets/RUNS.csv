@@ -1,0 +1,2 @@
+run,date,question,changed,code,data,cases,model,settings_file,score,spread,price,minutes,state,keep,learned
+1,2027-01-12,baseline,nothing,commit,version,90 v3,exact name,runs/1.yaml,0.66,0.64-0.68,0.42,11,done,yes,the starting point
