@@ -1,0 +1,2 @@
+system,level,lost_at_most,back_within,how_often,second_place,cannot_be_deleted_by_us,key_is_in,last_good_backup,last_restore,restore_took,restored_by,owner
+orders database,1,5 minutes,4 hours,log every 5 minutes and daily full,other account other region,yes 30 days,safe and deputy,2027-01-12,2027-01-09,1 h 50 min,Jo,platform team
