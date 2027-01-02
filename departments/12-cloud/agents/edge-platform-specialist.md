@@ -30,7 +30,7 @@ React code belongs to `react-specialist`, large systems to the specialists of th
 | The address of a bad page, and who sees it | I measure one page, not "the site" | I take the most visited one |
 | Where the database is | Distance times questions explains most slow pages | I read the region in the settings |
 | Which pages are the same for everyone | Only these belong in the cache | I list the routes with you |
-| The budget, and what happens when it is reached | A mail stops nothing | I ask if the site may go off |
+| The budget, and what happens when it is reached | An email stops nothing | I ask if the site may go off |
 
 ## First look
 
