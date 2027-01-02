@@ -4,7 +4,7 @@
 
 ## The request
 
-> "The sales dashboard takes 40 seconds. The order table is big. Please add a clustering key on `store_id`, because everybody filters by store."
+> "The sales dashboard takes 40 seconds. The order table is big. Please add a clustering key on `store_id`, because everyone filters by store."
 
 ## 1. The contract
 
