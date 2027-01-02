@@ -8,13 +8,13 @@ Question. Read it, answer in four sentences. No skill.
 
 ## 2. 9:10 "The button should say 'Save' and not 'Submit'."
 
-Small, easy to undo. Said: "Changed in one place, tests run, here is a picture." While searching: the word also stands in the Spanish text. Asked, yes, changed too. Six minutes.
+Small, easy to undo. Said: "Changed in one place, tests run, here is a picture." While searching: the word is also in the Spanish text. Asked, yes, changed too. Six minutes.
 
 ## 3. 9:20 "Can you quickly delete old customers? The list is long."
 
 The word "quickly". What happens if it goes wrong? Data are gone. **Not small.**
 
-Said back: "You want customers without an order for five years to disappear from the list in sales. Shall they be deleted, or only hidden?" Answer: "Hidden is enough, of course!"
+Said back: "You want customers without an order for five years to disappear from the list in sales. Should they be deleted, or only hidden?" Answer: "Hidden is enough, of course!"
 
 Path: hide, a field and a filter. Care: normal. The deletion would have taken invoices with it that must be kept for ten years.
 
@@ -32,19 +32,19 @@ Platform named. The map: `snowflake-cost`. Only this one opened, and in it only 
 
 Fault, hurts now. How many people, which pages? All. `incident`. First question there: what changed yesterday? A release at 17:40. Going back, 11:12. Then, calmly, `debugging`.
 
-Had `performance` been opened first, one would have measured beautifully for an hour, while people waited.
+Had `performance` been opened first, you would have measured beautifully for an hour, while people waited.
 
-## 7. 11:30 "Three things: export as CSV, a new logo, and somebody says our login is unsafe."
+## 7. 11:30 "Three things: export as CSV, a new logo, and someone says our login is unsafe."
 
 Three paths:
 
 | | Path | Order |
 |---|---|---|
-| Login | "Who says it, what exactly?" A mail from a stranger, with a screenshot of another customer's data. `security-incident` | **Now** |
+| Login | "Who says it, what exactly?" An email from a stranger, with a screenshot of another customer's data. `security-incident` | **Now** |
 | CSV | `spec` with five lines, `build` | Tomorrow |
 | Logo | Small | In between |
 
-The most important thing stood in the last half sentence.
+The most important thing was in the last half sentence.
 
 ## What was opened?
 
@@ -61,7 +61,7 @@ Seven requests, and never more than one skill open at a time.
 
 ## What to notice
 
-- "Quickly" stood at the most dangerous one.
+- "Quickly" was at the most dangerous one.
 - "We need an app" was a page.
 - The size of the work had nothing to do with the care it needed: number 3 was one line of SQL.
 
