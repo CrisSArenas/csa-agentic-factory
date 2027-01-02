@@ -9,7 +9,7 @@ State of 2027-01-01. Look at the pages.
 | TypeScript | 7.1. Since 7.0 (July 2026) the compiler is written in Go: about ten times faster | 6.0 was the last one of the old kind, and a bridge: what it reports as outdated is **gone** in 7. So go over 6 |
 | Node.js | 26 and 24 are LTS. 22 ends on 30 April 2027 | Even numbers for production |
 
-Tools that use the compiler from inside (own transformers, some lint plugins) need a version that fits to 7. Look at them **before** the upgrade.
+Tools that use the compiler from inside (own transformers, some lint plugins) need a version that fits 7. Look at them **before** the upgrade.
 
 ## Does TypeScript have to be built at all?
 
