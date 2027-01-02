@@ -11,7 +11,7 @@
 | Check | `npm test upload` | "looks good" |
 | Risk | high, normal, low | all high |
 
-The title says what is **true** afterwards. Then one sees whether it is.
+The title says what is **true** afterwards. Then you see whether it is.
 
 ## Checks that are no tests
 
@@ -44,20 +44,20 @@ open -> claimed -> done
 ```
 
 - **open**: may be taken, if its needs are done
-- **claimed**: somebody works on it, with a time. After `claim_minutes` another one may take it over
+- **claimed**: someone works on it, with a time. After `claim_minutes` another one may take it over
 - **done**: the check has passed. The tool notes when, and with which result
-- **stuck**: cannot go on. Reason is a must
-- **dropped**: will not be done. Also with a reason, because somebody will ask
+- **stuck**: cannot go on. Reason is required
+- **dropped**: will not be done. Also with a reason, because someone will ask
 
 ## Files
 
-They protect against collisions: `next` gives out nothing that touches the files of a running task. So write them as **narrow** as possible. `src/**` for a small change blocks everybody.
+They protect against collisions: `next` gives out nothing that touches the files of a running task. So write them as **narrow** as possible. `src/**` for a small change blocks everyone.
 
 During `factory run`, an agent that changes something outside of its files is refused. If it was needed: change the task, with a note why.
 
 ## How many?
 
-For the next days: 5 to 20. Everything else belongs to where you collect ideas, and not here. A board that one can see at a glance is used. A long one is not.
+For the next days: 5 to 20. Everything else belongs to where you collect ideas, and not here. A board that you can see at a glance is used. A long one is not.
 
 ## Words that help
 
@@ -70,7 +70,7 @@ For the next days: 5 to 20. Everything else belongs to where you collect ideas, 
 | `factory board --watch` | Stays open and shows what changes |
 | `factory board log` | What happened when |
 | `factory board reopen T-01` | The check was wrong, or it came back |
-| `factory board drop T-01 --why "..."` | |
+| `factory board drop T-01 --why "..."` | It is no longer needed. The reason stays in the log |
 
 ## Titles: what is true afterwards
 
@@ -80,6 +80,6 @@ For the next days: 5 to 20. Everything else belongs to where you collect ideas, 
 | "Tests" | "A wrong password gives 401, tested" |
 | "Refactor orders" | "Orders are calculated in one place" |
 | "Talk to Ines" | "Ines has decided about the limit" |
-| "Deploy" | "Version 1.8 runs for everybody" |
+| "Deploy" | "Version 1.8 runs for everyone" |
 
-One can say yes or no to each on the right side. On the left side, nobody ever knows if it is ready.
+You can say yes or no to each on the right side. On the left side, nobody ever knows if it is ready.
