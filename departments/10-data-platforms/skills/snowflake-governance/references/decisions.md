@@ -9,7 +9,7 @@
 | Direct grant to a user | A private test with one colleague | Hard to audit. Not for production |
 | System roles | The work in their name: users in `USERADMIN`, grants in `SECURITYADMIN`, objects in `SYSADMIN` | Do not add your own rights to them |
 
-**How many?** Start with read and write for each schema, and one role for each job. If every person has an own role, you have users twice. If one role fits everyone, you have no roles.
+**How many?** Start with read and write for each schema, and one role for each job. If every person has a separate role, you have users twice. If one role fits everyone, you have no roles.
 
 **Secondary roles** add up the rights of all roles of a user. That is practical for people, and it hides errors in tests. Creating objects always uses the primary role only.
 
