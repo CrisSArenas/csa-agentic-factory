@@ -9,7 +9,7 @@ metadata:
 
 # Monitoring stack
 
-Monitoring answers three questions, and each one wants another tool: **Is something wrong?** (numbers and alarms), **where?** (numbers by part, traces), **why?** (logs, profiles). Who mixes them, writes 40 TB of logs to find out that the shop is down.
+Monitoring answers three questions, and each one wants another tool: **Is something wrong?** (numbers and alarms), **where?** (numbers by part, traces), **why?** (logs, profiles). Whoever mixes them writes 40 TB of logs to find out that the shop is down.
 
 ## When to use
 
@@ -64,15 +64,15 @@ series = copies x routes x codes x limits of the histogram
 
 ### 6. Logs: fewer, and readable by machines
 
-JSON, one line for an event, with time, level, service, trace number. Levels mean something: `ERROR` = somebody should look. In normal running: a line for each important thing that happened, and not for each step. See [decisions](references/decisions.md) for what to keep how long.
+JSON, one line for an event, with time, level, service, trace number. Levels mean something: `ERROR` = someone should look. In normal running: a line for each important thing that happened, and not for each step. See [decisions](references/decisions.md) for what to keep how long.
 
 ### 7. Dashboards in three layers
 
-1. One page: are the users fine? For everybody, on the wall
+1. One page: are the users fine? For everyone, on the wall
 2. One for each service: the four numbers, releases as lines, things it needs
 3. Details, for the search
 
-Each page answers **one** question, and it stands at the top. What nobody opened for 90 days goes away.
+Each page answers **one** question, and it is at the top. What nobody opened for 90 days goes away.
 
 ### 8. Alarms
 
@@ -111,6 +111,6 @@ Break something on purpose in the test system: program off, slow database, full 
 | Open | When |
 |---|---|
 | [references/decisions.md](references/decisions.md) | Tools, what to keep, push or pull, cost |
-| [references/promql.md](references/promql.md) | The queries that one needs, with traps |
+| [references/promql.md](references/promql.md) | The queries that you need, with traps |
 | [references/failures.md](references/failures.md) | No data, too much, wrong numbers |
 | [references/example.md](references/example.md) | 11,400 a month became 3,100 |
