@@ -18,7 +18,7 @@ What else belongs to the service goes to `infrastructure-lead`, the other side o
 
 - The compiler refuses, and no one understands why
 - `future cannot be sent between threads safely`
-- A Tokio service stands still
+- A Tokio service stops
 - Panics in production
 - `unsafe`, FFI, build time, size
 - "Should this part be Rust?"
@@ -86,7 +86,7 @@ Building runs the code of your packages. Look at a foreign repository first, bef
 
 **"Borrowed value does not live long enough."** Ask whether the struct needs to borrow at all. Use `String` instead of `&str`, and the error disappears together with six lifetimes. Measure later whether the copy matters. It rarely does.
 
-**A service stands still for seconds.** Something calculates inside async. Password hashing and large JSON are the usual ones. Move them to `spawn_blocking`, with a limit equal to the number of cores.
+**A service stops for seconds.** Something calculates inside async. Password hashing and large JSON are the usual ones. Move them to `spawn_blocking`, with a limit equal to the number of cores.
 
 **"Is Rust right for us?"** Profile the present program. If 90% is waiting, no. If one function calculates for hours, write this function in Rust and call it from where you are.
 
