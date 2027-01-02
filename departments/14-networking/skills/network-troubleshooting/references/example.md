@@ -65,9 +65,9 @@ A firewall in front of the server drops all ICMP. Someone wrote the rule years a
 
 | Option | For | Against |
 |---|---|---|
-| **Allow ICMP type 3 code 4** to the server network | Repairs the cause, for all tunnels, also future ones | A change at the main firewall |
+| **Allow ICMP type 3 code 4** to the server network | Repairs the cause, for all tunnels, also future ones | A change to the main firewall |
 | Limit the segment size at the tunnel | Quick | Helps only TCP, and only this tunnel |
-| Smaller MTU on the server | Quick | Punishes everybody, and is forgotten at the next server |
+| Smaller MTU on the server | Quick | Punishes everyone, and is forgotten at the next server |
 
 The owner chooses the first one, in the evening, with a timer that brings the old rules back after 5 minutes.
 
@@ -80,7 +80,7 @@ The owner chooses the first one, in the evening, with a timer that brings the ol
 | Office A | works | works |
 | Ping from the internet to the server | refused | still refused |
 
-The last line matters. We opened one message, not ICMP for everybody.
+The last line matters. We opened one message, not ICMP for everyone.
 
 ## What to notice
 
