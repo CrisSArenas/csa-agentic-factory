@@ -17,7 +17,12 @@ class PlanCheck(unittest.TestCase):
     def test_destroyed_database_is_critical(self):
         self.assertEqual(levels(item("aws_db_instance", ["delete"], {}, None)), ["CRITICAL"])
 
+    def test_data_of_other_providers(self):
+        for kind in ("azurerm_postgresql_flexible_server", "azurerm_mssql_server", "google_bigquery_dataset", "google_filestore_instance", "aws_secretsmanager_secret"):
+            self.assertEqual(levels(item(kind, ["delete"], {}, None)), ["CRITICAL"], kind)
+
     def test_destroyed_rule_is_not(self):
+        self.assertEqual(levels(item("azurerm_postgresql_flexible_server_firewall_rule", ["delete"], {}, None)), ["MEDIUM"])
         self.assertEqual(levels(item("aws_s3_bucket_policy", ["delete"], {}, None)), ["MEDIUM"])
 
     def test_replacement_names_the_reason(self):
