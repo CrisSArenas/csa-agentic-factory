@@ -59,7 +59,7 @@ Fetch the list of tools raw and store it as a file. Read every description as if
 |---|---|---|
 | An official and an unofficial server exist | The official one, from the page of the product | The other one sees everything you do |
 | It starts the newest version from the net every time | A fixed version, or no | What you checked is not what runs tomorrow |
-| The key gives access to everything | Small rights and an own account. If that is impossible: no | One mistake would cost everything |
+| The key gives access to everything | Small rights and a separate account. If that is impossible: no | One mistake would cost everything |
 | A free text is required without a reason | No, or this tool stays off | It can carry your data out |
 | A text talks about other tools | Off, and ask the maker | It tries to steer your agent |
 | It returns strangers' text, and the agent may act | A question before every action | The text may contain instructions |
