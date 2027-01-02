@@ -61,7 +61,7 @@ The script finds open administration ports, any to any, rules that are never rea
 | "Please open 3389 for our supplier" | Access through a page or by identity, recorded, with an end | An open remote desktop is found within minutes |
 | A database for an application | Group to group, one port | It grows by itself, and no one else gets in |
 | "Any to any, only to test" | The packet test of the firewall, or a log for one hour | The answer comes faster and nothing stays |
-| A wide old rule | Log, exact rules above it, deny with log, delete | No one stands still |
+| A wide old rule | Log, exact rules above it, deny with log, delete | No one stops |
 | A rule without hits | Switch off, write the date, delete after 90 days | The emergency line has no hits either |
 | A target in a cloud with changing addresses | Filter by name in a proxy, or the official list | The addresses are wrong tomorrow |
 | Blocking inside your own network | Reject instead of drop | The error is visible at once |
