@@ -1,6 +1,6 @@
 ---
 name: siem-setup
-description: "Plans, builds and repairs the central place for security logs and alerts: choice of product, sources in order, fields, cost by volume, retention, alert handling, automation and people, with Microsoft Sentinel, Splunk, Elastic, Google SecOps, Wazuh or others. Use for a first SIEM, moving between SIEMs, ingestion cost, missing or late logs, alert overload, SOAR playbooks, or the question of an own SOC or a service provider."
+description: "Plans, builds and repairs the central place for security logs and alerts: choice of product, sources in order, fields, cost by volume, retention, alert handling, automation and people, with Microsoft Sentinel, Splunk, Elastic, Google SecOps, Wazuh or others. Use for a first SIEM, moving between SIEMs, ingestion cost, missing or late logs, alert overload, SOAR playbooks, or the question of a separate SOC or a service provider."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -49,7 +49,7 @@ Count for a week, before you ask for an offer: GB a day for each source, and pea
 
 ### 4. Two stores
 
-Quick and dear: what rules ask for, 90 days. Cheap: everything that is only needed in a case, 12 months and more. Decide for each source.
+Quick and expensive: what rules ask for, 90 days. Cheap: everything that is only needed in a case, 12 months and more. Decide for each source.
 
 ### 5. First five sources
 
@@ -62,7 +62,7 @@ ECS, OCSF or the one of your product. Translate at the entrance. Own fields into
 ### 7. Way of an alarm
 
 ```
-rings -> somebody takes it -> looks (steps) -> harmless / real / unclear -> closed with a reason, or security-incident
+rings -> someone takes it -> looks (steps) -> harmless / real / unclear -> closed with a reason, or security-incident
 ```
 
 With times: taken within 15 minutes, decided within an hour. And four words for closing: real, harmless but rightly found, rule is wrong, test.
@@ -95,12 +95,12 @@ Once a quarter a played attack, unannounced for those who look (the lead knows i
 - A project of 18 months, and the first alarm after 15.
 - The cheapest offer, and logs for 7 days.
 - SOAR with 40 flows, before the first ten alarms were handled well by hand.
-- A service provider that only forwards mails.
+- A service provider that only forwards emails.
 
 ## Files
 
 | Open | When |
 |---|---|
 | [references/decisions.md](references/decisions.md) | Products, price models, service provider, moving |
-| [references/failures.md](references/failures.md) | Late, missing, too much, too dear |
+| [references/failures.md](references/failures.md) | Late, missing, too much, too expensive |
 | [references/example.md](references/example.md) | The first 90 days of a small company |
