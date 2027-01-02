@@ -4,9 +4,9 @@
 |---|---|---|
 | Never opens | Description without the words of the askers, too many skills, wrong folder | `references/opening.md` |
 | Opens, and is not followed | Too long, step is buried, contradicts the rule file | Shorter, step to the top, remove the contradiction |
-| Followed word for word, and wrong | Steps too rigid for this case | Say by what one decides |
+| Followed word for word, and wrong | Steps too rigid for this case | Say by what you decide |
 | Works for you, not for others | Relies on things only you have | Say what must be there, check at the beginning |
-| Good at first, worse after months | Each fault brought a line | Write it anew from the cases |
+| Good at first, worse after months | Each fault brought a line | Write it again from the cases |
 | Files in `references` are not opened | Line only says "more details" | "Open if the table has more than a million rows" |
 | Opens five files at once | Each points to each | Only one level deep |
 | Takes longer, same result | Explains what is known | Delete |
@@ -24,7 +24,7 @@ One says "always small steps", the other one "all in one". Which one wins when? 
 
 "Step 4 done", and it was not. The end must be something to **see**: a file, a command with its output. Or a script that checks it.
 
-## Somebody has written it, nobody owns it
+## Someone has written it, nobody owns it
 
 Name of an owner. Who is asked when it is wrong? In a repository: changes are looked at like code.
 
