@@ -20,7 +20,7 @@ Task and cost of a mistake -> rules for data -> 50 real examples -> two or three
 ## Rules that are never skipped
 
 1. Model names, prices, limits and fields are looked up on the day. Never from memory.
-2. No comparison without an own test set.
+2. No comparison without a separate test set.
 3. Read why an answer ended, before you read the answer.
 4. Keys live on servers, in a secret store. Never in code, browser, log or chat.
 5. Real customer data only after place and storing are settled, by a person who may decide it.
