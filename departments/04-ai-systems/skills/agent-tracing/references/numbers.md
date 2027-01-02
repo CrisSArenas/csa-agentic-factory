@@ -26,7 +26,7 @@ All runs divided by the good ones. Price for a run falls and price for a success
 | **Silence** | No run for 30 min at daytime | Entrance |
 | Refused actions | More than 5 an hour | Attack, or a right is missing |
 | Tool | Errors above 20% | Foreign service |
-| Waiting for a person | Older than 4 hours | Call somebody |
+| Waiting for a person | Older than 4 hours | Call someone |
 
 Success often is known late. Signs that come early: steps, repeats, limits reached, length of answers.
 
