@@ -16,7 +16,7 @@
 3. New one with an unchanged prompt. Errors first, then quality
 4. Read differences: longer, shorter, calls more tools, asks more?
 5. Take away old crutches from the prompt
-6. Count tokens anew: limits, price, cut off answers
+6. Count tokens again: limits, price, cut off answers
 7. 5% of real traffic, compare, then the rest
 8. Back must be possible for two weeks
 
