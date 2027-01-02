@@ -10,16 +10,16 @@ Over dozens of files, several weeks, several people.
 4. **Tool.** What a machine can do, a machine does: `ast-grep`, `jscodeshift`, OpenRewrite, `gofmt -r`, `libcst`, Roslyn. Not search and replace on text
 5. **Portions.** 10 to 30 files, each portion alone releasable, by area, with its owner
 6. **The last 5%** are the difficult ones. Plan as much time for them as for the first 80%
-7. **Finish it.** Old one away, check turned into "0". Tell everybody
+7. **Finish it.** Old one away, check turned into "0". Tell everyone
 
 ## With agents
 
-A swarm fits well here: many equal places. Pattern from step 3 as the brief, three as a trial, then portions. Each one: changed files, checks, "no change in behavior". What does not fit to the pattern is **reported**, and not solved with fantasy. See `run-factory`, orchestrators.
+A swarm fits well here: many equal places. Pattern from step 3 as the brief, three as a trial, then portions. Each one: changed files, checks, "no change in behavior". What does not fit the pattern is **reported**, and not solved with fantasy. See `run-factory`, orchestrators.
 
 ## Disturbing nobody
 
 - Small portions, merged on the same day
-- Renames over everything: announced, early in the morning, by machine, ready in an hour. Everybody else: bring your branches in before
+- Renames over everything: announced, early in the morning, by machine, ready in an hour. Everyone else: bring your branches in before
 - Formatting: own commit, and its number into `.git-blame-ignore-revs`
 
 ## Where is it worth it?
