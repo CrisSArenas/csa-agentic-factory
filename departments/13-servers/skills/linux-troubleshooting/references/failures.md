@@ -8,11 +8,11 @@
 | Much `sy` (system) | Very many small system calls, or a fight for locks in the kernel | `strace -c -f -p PID` for 10 seconds. It slows the program down, so ask first | Larger packages, fewer calls |
 | Much `st` (steal) | The host gives the processor to others | `vmstat 1` | Talk to the provider, another size |
 | Everything is a little slow, and the processor is at 60% | A limit of the container or service | `cpu.stat`: does `nr_throttled` rise? | Raise or remove the limit |
-| Unknown program with a strange name, full load | Somebody mines coins | Where is the file, who started it, which addresses? | Do **not** only kill it. `security-incident` |
+| Unknown program with a strange name, full load | Someone mines coins | Where is the file, who started it, which addresses? | Do **not** only kill it. `security-incident` |
 
 ## B. Memory
 
-- **`Out of memory: Killed process 1234 (java)`** in `dmesg`. The kernel ended somebody to save the rest. The one that dies is the largest, and not always the guilty one.
+- **`Out of memory: Killed process 1234 (java)`** in `dmesg`. The kernel ended someone to save the rest. The one that dies is the largest, and not always the guilty one.
 - **Prove:** was it the whole machine, or the limit of a service? The message says `constraint=CONSTRAINT_MEMCG` for a limit.
 - **Leak or too small?** Memory over days. Only up: leak. Up with the number of users: too small.
 - **Swap:** some used swap is normal. A constant coming and going (`si`, `so` in `vmstat 1`) is bad.
@@ -47,7 +47,7 @@ Three different reasons with the same message:
 
 ## D. Nothing is short, and it is slow
 
-- It waits for somebody else: `ss -tnp` shows connections to the database or an API. How long do these need?
+- It waits for someone else: `ss -tnp` shows connections to the database or an API. How long do these need?
 - DNS: each start of a connection takes 5 seconds. See `dns`.
 - A lock: many processes in the same `wchan`.
 - Randomness, time: after the start of very small machines. Is the clock right? `timedatectl`.
