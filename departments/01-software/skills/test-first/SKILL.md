@@ -22,7 +22,7 @@ Not for: trials that you throw away, pure looks, a script for once. Texts and lo
 
 ## Safety first
 
-Tests never touch real systems: no production database, no real mails, no payments. An address in a test ends with `.test` or `example.com`. Check what the settings in the test environment point to, before you start tests of others.
+Tests never touch real systems: no production database, no real emails, no payments. An address in a test ends with `.test` or `example.com`. Check what the settings in the test environment point to, before you start tests of others.
 
 ## Steps
 
@@ -87,7 +87,7 @@ First the test that shows the fault. Red. Then repair. Otherwise you do not know
 - Expected value calculated with the same formula as in the code.
 - Everything replaced: then only the replacements are tested.
 - Testing how, and not what: each tidying up breaks 30 tests.
-- Code first, then a test that fits to it.
+- Code first, then a test that fits it.
 
 ## Files
 
