@@ -32,7 +32,7 @@ Data of people: purpose, legal reason, time of deletion, before the first traini
 
 ### 1. What is decided with it?
 
-What does somebody do with the number? What does a wrong "yes" cost, and a wrong "no"? What do we do today without a model? This old way is the **mark** that must be beaten.
+What does someone do with the number? What does a wrong "yes" cost, and a wrong "no"? What do we do today without a model? This old way is the **mark** that must be beaten.
 
 ### 2. Is a model needed?
 
@@ -87,9 +87,9 @@ By time (monthly) or when the truth gets worse. By itself through the same gate.
 
 ## Done when
 
-- Somebody else makes the model of March again, with the same numbers
+- Someone else makes the model of March again, with the same numbers
 - Going back was tried, and takes minutes
-- The mark of the old way, without a model, stands beside each result
+- The mark of the old way, without a model, is beside each result
 - An alarm came when a column was emptied on purpose
 
 ## Common mistakes
