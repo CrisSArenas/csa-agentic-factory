@@ -48,7 +48,7 @@ Switch on "immutable tags" in the registry. Deploy `name:1.8.3@sha256:...`: the 
 | No repair yet | Write down. Can the package go away? |
 | Middle and low | Weekly with the new base |
 
-Do not stop the build for **everything**. After two weeks, somebody switches the check off. Exceptions are in a file, with reason and end date.
+Do not stop the build for **everything**. After two weeks, someone switches the check off. Exceptions are in a file, with reason and end date.
 
 ## Several architectures?
 
@@ -58,7 +58,7 @@ Laptops are often ARM, servers often x86, and ARM servers are cheap. `docker bui
 
 | | |
 |---|---|
-| Docker | Known by everybody. The service runs as root, if not set up as rootless. Docker Desktop needs a license in larger companies |
+| Docker | Known by everyone. The service runs as root, if not set up as rootless. Docker Desktop needs a license in larger companies |
 | Podman | No service, rootless from the start, almost the same commands |
 | Build in CI | BuildKit, rootless, or Buildah. Not with the socket of the host |
 
