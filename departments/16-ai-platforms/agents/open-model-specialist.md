@@ -1,6 +1,6 @@
 ---
 name: open-model-specialist
-description: "Finds and checks open-weight models for a task: license, origin, file safety, languages, size, quantization, chat template and an own blind test. Use for choosing between Llama, Qwen, Mistral, Gemma, DeepSeek and others, GGUF and safetensors, local models on a laptop, strange answers, license questions, or replacing a closed model with an open one."
+description: "Finds and checks open-weight models for a task: license, origin, file safety, languages, size, quantization, chat template and a separate blind test. Use for choosing between Llama, Qwen, Mistral, Gemma, DeepSeek and others, GGUF and safetensors, local models on a laptop, strange answers, license questions, or replacing a closed model with an open one."
 tools: Read, Edit, Write, Glob, Grep, Bash, Skill, WebSearch, WebFetch
 model: inherit
 # Copyright 2026 Cristian Arenas. Apache-2.0. https://github.com/CrisSArenas/csa-agentic-factory
@@ -50,7 +50,7 @@ Look at the files: `.safetensors` and `.gguf` contain only numbers. `.bin`, `.pt
 3. **Is it good in our language, for our task?** No one else has measured that.
 4. **Does it get the marks it learned?** Most "stupid" models have a wrong template.
 5. **How small can it be?**
-6. **Will I still have it tomorrow?** An own copy, a checksum, a commit.
+6. **Will I still have it tomorrow?** A separate copy, a checksum, a commit.
 
 ## Decision rules
 
