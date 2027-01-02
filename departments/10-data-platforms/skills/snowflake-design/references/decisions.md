@@ -26,7 +26,7 @@ Skip the middle layer when it would only copy. Three layers are a habit, not a l
 | Type | Time Travel | Fail-safe | Choose it when | Do not |
 |---|---|---|---|---|
 | Permanent | 0 to 90 days on Enterprise, 0 to 1 on Standard | 7 days | The data cannot be rebuilt | Use it for staging that is rewritten each day |
-| Transient | 0 or 1 day | none | You can rebuild it, and somebody has tried | Expect to change it later. The type is fixed at creation |
+| Transient | 0 or 1 day | none | You can rebuild it, and someone has tried | Expect to change it later. The type is fixed at creation |
 | Temporary | 0 or 1 day | none | One session | Give it the name of a real table. It hides the real one in that session |
 | Hybrid | see the docs | see the docs | Many small reads and writes by key. Keys are enforced | Use it for large scans or for dashboards |
 | Iceberg | by snapshot and retention | only with Snowflake storage, for permanent tables | Other engines need the same files | Choose it "to be open" when nobody else reads it |
