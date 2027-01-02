@@ -25,7 +25,7 @@ Several agents: `multi-agent-design`. Its tools: `tool-design`. Full window: `co
 | Free to do | Needs a yes |
 |---|---|
 | Building with reading tools and test data | First tool that changes something real |
-| | Running without somebody watching, higher limits |
+| | Running without someone watching, higher limits |
 
 Everything that the agent reads can contain orders. What it may **do** decides what an attacker can do.
 
@@ -41,7 +41,7 @@ One sentence. Three examples with the finished result. One thing that it refuses
 
 ### 3. Finished when?
 
-Something that one can check from outside: ticket has state "closed", tests are green, file has 12 lines. Not: "when the agent thinks that it is done".
+Something that you can check from outside: ticket has state "closed", tests are green, file has 12 lines. Not: "when the agent thinks that it is done".
 
 ### 4. Tools
 
