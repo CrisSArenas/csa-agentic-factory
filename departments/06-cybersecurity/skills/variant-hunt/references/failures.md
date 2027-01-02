@@ -31,7 +31,7 @@ While hunting, you see in the log that one of the siblings has been used. Stop, 
 
 ## Nobody has time
 
-Hunting costs 2 to 8 hours. The find was there, a tester found it in a day, and the next one will search for siblings **first**: everyone does that. So it is the cheapest hour of all.
+Hunting costs 2 to 8 hours. The finding was there, a tester found it in a day, and the next one will search for siblings **first**: everyone does that. So it is the cheapest hour of all.
 
 ## Write down
 
