@@ -31,7 +31,7 @@ For each sign: the usual cause, how to prove it, and the repair. Every repair is
 - **Prove:** script 4 for three months: the cost of one run rises, and the number of runs does not.
 - **Repair:** read only what changed.
 
-### A job costs twice as much since one day
+### A job costs twice as much for one day
 
 | Found in the run | Cause |
 |---|---|
@@ -53,7 +53,7 @@ For each sign: the usual cause, how to prove it, and the repair. Every repair is
 - **Prove:** script 3: billed hours without a query, and hours with only one or two. Then list the queries of that time by `client_application` and `query_source`.
 - **Repair:** first change the rhythm of the visitor. Then the auto stop.
 
-### One team pays for everybody
+### One team pays for everyone
 
 - **Cause:** a shared warehouse has one tag.
 - **Repair:** share the cost by the time of the queries, or use `system.billing.attributed_cost` (Beta). That table does **not** contain the waiting time. Say who pays for it, or the sum will never fit.
