@@ -50,7 +50,7 @@ The quick hand wants to send 100% to 58 at once. But 58 contains **four** releas
 
 | Step | Share to 58 | Watched | Result |
 |---|---|---|---|
-| 11:20 | 0%, with an own address (tag) | 10 invoices by hand | right |
+| 11:20 | 0%, with a separate address (tag) | 10 invoices by hand | right |
 | 11:35 | 10% | 2 hours, 21 invoices | right, no errors |
 | 13:35 | 50% | An hour, 52 invoices | right |
 | 14:35 | `--to-latest` | The afternoon | right |
