@@ -8,7 +8,7 @@ Company with 3,000 employees. Bot for questions about rules of work. Three month
 
 ## 2. Measured apart
 
-60 real questions from the log, 50 with an answer, 10 without. Two people of the personnel department wrote down the place.
+60 real questions from the log, 50 with an answer, 10 without. Two people of the HR department wrote down the place.
 
 | | |
 |---|---|
@@ -38,7 +38,7 @@ If the piece is there, it answers well. A more expensive model would improve 2 o
 | Keywords beside meaning, joined | 43 = 86% |
 | Re-ranking of 50 | 46 = 92% |
 
-First step: three afternoons with the personnel department. No line of code. Largest gain.
+First step: three afternoons with the HR department. No line of code. Largest gain.
 
 The two without a document: written by the department.
 
@@ -52,7 +52,7 @@ The tenth: "How many days off when my dog dies?" It answered from the rule for r
 
 In the index lay "Salary bands for managers". Found by chance? By a question: "What does my boss earn?" Answer: a range, with source. Three months live, asked 4 times.
 
-Stopped on the same hour. Cause: folder was open for the loading job, rights were never read. Now: rights of each file with each piece, filter in both searches, read anew each hour. Canary document each night.
+Stopped on the same hour. Cause: folder was open for the loading job, rights were never read. Now: rights of each file with each piece, filter in both searches, read again each hour. Canary document each night.
 
 Reported to data protection, and the four were talked to.
 
