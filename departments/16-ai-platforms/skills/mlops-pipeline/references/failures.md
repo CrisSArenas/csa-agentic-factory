@@ -6,7 +6,7 @@
 
 | Leak | How to find it |
 |---|---|
-| A column that is filled only afterwards (`closed_by`, `refund_date`) | The most important feature. Ask somebody who enters the data |
+| A column that is filled only afterwards (`closed_by`, `refund_date`) | The most important feature. Ask someone who enters the data |
 | Same customer in learning and test | Split by customer |
 | Random split at data with time | Split by date |
 | Scaling or filling calculated over everything | Inside of the pipeline, only from the learning part |
@@ -24,9 +24,9 @@
 
 | Look | |
 |---|---|
-| Since when? A step: data or code. A slope: the world | |
+| Since when? A step: data or code. A slope: the world | Look at the curve of each day, not at the month |
 | Input: a column empty, a new value, other unit | The most frequent one. Ask the team before you |
-| Share of "yes" has changed? | |
+| Share of "yes" has changed? | The world has changed, or the answers are collected in another way |
 | Truth: has its definition changed? | "Active customer" since June means something else |
 | Is the old way worse too? | Then it is the world, and not the model |
 
@@ -48,13 +48,13 @@ Different numbers with the same code: data has no version, libraries not fixed, 
 
 ## G. Release
 
-- Model of version 3 with the code for features of version 2. Both belong into **one** package.
+- Model of version 3 with the code for features of version 2. Both belong in **one** package.
 - `pickle` from somewhere: can run code. Own store, checksum, or a form without code (ONNX, the model's own format).
 - Going back is not possible, because the old one needs a column that was deleted.
 
 ## H. Nobody uses it
 
-The results lie in a table. The people in sales have their own list. So ask in step 1: who does what with it, in which program, on which day? And look after a month: in how many cases did they follow it, and if not, why?
+The results are in a table. The people in sales have their own list. So ask in step 1: who does what with it, in which program, on which day? And look after a month: in how many cases did they follow it, and if not, why?
 
 ## I. Groups
 
