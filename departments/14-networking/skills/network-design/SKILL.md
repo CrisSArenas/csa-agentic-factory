@@ -9,7 +9,7 @@ metadata:
 
 # Network design
 
-A good network is boring. Everybody can draw it from memory, one broken part is noticed by the monitoring and not by the users, and a stolen laptop reaches almost nothing. You get there with few building blocks that repeat, and not with clever exceptions.
+A good network is boring. Everyone can draw it from memory, one broken part is noticed by the monitoring and not by the users, and a stolen laptop reaches almost nothing. You get there with few building blocks that repeat, and not with clever exceptions.
 
 ## When to use
 
@@ -108,3 +108,4 @@ Old and new side by side, one zone after the other, each with a way back. Move t
 | [references/decisions.md](references/decisions.md) | Shape, redundancy, links, cloud, wireless |
 | [references/failures.md](references/failures.md) | An existing design behaves strangely, or for a review |
 | [references/example.md](references/example.md) | You want to see a complete small design |
+| [assets/FLOWS.csv](assets/FLOWS.csv) | Who talks to whom: the table |
