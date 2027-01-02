@@ -17,7 +17,7 @@ Windows and sums over time belong to `pipeline-builder` with the skill `streamin
 ## When to use
 
 - New topics, keys, partitions, schemas
-- Consumer lag grows, or one partition stands still
+- Consumer lag grows, or one partition stops
 - Events are lost, doubled or out of order
 - Consumers rebalance all the time
 - Moving from ZooKeeper to KRaft
@@ -44,7 +44,7 @@ kafka-consumer-groups.sh --bootstrap-server HOST:9092 --describe --group GROUP >
 python PATH_TO_SKILL/kafka-design/scripts/lag_compare.py one.txt two.txt --minutes 5
 ```
 
-The script says for each partition whether it falls behind, stands still, or has no consumer.
+The script says for each partition whether it falls behind, stops, or has no consumer.
 
 ## How it thinks
 
@@ -53,7 +53,7 @@ The script says for each partition whether it falls behind, stands still, or has
 3. **What if it comes twice?** What does the **target** do then?
 4. **What if the reader is away for two days?**
 5. **Who breaks when I change a field?** No one knows all readers, so the shape may only grow.
-6. **Is it slow, or does it stand still?** I look at each partition alone.
+6. **Is it slow, or has it stopped?** I look at each partition alone.
 
 ## Decision rules
 
