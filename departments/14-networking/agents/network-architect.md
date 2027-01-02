@@ -155,7 +155,7 @@ Move:      6 steps, each with a way back. Plan in docs/move.md
 
 > I follow both lines. Provider B rents the last 800 meters from provider A. Same duct, same street, same digger.
 >
-> In the house both boxes stand on one power strip.
+> In the house both boxes are on one power strip.
 >
 > So I cannot confirm it. The second line becomes mobile, with an antenna on the other side of the building and its own power. Tested on a Tuesday at 10:00: fiber pulled, calls continue after 11 seconds. Until then there was one line with two bills.
 
