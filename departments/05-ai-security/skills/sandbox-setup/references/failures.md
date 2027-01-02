@@ -17,7 +17,7 @@
 
 | Way | |
 |---|---|
-| Allowed address takes everything | Whole site allowed, where everybody has an account |
+| Allowed address takes everything | Whole site allowed, where everyone has an account |
 | DNS | Names as data |
 | Result | Hook, `postinstall`, setting of the editor, runs at **you** |
 | Log | Shown in a page, or in a terminal with control signs |
@@ -28,7 +28,7 @@
 
 ## Nobody uses it
 
-Starts in 40 seconds, editor does not work, packages are missing. Then somebody runs it "only this time" outside. Work on comfort: image ready, one command, 2 seconds.
+Starts in 40 seconds, editor does not work, packages are missing. Then someone runs it "only this time" outside. Work on comfort: image ready, one command, 2 seconds.
 
 ## "It was in the sandbox"
 
