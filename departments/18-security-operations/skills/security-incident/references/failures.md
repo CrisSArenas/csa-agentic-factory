@@ -5,7 +5,7 @@
 | What was done | What followed | Better |
 |---|---|---|
 | One account closed at once | He knew it, and used the second door the same night | List of all doors, then together |
-| Server restarted or built new | Memory and way in are gone. Nobody knows how he came | Snapshot first. It takes minutes |
+| Server restarted or built new | Memory and way in are gone. Nobody knows how they came | Snapshot first. It takes minutes |
 | Scan for viruses over everything | Files deleted, times changed | On copies |
 | Mail to all: "we were hacked" | He reads it. So does the press | Small circle, other way for talking |
 
@@ -20,7 +20,7 @@ Exception, always: it is being encrypted, or money or data are going out **now**
 
 ## C. Too small
 
-The sign was one computer, so one computer was looked at. Ask the same account, address, file, key **everywhere**. In most larger cases, the first find is not the first place.
+The sign was one computer, so one computer was looked at. Ask the same account, address, file, key **everywhere**. In most larger cases, the first finding is not the first place.
 
 "We have changed the password." Open remain: sessions, factors, app passwords, rules, apps, keys, devices, second accounts.
 
@@ -30,8 +30,8 @@ The sign was one computer, so one computer was looked at. Ask the same account, 
 |---|---|
 | Way in is still open | The hole, the supplier, the same trick with the next person |
 | A door was forgotten | Table of doors in [questions](questions.md) |
-| Backup brought him back | Since when was he inside? |
-| Template, image, pipeline are infected | New machines are born with him |
+| Backup brought them back | Since when were they inside? |
+| Template, image, pipeline are infected | New machines are born with them |
 | The secret was changed, and the **old** one still works | Try the old one |
 
 So 30 days of closer watching, and one person who looks each day.
@@ -42,9 +42,9 @@ Technology wants to cut, sales says "not before Friday". Settled before: who may
 
 ## F. People
 
-- After 14 hours, somebody deletes the wrong machine. Exchange, food, sleep. Ordered.
+- After 14 hours, someone deletes the wrong machine. Exchange, food, sleep. Ordered.
 - The person who clicked sits in the corner and is ashamed. Talk to them. They know the exact time.
-- Everybody knows better. One room for work, one for news.
+- Everyone knows better. One room for work, one for news.
 
 ## G. Words that hurt later
 
@@ -59,4 +59,4 @@ Better: "So far we see no sign that ... We have looked at ... We have not yet lo
 
 ## H. Nothing was learned
 
-Report written, filed away. Three months later the same. At most seven tasks, each with a name, date, and somebody who asks. First the door, then the alarm, then the time.
+Report written, filed away. Three months later the same. At most seven tasks, each with a name, date, and someone who asks. First the door, then the alarm, then the time.
