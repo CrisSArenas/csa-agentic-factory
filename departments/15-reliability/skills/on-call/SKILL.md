@@ -13,7 +13,7 @@ On-call works when a tired person at 3:00 can do the right thing with a short pa
 
 ## When to use
 
-- A service gets users, and somebody must be there
+- A service gets users, and someone must be there
 - People are tired, or leave the group
 - In an outage, all talk and nobody decides
 - Writing runbooks, severity, messages for customers
@@ -28,7 +28,7 @@ Plans, pages and reviews are free. Messages to customers, and changing who is ca
 
 ### 1. Must it be at night?
 
-What does an hour cost at night? Internal tool: answer in the morning. Honest and cheap. Only what really hurts wakes somebody.
+What does an hour cost at night? Internal tool: answer in the morning. Honest and cheap. Only what really hurts wakes someone.
 
 ### 2. Who?
 
@@ -44,11 +44,11 @@ At most **two** real cases in a shift of 12 hours on average. Above that: the ca
 
 ### 5. A page for each alarm
 
-Template in [runbooks](references/runbooks.md): what does it mean for the user, how do I look, what do I do first, when do I call somebody, how do I go back. Somebody who does **not** know the service tries it in the daytime.
+Template in [runbooks](references/runbooks.md): what does it mean for the user, how do I look, what do I do first, when do I call someone, how do I go back. Someone who does **not** know the service tries it in the daytime.
 
 ### 6. Before the first shift
 
-Accompany twice, once with somebody beside. Access tried, from home. A game: a fault is acted, 45 minutes.
+Accompany twice, once with someone beside. Access tried, from home. A game: a fault is acted, 45 minutes.
 
 ### 7. In the case
 
@@ -72,19 +72,19 @@ After a night with work: later start, or free. Within five working days a review
 
 ### 10. Look each month
 
-Number of cases, at night, real or not, time until somebody answers, until it is smaller, open tasks from reviews. One thing is improved.
+Number of cases, at night, real or not, time until someone answers, until it is smaller, open tasks from reviews. One thing is improved.
 
 ## Done when
 
-- Somebody new could solve a case at 3:00 with the page only. Tried
+- Someone new could solve a case at 3:00 with the page only. Tried
 - Below two cases for each shift, over a month
-- In the last game, after five minutes everybody knew who decides
+- In the last game, after five minutes everyone knew who decides
 - Tasks from reviews have an owner and a date, and 80% are done in time
 
 ## Common mistakes
 
 - The same expert is called "only quickly", without being on duty.
-- Alarms as a mail.
+- Alarms as an email.
 - Runbook: "restart, and look". Look at what?
 - 20 people in the call, and nobody leads.
 - "We are looking into it", for three hours.
@@ -98,3 +98,4 @@ Number of cases, at night, real or not, time until somebody answers, until it is
 | [references/reviews.md](references/reviews.md) | The talk after a case, and tasks that are really done |
 | [references/failures.md](references/failures.md) | The group gets tired, cases get chaotic |
 | [references/example.md](references/example.md) | 11 cases in a week became one |
+| [assets/RUNBOOK.md](assets/RUNBOOK.md) | A page for an alarm: the form |
