@@ -18,7 +18,7 @@ Since:           see graph [link]. Comparison with last week [link].
 ## It is smaller when
 Error rate below 0.5% for 10 minutes.
 
-## Call somebody when
+## Call someone when
 - after 20 minutes it is not smaller: second person
 - data look wrong or are missing: owner of the orders, at any hour
 - more than 30 minutes: voice, message to customers
@@ -27,14 +27,14 @@ Error rate below 0.5% for 10 minutes.
 - restart the database. It takes 15 minutes until it is quick again
 - bring messages back from the failure queue before the cause is known. They would pay twice
 
-Owner: team shop.  Tried on: 2026-04-14, by somebody from team search, 9 minutes.
+Owner: team shop.  Tried on: 2026-04-14, by someone from team search, 9 minutes.
 ```
 
 ## Good and bad
 
 | Bad | Good |
 |---|---|
-| "Check the logs" | The query, as a link, and what one should see |
+| "Check the logs" | The query, as a link, and what you should see |
 | "Restart if necessary" | When is it necessary, with which command, what is lost |
 | "Contact Tom" | "Call the group `payments`" |
 | Four pages of architecture | In another document |
