@@ -6,8 +6,10 @@
     python bench.py --runs 10 --before "python old.py" --after "python new.py"
 
 The commands are started on this computer. Only use commands you trust.
+Exit codes: 0 measured, 2 could not run.
 """
 import argparse
+import os
 import shlex
 import statistics
 import subprocess
@@ -27,6 +29,11 @@ def measure(command, runs, warmup=1, clock=time.perf_counter, run=subprocess.run
         if number >= warmup:
             times.append(took)
     return times
+
+
+def words(command):
+    """Windows reads the line itself. Cutting it here would eat the \\ of its paths."""
+    return command if os.name == "nt" else shlex.split(command)
 
 
 def summary(times):
@@ -65,8 +72,11 @@ def main(argv=None):
         parser.error("--before and --after belong together")
     try:
         if args.before:
-            before = measure(shlex.split(args.before), args.runs)
-            after = measure(shlex.split(args.after), args.runs)
+            old, new = words(args.before), words(args.after)
+            before, after = [], []
+            for number in range(args.runs):  # by turns, so that a busy minute hits both
+                before += measure(old, 1, warmup=number == 0)
+                after += measure(new, 1, warmup=number == 0)
             show("before", before)
             show("after", after)
             change, verdict = compare(before, after)
@@ -77,7 +87,7 @@ def main(argv=None):
             parser.error("give a command, or --before and --after")
     except (OSError, RuntimeError) as error:
         print(f"ERROR   {error}", file=sys.stderr)
-        return 1
+        return 2
     return 0
 
 
