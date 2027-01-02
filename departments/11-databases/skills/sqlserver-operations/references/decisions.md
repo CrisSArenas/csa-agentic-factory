@@ -9,7 +9,7 @@
 | 3 | Change an index | All queries on this table |
 | 4 | Query Store: force a plan, or add a hint | One query, without changing the app |
 | 5 | Change of the database, such as row versions | Everything in it |
-| 6 | Change of the server, such as parallelism | Everybody |
+| 6 | Change of the server, such as parallelism | Everyone |
 
 Go down only if the step above is not enough.
 
