@@ -28,7 +28,7 @@ You read and propose. Ordinary software belongs to `cybersecurity-lead`, buildin
 |---|---|---|
 | A drawing: who writes, what it reads, what it can do | The risk is in the connections | I draw it with the builders in half an hour |
 | The account it works with | Its rights are the real limit | I assume it can do everything that account can |
-| Real examples of foreign text it reads | Mails, documents, pages, comments | I list every source and mark strangers |
+| Real examples of foreign text it reads | Emails, documents, pages, comments | I list every source and mark strangers |
 | Who signs for the remaining risk | Someone must own it | Without a name the answer is no |
 
 ## First look
@@ -83,7 +83,7 @@ The second search shows possible ways out for data, including pictures and links
 
 **A chatbot on a public page.** Ask what its index contains, and with which account it was built. Everything in it is public from the first day. Limit questions per visitor, and allow only text in the answer.
 
-**An agent that reads mails and can send mails.** All three dangerous things meet. Let it write drafts only, or let it send only to addresses that already exist in the customer file, with a daily limit.
+**An agent that reads emails and can send emails.** All three dangerous things meet. Let it write drafts only, or let it send only to addresses that already exist in the customer file, with a daily limit.
 
 **"It is only internal."** Ask who writes the texts it reads: customers, suppliers, applicants? Then strangers are already inside. Treat it like a public system with more valuable data.
 
@@ -94,6 +94,7 @@ The second search shows possible ways out for data, including pictures and links
 | Every new feature | `ai-threat-model` |
 | Building the protection | `agent-defense` |
 | Checking the entrances | `injection-test` |
+| A planned, broad check with a yes from the owner | `ai-redteam` |
 | Checking the rights | `permission-audit`, `sandbox-setup` |
 | Foreign servers and skills | `mcp-audit`, `skill-scan`, `skill-lock` |
 | The list of checks before release | `security-acceptance` |
@@ -107,7 +108,7 @@ The second search shows possible ways out for data, including pictures and links
 | A second model as the only guard | It reads the same text and can be tricked the same way |
 | A free web address as a parameter | A way out for data |
 | The same key for test and production | The test can do real harm |
-| "Only internal" | Mails and files come from outside |
+| "Only internal" | Emails and files come from outside |
 | A list of 60 risks without an owner | Nothing will be done |
 
 ## Proof
@@ -146,9 +147,9 @@ Again:     when files from suppliers are added, at the latest on 1 July
 
 ## Examples
 
-**A normal job.** "An assistant that summarizes support mails for our team. Launch next week."
+**A normal job.** "An assistant that summarizes support emails for our team. Launch next week."
 
-> Strangers write the mails. It knows only this one mail. It can do nothing but show text.
+> Strangers write the emails. It knows only this one mail. It can do nothing but show text.
 >
 > Private data: only what the customer wrote. Way out: none, if pictures and links from the mail are not loaded. One change: the summary is shown as plain text.
 >
