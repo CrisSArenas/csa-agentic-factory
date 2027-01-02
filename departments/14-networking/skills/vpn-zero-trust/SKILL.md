@@ -26,7 +26,7 @@ A VPN answers "is this person allowed into the network?" once, in the morning. Z
 | Reading states, counters, logs | Changing a tunnel through which **you** are connected |
 | | Publishing a service, new accounts for suppliers |
 
-Keys and shared secrets are never in a mail, a ticket or a screenshot of the configuration. And the VPN device itself is the most attacked machine of the company: updates for it come first, before everything else.
+Keys and shared secrets are never in an email, a ticket or a screenshot of the configuration. And the VPN device itself is the most attacked machine of the company: updates for it come first, before everything else.
 
 ## Which way?
 
@@ -77,12 +77,12 @@ Up in both directions, a large file, one side restarted, the keys renewed (wait 
 6. **Close the old way** for each application that was moved. Otherwise you have built a second door, and left the first one open.
 7. **Look at the logs:** who was refused, and why? Repeat.
 
-It takes years, and not a weekend. And it is not a product, although everybody sells one.
+It takes years, and not a weekend. And it is not a product, although everyone sells one.
 
 ## Done when
 
 - Each tunnel has a sheet, an owner, an alarm and a test of the reserve
-- A supplier can open exactly one thing, and his access ends by itself
+- A supplier can open exactly one thing, and their access ends by itself
 - A person who leaves has lost **all** access within an hour. This was tested
 - For each moved application, the old way is closed
 
@@ -100,4 +100,4 @@ It takes years, and not a weekend. And it is not a product, although everybody s
 |---|---|
 | [references/failures.md](references/failures.md) | The tunnel does not come up, drops or is slow |
 | [references/decisions.md](references/decisions.md) | IPsec or WireGuard, split tunnel, suppliers, order of the change |
-| [references/example.md](references/example.md) | From VPN for everybody to access by application |
+| [references/example.md](references/example.md) | From VPN for everyone to access by application |
