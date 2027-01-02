@@ -1,25 +1,25 @@
-# Checks that one can run
+# Checks that you can run
 
 ## The form
 
-> **When** [situation] and [action], **then** [what one sees, with a number].
+> **When** [situation] and [action], **then** [what you see, with a number].
 
 | Vague | Checkable |
 |---|---|
 | "Uploads work well" | When a photo of 20 MB is uploaded, a message comes within 1 second, and nothing is stored |
 | "Is quick" | With 50 people at the same time, the list appears for 95% within 800 ms |
-| "Is safe" | When a customer changes the number in the address to one of somebody else, they see "not found" |
+| "Is safe" | When a customer changes the number in the address to one of someone else, they see "not found" |
 | "Good error messages" | When the card is refused, the text says so, and the cart is still full |
 | "Works on the phone" | At a width of 360 pixels, everything can be used without moving sideways |
 | "Good answers by the AI" | Of the 60 questions in `evals/invoices.json`, at least 54 are right, and none invents a number |
 
 ## Where do cases come from?
 
-Go through each input and ask: empty, one, many, too many, wrong kind, twice, at the same time, late, with letters of another language, of somebody else.
+Go through each input and ask: empty, one, many, too many, wrong kind, twice, at the same time, late, with letters of another language, of someone else.
 
 And through each thing that you need from others: gone, slow, answers rubbish, answers twice.
 
-Not all of them go into the spec. Take those at which somebody would say: "That may not happen."
+Not all of them go into the spec. Take those at which someone would say: "That may not happen."
 
 ## Who can run it?
 
@@ -56,9 +56,9 @@ Tables for rights find holes that no text shows.
 
 ## Check the check
 
-Read it aloud to somebody: "How would you find out?" If they begin with "well, one would have to see", it is not ready.
+Read it aloud to someone: "How would you find out?" If they begin with "well, you would have to see", it is not ready.
 
-And once: could something **wrong** pass all checks? "Everybody always sees 'not found'" would pass the third line above. So the normal case belongs to it.
+And once: could something **wrong** pass all checks? "Everyone always sees 'not found'" would pass the third line above. So the normal case belongs to it.
 
 ## Words with a number
 
