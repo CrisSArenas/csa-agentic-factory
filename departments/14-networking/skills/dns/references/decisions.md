@@ -5,12 +5,12 @@
 | I want | Record | Careful |
 |---|---|---|
 | A name for an address | A, and AAAA for IPv6 | AAAA only if the service really answers over IPv6 |
-| A name for another name | CNAME | Nothing else may stand at this name |
+| A name for another name | CNAME | Nothing else may be at this name |
 | The top of the domain to a cloud service | ALIAS or ANAME of the provider, or an HTTPS record beside an A record | Not in every DNS service |
 | Mail | MX, to a **name** with an A record | Never to a CNAME, never to an address |
-| Who may create certificates | CAA | Include everybody who does: CDN, cloud. Otherwise, the renewal fails |
+| Who may create certificates | CAA | Include everyone who does: CDN, cloud. Otherwise, the renewal fails |
 | Proof for a service | TXT | Write into git what it is for. Delete it when the service is gone |
-| Port and host of a service | SRV, or HTTPS/SVCB | |
+| Port and host of a service | SRV, or HTTPS/SVCB | Many programs do not ask for SRV. Try yours |
 
 ## Which TTL?
 
@@ -44,7 +44,7 @@ It protects against false answers. It also adds a new way to lose the complete d
 | The provider makes keys and renewal by itself | You would have to change keys by hand |
 | Banks, authorities, protected mail (DANE) | Nobody would notice `SERVFAIL` at night |
 
-Switching off or moving: first delete the DS record at the registrar, wait for its TTL, and only then the rest. In the wrong order, everybody with a checking resolver sees nothing.
+Switching off or moving: first delete the DS record at the registrar, wait for its TTL, and only then the rest. In the wrong order, everyone with a checking resolver sees nothing.
 
 ## How many DNS providers?
 
@@ -64,7 +64,7 @@ One good one is enough for most. Two protect you if one is down completely. But 
 |---|---|---|
 | 1 | `p=none; rua=mailto:...` | At once |
 | 2 | Find all senders in the reports: newsletter, shop, accounting, ticket system | 2 to 6 weeks |
-| 3 | Each one gets DKIM with your domain | |
+| 3 | Each one gets DKIM with your domain | When all senders are known |
 | 4 | `p=quarantine` | When all real senders pass |
 | 5 | `p=reject` | After some more weeks |
 
