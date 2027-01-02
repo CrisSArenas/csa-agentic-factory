@@ -2,7 +2,7 @@
 
 ## The numbers jump around
 
-Something else is running, the machine throttles because of heat, or a neighbor in the cloud takes power. Do this: measure old and new alternately and not one after the other, more runs, compare the smallest values too. If the range stays larger than the gain, the change has no value that anybody would notice.
+Something else is running, the machine throttles because of heat, or a neighbor in the cloud takes power. Do this: measure old and new alternately and not one after the other, more runs, compare the smallest values too. If the range stays larger than the gain, the change has no value that anyone would notice.
 
 ## Much work, no gain
 
@@ -44,8 +44,8 @@ It also counts how it feels. A page that shows something after 0.3 seconds and i
 
 ## Load test breaks something
 
-Stop at once, that is why there is a stop button. Note the value at which it broke: this is a useful result. Check if anything real was touched: mails, payments, other systems. Before the next try: slower increase and a lower end.
+Stop at once, that is why there is a stop button. Note the value at which it broke: this is a useful result. Check if anything real was touched: emails, payments, other systems. Before the next try: slower increase and a lower end.
 
-## Everybody wants to rewrite it
+## Everyone wants to rewrite it
 
 "In another language it would be ten times faster." Ask for the table of parts. If 80 percent is waiting for the database, a new language saves at most the other 20 percent.
