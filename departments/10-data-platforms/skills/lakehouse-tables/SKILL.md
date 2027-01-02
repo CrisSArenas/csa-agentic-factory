@@ -9,7 +9,7 @@ metadata:
 
 # Lakehouse tables
 
-A lakehouse table is a folder of files, and a list that says which of them count today. Almost everything that goes wrong is one of two things: the files have the wrong size or order, or somebody touched the files without the list.
+A lakehouse table is a folder of files, and a list that says which of them count today. Almost everything that goes wrong is one of two things: the files have the wrong size or order, or someone touched the files without the list.
 
 ## When to use
 
@@ -61,7 +61,7 @@ Small files come from streaming, from many parallel writers and from updates. So
 | You need it for | Keep |
 |---|---|
 | "Oops, go back" | 7 days |
-| A slow reader or a stream that stood still | Longer than its longest pause |
+| A slow reader or a stream that had stopped | Longer than its longest pause |
 | Checks by an auditor | Not here. Make a copy on purpose |
 
 Deleting old versions has two steps, and both are necessary: first they leave the list, and then the files are removed. In Delta, `VACUUM` does not run by itself in the open-source version. In Iceberg, expire the snapshots, and then remove orphan files, older than 3 days.
