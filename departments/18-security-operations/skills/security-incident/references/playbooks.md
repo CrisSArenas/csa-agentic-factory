@@ -50,10 +50,10 @@ All of them: lead, writer, other way for talking, times in UTC.
 4. Written questions: what, when, our data, proof, next news
 5. Own duties to report are running too
 
-## Somebody from inside
+## Someone from inside
 
-Small circle: management, personnel department, lawyer. In some countries also the works council. Secure evidence without touching it by yourself. No secret watching without a lawyer. Access ends at the moment of the talk.
+Small circle: management, HR department, lawyer. In some countries also the works council. Secure evidence without touching it by yourself. No secret watching without a lawyer. Access ends at the moment of the talk.
 
-## Data were visible for everybody
+## Data were visible for everyone
 
 Close it. Save the setting and the logs **before**. Who has read it? Search engines, archives. Then count: which kinds of data, how many people. [Clocks](clocks.md).
