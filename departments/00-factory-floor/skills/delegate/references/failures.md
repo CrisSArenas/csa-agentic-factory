@@ -10,7 +10,7 @@ Two features more, half of the file made "nicer". In the brief was missing: chan
 
 ## C. Vague
 
-"There could be a problem with the performance in some places." Which, how seen, how much? Demand in the brief: for each find place, proof, effect. Once more with this form. Or drop it.
+"There could be a problem with the performance in some places." Which, how seen, how much? Demand in the brief: for each one: place, proof, effect. Once more with this form. Or drop it.
 
 ## D. Invented
 
