@@ -71,7 +71,7 @@ Which secrets exist, for what, owner, where stored, when exchanged, how. And a y
 
 ## Done when
 
-- Each find has a decision. Each real one is **invalid**, and that was tried
+- Each finding has a decision. Each real one is **invalid**, and that was tried
 - Logs since becoming visible were looked at, for how long is written down
 - New ones are stopped automatically, tried with an invented one
 - The report contains no value
