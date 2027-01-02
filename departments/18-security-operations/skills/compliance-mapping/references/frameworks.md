@@ -4,15 +4,15 @@ State of 2027-01-01. Short descriptions in our own words. The texts themselves a
 
 | | Is | For whom | Ends with |
 |---|---|---|---|
-| ISO/IEC 27001:2022 | A way to **manage** security, with 93 possible measures in its annex | Everybody who wants it. Much asked for in Europe | Certificate for three years, looked at each year |
+| ISO/IEC 27001:2022 | A way to **manage** security, with 93 possible measures in its annex | Everyone who wants it. Much asked for in Europe | Certificate for three years, looked at each year |
 | SOC 2 | Report of an auditor about your measures (security, and if you want: availability, confidentiality and others) | Mostly demanded by customers in the USA | Type 1: a day. Type 2: 3 to 12 months |
 | NIS2 | EU directive, by the law of each country | Medium and large organizations in many industries | Duties, registration, reports, management is liable |
 | DORA | EU regulation | Finance, and its IT suppliers | In force since January 2025. Tests, suppliers, reports |
-| GDPR | EU law about personal data | Everybody who uses data of people in the EU | |
+| GDPR | EU law about personal data | Everyone who uses data of people in the EU | No certificate. Records that show what you do |
 | Cyber Resilience Act | EU law for **products** with software | Makers, importers, dealers | Reports since 11 September 2026, main duties from 11 December 2027 |
-| PCI DSS 4.0.1 | Rules of the card companies | Everybody who touches card data | Questionnaire or audit |
-| CIS Controls 8.1 | A list of technical measures in a good order, free | Everybody, as a start | Nothing |
-| NIST CSF 2.0 | Frame for talking: govern, identify, protect, detect, respond, recover | Everybody | Nothing |
+| PCI DSS 4.0.1 | Rules of the card companies | Everyone who touches card data | Questionnaire or audit |
+| CIS Controls 8.1 | A list of technical measures in a good order, free | Everyone, as a start | Nothing |
+| NIST CSF 2.0 | Frame for talking: govern, identify, protect, detect, respond, recover | Everyone | Nothing |
 
 ## Questions about what applies
 
@@ -20,7 +20,7 @@ State of 2027-01-01. Short descriptions in our own words. The texts themselves a
 2. Do we sell a **product** with software? Then look at the Cyber Resilience Act
 3. Are we a supplier of a bank, hospital, energy company? They must pass on their duties to us
 4. Card data? Best: never touch them (payment page of the provider). Then little remains
-5. What stands in the contracts of the 20 largest customers?
+5. What is in the contracts of the 20 largest customers?
 
 A lawyer confirms the result. Once a year again.
 
