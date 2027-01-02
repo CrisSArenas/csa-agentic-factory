@@ -15,18 +15,18 @@ Checked on 2027-01-01: [Claude Code, Bash sandboxing](https://code.claude.com/do
 
 ## The sandbox of Claude Code for commands
 
-The documentation itself says: it is **no security boundary**. It catches mistakes: a command writes outside of the folder, or wants to an unknown address. What one must know:
+The documentation itself says: it is **no security boundary**. It catches mistakes: a command writes outside of the folder, or wants to an unknown address. What you must know:
 
 - Holds for commands in the shell. Tools for reading and editing files, hooks and local MCP servers run outside of it
 - Commands can read most files. Common places with keys are hidden in newer versions, others must be listed
 - A command can be asked for outside of the sandbox, and some modes allow that without a question
 - Runs on macOS, Linux, WSL2
 
-So: good for daily work with somebody there. For nights, foreign repositories, switched off questions: container or machine, and the agent **as a whole** in it.
+So: good for daily work with someone there. For nights, foreign repositories, switched off questions: container or machine, and the agent **as a whole** in it.
 
 ## Windows
 
-WSL2 for Linux tools. Windows Sandbox or a virtual machine for foreign programs. In WSL, drives of Windows lie under `/mnt/c`: switch that off in `/etc/wsl.conf`, otherwise your home folder is inside.
+WSL2 for Linux tools. Windows Sandbox or a virtual machine for foreign programs. In WSL, drives of Windows are under `/mnt/c`: switch that off in `/etc/wsl.conf`, otherwise your home folder is inside.
 
 ## Hosted
 
