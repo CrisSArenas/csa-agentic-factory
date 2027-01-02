@@ -48,7 +48,7 @@ Different makers, two sizes. Newest versions change each month: look at the page
 
 ### 5. Is the file clean?
 
-- From the account of the maker, or somebody known. Compare the name letter by letter
+- From the account of the maker, or someone known. Compare the name letter by letter
 - `safetensors` or `GGUF`. **No** `.bin`, `.pt`, `.pkl` from strangers: they can run code when they are opened
 - `trust_remote_code=False`. If it is needed: read the code, fix the version (`revision=` with a commit)
 - Write down: name, commit, checksum, license, date
@@ -97,3 +97,4 @@ Name, commit, license, tested for what, **not** for what, result, date, owner, w
 | [references/decisions.md](references/decisions.md) | Licenses, sizes, open or closed, formats |
 | [references/failures.md](references/failures.md) | Strange answers, loading, languages |
 | [references/example.md](references/example.md) | Tickets in five languages, on one laptop |
+| [assets/MODEL-CARD.md](assets/MODEL-CARD.md) | Writing the card: the form |
