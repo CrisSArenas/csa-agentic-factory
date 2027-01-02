@@ -4,7 +4,7 @@
 
 Ten services, and each change touches four. This is one program with a slow network in between. Way out: join those that always change together. Nobody will miss the border.
 
-## B. Everybody reads everybody's tables
+## B. Everyone reads everyone's tables
 
 Nobody can change a column anymore. Way out, step by step: list who reads what (log of the database), an official view for others, then ask by interface, then close. One table for each month.
 
@@ -30,9 +30,9 @@ Designed for a million users. There are 400. Each change costs three times as mu
 
 ## H. Too late
 
-Product runs, and a border is missing that one needs: rights by customer, time zones, several currencies, deleting. These four are really hard to add later. Ask for them on the **first** day: will it ever be needed? Then at least the field is there.
+Product runs, and a border is missing that you need: rights by customer, time zones, several currencies, deleting. These four are really hard to add later. Ask for them on the **first** day: will it ever be needed? Then at least the field is there.
 
-## I. "We write it anew"
+## I. "We write it again"
 
 It takes two to three times as long as planned, and the old one goes on living and changing meanwhile. Nearly always better: new parts beside it, one way after the other led over, old one shrinks. Good reasons for completely new: small (below three months), or nobody may run the old one anymore.
 
@@ -42,4 +42,4 @@ It takes two to three times as long as planned, and the old one goes on living a
 
 ## K. Design by committee
 
-14 boxes, one for each person in the room. Somebody must own it. Others say what hurts them. One decides.
+14 boxes, one for each person in the room. Someone must own it. Others say what hurts them. One decides.
