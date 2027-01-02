@@ -42,7 +42,7 @@ Five pages open, and each one says "first ...". Take the one for the **first** s
 
 | Happened | Go to |
 |---|---|
-| While repairing, you find that the design is wrong | Say it. Finish the small repair, and the design becomes an own task |
+| While repairing, you find that the design is wrong | Say it. Finish the small repair, and the design becomes a separate task |
 | While building, you find a hole | Stop, tell it, `security-diff` |
 | The plan is wrong in step 2 | `make-plan` again. Don't force it |
 | After three tries the same fault | Stop. Say what you need |
