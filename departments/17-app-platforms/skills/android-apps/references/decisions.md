@@ -31,7 +31,7 @@ Not by layers (`domain`, `data`, `presentation` for the complete app): then each
 
 ## minSdk
 
-Look at your users. 26 to 28 is common today and covers almost everybody. Each level lower costs. `targetSdk` follows the deadline, `compileSdk` is always the newest.
+Look at your users. 26 to 28 is common today and covers almost everyone. Each level lower costs. `targetSdk` follows the deadline, `compileSdk` is always the newest.
 
 ## Use cases, domain layer, mapping?
 
