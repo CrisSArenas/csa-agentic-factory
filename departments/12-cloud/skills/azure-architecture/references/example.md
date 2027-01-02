@@ -28,7 +28,7 @@ First proposal of a supplier: AKS, a hub with a firewall, Cosmos DB, API Managem
 | Entrance | Front Door Premium with WAF | Standard has no private way to the origin |
 | Program | App Service P0v3, 2 copies, zones | AKS: two developers. Container Apps: also good, but they know App Service |
 | Database | Azure SQL, General Purpose serverless, zone-redundant | Cosmos DB: the data are full of relations |
-| PDFs | Blob Storage, ZRS, own key | |
+| PDFs | Blob Storage, ZRS, own key | Files in the database: expensive, and slow backups |
 | Later | Service Bus Standard | Premium only for a private endpoint. Here only numbers of jobs are in it, no data of patients |
 | Login of patients | Entra External ID | Own login: no |
 | Network | One network, three private endpoints, NAT gateway | Hub and firewall: one application, no demand in the rules |
@@ -77,7 +77,7 @@ Instead of 7,400.
 
 ## 7. After a year
 
-The busiest Monday had 41 requests a second. Nothing was changed. One thing was wrong in the plan: logs grew to 9 GB a day, because somebody had switched on "verbose" for a search. The budget alarm came on the third day.
+The busiest Monday had 41 requests a second. Nothing was changed. One thing was wrong in the plan: logs grew to 9 GB a day, because someone had switched on "verbose" for a search. The budget alarm came on the third day.
 
 ## What to notice
 
