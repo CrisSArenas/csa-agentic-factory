@@ -4,7 +4,7 @@
 
 ## 1. The plan of the first week
 
-Goal: questions from customers about their orders, with refunds up to 50. Somebody has seen a video. So: "coordinator", "researcher", "order expert", "writer", "critic". Framework chosen first.
+Goal: questions from customers about their orders, with refunds up to 50. Someone has seen a video. So: "coordinator", "researcher", "order expert", "writer", "critic". Framework chosen first.
 
 After three weeks:
 
@@ -53,7 +53,7 @@ The table from step 3 of the skill:
 | Several models | No |
 | Traces | Yes. OpenTelemetry, half a day |
 
-One and a half. So no framework. For waiting: a table `approvals` with the job, the exact call as JSON, a checksum, state, who, when. When somebody clicks yes, a worker does exactly **this** call, and writes the result into the conversation. 120 lines.
+One and a half. So no framework. For waiting: a table `approvals` with the job, the exact call as JSON, a checksum, state, who, when. When someone clicks yes, a worker does exactly **this** call, and writes the result into the conversation. 120 lines.
 
 ## 5. The test with a hammer
 
