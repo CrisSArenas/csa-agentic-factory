@@ -9,7 +9,7 @@
 | First words of the text model | 200 to 500 ms | Small model, low effort, cache, short answers |
 | First sound | 100 to 250 ms | Begin after the first half sentence |
 | Ways, telephone | 50 to 200 ms | All in the same region |
-| **Together** | 600 to 1,600 ms | |
+| **Together** | 600 to 1,600 ms | People notice a pause above about a second |
 
 (Rough values.) Do things at the same time: look for the customer while they still speak. And for slow tools: say something honest, "One moment, I am looking". No artificial "hmm".
 
@@ -23,7 +23,7 @@
 
 ## Telephone
 
-8 kHz, lossy, delays. Listen with a model that was made for it. Letters: P, B, T, D sound alike: "B as in Berta". Keys (DTMF) for numbers are no step back. Plan for: answering machine, waiting loop, somebody puts it on loudspeaker.
+8 kHz, lossy, delays. Listen with a model that was made for it. Letters: P, B, T, D sound alike: "B as in Berta". Keys (DTMF) for numbers are no step back. Plan for: answering machine, waiting loop, someone puts it on loudspeaker.
 
 ## Writing for the ear
 
