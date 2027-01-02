@@ -9,7 +9,7 @@ metadata:
 
 # Output guardrails
 
-What a model writes is text from a stranger: mostly helpful, sometimes wrong, and now and then steered by somebody who has put an order into a mail. A prompt is a request. **Code is a rule.** So everything that must never happen is prevented by code, at the place where the harm would arise, and not by a sentence in the prompt. And you plan what happens if the check says no.
+What a model writes is text from a stranger: mostly helpful, sometimes wrong, and now and then steered by someone who has put an order into an email. A prompt is a request. **Code is a rule.** So everything that must never happen is prevented by code, at the place where the harm would arise, and not by a sentence in the prompt. And you plan what happens if the check says no.
 
 ## When to use
 
@@ -41,7 +41,7 @@ Do the numbers exist? Does the sum fit? Is the date in the future? Is the quote 
 
 ### 4. Rights
 
-With the rights of the **user**, and not of the program. "Order 88412" of somebody else: not allowed, no matter what the model thinks.
+With the rights of the **user**, and not of the program. "Order 88412" of someone else: not allowed, no matter what the model thinks.
 
 ### 5. Safe at the destination
 
