@@ -15,7 +15,7 @@ Use this as a checklist for a review. Ask for evidence, and not for opinions.
 
 ## B. Too slow to switch over
 
-- **Sign:** "It is redundant", and everybody waited for 50 seconds.
+- **Sign:** "It is redundant", and everyone waited for 50 seconds.
 - **Cause:** default times. Old spanning tree, slow detection of a dead neighbor, a name with a long TTL, sessions that must begin again.
 - **Prove:** ping each 200 ms to several targets while you pull the plug. Count.
 - **Repair:** rapid spanning tree, routed links, quick detection (BFD), and sessions that are kept in step between both firewalls.
@@ -27,7 +27,7 @@ Use this as a checklist for a review. Ask for evidence, and not for opinions.
 | Large files fail, small ones pass | Tunnels make the packet larger than the path allows. See `network-troubleshooting` |
 | One direction is fine, the other not | The way back takes another firewall, which has never seen this connection |
 | Voice is bad when a backup runs | No priorities, or the line is simply too small at that hour |
-| Every few days, one floor stops for a minute | A loop that spanning tree finds again and again. Somebody connected a small switch twice |
+| Every few days, one floor stops for a minute | A loop that spanning tree finds again and again. Someone connected a small switch twice |
 
 ## D. Zones that protect nothing
 
@@ -35,7 +35,7 @@ Use this as a checklist for a review. Ask for evidence, and not for opinions.
 |---|---|
 | A rule "any to any" between zones, "for now", since 2019 | Look at the log for 30 days. Write the real flows. Close the rest |
 | Cameras, doors and printers are with the users | Own zone, no way to the internet, only the needed server |
-| Everybody reaches the login page of the switches | Management zone |
+| Everyone reaches the login page of the switches | Management zone |
 | The guest network is a VLAN on the same firewall, with a forgotten rule | Test it: connect as a guest, and try to reach ten inner addresses |
 | IPv6 is open | Test the same ten, with IPv6 |
 | Servers can call any address in the world | Close outgoing traffic. It is the way out for stolen data |
@@ -59,4 +59,4 @@ Use this as a checklist for a review. Ask for evidence, and not for opinions.
 
 ## G. After a break-in
 
-Ask: how far could somebody get from **one** infected laptop? Draw it. Each arrow that should not be there is a task. Backups, hypervisors and the management of the network are the three places that must not be reachable. An attacker looks for exactly these.
+Ask: how far could someone get from **one** infected laptop? Draw it. Each arrow that should not be there is a task. Backups, hypervisors and the management of the network are the three places that must not be reachable. An attacker looks for exactly these.
