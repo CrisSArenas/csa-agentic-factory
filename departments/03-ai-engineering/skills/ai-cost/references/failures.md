@@ -44,7 +44,7 @@ See [cache](cache.md): time stamp, order, pause, too short. The fifth case: it w
 
 ## Budget only as a message
 
-Mails about budgets come hours later. Limit in your own code, **before** the call: sum of today + highest price of this call > limit -> no. With a counter for all machines together.
+Emails about budgets come hours later. Limit in your own code, **before** the call: sum of today + highest price of this call > limit -> no. With a counter for all machines together.
 
 ## Wrong things are saved
 
@@ -52,4 +52,4 @@ Two weeks of work for 40 a month. First multiply: share x possible saving x pric
 
 ## Nobody is responsible
 
-Each feature has an owner who sees its curve. What belongs to everybody belongs to nobody.
+Each feature has an owner who sees its curve. What belongs to everyone belongs to nobody.
