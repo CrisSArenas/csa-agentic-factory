@@ -38,7 +38,7 @@ Most cases are half solved here.
 2. **What exactly happens?** Refused at once, a timeout, or an error after connecting? The exact text matters.
 3. **Always or sometimes?** If sometimes, in what rhythm?
 4. **Who can, and who cannot?** Find the smallest difference between the two.
-5. **Since when, and what changed?** Certificates and passwords also end without anybody changing something.
+5. **Since when, and what changed?** Certificates and passwords also end without anyone changing something.
 
 ### 2. Run the chain test from the place that fails
 
