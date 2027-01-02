@@ -65,7 +65,7 @@ server { listen 443 ssl default_server; ssl_reject_handshake on; }
 
 ### 3. Who is the visitor?
 
-The program sees only the proxy. So pass on the address, and let the program trust this header **only** from the proxy. If another one stands in front (CDN, load balancer), say so: `set_real_ip_from` and `real_ip_header`. Writing `$remote_addr`, and not `$proxy_add_x_forwarded_for`, throws away what a visitor has invented.
+The program sees only the proxy. So pass on the address, and let the program trust this header **only** from the proxy. If another one is in front (CDN, load balancer), say so: `set_real_ip_from` and `real_ip_header`. Writing `$remote_addr`, and not `$proxy_add_x_forwarded_for`, throws away what a visitor has invented.
 
 ### 4. Times
 
@@ -116,7 +116,7 @@ Plus: a file that is too large, the program stopped (own friendly page with 502 
 ## Common mistakes
 
 - `proxy_pass http://x/` with a slash at the end. It cuts the path. Without one, it does not.
-- `if` inside of `location` in nginx. Mostly, it does something else than one thinks.
+- `if` inside of `location` in nginx. Mostly, it does something else than you think.
 - `.git` and `.env` in the web folder.
 - A 200 with the home page for everything that does not exist.
 - Caching pages with a login.
