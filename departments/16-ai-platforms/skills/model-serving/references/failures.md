@@ -8,11 +8,11 @@
 | Look at | `num_requests_waiting`, length of the input | Number running, tokens a second for one |
 | Repair | Limit, more copies, prefix cache, shorter inputs | Lower `max-num-seqs`, fewer bits, quicker card |
 
-All at once slow, each few minutes, for some seconds: somebody sends 80,000 tokens. Limit for length, own queue for long ones, pieces.
+All at once slow, each few minutes, for some seconds: someone sends 80,000 tokens. Limit for length, own queue for long ones, pieces.
 
 ## B. It throws people out
 
-Log: `Sequence group ... is preempted`. Memory for conversations is full. Somebody is stopped, and begins **again**. Looks like a hanging answer. Under load, it gets worse by itself. Lower `max-num-seqs` or `max-model-len`, or more memory.
+Log: `Sequence group ... is preempted`. Memory for conversations is full. Someone is stopped, and begins **again**. Looks like a hanging answer. Under load, it gets worse by itself. Lower `max-num-seqs` or `max-model-len`, or more memory.
 
 ## C. It dies
 
@@ -36,7 +36,7 @@ Log: `Sequence group ... is preempted`. Memory for conversations is full. Somebo
 
 ## E. Prefix cache does not help
 
-Number: `vllm:prefix_cache_hits_total / vllm:prefix_cache_queries_total`. Low? Something changing stands at the front: date, name, number of the user. Or several copies, and the conversation goes to another one each time. Or the memory is so full that old things are thrown away at once.
+Number: `vllm:prefix_cache_hits_total / vllm:prefix_cache_queries_total`. Low? Something changing is at the front: date, name, number of the user. Or several copies, and the conversation goes to another one each time. Or the memory is so full that old things are thrown away at once.
 
 ## F. Scaling too late
 
@@ -46,6 +46,6 @@ Wave at 9:00, new card ready at 9:08, all are annoyed. Start before, by plan. Mo
 
 Total of 5,000 tokens a second, wonderful. But each one gets 4. People read about 5 words a second: below about 10 tokens, it feels slow. Report for **one** user, p95, and the total.
 
-## H. Somebody else uses it
+## H. Someone else uses it
 
 Use at 3:00, no employee awake. Port 8000 open to the world. There are machines that look for such servers all day. Close it, look at the log, and call `security-incident`: what did they send, and did they get further?
