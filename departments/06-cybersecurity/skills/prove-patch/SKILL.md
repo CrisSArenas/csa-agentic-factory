@@ -9,7 +9,7 @@ metadata:
 
 # Prove patch
 
-"Fixed" mostly means: the example from the report no longer works. An attacker does not take the example. They take the next form, the other address, the older interface. So a repair is proven only when three things are shown: the test was **red** without it, it is **green** with it, and somebody who wanted to get around it did not get through. And all of this harmlessly, and quietly, until the users have the new version.
+"Fixed" mostly means: the example from the report no longer works. An attacker does not take the example. They take the next form, the other address, the older interface. So a repair is proven only when three things are shown: the test was **red** without it, it is **green** with it, and someone who wanted to get around it did not get through. And all of this harmlessly, and quietly, until the users have the new version.
 
 ## When to use
 
@@ -27,13 +27,13 @@ Searching for more of the same: `variant-hunt`. Judging a change in general: `se
 | Tests in your own environment, harmless marks | Trials at production |
 | | Publishing details, before the repaired version is out |
 
-The proof does no harm: reads an invented record, writes `BLUEBIRD`, asks an own address. The one who repaired does not confirm alone.
+The proof does no harm: reads an invented record, writes `BLUEBIRD`, asks a separate address. The one who repaired does not confirm alone.
 
 ## Steps
 
 ### 1. Understand the cause
 
-One sentence, without names of files: "The id comes from the request, and nobody asks who owns the record." Otherwise one repairs a symptom.
+One sentence, without names of files: "The id comes from the request, and nobody asks who owns the record." Otherwise you repair a symptom.
 
 ### 2. Test at the real entrance
 
@@ -77,7 +77,7 @@ Quickly, and the text of the commit neutral. Details after the users could updat
 
 - Red, green, red, green: four outputs are there
 - Attempts to get around are listed, none goes through
-- Somebody other than the builder has confirmed
+- Someone other than the builder has confirmed
 - The test stays in the collection
 
 ## Common mistakes
