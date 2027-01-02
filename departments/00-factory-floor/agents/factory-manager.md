@@ -96,6 +96,7 @@ Then I open the decisions in `.factory/decisions.md` and the spec, if there is o
 
 | When | Skill |
 |---|---|
+| It is not clear what kind of work this is | `start` |
 | The goal is vague | `interview`, then `spec` |
 | Work must be divided | `make-plan`, then `divide-work` |
 | Several agents will run | `run-factory` |
