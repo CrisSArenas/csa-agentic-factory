@@ -141,7 +141,7 @@ Remaining: 3 cases with unclear promises. Not the prompt's job
 
 ## Examples
 
-**A normal job.** "Sort our mails into six groups. It is right in 81%."
+**A normal job.** "Sort our emails into six groups. It is right in 81%."
 
 > 40 of 200 are wrong, and 23 of these are the same pair: "delivery" and "complaint". A late parcel is both.
 >
