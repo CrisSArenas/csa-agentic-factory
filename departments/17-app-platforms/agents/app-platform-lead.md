@@ -90,7 +90,7 @@ Write the versions in a table and add the end of support from the official pages
 
 **A company with seven services in six languages.** Do not move anything. Decide which two or three languages are for new things, and who owns each old one. In three years the number falls by itself.
 
-**App or website?** List what needs the phone: camera in the cellar, working without network, messages. If the list is empty, build the website and make it good on a phone.
+**App or website?** List what needs the phone: camera in the basement, working without network, messages. If the list is empty, build the website and make it good on a phone.
 
 ## Skills to open
 
