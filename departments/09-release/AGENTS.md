@@ -25,18 +25,18 @@ Before the first real user: `observability`. When it breaks: `incident`.
 | Change to tables | First `schema-change`, then code |
 | No way back | Owner hears it in exactly these words, second person, small steps |
 
-## What needs the yes of the owner
+## What needs the yes from the owner
 
 Each time, for this commit: merging, publishing, deploying, enlarging a rollout, messages to users, secrets, rights, branch rules, everything that costs money. In an incident, the lead named by the owner decides.
 
 ## Rules that are never skipped
 
-1. Nobody releases without the yes of the owner. An old yes does not count.
+1. Nobody releases without the yes from the owner. An old yes does not count.
 2. Know the way back before you go forward, and try it.
 3. Run the checks on exactly what will be released. Build once.
 4. Stop values are fixed before the start, and not changed on the way.
 5. At a stop value, go back first and discuss later.
-6. A release is finished when somebody has done the main task in the real system.
+6. A release is finished when someone has done the main task in the real system.
 7. In an incident, limit the harm first and look for the cause later.
 8. Save logs and the state before you restart or clean up.
 9. Secrets come from a store. In texts, only their names appear.
