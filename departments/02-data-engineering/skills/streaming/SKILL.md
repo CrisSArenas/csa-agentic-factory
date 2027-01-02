@@ -9,13 +9,13 @@ metadata:
 
 # Streaming
 
-In a file, everything is there. In a stream, nothing is ever finished: the next event may belong to yesterday, come twice, or be unreadable. Whoever builds as if events came once, in order and at once, gets numbers that are nearly right, and nobody can say why. So the first question is: does somebody **act** within seconds? If not, take a batch every five minutes. It is a tenth of the work.
+In a file, everything is there. In a stream, nothing is ever finished: the next event may belong to yesterday, come twice, or be unreadable. Whoever builds as if events came once, in order and at once, gets numbers that are nearly right, and nobody can say why. So the first question is: does someone **act** within seconds? If not, take a batch every five minutes. It is a tenth of the work.
 
 ## When to use
 
-- Somebody, or a program, acts within seconds: fraud, live position, alarm
+- Someone, or a program, acts within seconds: fraud, live position, alarm
 - Services pass on what has happened
-- Changes of a database shall flow elsewhere
+- Changes of a database should flow elsewhere
 - Events are missing, double, or the backlog grows
 
 Kafka in depth: `kafka-design`. Batch: `build-pipeline`.
@@ -24,16 +24,16 @@ Kafka in depth: `kafka-design`. Batch: `build-pipeline`.
 
 | Free to do | Needs a yes |
 |---|---|
-| Reading with an own consumer group | Resetting the place of a group in production |
+| Reading with a separate consumer group | Resetting the place of a group in production |
 | Trying in a test topic | Deleting topics, shorter keeping, a replay into real systems |
 
-A replay sends everything again: mails, payments, bookings. Look first who listens.
+A replay sends everything again: emails, payments, bookings. Look first who listens.
 
 ## Steps
 
 ### 1. The promise
 
-How fast (95 of 100), how much at the peak, what may be lost (mostly: nothing), and what happens if it stands still for an hour?
+How fast (95 of 100), how much at the peak, what may be lost (mostly: nothing), and what happens if it stops for an hour?
 
 ### 2. What is an event?
 
