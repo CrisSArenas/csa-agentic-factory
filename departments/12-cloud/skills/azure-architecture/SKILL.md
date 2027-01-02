@@ -9,7 +9,7 @@ metadata:
 
 # Azure architecture
 
-Azure is at home where a company already lives with Microsoft: one directory, one contract, one login for people and programs. Use exactly this advantage. A design in which no program has a password is possible here, and easier than elsewhere. The difficult part is the choice between five ways to run a container, and the sizes (SKU) that decide in secret what you get.
+Azure is at home where a company already lives with Microsoft: one directory, one contract, one login for people and programs. Use exactly this advantage. A design in which no program has a password is possible here, and easier than elsewhere. The difficult part is the choice between five ways to run a container, and the sizes (SKU) that quietly decide what you get.
 
 ## When to use
 
@@ -24,7 +24,7 @@ Azure is at home where a company already lives with Microsoft: one directory, on
 | Free to do | Needs a yes |
 |---|---|
 | Drawing, calculating, Bicep or Terraform with `what-if` and `plan` | Creating anything |
-| | Changes at networks or at Entra |
+| | Changes to networks or at Entra |
 
 ## Steps
 
@@ -42,8 +42,8 @@ With: how often, how large, and what if the other side is down.
 |---|---|---|
 | Web program or API | App Service | Container with several parts, or down to zero: Container Apps |
 | Something happens, then do a small thing | Functions (Flex Consumption) | Long: Container Apps jobs, Durable Functions |
-| Many teams, many services | AKS | |
-| Relations | Azure SQL, or PostgreSQL Flexible Server | |
+| Many teams, many services | AKS | Nobody can run it: Container Apps |
+| Relations | Azure SQL, or PostgreSQL Flexible Server | Many small databases: an elastic pool |
 | One key, worldwide, enormous | Cosmos DB | Questions are open: stay with SQL |
 | Files | Blob Storage | Windows programs need a drive: Azure Files |
 | Do it later | Service Bus | Very simple and cheap: Storage queue. Events: Event Grid. Stream: Event Hubs |
