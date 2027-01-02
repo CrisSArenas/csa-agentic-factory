@@ -7,7 +7,7 @@
 | Must be quick **and** steady (no pauses) | A normal web program with forms |
 | Little memory: edge, devices, many copies | Trying out an idea quickly |
 | Reading foreign formats, safety counts | The team has nobody who knows it, and the date is near |
-| A quick part for Python (`pyo3`), Node (`napi`), browser (WASM) | |
+| A quick part for Python (`pyo3`), Node (`napi`), browser (WASM) | Two build systems to care for |
 
 Calculate three to six months until a team is as quick as before. A small quick part in the existing program is often the better start than a new service.
 
