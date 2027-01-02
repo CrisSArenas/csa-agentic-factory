@@ -4,7 +4,7 @@
 
 ## 1. Wish
 
-"It shall remember everything about our customers. Everything!" 2,600 regular customers, 9 employees.
+"It should remember everything about our customers. Everything!" 2,600 regular customers, 9 employees.
 
 ## 2. First trial
 
@@ -29,7 +29,7 @@ Nine employees, two weeks, each time they thought "it should know that": 64 entr
 | Special things of hotels | 14 |
 | Agreed with the customer, still open | 10 |
 
-- Passport: belongs into the customer system. Field added. **No memory**
+- Passport: belongs in the customer system. Field added. **No memory**
 - Open things: tasks. A list exists. **No memory**
 - Hotels: shared, for all. 14
 - Wishes: 29
@@ -42,7 +42,7 @@ Table, one line each. Wishes: only if the customer says it is **for always**. Em
 
 Of 210 proposals in the first month: 88 "yes", 122 "only this time". Without the question, 122 wrong habits.
 
-Each trip has **its** travelers. Wishes of one never appear when somebody else calls. Trips of the past are not shown by the assistant.
+Each trip has **its** travelers. Wishes of one never appear when someone else calls. Trips of the past are not shown by the assistant.
 
 Hotels: fact, source, date, `check_on` after a year.
 
