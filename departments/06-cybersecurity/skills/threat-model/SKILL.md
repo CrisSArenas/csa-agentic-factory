@@ -1,6 +1,6 @@
 ---
 name: threat-model
-description: "Finds what can go wrong in a system before somebody else does: what is worth protecting, a picture with trust borders, attackers with their real abilities, six questions at each border, protections shown in code, and a short list of risks with owner and test. Use before building or changing systems with accounts, data, files or money, before a security audit, after an incident, or when a team argues about what to secure first."
+description: "Finds what can go wrong in a system before someone else does: what is worth protecting, a picture with trust borders, attackers with their real abilities, six questions at each border, protections shown in code, and a short list of risks with owner and test. Use before building or changing systems with accounts, data, files or money, before a security audit, after an incident, or when a team argues about what to secure first."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,7 +9,7 @@ metadata:
 
 # Threat model
 
-Security work without a threat model is tidying up at random: one repairs what the last article was about. An hour with a picture shows what really counts **here**. The most valuable moment is mostly when somebody draws an arrow, and another one says: "Wait, that one goes past the login?" No document is needed for it that nobody reads. Needed are a picture, ten sentences, and names.
+Security work without a threat model is tidying up at random: you repair what the last article was about. An hour with a picture shows what really counts **here**. The most valuable moment is mostly when someone draws an arrow, and another one says: "Wait, that one goes past the login?" No document is needed for it that nobody reads. Needed are a picture, ten sentences, and names.
 
 ## When to use
 
@@ -41,11 +41,11 @@ A line where trust changes: internet -> server, user -> administrator, customer 
 
 ### 4. Who?
 
-Four or five real ones, with what they can do already: curious customer, former employee, fraudster with many accounts, somebody with a stolen laptop, criminals who take anybody. No secret services, if you sell bread.
+Four or five real ones, with what they can do already: curious customer, former employee, fraudster with many accounts, someone with a stolen laptop, criminals who take anyone. No secret services, if you sell bread.
 
 ### 5. Six questions at each border
 
-Pretend to be somebody, change something, deny it, see too much, stop it, get more rights. [Questions](references/questions.md).
+Pretend to be someone, change something, deny it, see too much, stop it, get more rights. [Questions](references/questions.md).
 
 ### 6. Sentences
 
@@ -61,7 +61,7 @@ Harm x how easy. The first five to ten. The rest into a list.
 
 ### 9. Decide
 
-Repair, make smaller, hand over (insurance, provider), accept. For each: owner, date, **test** with which one sees it.
+Repair, make smaller, hand over (insurance, provider), accept. For each: owner, date, **test** with which you see it.
 
 ### 10. Use it
 
@@ -87,5 +87,6 @@ Save as `THREAT-MODEL.md`, two pages. Orders for the audit come from it. Look ag
 |---|---|
 | [references/draw.md](references/draw.md) | Picture, borders, what is forgotten |
 | [references/questions.md](references/questions.md) | Six questions with examples and protections |
-| [references/failures.md](references/failures.md) | Too large, no agreement, lies in the drawer |
+| [references/failures.md](references/failures.md) | Too large, no agreement, is in the drawer |
 | [references/example.md](references/example.md) | A booking system for doctors |
+| [assets/THREAT-MODEL.md](assets/THREAT-MODEL.md) | Writing down the result: the form |
