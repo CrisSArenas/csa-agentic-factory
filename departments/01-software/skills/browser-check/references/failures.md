@@ -27,14 +27,14 @@ Same steps on the state before the change (`git stash`, or the version in produc
 - **Too clean.** One user, three articles. Load 1,000.
 - **Logged in as administrator.** They may do everything. Take a normal one.
 
-## Somebody reports a fault, and you do not see it
+## Someone reports a fault, and you do not see it
 
 Ask for: address, time, browser and size, what was clicked before, picture of the **whole** window. Then the same account kind, same size, same language. Log of the server at this minute. Often the difference is: extension, zoom, company network, old tab since Monday.
 
 ## The agent has no eyes
 
-It can read the structure of the page, and not see that the text is white on white. So pictures for looks, and a person for the last look at important pages. And the other way round: the structure shows things that one does not see: missing names, wrong order.
+It can read the structure of the page, and not see that the text is white on white. So pictures for looks, and a person for the last look at important pages. And the other way round: the structure shows things that you do not see: missing names, wrong order.
 
 ## Production
 
-Only with a yes, test account, nothing that sends or pays. Is a test order needed? Agreed with those who pack it, and a name that everybody knows: "TEST - do not send".
+Only with a yes, test account, nothing that sends or pays. Is a test order needed? Agreed with those who pack it, and a name that everyone knows: "TEST - do not send".
