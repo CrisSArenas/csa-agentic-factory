@@ -1,6 +1,6 @@
 ---
 name: multi-agent-design
-description: "Decides whether several agents beat one, and designs the team: a reason, a pattern, roles with own tools and limits, handovers as data, state outside, one place that decides, independent checks, failure of a member and a shared budget. Use when work can be split, a fresh check is needed, one window is too small, agents talk in circles or overwrite each other, or somebody wants a swarm."
+description: "Decides whether several agents beat one, and designs the team: a reason, a pattern, roles with their own tools and limits, handovers as data, state outside, one place that decides, independent checks, failure of a member and a shared budget. Use when work can be split, a fresh check is needed, one window is too small, agents talk in circles or overwrite each other, or someone wants a swarm."
 license: Apache-2.0
 metadata:
   author: "Cristian Arenas"
@@ -9,12 +9,12 @@ metadata:
 
 # Multi agent design
 
-Several agents are like several colleagues: they help if the work can be divided, and they cost agreements. Each handover loses knowledge, each parallel one can decide differently, and the bill multiplies. So the first rule: **one good agent first.** And the second: a reason that one can name. "Like a real company, with boss, developer, tester" is no reason, it is a picture.
+Several agents are like several colleagues: they help if the work can be divided, and they cost agreements. Each handover loses knowledge, each parallel one can decide differently, and the bill multiplies. So the first rule: **one good agent first.** And the second: a reason that you can name. "Like a real company, with boss, developer, tester" is no reason, it is a picture.
 
 ## When to use
 
 - Work consists of many independent parts
-- Somebody must check who does not know the way
+- Someone must check who does not know the way
 - One window is not enough
 - An existing team goes in circles, doubles work, contradicts itself
 
@@ -68,7 +68,7 @@ Board or table: task, owner, state, result. Nobody remembers it in the conversat
 
 ### 8. If one fails
 
-Late, wrong, silent, twice. What then, for each? Each member must be able to be started anew without loss.
+Late, wrong, silent, twice. What then, for each? Each member must be able to be started again without loss.
 
 ### 9. One budget
 
@@ -80,14 +80,14 @@ Team against one: quality, price, time. Not clearly better: back to one.
 
 ## Done when
 
-- The reason stands there, and the comparison has a number
-- Somebody killed a member, and the work went on
+- The reason is written there, and the comparison has a number
+- Someone killed a member, and the work went on
 - No two write to the same place
 - Shared limit was reached once, and stopped all
 
 ## Common mistakes
 
-- Five roles for a job that one does in ten minutes.
+- Five roles for a job that you do in ten minutes.
 - "Discuss until you agree."
 - The checker gets the whole reasoning of the builder. And agrees.
 - Each one may change everything.
