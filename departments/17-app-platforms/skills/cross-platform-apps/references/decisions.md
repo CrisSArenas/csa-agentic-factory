@@ -18,12 +18,12 @@ Calculate for three years:
 
 ```
 two native:     2 x work for screens and logic + 2 x care
-together:       1 x + the 20% in both languages + upgrades + somebody who knows both systems
+together:       1 x + the 20% in both languages + upgrades + someone who knows both systems
 ```
 
 Mostly the second one saves 30 to 40%, and not 50. (Our experience, not a study.) If the 20% are really 50%, it saves nothing.
 
-Two people who know both systems: native is possible. One web person: React Native, **plus** somebody for native things by the hour.
+Two people who know both systems: native is possible. One web person: React Native, **plus** someone for native things by the hour.
 
 ## With or without Expo?
 
@@ -46,7 +46,7 @@ Good candidates: rules (prices, permissions), sync, network, formats. Bad: scree
 
 ## Getting out again
 
-Keep logic free of the framework: normal functions, in own files. Then a screen can become native (possible in all of them, one by one). Who has everything in components must write everything anew.
+Keep logic free of the framework: normal functions, in own files. Then a screen can become native (possible in all of them, one by one). Whoever has everything in components must write everything again.
 
 ## Checked
 
