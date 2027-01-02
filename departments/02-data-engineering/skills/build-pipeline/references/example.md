@@ -35,7 +35,7 @@ Repairs: data team, telephone from 5:00. Compared with: daily closing of the cas
 2. Head compared. Older version: recognized, tax calculated out, **own** rule with a test
 3. Day of the sale comes from the **lines**, and not from the night of arrival
 4. Clean table. Refused lines into `rejected`, with the reason
-5. Each run calculates the last 7 days anew, replaces them by piece
+5. Each run calculates the last 7 days again, replaces them by piece
 6. Checks -> exchange
 
 ```sql
@@ -60,7 +60,7 @@ The last one: 0.8% of lines. In the first version they would have been thrown aw
 
 ## 6. Compared with the cash registers
 
-First day: 42 of 43 equal to the cent. One, store 22: 118.40 less. Looked at: 11 lines in `rejected`: article number with letters, `"12B"`. New kind of article since April. Rule adapted, 7 days by themselves anew, equal.
+First day: 42 of 43 equal to the cent. One, store 22: 118.40 less. Looked at: 11 lines in `rejected`: article number with letters, `"12B"`. New kind of article since April. Rule adapted, 7 days by themselves again, equal.
 
 ## 7. After a month
 
@@ -69,7 +69,7 @@ First day: 42 of 43 equal to the cent. One, store 22: 118.40 less. Looked at: 11
 | Ready at | 4:20, with holes that nobody saw | 5:10, holes named |
 | Sum equals cash registers | On 9 of 30 days | On 30 |
 | Thrown away in store 12 on Wednesdays | 31 breads | 9 |
-| Repeats by hand | 2 a week, each one dangerous | Somebody presses "again". Nothing happens |
+| Repeats by hand | 2 a week, each one dangerous | Someone presses "again". Nothing happens |
 
 And store 12: the computer stays on now. That cost a telephone call.
 
