@@ -46,8 +46,8 @@ The session is in the memory of one server. Each release, each restart, each cha
 |---|---|
 | All visitors have the address of the balancer | The application does not read the header, or the web server does not trust the balancer |
 | Endless redirect | The balancer speaks HTTPS outside and HTTP inside. The application sees HTTP, and sends to HTTPS. It must read `X-Forwarded-Proto` |
-| Limits for each user hit everybody | They count the address of the balancer |
-| Somebody passes the limits | He writes `X-Forwarded-For` himself. Count from the **right** end: only what your own balancer has added is true |
+| Limits for each user hit everyone | They count the address of the balancer |
+| Someone passes the limits | He writes `X-Forwarded-For` himself. Count from the **right** end: only what your own balancer has added is true |
 
 ## G. Everything is down at once
 
@@ -60,7 +60,7 @@ The session is in the memory of one server. Each release, each restart, each cha
 
 | Sign | Cause |
 |---|---|
-| A user sees the account of somebody else | A personal page was stored. **Emergency.** Delete the store, `Cache-Control: private, no-store`, and tell the people for security |
+| A user sees the account of someone else | A personal page was stored. **Emergency.** Delete the store, `Cache-Control: private, no-store`, and tell the people for security |
 | Old content after a release | Long life without changing names. Names with a hash for files, short life for pages |
 | Almost nothing is stored | Cookies or changing parameters in each address. Look at the answer header that tells hit or miss |
 | The attack reaches the servers anyway | They can be reached directly. Allow only the CDN |
