@@ -2,7 +2,7 @@
 
 What crosses the seam is written down, small and exact. Then each side can work alone, and both fit at the end.
 
-## What belongs into it?
+## What belongs in it?
 
 | | Example |
 |---|---|
@@ -14,7 +14,7 @@ What crosses the seam is written down, small and exact. Then each side can work 
 | Who may | Table of roles |
 | Behavior | Same request twice: the same result |
 
-Not: how somebody does it inside.
+Not: how someone does it inside.
 
 ## An example
 
@@ -30,7 +30,7 @@ export type Invoice = {
   file: "ready" | "pending";
 };
 // GET /api/orders/:orderId/invoice -> 200 Invoice | 404 {"error":"not_found"}
-// Order of somebody else: 404 too.
+// Order of someone else: 404 too.
 ```
 
 And beside it two or three **filled** examples as files: normal, pending, cancellation. The page is built with them, and the server is tested against them. So both sides use the same truth.
