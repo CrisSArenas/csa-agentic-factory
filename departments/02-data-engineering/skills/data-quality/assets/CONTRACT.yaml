@@ -1,0 +1,16 @@
+name: orders
+owner: "TEAM, CHANNEL"
+one_row_is: "one order"
+key: "order_id, never used twice"
+arrives: "each day until 04:00, complete for the day before, time zone Europe/Madrid"
+late_changes: "up to 30 days back"
+columns:
+  order_id:     {type: string,  empty: false, means: "never used again, also after a cancellation"}
+  amount_cents: {type: integer, empty: false, rule: ">= 0", means: "with tax, without shipping"}
+  currency:     {type: string,  empty: false, values: [EUR, USD]}
+personal: [customer_email]
+changes: "new columns any time. Everything else 30 days before, in the channel"
+checks:
+  stop: ["keys unique", "not zero rows"]
+  warn: ["rows within 70 to 140 percent of the same weekday"]
+agreed_by: ["SOURCE, NAME, DATE", "READER, NAME, DATE"]
