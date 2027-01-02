@@ -6,7 +6,7 @@
 
 | You see | Means |
 |---|---|
-| `recv`, `read`, `connect` | Waits for somebody, without an end time |
+| `recv`, `read`, `connect` | Waits for someone, without an end time |
 | `acquire` in two threads | They wait for each other |
 | `QueuePool limit ... timeout` | Sessions are not given back, or are too few |
 | Main thread in `time.sleep`, `requests`, a large `json.loads`, in an async program | The loop is blocked |
